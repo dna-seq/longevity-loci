@@ -419,3 +419,190 @@ reads both. Verdicts on titles, or on abstracts where `scout/SEARCHES.md` says s
 | pmid 43035435 | out of scope (antibody longevity, not human lifespan) | Magnitude and longevity of antibody responses to key Plasmodium vivax Erythrocyte Binding-Like proteins in an amazonian cohort: a long-term follow-up study. |
 | pmid 43038169 | out of scope (mice) | Regenerative Stress Contributes to Higher Clonal Hematopoiesis with Myelodysplastic Features in Sickle Cell Disease Mice. |
 | PPR1367553 | out of scope (bat genome) | Elucidating Bat SuperImmunity: Insights from the Bent-Wing Bat Genome Assembly and Multi-Omics Analysis |
+
+## Sweep of every track, run 2026-11-30 (window 2026-11-03 → 2026-11-30; only records not screened before)
+
+Each query's hits are in `scout/SEARCHES.md`; a record found by several sources is one line, its other
+identifiers in brackets.
+
+| Record | Queries | Verdict | Title |
+|---|---|---|---|
+| pmid 42995776 | J-models | out of scope (animal, plant, clinical or non-genetic) | The Drosophila Secretome. |
+| pmid 43037739 | J-seedgene | out of scope (animal, plant, clinical or non-genetic) | Single-cell transcriptomic profiling reveals metabolism-related transcriptional remodeling during mouse liver development and ageing. |
+| pmid 43038992 | A-db | out of scope (animal, plant, clinical or non-genetic) | A spatiotemporal atlas of maturation and aging of the male monkey hypothalamic-pituitary-testicular axis. |
+| pmid 43039457 | J-seedgene | review, no locus | Xenotransfusion using red blood cells from genetically modified pigs: Current preclinical research status and clinical application prospects. |
+| pmid 43040240 | E-heritability | out of scope (animal, plant, clinical or non-genetic) | Genetic basis and genomic prediction of scale drop disease virus resistance of barramundi (Lates calcarifer) in commercial sea cages using additive and dominance models. |
+| pmid 43040784 | E-clock | biological-age clock, a class track E keeps out of scoring | Alcohol consumption is associated with increased prediction error in a buccal swab-based DNA methylation age prediction model. |
+| pmid 43042730 | E-core, C-rare, J-models | out of scope (animal, plant, clinical or non-genetic) | Lifespan-Extending Downregulation of Insulin Signalling Reduces Germline Mutation Load. |
+| pmid 43043510 | C-protect-2 | review, no locus | Dietary and endogenous fructose metabolism in Alzheimer's disease: a critical review of mechanistic, preclinical, and epidemiological evidence. |
+| pmid 43043596 | D-clocks | biological-age clock, a class track E keeps out of scoring | Poor oral health, epigenetic aging, and mortality in older adults: a nationally representative follow-up study. |
+| pmid 43043982 | D-clocks | biological-age clock, a class track E keeps out of scoring | On Epigenetic Age and Its Relevance to Cardiovascular Risk Assessment. |
+| pmid 43044343 | D-multimorbidity-2 | polygenic score for a disease, no locus | Association of intrinsic capacity with the incidence and progression of type 2 diabetes, accounting for genetic risk: a prospective study using multi-state models. |
+| pmid 43044600 | J-seedgene | out of scope (animal, plant, clinical or non-genetic) | The transcription factor TOX maintains stemness circuits that sustain longevity and multipotency of progenitor CD4(+) T cells in chronic infection. |
+| pmid 43045702 | I-concepts | out of scope (animal, plant, clinical or non-genetic) | Towards scalable DNA data storage with DNA-SaM codec system. |
+| pmid 43046605 | C-monogenic, K-age | monogenic (PALB2 pathogenic variants, cancer and all-cause mortality in UK Biobank and MyCode), not a seed locus, abstract read | Genomic ascertainment of PALB2-related cancer predisposition. |
+| pmid 43047215 | I-concepts | review, no locus | Human Skin Odor Throughout Life: A Literature Review. |
+| pmid 43048131 | E-somatic-2, D-clocks | review, no locus | Clonal Hematopoiesis and Biological Aging: An Emerging Biomarker for Longevity Medicine. |
+| pmid 43048164 | E-heritability, C-mito, C-monogenic | monogenic disease report, no longevity phenotype | MPV17-related mitochondrial DNA depletion syndrome with predominant neuropathic phenotype. |
+| pmid 43048767 | C-protect-2 | out of scope (animal, plant, clinical or non-genetic) | Real-World Safety and Effectiveness of Evolocumab in Japanese Patients With Familial Hypercholesterolemia: Postmarketing Survey Analysis. |
+| pmid 43049195 | C-protect-2 | out of scope (animal, plant, clinical or non-genetic) | Digital Delivery of Apolipoprotein E Genotype and Phosphorylated Tau 217 Results: The eSMARTER Randomized Clinical Trial. |
+| pmid 43050059 | E-somatic-2 | review, no locus | Immunosenescence in Metabolic Disorders: From Cellular Mechanisms to Therapeutic Strategies. |
+| pmid 43050273 | G-finemap | trait GWAS (a multi-trait muscle-ageing factor from lean mass, grip and walking pace), no longevity phenotype, abstract read | Multi-Trait Integration of Sarcopenia-Related Phenotypes Identifies Genetic Loci and Biological Pathways Linked to Muscle Aging. |
+| pmid 43050493 | D-clocks | biological-age clock, a class track E keeps out of scoring | Aging out of the blue: Region-specific epigenetic clock calibration for a blue zone with the DNAm SuperLearner. |
+| pmid 43050873 | J-models | out of scope (animal, plant, clinical or non-genetic) | Intestinal Xdh overexpression promotes organismal aging with early redox dysregulation. |
+| pmid 43051133 | K-age | review, no locus | Age of Onset and Genetic Factors Associated With the Cardiomyopathic Phenotype of Very Long-Chain Acyl-CoA Dehydrogenase Deficiency: A Literature Review. |
+| pmid 43051189 | E-core, I-concepts | review, no locus | Dravet syndrome: clinical features across the lifespan, molecular findings, and therapeutic approaches. |
+| pmid 43052269 | J-models | out of scope (animal, plant, clinical or non-genetic) | GSDME deficiency enhances neutrophil recruitment and exacerbates irinotecan-induced intestinal mucositis. |
+| pmid 43052292 | D-healthspan | biological-age clock, a class track E keeps out of scoring | Programmatic adaptive failure in myeloid cells: a hypothesis-generating framework linking frailty to accelerated epigenetic aging. |
+| pmid 43053556 | J-seedgene | out of scope (animal, plant, clinical or non-genetic) | Myeloid-Specific PLA2G6 Deficiency Aggravates Systemic Inflammaging and Female-Predominant Multi-Organ Fibrosis in Aged Mice. |
+| pmid 43055123 | D-clocks | biological-age clock, a class track E keeps out of scoring | Biological Age Acceleration Predicts Graft Failure and Mortality in Kidney Transplant Recipients: Evidence From the Transplant Lines Study. |
+| pmid 43055727 | J-seedgene | out of scope (animal, plant, clinical or non-genetic) | Intermittent Hypoxia Induces Epigenetic Changes and p16-Mediated Senescence in Vascular Dysfunction in Male Mice. |
+| pmid 43055908 | D-clocks | biological-age clock, a class track E keeps out of scoring | Estimated pulse wave velocity acceleration is an algebraic function of its own inputs: incremental prognostic value of blood-based biological age beyond chronological age and blood pressure in older US and Chinese adults. |
+| pmid 43056172 | J-seedgene | out of scope (animal, plant, clinical or non-genetic) | Endogenous melatonin sustains cerebral mitochondrial biogenesis via SIRT1/PGC-1α signaling and protects against mitochondria-driven neurodegeneration. |
+| pmid 43057802 | C-rare | out of scope (animal, plant, clinical or non-genetic) | Ellagic acid counteracts ionizing radiation-induced stress resistance decline and lifespan reduction through DAF-16/SKN-1-mediated pathways in C. elegans. |
+| pmid 43058540 | E-core, C-rare | out of scope (animal, plant, clinical or non-genetic) | The CAUSAL study: a prospective cohort of sarcoma survivors across the lifespan. |
+| pmid 43058570 | G-finemap | out of scope (animal, plant, clinical or non-genetic) | Symptom-level transcriptome-wide associations of NMN-nominated KEGG pathways in major depression: a distributed endocytosis-hypersomnia signal, gene-weighted immune and motor cassettes, and limits of pathway-level polarity. |
+| pmid 43058712 | D-clocks | biological-age clock, a class track E keeps out of scoring | The caffeine spectrum: associations of intake, metabolites, and metabolite ratios with biological aging acceleration, frailty and mortality. |
+| pmid 43058769 | E-heritability, C-mito | out of scope (animal, plant, clinical or non-genetic) | Mitochondrial DNA mutation triggers early-onset intestinal epithelial cell dysfunction during acute colitis. |
+| pmid 43059086 | E-heritability | out of scope (animal, plant, clinical or non-genetic) | Effects on Genetic Architecture From Mountain Pine Beetle Mortality in Lodgepole Pine. |
+| pmid 43059359 | A-db | resource (LACA, a cross-species single-cell atlas of ageing), no human locus | LACA: a cross-species single-cell resource for exploring longevity and aging-associated cellular and molecular programs. |
+| pmid 43059831 | J-models | out of scope (animal, plant, clinical or non-genetic) | The KAT2 Acetyltransferase PCAF-1 Couples Stress-Responsive Transcription to Proteostasis and Longevity. |
+| pmid 43059898 | C-protect-2 | expression genetics in admixed people, no longevity phenotype | Genetic ancestry influences the relative expression of ancestral haplotypes within admixed individuals. |
+| pmid 43059963 | C-somatic-germline | cohort description (transplant genomics), no longevity phenotype | Genomic Studies in Blood and Marrow Transplantation (GS-BMT): An NCI-CIBMTR genomic medicine initiative in hematopoietic cell transplantation. |
+| pmid 43059977 | E-core, C-rare, S-seedgene | the medRxiv version of PPR1366192, already screened: cognitive superagers' exome, ten rare missense variants in nine genes (HLA-B and HLA-DRB1 among them), cognition not longevity, no variant named; abstract read, not queued | Enrichment of Rare Exonic Variants in Cognitive Superagers from Centenarian Families. |
+| pmid 43060010 | I-concepts | out of scope (animal, plant, clinical or non-genetic) | Germ Granule Remodeling Reveals Germline Age in Caenorhabditis elegans. |
+| pmid 43060015 | E-somatic-2 | somatic CH, not germline | Cytokine Signatures of Immune Checkpoint Inhibitor Myocarditis and the Modifying Role of Clonal Hematopoiesis: A Machine-Learning and Multi-Omics Study. |
+| pmid 43060016 | S-seedgene | non-genetic (a drug and mortality in Alzheimer's patients), abstract read | Imipramine binds to amyloid-β and extends the survival of Alzheimer's disease patients. |
+| pmid 43060026 | J-seedgene | out of scope (animal, plant, clinical or non-genetic) | ApoE isoforms establish distinct antioxidant trajectories across the aging brain. |
+| pmid 43060154 | C-rare, H-pleiotropy | out of scope (animal, plant, clinical or non-genetic) | Apelin signaling controls neuroendocrine homeostasis via Atoh8-dependent transcriptional regulation. |
+| pmid 43060322 | C-somatic-germline | somatic mosaicism, not germline | Recurrent mitotic error and purifying selection shape chromosomal mosaicism across human tissues. |
+| pmid 43060407 | E-core | out of scope (animal, plant, clinical or non-genetic) | Site-, strain- and mutation-specific osteopetrosis phenotypes in mice with Clcn7 variants. |
+| pmid 43060597 | J-models | out of scope (animal, plant, clinical or non-genetic) | Network analysis of mouse brain proteomes resolves molecular and cellular endophenotypes of aging and Aβ pathology. |
+| pmid 43060671 | G-finemap | trans-regulatory map of the ageing brain, no longevity locus | A multi-scale cell-type resolved map of trans-regulatory architecture in the aging human brain. |
+| pmid 43060701 | E-heritability | disease genetics (insulin genetic clusters), no longevity phenotype | Insulin genetic clusters and clinical outcomes in Hispanics/Latinos. |
+| pmid 43061438 | E-heritability, A-pgs | polygenic score for a disease, no locus | Metabolic syndrome, genetic susceptibility, and risk of cardiovascular disease: a prospective study in the UK Biobank. |
+| pmid 43062518 | S-seedgene | trait GWAS (alcohol use disorder and ischaemic stroke; ABO expression against stroke only), no longevity phenotype, abstract read | A genome-wide cross-trait analysis detects shared genetic architecture between alcohol use disorder and ischemic stroke. |
+| pmid 43063073 | D-healthspan | Mendelian randomization (frailty and pneumonia), no locus | The causal relationship between frailty and pneumonia: A two-sample Mendelian randomization study. |
+| pmid 43063945 | D-clocks | biological-age clock, a class track E keeps out of scoring | DNA methylation profiling of human brain in posttraumatic stress and major depressive disorders indicate specific molecular features. |
+| pmid 43064082 | D-clocks | biological-age clock, a class track E keeps out of scoring | Biological aging is differentially associated with transitions and survival across the serum urate-hyperuricemia-gout continuum. |
+| pmid 43065189 | I-concepts | out of scope (animal, plant, clinical or non-genetic) | From Population Variation to Source Attribution: Reference Populations, Archives, and the Inferential Limits of Fingerprint Identification. |
+| pmid 43065427 | C-rare | out of scope (animal, plant, clinical or non-genetic) | KQS1 peptide represses food allergic responses via Dectin-1-dependent H3K27me3 epigenetic silencing of Fcer1a in mast cells. |
+| pmid 43066065 | E-heritability | polygenic score for a disease, no locus | Joint Associations of Cardiovascular Health and Polygenic Risk with Incident Cardiovascular Disease across the CKM Syndrome Continuum: A Prospective Cohort Study. |
+| pmid 43066106 | E-heritability | polygenic score for a disease, no locus | Projected clinical utility of polygenic risk score-stratified cancer screening: a systematic review. |
+| pmid 43066118 | D-clocks | biological-age clock, a class track E keeps out of scoring | Acceleration of the GrimAge2 epigenetic clock is associated with atherogenic inflammageing and independently predicts acute coronary syndrome incremental to SCORE2-OP and PREVENT. |
+| pmid 43066897 | E-somatic-2, C-somatic-germline | review, no locus | The Global Landscape of Liquid Biopsy Technology in Oncology: From Biological Foundations to Commercial and Clinical Frontiers. |
+| pmid 43067735 | E-core | out of scope (animal, plant, clinical or non-genetic) | Attenuating LRRK2 activity ameliorates progerin-induced aging phenotypes in HGPS models and during physiological aging. |
+| pmid 43068373 | I-concepts | review, no locus | [Can nutrition slow down the aging process?]. |
+| pmid 43068388 | G-finemap | Mendelian randomization of ageing genes on stroke, no longevity locus | Integrative Mendelian randomization and single-cell transcriptomic analysis of aging-related genes associated with stroke risk. |
+| pmid 43068791 | E-somatic-2 | review, no locus | DNA barcoding and cellular senescence in atherosclerosis: Vascular smooth muscle cell lineage tracing and potential for future Senotherapeutics. |
+| pmid 43068911 | J-seedgene | out of scope (animal, plant, clinical or non-genetic) | Oestrogen-Related Receptor Signalling Counters Sarcopenia and Preserves Exercise Fitness in Naturally Aged Mice. |
+| pmid 43070174 | C-mito | out of scope (animal, plant, clinical or non-genetic) | CACNA2D2 Regulates Mitochondrial Function to Attenuate Fibrosis and Atrial Fibrillation via the cGAS-STING Pathway. |
+| pmid 43070267 | S-seedgene | disease genetics (melanoma predisposition and survival), no longevity phenotype, no abstract in PubMed | Linking Genetic Predisposition to Melanoma and Survival Beyond CDKN2A. |
+| pmid 43070489 | J-seedgene | out of scope (animal, plant, clinical or non-genetic) | Vitis vinifera L. Flavones Alleviate Alzheimer's Disease by Attenuating Microglial Polarization-Mediated Neuroinflammation and Cognitive Decline. |
+| pmid 43071397 | E-core, E-heritability | review, no locus | Hypertrophic Cardiomyopathy: A Review. |
+| pmid 43071431 | E-heritability | review, no locus | Beyond PSA: a narrative review of novel biomarkers for prostate cancer screening and early detection. |
+| pmid 43072718 | D-healthspan | review, no locus | Telomere biology, vascular aging, and hypertension: Mechanistic pathways, cellular senescence, and cardiovascular risk. |
+| pmid 43073382 | C-monogenic | out of scope (animal, plant, clinical or non-genetic) | "Molecular divergence shapes lung- and liver-preferential metastasis in HER2-positive breast cancer". |
+| pmid 43073515 | D-clocks | biological-age clock, a class track E keeps out of scoring | Epigenetic clocks and adverse childhood experiences: a meta-analysis. |
+| pmid 43073845 | D-clocks | biological-age clock, a class track E keeps out of scoring | Independent and joint effects of biological aging and physical activity on incident gallstone disease and all-cause mortality: a retrospective cohort study. |
+| pmid 43074484 | J-models | out of scope (animal, plant, clinical or non-genetic) | Synthetic analogue of adrenocorticotropic hormone, ACTH((4-7))PGP shows broad efficacy in mucopolysaccharidosis III spectrum. |
+| pmid 43075367 | J-seedgene | out of scope (animal, plant, clinical or non-genetic) | Effects of combined palmitoylethanolamide and probiotics on behavior and hippocampal and colonic gene expression in 12-month-old mice exposed to chronic stress. |
+| pmid 43075377 | E-somatic-2 | review, no locus | Cardiovascular-kidney-metabolic syndrome in the tumor host macroenvironment: organ crosstalk, treatment trajectories, and net clinical benefit. |
+| pmid 43076944 | D-clocks | review, no locus | Comprehensive spa care as a multimodal intervention for healthspan-related outcomes: A scoping review. |
+| pmid 43076971 | E-somatic-2 | review, no locus | The pre-leukemic clock: mutational dynamics, Inflammaging, and AI-driven risk prediction in clonal hematopoiesis of indeterminate potential (CHIP). |
+| pmid 43077103 | A-pgs | out of scope (animal, plant, clinical or non-genetic) | Incident Osteoporosis is Associated with Increased Risk of Major Cardiovascular Events and All-cause Mortality: A Multi-morbidity Trajectories Analysis. |
+| pmid 43077325 | C-rare | out of scope (animal, plant, clinical or non-genetic) | A novel family of polysaccharide lyase proteins are deployed in rice to negatively control arbuscular mycorrhizal symbiosis. |
+| pmid 43077487 | J-models | out of scope (animal, plant, clinical or non-genetic) | RNA deaminase modulates metabolic stress-induced longevity in Caenorhabditis elegans. |
+| pmid 43077766 | D-clocks | biological-age clock, a class track E keeps out of scoring | Childhood maltreatment and epigenetic age acceleration in adulthood: Moderation by obesity risk. |
+| pmid 43078309 | C-protect-2 | review, no locus | Beyond amyloid in Alzheimer's disease: a multiscale evidence-based review of pathogenesis, biomarkers, and emerging therapeutics. |
+| pmid 43078437 | J-seedgene | out of scope (animal, plant, clinical or non-genetic) | Fisetin attenuates endothelial cells senescence and atherosclerosis via FTO-mediated m6A demethylation of JPX. |
+| pmid 43078605 | E-core, I-concepts, J-models | out of scope (animal, plant, clinical or non-genetic) | Epigenetic and transcriptomic clocks capture independent aging signals and reveal nfixb as a modifier of epigenetic aging in a model teleost. |
+| pmid 43078670 | D-clocks | biological-age clock, a class track E keeps out of scoring | Marking Time: Multilayered and Multimodal Frameworks for Measuring Human Biological Aging. |
+| pmid 43078831 | E-heritability, C-mito | out of scope (animal, plant, clinical or non-genetic) | Targeting p38α promotes Parkin-mediated mitophagy to attenuate severe acute pancreatitis via suppressing the mtDNA/cGAS-STING signaling pathway. |
+| pmid 43078859 | J-seedgene | out of scope (animal, plant, clinical or non-genetic) | Procyanidin C1 activates Nrf2/HO-1 to preserve in vivo mitochondrial homeostasis and counter chondrocyte senescence in osteoarthritis. |
+| pmid 43078872 | D-clocks | biological-age clock, a class track E keeps out of scoring | Social experiences and mortality risk: mediating roles of epigenetic aging, allostatic load, and health status. |
+| pmid 43079140 | E-core, D-healthspan | review, no locus | The Relationship Between Essential Trace Elements and Telomere Maintenance: A Review on Selenium, Zinc, Copper, and Iron. |
+| pmid 43079462 | C-somatic-germline | somatic mosaic variant, a case report | Detection of a mosaic DNMT3A variant with potential neurodevelopmental and malignancy risks in monozygotic twins: a case report. |
+| pmid 43079520 | D-multimorbidity-2 | out of scope (animal, plant, clinical or non-genetic) | Single-point insulin sensitivity estimator and incident cardiometabolic multimorbidity: a prospective cohort study of middle-aged and older Chinese adults. |
+| pmid 43079847 | C-protect-2 | review, no locus | Artificial Intelligence for Early Diagnosis and APOE-Targeted Therapeutics of Alzheimer's Disease: A Systematic Review. |
+| pmid 43079867 | C-somatic-germline | monogenic disease report, no longevity phenotype | Coexistence of AQP4-NMOSD and LHON-Associated mtDNA Mutation With Reversible Occipital Lesion: Beyond Occam's Razor? |
+| pmid 43079928 | D-clocks | biological-age clock, a class track E keeps out of scoring | Cognitive, imaging, and proteomic signatures of MRI-based brain aging in the Chariot Pro Study. |
+| pmid 43081329 | D-clocks | out of scope (animal, plant, clinical or non-genetic) | Proteomics of Human Skin Aging: Molecular and Translational Limits. |
+| pmid 43081641 | J-models | out of scope (animal, plant, clinical or non-genetic) | Dietary Hercynine Protects Intestinal Stem Cell Function During Epithelial Repair and Aging Through Insulin Signaling. |
+| pmid 43081652 | K-age | out of scope (animal, plant, clinical or non-genetic) | Survival and Factors Associated With Mortality Among Children and Adolescents With Cystic Fibrosis: A Retrospective Cohort Study at a Referral Center in Espírito Santo, Brazil, 2007-2023. |
+| pmid 43082800 | E-heritability | review, no locus | Ethnic Influence on the Development of Aortic Stenosis in Patients with Diabetes: A Two-Hit Model of Myocardial Fibrosis and an Integrated Framework for Personalised Management. |
+| pmid 43083394 | J-models | review, no locus | The Repeated Bout Effect in Young and Older Adults: Mechanisms, Age-Related Differences and Clinical Implications. |
+| pmid 43083886 | C-rare | out of scope (animal, plant, clinical or non-genetic) | Baicalein promotes recovery from hypoxic injury in Caenorhabditis elegans via PMK‑1/p38 MAPK‑dependent restoration of lysosomal function. |
+| pmid 43084286 | E-core | out of scope (animal, plant, clinical or non-genetic) | Association analysis of KIAA0825 and SESN3 gene polymorphisms with liver performance in Landes geese. |
+| pmid 43084295 | E-heritability | polygenic score for a disease and mortality, no locus | Polygenic Risk Scores and PSA Levels for Risk of Prostate Cancer and Related Mortality. |
+| pmid 43084454 | J-models | review, no locus | Hymecromone (4-Methylumbelliferone) as a Candidate Geroprotector: An Evidence-Graded Appraisal Across the Hallmarks of Aging. |
+| pmid 43084681 | E-heritability | out of scope (animal, plant, clinical or non-genetic) | Signals of rapid genetic change in reef coral over time and following mass mortality. |
+| pmid 43084862 | G-finemap | out of scope (animal, plant, clinical or non-genetic) | Labeling DNA damage in live cells using the PARPi-FL fluorescent dye. |
+| pmid 43084985 | C-protect-2 | review, no locus (APOE isoforms and cerebrovascular function), abstract read | APOE variants role in regulating cerebrovascular (dys)function in health and disease. |
+| pmid 43086460 | I-concepts | review, no locus | A review of plant DNA ligases: evolution, molecular functions and applications in crop genetic improvement. |
+| pmid 43086958 | D-clocks | biological-age clock, a class track E keeps out of scoring | Perceived psychological stress is associated with blood DNA methylation differences and suggestive epigenetic aging signatures in young healthy women. |
+| pmid 43087838 | C-protect-2, S-seedgene | Mendelian randomization of metabolites on CSF biomarkers (an APOE-region pleiotropy flag), no longevity phenotype, abstract read | Mendelian Randomization Screen of Genetically Predicted Plasma Metabolite Ratios Against Cerebrospinal Fluid Amyloid-β and Tau Biomarkers. |
+| pmid 43087953 | J-models | review, no locus | MOTS-c: A Narrative Review of Cell and Molecular, Preclinical, Clinical, and Regulatory Literature in Regenerative, Longevity, and Pain Medicine. |
+| pmid 43088410 | S-seedgene | Mendelian randomization of expression on coronary disease (PTPN11, FES), no longevity phenotype, abstract read | Integrative Multi-Omics Mendelian Randomization and Single-Cell Sequencing Prioritize Therapeutic Targets for Coronary Artery Disease. |
+| pmid 43088425 | C-protect-2 | review, no locus | Natural Bioactive Compounds Targeting the ANGPTL3/4/8 Axis in Dyslipidemia and Cardiometabolic Disease: Molecular Mechanisms, Evidence Hierarchy, and Clinical Translation. |
+| pmid 43089333 | E-core, C-rare, C-monogenic | review, no locus | Genomic and Developmental Determinants of Nephron Endowment in Paediatric Kidney Disease: Mechanisms, Diagnosis and Therapeutic Perspectives. |
+| pmid 43091687 | D-clocks | review, no locus | Proteomic Landscapes of Aging and Disease: Multi-Omics Integration, Machine Learning, and Translational Opportunities. |
+| pmid 43091711 | E-heritability | disease genetics (candidate polymorphisms and coronary disease), no longevity phenotype | Genetic Polymorphisms of Oxidative Stress Regulatory Genes and Their Association with Coronary Artery Disease Risk. |
+| pmid 43091964 | J-seedgene | out of scope (animal, plant, clinical or non-genetic) | Morphological and Molecular Genetic Characteristics of the Colon and Faecal Microbiota Composition in Hypoxia-Tolerant and Hypoxia-Susceptible Young and Middle-Aged Male C57BL/6 Mice. |
+| pmid 43091970 | J-models | out of scope (animal, plant, clinical or non-genetic) | Metabolite Composition of Stem and Root Extracts of 5-Year-Old Polyscias fruticosa (L.) Harms and Insights into Their Neuroprotective Properties Using Model Systems of Alzheimer's Disease and Neurodegeneration Induced by Toxicants. |
+| pmid 43091994 | C-protect-2 | review, no locus | PCSK9 Inhibition in Transition: From Established Treatments to Emerging Therapeutic Approaches. |
+| pmid 43092031 | C-protect-2 | review, no locus | Targeting ANGPTL3 for Lipid Lowering in Atherosclerotic Cardiovascular Disease: A Narrative Review of Genetic, Preclinical and Clinical Evidence. |
+| pmid 43093769 | C-rare | review, no locus | Molecularly Aged Protein States as Targets for Drug Design and Delivery in Neurodegenerative Diseases. |
+| pmid 43094100 | G-finemap, J-seedgene | out of scope (animal, plant, clinical or non-genetic) | Potential Role of Amyloid-Beta Accumulation in Skeletal Muscle in Sarcopenia in Ageing and Alzheimer's Disease. |
+| pmid 43094253 | C-mito | review, no locus | The Genetic Basis of Mitochondrial Disease: From Established Approaches to Multi-Omic Diagnostic Strategies. |
+| pmid 43094861 | J-seedgene | out of scope (animal, plant, clinical or non-genetic) | Comparative effects of Etanercept and Tocilizumab on skeletal muscle fibers in aged zebrafish. |
+| pmid 43095894 | I-concepts | review, no locus | Eosinophilic gastrointestinal diseases 2024 single topic symposium proceedings part 1: State of the field. |
+| pmid 43096775 | J-seedgene | out of scope (animal, plant, clinical or non-genetic) | Aged Macrophage-Derived Signaling Impairs Regulatory T Cell Induction and Is Associated With Persistent Intraocular Inflammation. |
+| pmid 43098932 | J-models, J-seedgene | out of scope (animal, plant, clinical or non-genetic) | Hyperglycaemia-Associated Neutrophil Dysregulation Links SIRT1 Suppression to NET-Mediated Kidney and Vascular Injury. |
+| pmid 43099047 | J-seedgene | out of scope (animal, plant, clinical or non-genetic) | Aging-induced hepatocyte CD44 drives IL6/STAT3 signaling that associates with impaired function of neighboring T cells. |
+| pmid 43099322 | E-core | out of scope (animal, plant, clinical or non-genetic) | Identification and function analysis of autophagy related genes in Bursaphelenchus xylophilus. |
+| pmid 43099727 | D-clocks | biological-age clock, a class track E keeps out of scoring | Breast cancer risk, epigenetic aging and DNA methylation clocks. |
+| pmid 43100188 | D-clocks | biological-age clock, a class track E keeps out of scoring | Phenotypic Age Acceleration and Long-Term Mortality Across Glycemic States in Peripheral Artery Disease: A Complex Survey Cohort Study. |
+| pmid 43100264 | I-concepts | out of scope (animal, plant, clinical or non-genetic) | Multi-omic longitudinal profiling of companion dogs reveals cross-omic coordination and structured aging trajectories. |
+| pmid 43100385 | J-models | out of scope (animal, plant, clinical or non-genetic) | The ANKLE2-VRK1 pathway promotes neuronal resilience by preserving proteostasis during aging. |
+| pmid 43100405 | J-seedgene | out of scope (animal, plant, clinical or non-genetic) | Cross-Species Dynamics of Transposable Elements in Aging Female Visceral Adipose Tissues. |
+| pmid 43100516 | J-models, J-seedgene | out of scope (animal, plant, clinical or non-genetic) | Spatiotemporal profiling reveals emergence of cell type-specific molecular aging and senescence programs in the spinal cord. |
+| pmid 43100542 | J-seedgene | out of scope (animal, plant, clinical or non-genetic) | The Cardiovascular Benefit of Menopausal Hormone Treatment is Age-Dependent in Ldlr-/- Mice. |
+| pmid 43100571 (PPR1373632; doi 10.64898/2026.11.19.767351, biorxiv listing) | E-core, E-heritability, C-rare | out of scope (animal, plant, clinical or non-genetic) | The genetic and environmental basis of hematopoietic chimerism in marmosets. |
+| pmid 43100618 | E-somatic-2 | review, no locus | Clonal haematopoiesis of indeterminate potential and postoperative neuroinflammation in cardiac surgery: a hypothesis-generating review. |
+| pmid 43100773 (doi 10.64898/2026.11.20.767914, biorxiv listing) | E-core, J-models | out of scope (animal, plant, clinical or non-genetic) | Modulation of genetic- and toxicant-induced Parkinson's disease outcomes by SV2C in C. elegans. |
+| pmid 43101470 | C-somatic-germline | biological-age markers in Alzheimer's (telomere length, clock, mtDNA copy number), no germline locus, abstract read | Integrative Effects of Telomere Length, Epigenetic Age, and Mitochondrial DNA Abundance in Alzheimer Disease. |
+| pmid 43101570 | I-concepts | review, no locus | Dietary nucleotides and healthy ageing: biological rationale and current evidence. |
+| pmid 43102814 | K-age | review, no locus | Pharmacotherapeutic considerations in pediatric Dravet syndrome: from symptomatic treatment toward disease modification. |
+| pmid 43103552 | E-core, D-healthspan | review, no locus | Alcohol and cardiovascular healthspan: reappraising the evidence. |
+| pmid 43103554 | E-core, E-heritability, A-pgs | review, no locus | New technologies and cardiovascular longevity: From reactive cardiology to proactive longevity engineering. |
+| pmid 43103891 | E-heritability | out of scope (animal, plant, clinical or non-genetic) | [iSCREEN: Evaluation of a digital screening questionnaire for familial breast and ovarian cancer burden]. |
+| pmid 43103913 | J-seedgene | out of scope (animal, plant, clinical or non-genetic) | Therapeutic efficacy and auditory function of 2-hydroxypropyl-β-cyclodextrin with degrees of substitution beyond the pharmacopeial range in Niemann-Pick disease type C. |
+| pmid 43104081 | E-heritability | trait GWAS (suicidality), no longevity phenotype | Genome-wide association analyses of suicidality identify 77 loci and implicate subcortical brain regions and synaptic pathways. |
+| pmid 43104524 | G-finemap | out of scope (animal, plant, clinical or non-genetic) | Females show less hypoxia-induced blood-brain barrier disruption in aged mice: a protective role for CD11c. |
+| pmid 43104829 | S-seedgene | non-genetic (inflammation markers and cognition), no abstract in PubMed | Neutrophil-to-lymphocyte ratio, not C-reactive protein, is associated with midlife cognition. |
+| pmid 43105519 | E-core, I-concepts, K-age | review, no locus | Tuberous sclerosis complex: molecular pathogenesis, multidisciplinary management and future therapy. |
+| pmid 43106642 | D-clocks | out of scope (animal, plant, clinical or non-genetic) | An age-related decline in levels of mitochondrial protein import components without clear activation of mitochondrial unfolded protein response in the brain of Nothobranchius furzeri. |
+| pmid 43106728 | J-seedgene | out of scope (animal, plant, clinical or non-genetic) | Aging-Related Intrinsic Alterations in CD4(+) T Cells Lead to a Th17-Skewed Immune Response in Elderly Asthma. |
+| pmid 43106778 | D-healthspan | review, no locus | Mitochondrial and inflammatory mechanisms linking SGLT2 inhibition to cardiac aging: a narrative review of mitohormesis, NLRP3 suppression, and cellular senescence. |
+| pmid 43106883 | C-somatic-germline | review, no locus | Molecular testing of solid tumors using liquid biopsy: a position paper of Italian Scientific Societies. |
+| pmid 43107153 | S-seedgene | Mendelian randomization of inflammatory proteins on surgical outcomes (IL-6 signalling), no longevity phenotype, abstract read | Inflammatory proteins and postoperative complications after major surgery: a bidirectional two-sample Mendelian randomisation study. |
+| pmid 43108101 | D-clocks | biological-age clock, a class track E keeps out of scoring | Prenatal stress and gestational epigenetic age: no evidence of associations based on a large prospective multi-cohort study. |
+| pmid 43108222 | D-clocks | biological-age clock, a class track E keeps out of scoring | Circulating biological age biomarkers for evaluating aging intervention effects. |
+| pmid 43109215 | D-healthspan | biological-age clock, a class track E keeps out of scoring | Accelerated biological aging in inflammatory bowel disease is associated with alterations in DNA methylation in NOD2 and TRAF3IP2. |
+| pmid 43109621 | E-core, E-somatic-2 | somatic clonal haematopoiesis, not germline | The clonal landscape of human hematopoiesis throughout life. |
+| pmid 43109833 | E-somatic-2 | review, no locus | Mechanisms involved in vascular aging: potential beneficial effects of anti-aging compounds in pathological vascular remodeling. |
+| pmid 43110366 | D-clocks | review, no locus | Benefit-risk trade-off and clinical decision pathway for early postoperative exercise rehabilitation in older adults with hip fracture. |
+| PPR1370151, doi 10.64898/2026.11.15.766459; doi 10.64898/2026.11.15.766459, biorxiv listing | E-preprint | out of scope (dogs) | Deciphering the genetic bases of canine longevity |
+| PPR1376873, doi 10.64898/2026.11.23.762040; doi 10.64898/2026.11.23.762040, biorxiv listing | E-preprint | out of scope (plant) | The NAC38-NAC58-FUSCA3 module regulates outer integument differentiation in the seed coat of  Arabidopsis thaliana |
+| PPR1373413, doi 10.31234/osf.io/bd4vt | E-preprint | out of scope (psychology, a sensitivity score, no longevity phenotype) | From Vulnerability to Flourishing: Genetic Sensitivity, Family Environment, and Social Support in Intergenerational Trauma and Resilience |
+| doi 10.64898/2026.11.17.26368313 | medrxiv listing | transplant genetics (recipient variants and survival after lung transplantation), not longevity | Replication of recipient genetic variants associated with survival after lung transplantation |
+| doi 10.64898/2026.11.17.762423 | biorxiv listing | out of scope (mice) | Single-dose neonatal gene therapy preserves motor coordination and extends survival of Polg-deficient mice |
+| doi 10.1101/2025.07.22.665918 | biorxiv listing | out of scope (phylogenetic method) | Phylogenetic detection of protein sites associated with continuous traits |
+| doi 10.64898/2026.11.19.767793 | biorxiv listing | out of scope (mosquito) | Functional regeneration of the Rdl-A296S mutation in Anopheles funestus decouples insecticide resistance from genetic background and isolates its life-history costs |
+| doi 10.64898/2026.04.26.720720 | biorxiv listing | out of scope (plant) | Organ context dominates cell identity across a multi-organ single-cell atlas of grapevine |
+| doi 10.64898/2026.11.20.768049 | biorxiv listing | out of scope (protein complexes, a monogenic syndrome) | Myhre syndrome variants form long-lived SMAD heterotrimers through a rewired polar interface at the variant site |
+| doi 10.64898/2026.11.21.768276 | biorxiv listing | somatic mutation rates in neurons, not germline | Cortical neurons accumulate point mutations at similar rates in mice and humans |
+| doi 10.64898/2026.11.12.766141 | biorxiv listing | mechanistic (APOE and microglia), no longevity phenotype | The adaptor protein DAB2 cell-autonomously links APOE with disease-associated microglia (DAM)/TREM2 state dysregulation associated with Alzheimer's disease |
+| doi 10.64898/2026.11.23.768649 | biorxiv listing | out of scope (imaging method) | Correction for age-appropriate relaxation reference values alters estimates of neurometabolite concentration, but not age relationships |
+| doi 10.64898/2026.11.21.765981 | biorxiv listing | evolutionary comparison across species, no human locus | Selection for longevity is stronger in larger populations but not in more stable populations |

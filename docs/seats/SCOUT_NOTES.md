@@ -7,11 +7,7 @@ person: "Make sure they commit all to notes, transcripts are not moving"). A fre
 
 ## In hand
 
-**Half run, started 2026-11-30:** the sweep of every track (E set, A to D, F to K, S-seedgene, J-seedgene) over
-2026-11-03 → 2026-11-30, then the GWAS Catalog, the preprint watch and bioRxiv's and medRxiv's listings from
-2026-11-17. Nothing of it is in `scout/SEARCHES.md` or `scout/screened.md` until their commit says so: a session
-that finds this line and no such commit reruns the whole window. The backfill is complete, bioRxiv included
-(2026-11-18).
+Nothing is half run. The sweep of 2026-11-03 → 2026-11-30 is complete and in the ledger (2026-11-30).
 
 ## State of the work
 
@@ -30,6 +26,10 @@ that finds this line and no such commit reruns the whole window. The backfill is
   lines say the tier at filing only, the rows say the current one.
 - **Every seed locus has a row** (the curator, 2026-11-16, dashboard `--left` 0). So the scout's sweeps are now the
   only source of new work for the curator: a new paper on a row, or a second signal at a seed locus (D25.6).
+- **Third pass, 2026-11-30** (every track, window 2026-11-03 → 2026-11-30): 166 new PMIDs and 13 preprint or listing
+  records, nothing queued, no new locus; the GWAS Catalog unchanged (77 distinct studies, 37 PubMed ids); bioRxiv's and
+  medRxiv's listings 2026-11-17 → 2026-11-30 screened; no watched preprint published. PPR1366192 is matched: it is
+  medRxiv 10.64898/2026.11.10.26365445 and PMID 43059977, one paper.
 - **Track E** (2025–2026 papers and preprints): swept 2026-11-10, rerun 2026-11-14 and 2026-11-17 (window 2026-10-31 →
   2026-11-17: 8 new records; the preprint version check queued Alvarez Sirvent 2026 v2 for row 135).
 - **Tracks A to D and F to K**: swept 2026-11-13 (window 2026-10-20 → 2026-11-13) and again 2026-11-17 (window
@@ -38,14 +38,15 @@ that finds this line and no such commit reruns the whole window. The backfill is
 
 ## Next, in order
 
-1. **Next track E run**, `unattended`, waits until about 2026-11-24, with the third pass over A to D and F to K (from
-   about 2026-11-03). Look again for PPR1366192's published version (cognitive superagers' exome, HLA-B and HLA-DRB1
-   missense, no variant named) and the twelve unpublished preprints' (Chang's is PMID 42987714); medRxiv 10.64898/2026.11.10.26365445 (cognitive
-   superagers, 2026-11-12) is very likely PPR1366192's work: match them. **Watch Alvarez Sirvent
-   2026** (doi 10.64898/2026.08.24.26361177) for a published version or an open full text: then tell the curator, who
-   re-reads rows 135 and 38.
-2. With each E run: bioRxiv's and medRxiv's own listings from 2026-11-17 on (the backfill covered 2026-04-01 →
-   2026-11-17), through `https://api.biorxiv.org/details/{server}/{from}/{to}/{cursor}`, in month chunks.
+1. **Next sweep of every track**, `unattended`, waits until about 2026-12-14, window from 2026-11-17 (two weeks'
+   overlap), while the quota is under the hold point. With it: the GWAS Catalog; the preprint watch (the thirteen of
+   track E's CSV, of which Chang's is published as PMID 42987714; PPR1366192 = PMID 43059977, cognitive superagers'
+   exome; the queue's APOE preprint 10.64898/2026.06.18.26355781), each checked three ways. **Watch Alvarez Sirvent
+   2026** (doi 10.64898/2026.08.24.26361177, v2, Europe PMC PPR1306907 without full text on 2026-11-30) for a
+   published version or an open full text: then tell the curator, who re-reads rows 135 and 38.
+2. With it: bioRxiv's and medRxiv's own listings from 2026-11-30 on, through
+   `https://api.biorxiv.org/details/{server}/{from}/{to}/{cursor}`, screened by the two term lists in SEARCHES.md
+   (Track E, the listings of 2026-11-30).
 
 ## How a sweep is run (the scripts were scratch, not committed: rewrite them from this)
 
@@ -61,6 +62,10 @@ that finds this line and no such commit reruns the whole window. The backfill is
 - **Dedupe**: union the query outputs by PMID (and preprint id), drop those already in `screened.md` and in
   `backfill_2015_2026.tsv`, and match preprint PMIDs to published versions (PubMed indexes medRxiv), then screen
   the rest at title or abstract level; one row per record with its verdict.
+- **The seed gene list** for S-seedgene and J-seedgene: 174 symbols by the rule in SEARCHES.md (Third pass); the
+  first script gave 176 and was not kept. The queries are read out of SEARCHES.md by name, never retyped.
+- **Truncation**: compare esearch's `count` with the ids returned (`retmax=500`); page when it is over.
+- A track PMID whose PubMed record loses its abstract drops out of a `[tiab]` query's recall (42586783, 2026-11-30).
 - A PMID is never taken from memory: only from a search result, its title checked.
 
 ## Waits on others
@@ -86,8 +91,12 @@ that finds this line and no such commit reruns the whole window. The backfill is
 
 ## Throttle (2026-11-19)
 
-The lead, on the person's word (641723236): pace small-forward; no new sweeps or backfill reads past the quota hold point; the just-dna-lite PR (#37) and RM6 come first. Track E's next run waits until the quota is under the hold point.
+The lead, on the person's word (641723236): pace small-forward; no new sweeps or backfill reads past the quota hold point; the just-dna-lite PR (#37) and RM6 come first. Track E's next run waits until the quota is under the hold point. The pace was still small forward on 2026-11-30; the third pass ran then with the 5-hour and 7-day windows at 0 %.
 
 ## To file
 
-Nothing. (The watchdog's deaths of 2026-11-18 are on kit #537, filed by the lead; the scout's counts are a comment there.)
+- `unattended`, to the lead (code is not in the scout's grant): the sweep's scripts are rewritten from these notes at
+  every run (three times so far), and the rewrite moved the seed gene list from 176 to 174 symbols. Ask whether a
+  `scripts/scout_sweep.py` may be kept in the repository, written by whoever holds code.
+
+Nothing for the kit. (The watchdog's deaths of 2026-11-18 are on kit #537, filed by the lead; the scout's counts are a comment there.)
