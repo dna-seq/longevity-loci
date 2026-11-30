@@ -22,8 +22,9 @@ ref, and that entry outranks the project's: the client refused `marketplace add 
 while the pin named v0.48.1; updated, it is 0.48.2 at `1b622ff`, the tag plus one notes commit, the same code.
 The person's answer (2026-11-06): drop the user-level entry, so the repository's pin binds; theirs to do,
 since it is their settings file. Still present on 2026-11-09, so the copy is updated by hand to the pinned
-release: `claude plugin update just-module-creator@just-dna --scope project` installed 0.48.15 (2026-11-19), the
-tag or main's head plus notes commits.
+release: `claude plugin update just-module-creator@just-dna --scope project` installed 0.48.25 on 2026-12-01 at
+`ae4bbb8`, main's head: the tag `ef9ed0c` plus four notes commits, the same code (0.48.15 on 2026-11-19 before it). The
+user-level entry was still present that day.
 
 ## Backlog
 

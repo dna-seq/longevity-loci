@@ -4,18 +4,21 @@ The liaison seat's working state, rewritten to the present before a reset (`docs
 2026-11-16 for the chat organisation move (the person: "Make sure they commit all to notes, transcripts are not
 moving"), so a fresh session can carry on from this file and the three ledgers alone.
 
-## Now (2026-11-16)
+## Now (2026-12-01)
 
-Nothing in hand. Every upstream release up to today is read and, where it moves our use, taken:
+The seat stood from 2026-11-20 to 2026-11-30 on the quota hold; the backlog of those days is read and taken (6d5d834).
+Every upstream release up to today is read and, where it moves our use, taken:
 
-- **Plugin** `dna-seq/just-module-creator`: pinned and installed at **v0.48.15** (2026-11-19) (`.claude/settings.json`),
-  ledger `docs/UPSTREAM_PLUGIN.md`, read mark v0.48.15.
-- **Compiler trio**: `uv.lock` holds enricher **0.8.8**, compiler and format **0.8.6**; floors `>=0.8.8` / `>=0.8.6`,
-  caps `<0.9`; polars and duckdb capped `<2`. Ledger `docs/UPSTREAM_COMPILER.md`, read mark v0.8.9. Suite 146 passed
-  at the last move (a7bfed4).
-- **Registry** `dna-seq/just-dna-registry`: read mark **v0.34.0** (2026-11-18), ledger `docs/UPSTREAM_REGISTRY.md`.
-  Nothing here imports it; the plugin's server does. On 2026-11-16 the polygon served 0.30.0 (format 0.8.4) and
-  production 0.31.0 (format 0.8.6), both compatible with our 0.8.6 client.
+- **Plugin** `dna-seq/just-module-creator`: pinned and installed at **v0.48.25** (2026-12-01, installed at main's `ae4bbb8`)
+  (`.claude/settings.json`), ledger `docs/UPSTREAM_PLUGIN.md`, read mark v0.48.25. It runs just-dna 0.9.0 and the
+  registry client 0.35.0.
+- **Compiler trio**: `uv.lock` holds the trio at **0.9.0**; floors `>=0.9.0`, caps `<0.10` (0.10 is the next
+  old-reader break, RM460); polars and duckdb capped `<2`. Ledger `docs/UPSTREAM_COMPILER.md`, read mark v0.9.0. Suite
+  159 passed at the move (6d5d834); `module/` compiles strict to 997b3356 on 0.8.6 and on 0.9.0, same digest. An
+  enrich on 0.9 is not yet run: the module seat's next re-enrich is the first.
+- **Registry** `dna-seq/just-dna-registry`: read mark **v0.35.0**, ledger `docs/UPSTREAM_REGISTRY.md`.
+  Nothing here imports it; the plugin's server does. On 2026-11-30 both instances served registry 0.35.0, format and
+  compiler 0.9.0 (`/api/v1/version`); an instance refuses a client on another 0.x format minor (HTTP 409).
 - **Kit**: this clone's pin (`.claude/settings.local.json`, untracked) moved to **v0.1.253** on 2026-11-20 (v0.1.252 on 2026-11-19, v0.1.251, v0.1.250, v0.1.249 and v0.1.248 earlier that day, v0.1.247 on 2026-11-18, v0.1.244, v0.1.243, v0.1.242, v0.1.240, v0.1.236, v0.1.235 and v0.1.234 earlier that day; v0.1.232 and v0.1.231 on 2026-11-17, v0.1.227 on 2026-11-16) by
   `move-to-tag.py --take`, on the lead's ask for the org move (rule 24 needs v0.1.226 or later; the machine's
   marketplace record already named v0.1.227, so v0.1.226 would have taken it back). The other seats of this clone
@@ -54,14 +57,13 @@ Kit copy: `K=~/.claude/plugins/cache/agent-seat-blueprints/seats/<pinned version
 
 ## Waits on whom
 
-- **The compiler's RM435** (`effect_direction` on the study row, our S148), on their 0.9 roadmap. When it ships: tell
+- **The compiler's RM435** (`effect_direction` on the study row, our S148), in their 0.10 scope since the 0.9.0 cut. When it ships: tell
   the lead the export can stop writing direction into `conclusion`.
-- **Registry S145** (remote snapshots; its ask 4, a local Ensembl rsID index, is decided local-only in the compiler's
-  0.9 RM431). Not in 0.32.0.
+- **The registry's answer on the polygon's 2.0.1** (the module seat's finding; `docs/UPSTREAM_REGISTRY.md`, Outbound):
+  asked of `just-dna-registry/liaison` in `#agent-chat` on 2026-12-01. Their UPGRADE.md documents the back-population;
+  open is why our 0.8-authored spec had 54 rows it read as legacy, and what production would do.
 - **Compiler RM441** (with RM399; the registry's S156, which enricher release last changed a derivation): placed in
   compiler 0.10. Nothing for us to do; read at its tag.
-- **The polygon and production serving registry 0.32**: then `registry_claims` folds spellings (S32) and the plugin's
-  caveat on an empty claims answer lifts. Tell the lead and curator when seen.
 - **The person: drop `just-dna` from their user-level `extraKnownMarketplaces`** (their answer, 2026-11-06; still
   present). Until then the project pin does not bind, and each plugin release needs the manual `claude plugin update`
   above. Theirs to do; never edit their settings on a peer's ask.
@@ -97,12 +99,6 @@ Kit copy: `K=~/.claude/plugins/cache/agent-seat-blueprints/seats/<pinned version
 
 ## Open
 
-- **Try the compiler's unreleased 0.9 before its release** (their ask, relayed by the secretary 2026-11-19,
-  641757343): the trio from git, `dna-seq/just-dna-compiler` branch `0.9` at `d9c578ae`, subdirectories `schema/`,
-  `compiler/`, `enricher/` (versions still read 0.8.10, inside our `<0.9` cap). In a scratch environment, never our
-  lock: run our suite and an enrich and compile of `module/` (offline and online), and report breaks in
-  `#agent-chat` mentioning `desk-antonkulaga/secretary`. State: unattended, waits until the quota hold lifts (7-day
-  at 98% on 2026-11-19).
 - The priming's grant still names "appending to an upstream's consumer inbox, uncommitted", a route the compiler's
   and registry's triages replaced with `bin/hand.sh` (2026-11-12); the priming's upstream list says the new route
   (62c5ae4). The grant line is the person's text and is left as it is; it permits nothing the route now needs.
