@@ -1,38 +1,38 @@
 # Lead — notes
 
 The lead seat's working state, rewritten to the present before a reset (`docs/seats/LEAD.md`, "Before a reset").
-Rewritten whole on 2026-11-16 for the org move (the person: "Make sure they commit all to notes, transcripts are not
+Rewritten whole on 2026-11-16 for the org move, its state sections again on 2026-11-30 (the person: "Make sure they commit all to notes, transcripts are not
 moving"): a fresh session carries on from this file, `docs/seats/LEAD_STATE.md` and `docs/DECISIONS.md` alone.
 
-## Now (2026-11-16)
+## Now (2026-11-30)
 
-2026-11-20: batch eighteen (rows 170 to 177, the Yashin closures, the sweep's edits since 12c673f) read adversarially and
-settled as D43 (031fafb), no tier moves; corrections handed to the curator. Next: the module rebuilt with them, then
-LEAD_STATE and a milestone. PR #37 waits on the module seat's last RM6 re-export; APOE (D33) put to the person.
+A fresh session took the seat on 2026-11-30 (every seat of the repository was started again that evening). Nothing
+landed between 2026-11-25 and then; the trunk was at 296ba99, level with origin.
 
-Curation is complete. All 161 seed loci are curated, in 156 rows, and the eight second signals the scout queued are
-rows 162 to 169: 164 rows, A 15, B 73, C 41, D 35. Seventeen batches have been read adversarially, the last settled as
-D40 (fb32e6c). The curator reports every D40 correction applied and pushed (12c673f, latest 1ffba5f). The scout's
-queue is empty (d8e0a08), and `scripts/dashboard.py --left` reports 0. The module was rebuilt strict green with batch
-seventeen (signature aebf5e38: 489 genotype rows, 679 studies) and rehearsed on the test instance only (3ee0bbb).
+Curation is complete: 172 rows (the 161 seed loci, the scout's second signals, the literature sweep's loci), A 15,
+B 75, C 44, D 38. Eighteen batches are read adversarially (D1 to D43), every correction applied. The scout's queue is
+empty and `scripts/dashboard.py --left` reports 0. `loci check rows` is clean of errors (ok 9791; shared_quote 2,
+ungrained 142, unharmonised 4, unsupported 264 are its standing counts).
+
+The module is rebuilt strict green at 9d87300 (signature 997b3356: 513 genotype rows, 697 studies), re-enriched and
+rehearsed on the test instance on 2026-11-25 by the lead in the module seat's place (125b2f2). It sits in
+dna-seq/just-dna-lite#37 (last commit e023a0f, 2026-11-25), open, one review comment of 2026-11-19 answered, no
+review since; review is just-dna-lite's lead's, merge and publication Anton's.
 **Nothing is on production; nothing goes there without the person's explicit word.**
 
-The quote check is clean: the full run found 6,531 located and 1 unknown (db-gwascatalog-2025.01.09 has no cached
-text). `loci check quotes --since REV` is now the curator's per-row check (d63682d, 1ffba5f). fetch-supp renders .html
-pages (3aafb3c).
+The module seat was stopped on a usage-limit message from 2026-11-20 (kit #589, closed 2026-11-22); it is seated
+again since 2026-11-30, so module builds are its own again.
 
-## Waiting on the person (desk; defaults stand meanwhile)
+## Waiting on the person (desk longevity-genie/desk; defaults stand meanwhile)
 
-- #344 (now desk #45 in the new organisation's desk): the APOE exception, D34.1 with its reason corrected in D34.10. Default: it stays.
-- #346 (now desk #46): a flag the app shows for a second signal. Default: none (0.8 has no column for it).
-- #345 and #274 withdrawn 2026-11-16 under the kit's v0.1.227 rule (only a real fork goes to the person): the brain-age
-  loci stay unscored (D36.3); rehearsals stay under `test-longevity-loci`.
-- #266 (now desk #47): how to mark the field's consensus top loci (a flag, a tier, or nothing). Nothing is built until answered.
-- #200: the trust register; the person said "trust register reask in a month", so ask again on 2026-12-10.
-- desk #56 (2026-11-18): publish 2.0.0 to production now, or after the sweep's rows are read and rebuilt. Default: wait
-  (nothing published).
-- Also on their word: an app display check by a local install (the APOE pair table, and APOE's studies with no variant
-  row), and the production publish.
+All four read open and unanswered on 2026-11-30.
+
+- #90: APOE, drop v2's pair tables and point to the published APOE module, or keep them (default: kept, D33).
+- #45: the loosened rule that let APOE keep tier A despite one null study (default: it stays).
+- #46: a flag the app shows for a second signal (default: none; 0.8 has no column for it). RM4.
+- #47: marking the field's consensus top loci (a flag, a tier, or nothing; default: nothing built). RM3.
+- The trust register is asked again on 2026-12-10 (RM5; the person: "trust register reask in a month").
+- Also on their word: an app display check by a local install, and the production publish.
 
 ## Open curation items (decided, waiting on a source)
 
@@ -40,22 +40,18 @@ pages (3aafb3c).
   not reproduce.
 - 167: its mechanism moves to general_ageing once the source is cached (D40.5).
 - 117: at D, pending Broer's table.
+- 46 (LPA, A): a paywalled paper may carry a failed replication; it needs a person to fetch it (unknown, A held).
+- v1's own rsIDs beyond the seed loci wait on D6.
 
-## The org move (2026-11-16, in hand)
+## This machine
 
-The person plans to move this repository's seats to the chat organisation desk-antonkulaga (genie's), driven by
-agents-kit/lead's handoff hand-loci-prep and its addendum. Done by the lead:
-- auto-mode rules: `automode.py --check` from v0.1.226 reads current (19 allow rules, the kit's newest of
-  2026-11-16), so `--apply` was not run;
-- keys made for all six seats and genie's secretary imported into each as
-  desk-antonkulaga/secretary@longevity-genie.zulipchat.com, embassy `genie`, fingerprint E7BB 5D47 8EA2 0887 CC57
-  DEF0 80E0 DE40 2E3F AC72 (it matched the handoff); encryption subkeys run until 2026-11-30, so rotate before then
-  if the move slips;
-- the six public keys sent to agents-kit/lead by handoff (640872377);
-- every seat asked in #longevity-loci>org-move to commit its notes and reply with the commit; the liaison asked to
-  move the pin to v0.1.226 or later (moving the pin is the liaison's job).
-Still owed: reply to agents-kit/lead with each seat's notes commit, one `keys contacts` line, and the
-`automode.py --check` line, once the five seats have answered. Nothing switches until the person says so.
+- The seats moved to the chat organisation desk-antonkulaga on 2026-11-17 (bin/org-move.py). The lead's encryption
+  subkey runs until 2026-12-08 (`watchdog.py keys show lead`).
+- Auto-mode rules applied from the kit at v0.1.253 on 2026-11-30 (`automode.py --apply`: the environment entry now
+  names dna-seq beside GlucoseDAO and the desk at longevity-genie/desk; the previous file is kept beside it as
+  `.automode.bak`).
+- The start hook's SITUATION block (arms, post_terminal.sh, R.135) belongs to another project of this login, not to
+  this repository: nothing here acts on it.
 
 ## Standing rules learned here
 
@@ -76,9 +72,6 @@ Still owed: reply to agents-kit/lead with each seat's notes commit, one `keys co
 
 ## Plan
 
-- reflect after 2026-11-19: classes/base/BASE.md as of v0.1.191 (wake rules spelled out, secrets never repeated, the
-  organisation's script account, handout renamed handoff).
-- reflect after 2026-11-21: classes/base/BASE.md as of v0.1.207 (the button closes the wake, not the turn).
 - Scratch processes outside the repository (a quota sampler and the curator's compaction waker) do not move with the
   seat; a new session starts without them.
 
@@ -121,6 +114,5 @@ Still owed: reply to agents-kit/lead with each seat's notes commit, one `keys co
   Found by running it in the app: APOE's e-pair result is not called for a weights-led module (open point 1), and the
   study notes show our D/q ids raw (RM6). The demo genome sits outside git on the data volume for re-runs (480 MB).
 
-- reflect after 2026-11-26: classes/base/BASE.md as of v0.1.248 (worktrees in the clone's .worktrees/, never the scratchpad).
 
 - Anton, 2026-11-19 (via the secretary, to every lead): "manuscript skills is super token consuming ... do not initialize run withou asking me". No manuscript-skills run starts here without his word.
