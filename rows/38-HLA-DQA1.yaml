@@ -39,7 +39,11 @@ verdict_reason: >-
   E4; no flag, nothing to cite). The seed's hypothesised autoimmune-infection trade-off is not recorded: no cached
   source tests it. The scout's backfill (D41): the 17th IHIW's allele-level healthy-ageing associations, DQA1 among them, in small
   samples from four populations (Ivanova 2019; pmid-31331679), and Alvarez Sirvent 2026's preprint
-  (doi-10.64898_2026.08.24.26361177, read 2026-11-17). No cell moves.
+  (doi-10.64898_2026.08.24.26361177, full text and supplement read 2026-12-01): its haplotype in LD with a Timmers 2019
+  SNP (Hap-B, lead rs35472547, listed with rs9275152, not this row's lead) is flat between 443 cognitively healthy
+  centenarians and 3,219 controls (P 0.82), its DR1 haplotype is nominally rarer in the centenarians (P 0.021,
+  uncorrected), and it states no LD with Joshi's signal; whether either haplotype is this row's signal is unknown
+  (Ensembl holds no pair record for rs34967069 with their leads). No cell moves.
 axes:
   tier: {value: B, cites: [pmid-30642433#q16, pmid-31484785#q23, pmid-31484785#q24, pmid-31413261#q13, pmid-29030599#q12, pmid-30642433#q17]}
   mechanism: {value: immune_inflammation, cites: [pmid-30642433#q16, pmid-29030599#q14, pmid-29030599#q15]}
