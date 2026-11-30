@@ -33,6 +33,13 @@ docs/seats/MODULE_NOTES.md module/`); the last section keeps only what is still 
   liaison's reproduction; default, deleted at the next rehearsal, beside 2.0.0. Whether production's registry
   would do the same to a published 2.0.0 is the question for upstream, the liaison's. Step 7 below read
   `versions[0]`, which is now 2.0.1: read the entry whose version is 2.0.0.
+- **The polygon now refuses this client** (2026-11-30, about 23:10Z, `registry_download` of 2.0.1, verbatim): "HTTP 409:
+  just-dna-format contract mismatch: server 0.9.0, client 0.8.6. Compiled artifacts (and their digests) only
+  interoperate within a matching major.minor". The message names publishing too, so **the next rehearsal cannot
+  be published until the plugin's pin reaches a 0.9 toolchain** (the liaison's; told 2026-11-30). Reads
+  (`registry_get_module`, the GET of step 7) still answer. A 0.9 toolchain may move the export's target format
+  and the content signature: name that in the report as the toolchain's, not a row change. Which 54 cells 2.0.1
+  rewrote stays unread for the same reason.
 - **Nothing is unpushed** for this seat. The RM6 re-export that waited on the quota hold (the lead, 641730437) is
   superseded by 9d87300.
 
