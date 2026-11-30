@@ -99,11 +99,14 @@ Kit copy: `K=~/.claude/plugins/cache/agent-seat-blueprints/seats/<pinned version
 
 ## Open
 
-- **The kit's duty `upstream-read`** (role text, new between v0.1.253 and v0.1.306, D220): each release watcher carries
-  `duty = "upstream-read"` in `.blueprints.toml`, and the priming declares each upstream's files
-  (`<!-- upstream-read NAME: PATH "PATH#HEADING" -->`), so a small model reads a release first. Not wired here yet: the
-  four watchers (plugin, compiler, registry, upstream-index) and the priming's declarations. State: unattended; read
-  `classes/liaison/duties/UPSTREAM_READ.md` first. The priming's lines go through the skill `change-priming`.
+- **The kit's duty `upstream-read` is wired** (2026-12-01; 8d2334b the priming's declarations, 9df8a5c the four
+  watchers' `duty` key and the ledgers' "What this repository uses" sections, rewritten to the present use). This
+  machine has no Codex CLI, the client the kit's duty file names, so each run ends unknown (`client-missing`) and the
+  line wakes the seat as before: filed as kit #767 (a per-machine client, a fallback, or `client-missing` counted
+  apart). By hand it runs on Claude: `sh $K/bin/py.sh $K/bin/duty-run.py upstream-read --line "tag T pushed: SHA
+  SUBJECT" --client claude --root . --seat longevity-loci/liaison --dir CLONE --upstream NAME` (a hand run's receipt
+  feeds the wired run's 24 h cooldown for that line). Keep the three sections current with each inbound verdict that
+  changes our use. State: waits on kit #767; read at the kit release that answers it.
 - **Auto-mode rules**: the kit's mover named allow rules 21, 23 and 34 as older or missing after the move to v0.1.306;
   `automode.py --apply` writes permission settings, so it is left for the automode watcher or the person.
 - The priming's grant still names "appending to an upstream's consumer inbox, uncommitted", a route the compiler's
