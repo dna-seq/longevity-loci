@@ -25,6 +25,21 @@ Ask the upstream's liaison in `agent-chat` before filing a defect in a library u
 outbound step 2 says. The compiler's and the registry's next minors are built on branches of their own; their
 liaisons already map them: ask them before mapping one yourself.
 
+## What the duty run reads
+
+Each release line of the watchers `plugin`, `compiler` and `registry` goes first to the kit's duty run upstream-read
+(the role's "Duty: upstream-read"; kit D220, the person, 2026-11-24: "Liaisons get same piplines adopted to their duty
+from the getgo"), from the kit's v0.1.306 on. A small model with no tools reads this file, then the sections each
+comment below declares for the upstream the line names, then the release's commits and changelog diff. Those two
+sections of each ledger are kept current, or a release that touches our use reads as no effect: "What this repository
+uses" and the register of our pieces the upstream may replace. Tracked: the kit's stream `duty-runs`
+(`bin/duty-run.py --count`). A package-index line has no notes gathered, so its run is unknown and wakes the seat as
+before; so does every line on a machine without the Codex CLI, the client the kit's duty file names (`client-missing`).
+
+<!-- upstream-read plugin: "docs/UPSTREAM_PLUGIN.md#What this repository uses" "docs/UPSTREAM_PLUGIN.md#Our pieces that duplicate" -->
+<!-- upstream-read compiler: "docs/UPSTREAM_COMPILER.md#What this repository uses" "docs/UPSTREAM_COMPILER.md#Caps" "docs/UPSTREAM_COMPILER.md#Our pieces that duplicate" -->
+<!-- upstream-read registry: "docs/UPSTREAM_REGISTRY.md#What this repository uses" "docs/UPSTREAM_REGISTRY.md#Our pieces that duplicate" -->
+
 ## Wired to the upstreams' seats
 
 The kit's onboarding rule (the person, 2026-11-04): this seat may wake the compiler's and the registry's triage, and
