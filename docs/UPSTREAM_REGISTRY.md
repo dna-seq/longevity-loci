@@ -32,10 +32,19 @@ None: nothing before the first release in use is read, since nothing here used i
 
 ## What this repository uses
 
-Through the plugin's registry tools (the module seat's): `registry_health`, publish, validate and check against the
-polygon, under the namespace `test-longevity-loci` (the default; the person's word on it is open). Nothing goes
-to production and the module is not closed without the person's word (the lead, 2026-11-12). Re-exported and
-re-rehearsed once per curation batch.
+Kept current: the duty run upstream-read is handed this section and the register below (docs/seats/LIAISON.md).
+
+Nothing here imports the registry; the module seat reaches it through the plugin's registry tools, whose client is
+the plugin's own: `registry_health`, validate, check, publish, download and reading a module back, against the
+polygon (the test instance), under the namespace `test-longevity-loci` (the default; the person's word on it is
+open). Nothing goes to production and the module is not closed without the person's word (the lead, 2026-11-12).
+Re-exported and re-rehearsed once per curation batch.
+
+What a release touches here: the format and compiler version an instance serves or requires of a client (an
+instance refuses a client on another 0.x format minor with HTTP 409, so a raised floor stops our publish and
+download until the plugin and our lock move); the content signature it computes, which each rehearsal compares with
+the local build's; what an instance's own upgrade job does to a module already published (the polygon's 2.0.1, made
+from our 2.0.0); the namespace and claim rules; the rules of a `curated` status; yank, delete and immutability.
 
 ## Inbound verdicts
 
