@@ -27,7 +27,10 @@ mediated loci since. The scout keeps the module current: what is published now r
 
 The next track (A to K, `docs/longevitymap_v2/evidence/`) whose last run is oldest, searched from that date: PubMed,
 Europe PMC, the preprint servers, the GWAS Catalog, through the kit's `mine-sources` skill and the literature tools.
-A sweep with nothing new is one dated line in the ledger. Bulk full texts are never fetched in a sweep: a list of
+The repeating part is run by `loci sweep` (`CLAUDE.md` §4), usually, and not by a script written for the run: the
+ledger's queries over the window with recall and the known records taken out, the Catalog, the servers' listings,
+the watched preprints (the lead, 2026-12-01, RM7: a script rewritten at each run moved the seed gene list from 176
+to 174 symbols; agreed, nothing checks it). Screening what it returns stays this seat's. A sweep with nothing new is one dated line in the ledger. Bulk full texts are never fetched in a sweep: a list of
 PMIDs goes to the runner seat, which runs the fetch (`loci fetch`) as a batch job and tells this seat when it ends.
 
 ## Duty: query-ledger — every search reproducible
