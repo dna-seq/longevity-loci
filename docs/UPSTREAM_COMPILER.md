@@ -151,8 +151,11 @@ here as the first import lands.
     build's) and `resolution_signature` (e8a8cf7d). So RM449 and RM453, which we pass over, move nothing in our
     artifact as enriched today. **Not tried: an enrich on 0.9.** `just-dna-enricher cache status` here said every lane
     absent; this repository keeps no `.env` and sets no cache variable, and where the plugin's server keeps its caches
-    was not chased. The first re-enrich on 0.9 is the module seat's, through the plugin; whether its bytes move is
-    unknown until then. We pass from enricher 0.8.8 over
+    was not chased. **Run by the module seat on 2026-11-30, through the plugin at v0.48.25** (its report, 644906745): the first
+    enrich on 0.9 with `resolution.csv` moved aside resolved 253, none unresolved; `resolution.csv` and `licensing.csv`
+    byte for byte as tracked, only `verification.json` moved; rehearsed on the polygon, compiled there by 0.9.0,
+    content_signature 997b3356. This seat read `registry_health` after the reload: both instances
+    `contract_compatible: true` (server and client format 0.9.0). We pass from enricher 0.8.8 over
     0.8.9's RM448 and RM449 (our four mirrored indels) and 0.8.10's RM453, so a move there would be theirs, not 0.9's.
   - *Levers:* the Ensembl rsID index, a local derived lane built only when named (`just-dna-enricher cache rebuild
     --only ensembl_rsid_index`, about 42 minutes and 6 GB; one rsID in 0.15 s against 6.2 s scanned): our registry

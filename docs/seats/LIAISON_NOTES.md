@@ -14,8 +14,8 @@ Every upstream release up to today is read and, where it moves our use, taken:
   registry client 0.35.0.
 - **Compiler trio**: `uv.lock` holds the trio at **0.9.0**; floors `>=0.9.0`, caps `<0.10` (0.10 is the next
   old-reader break, RM460); polars and duckdb capped `<2`. Ledger `docs/UPSTREAM_COMPILER.md`, read mark v0.9.0. Suite
-  159 passed at the move (6d5d834); `module/` compiles strict to 997b3356 on 0.8.6 and on 0.9.0, same digest. An
-  enrich on 0.9 is not yet run: the module seat's next re-enrich is the first.
+  159 passed at the move (6d5d834); `module/` compiles strict to 997b3356 on 0.8.6 and on 0.9.0, same digest. The
+  module seat's first enrich on 0.9 moved only `verification.json`, and its rehearsal on the polygon gave 997b3356.
 - **Registry** `dna-seq/just-dna-registry`: read mark **v0.35.0**, ledger `docs/UPSTREAM_REGISTRY.md`.
   Nothing here imports it; the plugin's server does. On 2026-11-30 both instances served registry 0.35.0, format and
   compiler 0.9.0 (`/api/v1/version`); an instance refuses a client on another 0.x format minor (HTTP 409).
