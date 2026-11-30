@@ -57,6 +57,11 @@ All four read open and unanswered on 2026-11-30.
   again). Both registries now serve format 0.9.0 and refuse our 0.8.6 client's download and publish; the liaison
   tests the 0.9 trio on branch deps/just-dna-0.9 and moves the pin. Waiting on its result: if the signature moves,
   the module seat rebuilds and the lead carries it into #37 (ROADMAP RM2).
+- 2026-12-01: this repository is on the 0.9 trio (6d5d834, the liaison); #37's spec stands (same signature on
+  compile); an enrich on 0.9 has not run. The curator's fetch ask is done (c8f40ad: a client name of our own).
+- **In flight: RM7**, the scout's sweep as `loci sweep`, designed and not started; the design, in build order, is
+  in the handoff this session gave itself on 2026-12-01 (the scout's scripts as run are in the folder its direct
+  message 644902759 names). The scout is told a marked section comes into `scout/SEARCHES.md` with the build.
 - The module seat found a 2.0.1 on the test registry that the registry's own job made from the batch-seventeen build
   (its notes, 2026-11-30); it is the liaison's question for upstream, and it touches neither #37 nor production.
 - The lead's encryption subkey: it read "until 2026-11-30" on 2026-11-16 and reads 2026-12-08 now, so something
