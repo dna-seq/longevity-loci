@@ -84,18 +84,21 @@ def jats_to_text(xml: str) -> str:
 USER_AGENT = "literature-fetch/1.0"
 
 
-def _get(url: str, timeout: float, body: bytes | None = None) -> bytes:
-    """A GET, or with `body` a POST of JSON (a GraphQL API that answers no GET)."""
-    headers = {"User-Agent": USER_AGENT} | ({"Content-Type": "application/json"} if body is not None else {})
+def _get(url: str, timeout: float, body: bytes | None = None, content_type: str = "application/json") -> bytes:
+    """A GET, or with `body` a POST: of JSON (a GraphQL API that answers no GET) unless `content_type` says a form
+    (E-utilities, whose long queries fit no GET and which reads no JSON)."""
+    headers = {"User-Agent": USER_AGENT} | ({"Content-Type": content_type} if body is not None else {})
     req = urllib.request.Request(url, data=body, headers=headers)
     with urllib.request.urlopen(req, timeout=timeout) as r:
         return r.read()
 
 
-def _request(url: str, timeout: float, body: bytes | None = None) -> _Reply:
+def _request(url: str, timeout: float, body: bytes | None = None, content_type: str | None = None) -> _Reply:
     """One GET (or POST of `body`), its failure sorted by what the caller should do next."""
     try:
-        return _Reply(None, _get(url, timeout) if body is None else _get(url, timeout, body))
+        if body is None:
+            return _Reply(None, _get(url, timeout))
+        return _Reply(None, _get(url, timeout, body) if content_type is None else _get(url, timeout, body, content_type))
     except urllib.error.HTTPError as e:
         kind = Outcome.UNREACHABLE if e.code in RETRYABLE_HTTP else Outcome.REFUSED
         return _Reply(kind, status=e.code, detail=f"HTTP {e.code} from {url}")

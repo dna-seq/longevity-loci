@@ -145,8 +145,16 @@ verdicts only.
 - `uv run loci sweep queries`: the queries a sweep sends, built from `scout/SEARCHES.md` and nothing sent: each
   name the ledger's marked section runs, with its text read from the ledger's own items, the composed ones built, and
   the seed gene list as the section holds it. Exit 0 read, 1 the ledger refused (a section line of no form, a query
-  missing, one written twice with two texts), 2 no ledger. Run it after any edit of the ledger. It does not run a
-  sweep yet (ROADMAP RM7).
+  missing, one written twice with two texts), 2 no ledger. Run it after any edit of the ledger.
+- `uv run loci sweep run SINCE UNTIL`: the sweep over a window (days, YYYY-MM-DD): every PubMed query of the ledger by
+  entry date, paged to its count; each one's recall on its tracks' PMIDs; Europe PMC's preprint query by first index
+  date; and which records are new (in neither `scout/screened.md`, the backfill, a track's CSV, the seed list nor the
+  corpus), with their titles. It screens nothing: that is the scout's. The run is written as JSON to `--out`, by
+  default `$LOCI_CACHE/sweeps/`, never into the tree; `--ledger` and `--root` say whose queries and whose known
+  records (apart, so a past run can be repeated against the tree as it stood). Exit 0 whole, 1 the ledger refused,
+  2 an input missing, 3 a request went unanswered after its retries (that part is unknown and named, never counted
+  as zero), 4 all answered but a count not fetched whole (PubMed gives the first 9,999 records of a query). The
+  GWAS Catalog, the bioRxiv and medRxiv listings and the watched preprints are not in it yet (ROADMAP RM7).
 - `uv run loci check quotes`: every note's quote is found verbatim in `$LOCI_CACHE`. Exit 0 passed, 1 a failure,
   2 no cache set, 4 some quotes could not be checked (unknown, not passed). `--since REV` or `--key KEY` checks only
   those notes (what a seat runs after a row); a progress line per note goes to stderr (`-q` silences it).

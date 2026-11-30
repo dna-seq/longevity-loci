@@ -4,6 +4,7 @@ from __future__ import annotations
 
 import logging
 import os
+from datetime import date
 from collections import Counter
 import subprocess
 from pathlib import Path
@@ -15,6 +16,7 @@ from longevity_loci.supp import fetch_supplement
 from longevity_loci.fetch import Outcome, fetch
 from longevity_loci.export import ExportError, export, write
 from longevity_loci.sweep import LedgerError, Queries, read_ledger
+from longevity_loci.sweep_run import as_json, run as run_sweep
 from longevity_loci.check import FAILING, UNKNOWN, Finding, Kind, check_quotes, check_rows, load_seed, summary
 
 app = typer.Typer(no_args_is_help=True, help="Checks over the curated rows, the corpus and the article cache.")
@@ -27,7 +29,8 @@ app.add_typer(check_app, name="check")
 sweep_app = typer.Typer(
     no_args_is_help=True,
     help="The scout's sweep: the queries the ledger names, read the same way at every run. Exit 0 done, 1 the ledger "
-    "refused (a line of its section, a missing query, one written twice with two texts), 2 no ledger.",
+    "refused (a line of its section, a missing query, one written twice with two texts), 2 an input missing, "
+    "3 a request went unanswered (that part is unknown, named), 4 all answered and a count not fetched whole.",
 )
 app.add_typer(sweep_app, name="sweep")
 
@@ -221,3 +224,58 @@ def sweep_queries_cmd(
     for name, text in q.europepmc.items():
         typer.echo(f"europepmc  {name:20} {len(text):5} chars")
     typer.echo(f"{len(q.pubmed)} PubMed queries, {len(q.europepmc)} Europe PMC, {len(q.genes)} gene symbols")
+
+
+def _day(text: str, what: str) -> date:
+    try:
+        return date.fromisoformat(text)
+    except ValueError as e:
+        typer.echo(f"{what}: not a date YYYY-MM-DD: {text!r}", err=True)
+        raise typer.Exit(2) from e
+
+
+@sweep_app.command("run")
+def sweep_run_cmd(
+    since: str = typer.Argument(..., help="the window's first day, YYYY-MM-DD"),
+    until: str = typer.Argument(..., help="the window's last day, YYYY-MM-DD"),
+    ledger: Path = typer.Option(ROOT / "scout" / "SEARCHES.md", help="the scout's ledger, whose queries run"),
+    root: Path = typer.Option(ROOT, help="the tree whose records are the known ones and whose tracks give recall"),
+    out: Path | None = typer.Option(None, help="the run's JSON; by default $LOCI_CACHE/sweeps/<since>_<until>.json"),
+    no_recall: bool = typer.Option(False, "--no-recall", help="skip each query's recall on its tracks"),
+) -> None:
+    """Every PubMed query of the ledger by entry date over the window, paged to its count; each one's recall on its
+    tracks; Europe PMC's preprint query by first index date; and which records are new: in neither `scout/screened.md`,
+    the backfill, a track's CSV, the seed list nor the corpus. It screens nothing. The run is written as JSON outside
+    the tree. Exit 0 whole, 1 the ledger refused, 2 an input missing, 3 a request went unanswered after its retries
+    (that part is unknown, and named), 4 all answered but a count not fetched whole (named)."""
+    lo, hi = _day(since, "since"), _day(until, "until")
+    if hi < lo:
+        typer.echo(f"the window ends before it begins: {since} to {until}", err=True)
+        raise typer.Exit(2)
+    queries = _queries(ledger)
+    target = out if out is not None else _cache() / "sweeps" / f"{lo.isoformat()}_{hi.isoformat()}.json"
+    try:
+        sweep = run_sweep(queries, root, lo, hi, with_recall=not no_recall)
+    except FileNotFoundError as e:
+        typer.echo(str(e), err=True)
+        raise typer.Exit(2) from e
+    target.parent.mkdir(parents=True, exist_ok=True)
+    target.write_text(as_json(sweep), encoding="utf-8")
+    for q in sweep.queries:
+        hits = "unknown" if q.found.count is None else str(q.found.count)
+        took = "  ".join(f"{r.track} {'unknown' if r.found is None else r.found}/{r.of}" for r in q.recall)
+        typer.echo(f"{q.name:20} hits {hits:>7}  fetched {len(q.found.ids):5}  new {q.new:5}  recall {took}".rstrip())
+    for p in sweep.preprints:
+        typer.echo(f"{p.name:20} hits {'unknown' if p.hit_count is None else p.hit_count:>7}  fetched {len(p.records):5}")
+    typer.echo(f"PubMed: {sweep.hits} hits, {sweep.distinct} distinct, {sweep.distinct - len(sweep.new_pubmed.records) - len(sweep.new_pubmed.unknown)} known, "
+               f"{len(sweep.new_pubmed.records) + len(sweep.new_pubmed.unknown)} new; preprints: {len(sweep.new_preprints)} new; "
+               f"known set: {sweep.known_ids} ids, {sweep.known_dois} DOIs; written to {target}")
+    for line in sweep.unanswered:
+        typer.echo(f"unknown      {line}")
+    for line in sweep.short:
+        typer.echo(f"not whole    {line}")
+    if sweep.unanswered:
+        typer.echo("not all answered: what is named above is unknown, neither found nor absent")
+        raise typer.Exit(3)
+    if sweep.short:
+        raise typer.Exit(4)
