@@ -14,8 +14,8 @@ Every upstream release up to today is read and, where it moves our use, taken:
   registry client 0.35.0.
 - **Compiler trio**: `uv.lock` holds the trio at **0.9.0**; floors `>=0.9.0`, caps `<0.10` (0.10 is the next
   old-reader break, RM460); polars and duckdb capped `<2`. Ledger `docs/UPSTREAM_COMPILER.md`, read mark v0.9.0. Suite
-  159 passed at the move (6d5d834); `module/` compiles strict to 997b3356 on 0.8.6 and on 0.9.0, same digest. An
-  enrich on 0.9 is not yet run: the module seat's next re-enrich is the first.
+  159 passed at the move (6d5d834); `module/` compiles strict to 997b3356 on 0.8.6 and on 0.9.0, same digest. The
+  module seat's first enrich on 0.9 moved only `verification.json`, and its rehearsal on the polygon gave 997b3356.
 - **Registry** `dna-seq/just-dna-registry`: read mark **v0.35.0**, ledger `docs/UPSTREAM_REGISTRY.md`.
   Nothing here imports it; the plugin's server does. On 2026-11-30 both instances served registry 0.35.0, format and
   compiler 0.9.0 (`/api/v1/version`); an instance refuses a client on another 0.x format minor (HTTP 409).
@@ -99,6 +99,13 @@ Kit copy: `K=~/.claude/plugins/cache/agent-seat-blueprints/seats/<pinned version
 
 ## Open
 
+- **The kit's duty `upstream-read`** (role text, new between v0.1.253 and v0.1.306, D220): each release watcher carries
+  `duty = "upstream-read"` in `.blueprints.toml`, and the priming declares each upstream's files
+  (`<!-- upstream-read NAME: PATH "PATH#HEADING" -->`), so a small model reads a release first. Not wired here yet: the
+  four watchers (plugin, compiler, registry, upstream-index) and the priming's declarations. State: unattended; read
+  `classes/liaison/duties/UPSTREAM_READ.md` first. The priming's lines go through the skill `change-priming`.
+- **Auto-mode rules**: the kit's mover named allow rules 21, 23 and 34 as older or missing after the move to v0.1.306;
+  `automode.py --apply` writes permission settings, so it is left for the automode watcher or the person.
 - The priming's grant still names "appending to an upstream's consumer inbox, uncommitted", a route the compiler's
   and registry's triages replaced with `bin/hand.sh` (2026-11-12); the priming's upstream list says the new route
   (62c5ae4). The grant line is the person's text and is left as it is; it permits nothing the route now needs.

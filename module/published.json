@@ -165,6 +165,19 @@
     "artifact_digest": "sha256:7f370995e5bb43fe839aa997033b1ad9294e11f6b25f88c1f247734443b73e28",
     "content_signature": "sha256:997b3356f554793d149cc9c2f128dd8115741f96255605891826f7d658b1c024",
     "registry_url": "https://module-polygon.just-dna.life",
-    "published_at": "2026-11-25T22:18:33Z"
+    "published_at": "2026-11-25T22:18:33Z",
+    "deleted_at": "2026-11-30T23:30:48Z"
+  },
+  {
+    "target": "test",
+    "canonical_id": "test-longevity-loci/longevitymap@2.0.0",
+    "namespace": "test-longevity-loci",
+    "name": "longevitymap",
+    "version": "2.0.0",
+    "owner": "longevity-loci",
+    "artifact_digest": "sha256:2f71471314185992ca0dcdbff5e8a7f103549edc75a97165032f582ae9606494",
+    "content_signature": "sha256:997b3356f554793d149cc9c2f128dd8115741f96255605891826f7d658b1c024",
+    "registry_url": "https://module-polygon.just-dna.life",
+    "published_at": "2026-11-30T23:30:48Z"
   }
 ]

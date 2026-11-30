@@ -604,9 +604,10 @@ First swept 2026-11-13, each with the query written 2026-11-10 (in the table's l
 2026-10-20 → 2026-11-13; for F, H and K the date the synthesis covered to is unknown, so the gap before 2026-10-20 is
 unknown, not covered. Two queries are new:
 
-- **S-seedgene** (new 2026-11-13, a watch across tracks, the scout's own aim): any of the 176 gene symbols named in
-  `seed_variants.csv` (its `genes` column, free-text words, lncRNA and pseudogene names and variant labels dropped; the
-  list is regenerated from the CSV at each run), in title or abstract, `AND (longevity[tiab] OR lifespan[tiab] OR "life span"[tiab] OR centenarian*[tiab] OR "age at death"[tiab] OR healthspan[tiab] OR "all-cause mortality"[tiab] OR pleiotrop*[tiab] OR "trade-off"[tiab] OR "phenome-wide"[tiab]) AND (variant*[tiab] OR allele*[tiab] OR polymorphism*[tiab] OR genotype*[tiab] OR carrier*[tiab] OR haplotype*[tiab])`. Too long for a GET: sent by POST.
+- **S-seedgene** (new 2026-11-13, a watch across tracks, the scout's own aim): any of the seed gene symbols, 173 now, kept
+  in the `genes:` lines of the sweep's section above and derived nowhere at a run (first drawn from `seed_variants.csv`,
+  its `genes` column, free-text words, lncRNA and pseudogene names and variant labels dropped: 176 symbols on
+  2026-11-13, 174 on 2026-11-30), in title or abstract, `AND (longevity[tiab] OR lifespan[tiab] OR "life span"[tiab] OR centenarian*[tiab] OR "age at death"[tiab] OR healthspan[tiab] OR "all-cause mortality"[tiab] OR pleiotrop*[tiab] OR "trade-off"[tiab] OR "phenome-wide"[tiab]) AND (variant*[tiab] OR allele*[tiab] OR polymorphism*[tiab] OR genotype*[tiab] OR carrier*[tiab] OR haplotype*[tiab])`. Too long for a GET: sent by POST.
 - **J-seedgene** (new 2026-11-13): the same gene list `AND (lifespan[tiab] OR "life span"[tiab] OR longevity[tiab] OR aging[tiab] OR ageing[tiab]) AND (mice[tiab] OR mouse[tiab] OR "C. elegans"[tiab] OR "Caenorhabditis elegans"[tiab] OR Drosophila[tiab] OR yeast[tiab] OR zebrafish[tiab] OR knockout[tiab] OR transgenic[tiab])`. Noisy: short symbols (MAPT, CGAS) pull in mechanistic ageing work.
 
 ### Recall
