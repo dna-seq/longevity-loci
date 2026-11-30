@@ -21,7 +21,8 @@ review since; review is just-dna-lite's lead's, merge and publication Anton's.
 **Nothing is on production; nothing goes there without the person's explicit word.**
 
 The module seat was stopped on a usage-limit message from 2026-11-20 (kit #589, closed 2026-11-22); it is seated
-again since 2026-11-30, so module builds are its own again.
+again since 2026-11-30 and wrote its own notes to that day (9ac4097), so module builds are its own again; RM6 (the
+reader's text in the study cells) landed on 2026-11-19 and every build since carries it.
 
 ## Waiting on the person (desk longevity-genie/desk; defaults stand meanwhile)
 
@@ -45,13 +46,17 @@ All four read open and unanswered on 2026-11-30.
 
 ## This machine
 
-- The seats moved to the chat organisation desk-antonkulaga on 2026-11-17 (bin/org-move.py). The lead's encryption
-  subkey runs until 2026-12-08 (`watchdog.py keys show lead`).
+- The seats moved to the chat organisation desk-antonkulaga on 2026-11-17 (bin/org-move.py).
 - Auto-mode rules applied from the kit at v0.1.253 on 2026-11-30 (`automode.py --apply`: the environment entry now
   names dna-seq beside GlucoseDAO and the desk at longevity-genie/desk; the previous file is kept beside it as
   `.automode.bak`).
-- The start hook's SITUATION block (arms, post_terminal.sh, R.135) belongs to another project of this login, not to
-  this repository: nothing here acts on it.
+- The start hook's SITUATION block (rows awaiting a verdict, terminal jobs) is printed by this login's own user-level
+  start hook for another project (read in the user settings and the hook's file, 2026-11-30); this repository has no
+  such scripts and nothing here acts on it.
+- The module seat found a 2.0.1 on the test registry that the registry's own job made from the batch-seventeen build
+  (its notes, 2026-11-30); it is the liaison's question for upstream, and it touches neither #37 nor production.
+- The lead's encryption subkey: it read "until 2026-11-30" on 2026-11-16 and reads 2026-12-08 now, so something
+  extends it; look again on 2026-12-06 and run `watchdog.py keys rotate lead` if it still reads 2026-12-08.
 
 ## Standing rules learned here
 
