@@ -33,6 +33,20 @@ docs/seats/MODULE_NOTES.md module/`); the last section keeps only what is still 
   liaison's reproduction; default, deleted at the next rehearsal, beside 2.0.0. Whether production's registry
   would do the same to a published 2.0.0 is the question for upstream, the liaison's. Step 7 below read
   `versions[0]`, which is now 2.0.1: read the entry whose version is 2.0.0.
+- **The polygon now refuses this client** (2026-11-30, about 23:10Z, `registry_download` of 2.0.1, verbatim): "HTTP 409:
+  just-dna-format contract mismatch: server 0.9.0, client 0.8.6. Compiled artifacts (and their digests) only
+  interoperate within a matching major.minor". The message names publishing too, so **the next rehearsal cannot
+  be published until the plugin's pin reaches a 0.9 toolchain** (the liaison's; told 2026-11-30). Reads
+  (`registry_get_module`, the GET of step 7) still answer. A 0.9 toolchain may move the export's target format
+  and the content signature: name that in the report as the toolchain's, not a row change. Which 54 cells 2.0.1
+  rewrote stays unread for the same reason.
+- **The liaison's answer (644899109, read 2026-11-30 23:10Z)**: production and the polygon both serve registry
+  0.35.0, format 0.9.0, compiler 0.9.0. The plugin is on the 0.9 trio from v0.48.23, newest v0.48.25. Upstream
+  records no content_signature move from 0.8.10 to 0.9.0; the liaison checks that on our module (branch
+  deps/just-dna-0.9: suite, enrich, strict compile against 997b3356), then moves the pin and the lock together
+  and tells this seat before the reload. The 2.0.1 question goes to the registry after, by the liaison.
+  **Next for this seat, `after` the pin moves**: reload, rebuild on 0.9 by the routine, compare the signature
+  with 997b3356, delete 2.0.1 and 2.0.0 on the polygon and rehearse again.
 - **Nothing is unpushed** for this seat. The RM6 re-export that waited on the quota hold (the lead, 641730437) is
   superseded by 9d87300.
 
@@ -71,8 +85,7 @@ docs/seats/MODULE_NOTES.md module/`); the last section keeps only what is still 
     variants.csv row, kept in studies.parquet with no warning). Unchecked; this seat runs the app only on an ask.
     Say so in every rehearsal report.
 - **The lead**: the next batch's close, which triggers the next rebuild. No batch is open now.
-- **The registry**: which release each instance serves is unknown as of 2026-11-30 (last read 2026-11-16: polygon
-  0.30.0, production 0.31.0; v0.34.0 is tagged, docs/UPSTREAM_REGISTRY.md). Since v0.32 `curated` counts only a
+- **The registry**: both instances serve 0.35.0 on format 0.9.0 (the liaison, 2026-11-30). Since v0.32 `curated` counts only a
   verified review by someone with no role on the namespace, so we cannot mark our own module curated. The polygon
   runs an automated upgrade that mints a patch version (Now, above).
 

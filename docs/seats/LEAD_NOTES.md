@@ -53,6 +53,10 @@ All four read open and unanswered on 2026-11-30.
 - The start hook's SITUATION block (rows awaiting a verdict, terminal jobs) is printed by this login's own user-level
   start hook for another project (read in the user settings and the hook's file, 2026-11-30); this repository has no
   such scripts and nothing here acts on it.
+- 2026-11-30: just-dna-lite's lead read #37 at e023a0f and found nothing to fix (asked once, answered; not asked
+  again). Both registries now serve format 0.9.0 and refuse our 0.8.6 client's download and publish; the liaison
+  tests the 0.9 trio on branch deps/just-dna-0.9 and moves the pin. Waiting on its result: if the signature moves,
+  the module seat rebuilds and the lead carries it into #37 (ROADMAP RM2).
 - The module seat found a 2.0.1 on the test registry that the registry's own job made from the batch-seventeen build
   (its notes, 2026-11-30); it is the liaison's question for upstream, and it touches neither #37 nor production.
 - The lead's encryption subkey: it read "until 2026-11-30" on 2026-11-16 and reads 2026-12-08 now, so something
@@ -121,3 +125,7 @@ All four read open and unanswered on 2026-11-30.
 
 
 - Anton, 2026-11-19 (via the secretary, to every lead): "manuscript skills is super token consuming ... do not initialize run withou asking me". No manuscript-skills run starts here without his word.
+
+- To file on the kit (unattended, at the next idle turn; skill report-to-kit): after `automode.py --apply` at v0.1.253
+  the environment entry names this organisation's desk, while allow rules 1 and 8 still name the kit's own desk for
+  desk bookkeeping; whether a seat's label edits on this organisation's desk are covered is not tested.
