@@ -6,13 +6,15 @@ from __future__ import annotations
 import hashlib
 import io
 import json
+import threading
 import urllib.error
+from http.server import BaseHTTPRequestHandler, HTTPServer
 from pathlib import Path
 
 import pytest
 
 from longevity_loci import fetch as fetch_mod
-from longevity_loci.fetch import Outcome, Source, fetch, jats_to_text
+from longevity_loci.fetch import USER_AGENT, Outcome, Source, _request, fetch, jats_to_text
 
 PMID = 31413261
 HIT = {"pmcid": "PMC6694136", "isOpenAccess": "Y", "title": "A title.", "abstractText": "An <i>abstract</i> here."}
@@ -113,3 +115,34 @@ def test_a_preprint_full_text_is_cached_under_its_doi_key(tmp_path: Path) -> Non
     assert sidecar["preprint"] == "PPR1042277" and sidecar["pmid"] is None
     assert sidecar["sha256"] == hashlib.sha256(text.encode("utf-8")).hexdigest()
     assert "rs75571981" in text and "<" not in text.split("rs75571981")[0][-200:]
+
+
+def test_a_request_names_its_own_client_not_urllibs_default():
+    """A local server echoes the client name it was sent: ours, on a GET and on a POST, never urllib's default."""
+    class Echo(BaseHTTPRequestHandler):
+        def _answer(self) -> None:
+            body = (self.headers.get("User-Agent") or "").encode()
+            self.send_response(200)
+            self.send_header("Content-Length", str(len(body)))
+            self.end_headers()
+            self.wfile.write(body)
+
+        do_GET = _answer
+
+        def do_POST(self) -> None:
+            self.rfile.read(int(self.headers.get("Content-Length") or 0))
+            self._answer()
+
+        def log_message(self, *args) -> None:
+            pass
+
+    server = HTTPServer(("127.0.0.1", 0), Echo)
+    threading.Thread(target=server.serve_forever, daemon=True).start()
+    try:
+        url = f"http://127.0.0.1:{server.server_port}/"
+        got = [_request(url, 10), _request(url, 10, b"{}")]
+    finally:
+        server.shutdown()
+    assert [r.outcome for r in got] == [None, None]
+    assert {r.body.decode() for r in got} == {USER_AGENT}
+    assert "urllib" not in USER_AGENT.lower()

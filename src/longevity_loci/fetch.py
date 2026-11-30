@@ -79,9 +79,15 @@ def jats_to_text(xml: str) -> str:
     return strip_tags(xml)
 
 
+# A plain client name of our own. urllib's default ("Python-urllib/3.x") is refused outright by some hosts
+# (medRxiv answers it 403 and this name 200, 2026-12-01); it names a script, as it is one, and no browser.
+USER_AGENT = "literature-fetch/1.0"
+
+
 def _get(url: str, timeout: float, body: bytes | None = None) -> bytes:
     """A GET, or with `body` a POST of JSON (a GraphQL API that answers no GET)."""
-    req = urllib.request.Request(url, data=body, headers={"Content-Type": "application/json"} if body is not None else {})
+    headers = {"User-Agent": USER_AGENT} | ({"Content-Type": "application/json"} if body is not None else {})
+    req = urllib.request.Request(url, data=body, headers=headers)
     with urllib.request.urlopen(req, timeout=timeout) as r:
         return r.read()
 
