@@ -497,7 +497,7 @@ identifiers in brackets.
 | pmid 43068791 | E-somatic-2 | review, no locus | DNA barcoding and cellular senescence in atherosclerosis: Vascular smooth muscle cell lineage tracing and potential for future Senotherapeutics. |
 | pmid 43068911 | J-seedgene | out of scope (animal, plant, clinical or non-genetic) | Oestrogen-Related Receptor Signalling Counters Sarcopenia and Preserves Exercise Fitness in Naturally Aged Mice. |
 | pmid 43070174 | C-mito | out of scope (animal, plant, clinical or non-genetic) | CACNA2D2 Regulates Mitochondrial Function to Attenuate Fibrosis and Atrial Fibrillation via the cGAS-STING Pathway. |
-| pmid 43070267 | S-seedgene | disease genetics (melanoma predisposition and survival), no longevity phenotype, no abstract in PubMed | Linking Genetic Predisposition to Melanoma and Survival Beyond CDKN2A. |
+| pmid 43070267 | S-seedgene | melanoma patients' survival by pathogenic variants in melanoma genes (pigmentation genes incl. TYR pooled, HR 0.27, p 0.039; POT1/ACD no difference): not a row's variant, not lifespan; abstract read, noted in SEARCHES.md, not queued | Linking Genetic Predisposition to Melanoma and Survival Beyond CDKN2A. |
 | pmid 43070489 | J-seedgene | out of scope (animal, plant, clinical or non-genetic) | Vitis vinifera L. Flavones Alleviate Alzheimer's Disease by Attenuating Microglial Polarization-Mediated Neuroinflammation and Cognitive Decline. |
 | pmid 43071397 | E-core, E-heritability | review, no locus | Hypertrophic Cardiomyopathy: A Review. |
 | pmid 43071431 | E-heritability | review, no locus | Beyond PSA: a narrative review of novel biomarkers for prostate cancer screening and early detection. |
@@ -580,7 +580,7 @@ identifiers in brackets.
 | pmid 43103913 | J-seedgene | out of scope (animal, plant, clinical or non-genetic) | Therapeutic efficacy and auditory function of 2-hydroxypropyl-β-cyclodextrin with degrees of substitution beyond the pharmacopeial range in Niemann-Pick disease type C. |
 | pmid 43104081 | E-heritability | trait GWAS (suicidality), no longevity phenotype | Genome-wide association analyses of suicidality identify 77 loci and implicate subcortical brain regions and synaptic pathways. |
 | pmid 43104524 | G-finemap | out of scope (animal, plant, clinical or non-genetic) | Females show less hypoxia-induced blood-brain barrier disruption in aged mice: a protective role for CD11c. |
-| pmid 43104829 | S-seedgene | non-genetic (inflammation markers and cognition), no abstract in PubMed | Neutrophil-to-lymphocyte ratio, not C-reactive protein, is associated with midlife cognition. |
+| pmid 43104829 | S-seedgene | non-genetic (inflammation markers and midlife cognition, APOE ε4 a covariate), abstract read | Neutrophil-to-lymphocyte ratio, not C-reactive protein, is associated with midlife cognition. |
 | pmid 43105519 | E-core, I-concepts, K-age | review, no locus | Tuberous sclerosis complex: molecular pathogenesis, multidisciplinary management and future therapy. |
 | pmid 43106642 | D-clocks | out of scope (animal, plant, clinical or non-genetic) | An age-related decline in levels of mitochondrial protein import components without clear activation of mitochondrial unfolded protein response in the brain of Nothobranchius furzeri. |
 | pmid 43106728 | J-seedgene | out of scope (animal, plant, clinical or non-genetic) | Aging-Related Intrinsic Alterations in CD4(+) T Cells Lead to a Th17-Skewed Immune Response in Elderly Asthma. |

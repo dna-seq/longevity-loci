@@ -234,6 +234,7 @@ The backfill 2015-01-01 → 2026-10-20 (2026-11-17): two entries for loci outsid
 
 ### doi-10.64898/2026.08.24.26361177 — HLA-DRB1*15:01 (row 135) and HLA-DQA1 (row 38): HLA-II haplotypes in centenarians, a preprint
 
+- **Full text open, 2026-12-01** (scout): `https://www.medrxiv.org/content/10.64898/2026.08.24.26361177v2.full` answers 200 with the article (v2, about 11,400 words; the PDF beside it too), where every route was refused on 2026-11-17. Europe PMC's full-text call for PPR1306907 still answers 500, so `loci fetch PPR1306907` may still get the abstract only. Still a preprint, no published version (checked three ways 2026-11-30). The curator re-reads rows 135 and 38; what the full text says of Hap-Y in centenarians and of a tag SNP is unknown until then.
 - **Closed** 2026-11-17 (curator, 0b389c2, `corpus/doi-10.64898_2026.08.24.26361177.md`): read at abstract depth, the full text unreachable (medRxiv 403 on every route, Europe PMC PPR1306907 full text 500). Rows 135 and 38 unmoved: Hap-Y has only the microglial finding, Hap-R the longevity one, and no tag SNP is named, so both readings are unknown, not null. Kept on the scout's published-version watch; the curator re-reads when a full text opens.
 
 - **Paper:** Alvarez Sirvent D, Luimes MC, Tesi N, et al. "Fine-mapping HLA-II haplotypes in Alzheimer's disease and healthy longevity reveals

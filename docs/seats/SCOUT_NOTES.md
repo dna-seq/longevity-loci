@@ -41,9 +41,9 @@ Nothing is half run. The sweep of 2026-11-03 → 2026-11-30 is complete and in t
 1. **Next sweep of every track**, `unattended`, waits until about 2026-12-14, window from 2026-11-17 (two weeks'
    overlap), while the quota is under the hold point. With it: the GWAS Catalog; the preprint watch (the thirteen of
    track E's CSV, of which Chang's is published as PMID 42987714; PPR1366192 = PMID 43059977, cognitive superagers'
-   exome; the queue's APOE preprint 10.64898/2026.06.18.26355781), each checked three ways. **Watch Alvarez Sirvent
-   2026** (doi 10.64898/2026.08.24.26361177, v2, Europe PMC PPR1306907 without full text on 2026-11-30) for a
-   published version or an open full text: then tell the curator, who re-reads rows 135 and 38.
+   exome; the queue's APOE preprint 10.64898/2026.06.18.26355781), each checked three ways. **Alvarez Sirvent 2026** (doi 10.64898/2026.08.24.26361177, v2): its full text opened on medRxiv's own page
+   (200 on 2026-12-01; Europe PMC's still 500); the curator was told that day and the queue entry says so. Still
+   watched for a published version. A flag (`inEPMC`, `isOpenAccess`) never settles reachability: request the page.
 2. With it: bioRxiv's and medRxiv's own listings from 2026-11-30 on, through
    `https://api.biorxiv.org/details/{server}/{from}/{to}/{cursor}`, screened by the two term lists in SEARCHES.md
    (Track E, the listings of 2026-11-30).
@@ -95,8 +95,8 @@ The lead, on the person's word (641723236): pace small-forward; no new sweeps or
 
 ## To file
 
-- Asked of the lead 2026-11-30 (#longevity-loci>scout, 644901208), no answer needed to go on: whether a
-  `scripts/scout_sweep.py` may be kept in the repository, written by whoever holds code (the sweep's scripts are
-  rewritten from these notes at every run, and the rewrite moved the seed gene list from 176 to 174 symbols).
+- The sweep's scripts become a kept command: the lead builds it as ROADMAP RM7 before the next sweep (its answer,
+  2026-12-01, 644901421). This run's scripts and outputs are kept on this machine outside the repository; the lead
+  has the path by direct message. The screening and the queue stay the scout's.
 
 Nothing for the kit. (The watchdog's deaths of 2026-11-18 are on kit #537, filed by the lead; the scout's counts are a comment there.)

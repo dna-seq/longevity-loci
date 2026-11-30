@@ -308,8 +308,8 @@ of a three-week window); the screen removes non-human work by title and abstract
 | 2026-11-30 | 2026-11-03 → 2026-11-30 | E-core | 42 | 18 | 0 |
 | 2026-11-30 | 2026-11-03 → 2026-11-30 | E-survival | 0 | 0 | 0 |
 | 2026-11-30 | 2026-11-03 → 2026-11-30 | E-clock | 8 | 1 | 0 |
-| 2026-11-30 | 2026-11-03 → 2026-11-30 | E-somatic-2 | 20 | 10 | 0 |
-| 2026-11-30 | 2026-11-03 → 2026-11-30 | E-heritability | 34 | 19 | 0 |
+| 2026-11-30 | 2026-11-03 → 2026-11-30 | E-somatic-2 | 20 | 9 | 0 |
+| 2026-11-30 | 2026-11-03 → 2026-11-30 | E-heritability | 34 | 16 | 0 |
 | 2026-11-30 | 2026-11-03 → 2026-11-30 | E-preprint | 11 | 4 | 0 |
 
 66 unique records, listed with their verdicts in `scout/screened.md`; none was already in a track. **Not queried this
@@ -363,8 +363,11 @@ bioRxiv/medRxiv API's `published` field, a Europe PMC title search outside prepr
 the evidence CSV, PPR1366192 and the queue's APOE preprint 10.64898/2026.06.18.26355781. No new published version
 (Chang's stays the one; Crossref shows no relation for any of the fifteen, medRxiv and bioRxiv say NA for all they
 cover, Research Square's Sasaki is checked by Crossref and Europe PMC only). No new version either: Alvarez Sirvent
-2026 is still at v2 (2026-10-09), and Europe PMC still holds no full text of it (PPR1306907, `inEPMC` N), so rows 135
-and 38 have nothing new to read. **PPR1366192 is matched**: Europe PMC returns it for doi
+2026 is still at v2 (2026-10-09). **Its full text is now reachable**: Europe PMC's full-text call still answers 500
+(PPR1306907), but medRxiv's own page, `https://www.medrxiv.org/content/10.64898/2026.08.24.26361177v2.full`, which
+refused every route on 2026-11-17 (403), answered 200 on 2026-12-01 with the article (about 11,400 words, Hap-Y and
+Hap-R named throughout, rsIDs present); the PDF beside it answers 200 too. Not read here beyond that check: the
+curator re-reads rows 135 and 38 from it, told the same day, and the queue entry says so. **PPR1366192 is matched**: Europe PMC returns it for doi
 10.64898/2026.11.10.26365445, the medRxiv record the listing of 2026-11-17 called "very likely" the same, and PubMed
 now indexes it as PMID 43059977 (title checked: "Enrichment of Rare Exonic Variants in Cognitive Superagers from
 Centenarian Families"). One paper, three identifiers. Its abstract now names nine genes for its ten top rare missense
@@ -413,7 +416,7 @@ papers were.
 | 2026-11-17 | 2026-10-30 → 2026-11-17 | A-pgs | 4 | 1 | 0 |
 | 2026-11-30 | 2026-11-03 → 2026-11-30 | A-resource | 0 | 0 | 0 |
 | 2026-11-30 | 2026-11-03 → 2026-11-30 | A-db | 5 | 2 | 0 |
-| 2026-11-30 | 2026-11-03 → 2026-11-30 | A-pgs | 7 | 3 | 0 |
+| 2026-11-30 | 2026-11-03 → 2026-11-30 | A-pgs | 7 | 1 | 0 |
 
 The 2026-11-17 rows are the second pass and the 2026-11-30 rows the third, each reported once under Tracks F–K, Runs.
 
@@ -499,11 +502,11 @@ haematopoiesis and mtDNA, which name no longevity term. Left out: a single super
 | 2026-11-17 | 2026-10-30 → 2026-11-17 | C-mito | 10 | 2 | 0 |
 | 2026-11-17 | 2026-10-30 → 2026-11-17 | C-monogenic | 6 | 3 | 0 |
 | 2026-11-17 | 2026-10-30 → 2026-11-17 | C-somatic-germline | 9 | 3 | 0 |
-| 2026-11-30 | 2026-11-03 → 2026-11-30 | C-rare | 19 | 11 | 0 |
+| 2026-11-30 | 2026-11-03 → 2026-11-30 | C-rare | 19 | 6 | 0 |
 | 2026-11-30 | 2026-11-03 → 2026-11-30 | C-protect-2 | 19 | 11 | 0 |
-| 2026-11-30 | 2026-11-03 → 2026-11-30 | C-mito | 13 | 5 | 0 |
-| 2026-11-30 | 2026-11-03 → 2026-11-30 | C-monogenic | 10 | 4 | 0 |
-| 2026-11-30 | 2026-11-03 → 2026-11-30 | C-somatic-germline | 14 | 7 | 0 |
+| 2026-11-30 | 2026-11-03 → 2026-11-30 | C-mito | 13 | 2 | 0 |
+| 2026-11-30 | 2026-11-03 → 2026-11-30 | C-monogenic | 10 | 2 | 0 |
+| 2026-11-30 | 2026-11-03 → 2026-11-30 | C-somatic-germline | 14 | 6 | 0 |
 
 The 2026-11-17 rows are the second pass and the 2026-11-30 rows the third, each reported once under Tracks F–K, Runs.
 
@@ -544,8 +547,8 @@ germline clause does not name.
 | 2026-11-17 | 2026-10-30 → 2026-11-17 | D-healthspan | 7 | 1 | 0 |
 | 2026-11-17 | 2026-10-30 → 2026-11-17 | D-clocks | 30 | 6 | 0 |
 | 2026-11-17 | 2026-10-30 → 2026-11-17 | D-multimorbidity-2 | 4 | 1 | 0 |
-| 2026-11-30 | 2026-11-03 → 2026-11-30 | D-healthspan | 11 | 7 | 0 |
-| 2026-11-30 | 2026-11-03 → 2026-11-30 | D-clocks | 52 | 26 | 0 |
+| 2026-11-30 | 2026-11-03 → 2026-11-30 | D-healthspan | 11 | 5 | 0 |
+| 2026-11-30 | 2026-11-03 → 2026-11-30 | D-clocks | 52 | 25 | 0 |
 | 2026-11-30 | 2026-11-03 → 2026-11-30 | D-multimorbidity-2 | 6 | 2 | 0 |
 
 The 2026-11-17 rows are the second pass and the 2026-11-30 rows the third, each reported once under Tracks F–K, Runs.
@@ -609,14 +612,14 @@ gene with no lifespan word.
 | 2026-11-17 | 2026-10-30 → 2026-11-17 | J-models | 12 | 1 | 0 |
 | 2026-11-17 | 2026-10-30 → 2026-11-17 | J-seedgene | 18 | 7 | 0 |
 | 2026-11-17 | 2026-10-30 → 2026-11-17 | K-age | 1 | 0 | 0 |
-| 2026-11-30 | 2026-11-03 → 2026-11-30 | S-seedgene | 14 | 8 | 0 |
+| 2026-11-30 | 2026-11-03 → 2026-11-30 | S-seedgene | 14 | 6 | 0 |
 | 2026-11-30 | 2026-11-03 → 2026-11-30 | F-reporting | 3 | 0 | 0 |
 | 2026-11-30 | 2026-11-03 → 2026-11-30 | G-finemap | 15 | 7 | 0 |
-| 2026-11-30 | 2026-11-03 → 2026-11-30 | H-pleiotropy | 5 | 1 | 0 |
-| 2026-11-30 | 2026-11-03 → 2026-11-30 | I-concepts | 30 | 12 | 0 |
-| 2026-11-30 | 2026-11-03 → 2026-11-30 | J-models | 27 | 18 | 0 |
-| 2026-11-30 | 2026-11-03 → 2026-11-30 | J-seedgene | 39 | 23 | 0 |
-| 2026-11-30 | 2026-11-03 → 2026-11-30 | K-age | 6 | 5 | 0 |
+| 2026-11-30 | 2026-11-03 → 2026-11-30 | H-pleiotropy | 5 | 0 | 0 |
+| 2026-11-30 | 2026-11-03 → 2026-11-30 | I-concepts | 30 | 9 | 0 |
+| 2026-11-30 | 2026-11-03 → 2026-11-30 | J-models | 27 | 15 | 0 |
+| 2026-11-30 | 2026-11-03 → 2026-11-30 | J-seedgene | 39 | 20 | 0 |
+| 2026-11-30 | 2026-11-03 → 2026-11-30 | K-age | 6 | 3 | 0 |
 
 81 new records, in `scout/screened.md`, at title level: reviews, mechanistic and animal ageing work, and trait genetics
 (Mendelian randomization and genomic SEM of vascular, adipose and bone ageing) with no longevity locus. One is noted
@@ -637,18 +640,21 @@ K-age, B-gwas and S-seedgene brought nothing new. No new locus in the sources qu
 
 **Third pass, 2026-11-30** (window 2026-11-03 → 2026-11-30, two weeks' overlap with the second; every query as
 written, the track E set included, sent by POST). No query was cut short: every count was at most 52, under the 500
-returned. 405 hits, 331 distinct PMIDs, 165 already known, 166 new; Europe PMC's preprint query 11 hits, 4 new
+returned. 405 hits, 331 distinct PMIDs, 165 already known (every one of them in `scout/screened.md`), 166 new, each counted
+in the Runs tables under the first query that found it, in the tables' order (E, A, B, C, D, then F–K's); Europe PMC's preprint query 11 hits, 4 new
 (one of them a new PMID's preprint). Recall, checked again this run, each query on its own track's PMIDs: A-resource
-5/53, A-db 3/53, A-pgs 12/53, B-gwas 32/55, C-rare 26/94 (27 before; the one lost is 42586783, whose PubMed record now
-has no abstract, see Track E), C-protect-2 20/94, C-mito 9/94, C-monogenic 4/94, C-somatic-germline 11/94,
+5/53, A-db 3/53, A-pgs 12/53, B-gwas 32/55, C-rare 26/94 (27 before; 42586783, whose PubMed record now has no abstract, is among its misses, see Track E; that
+it is the one lost is inferred, the earlier list of misses was not kept), C-protect-2 20/94, C-mito 9/94, C-monogenic 4/94, C-somatic-germline 11/94,
 D-healthspan 17/60, D-clocks 16/60, D-multimorbidity-2 6/60, F-reporting 1/68, G-finemap 0/87, H-pleiotropy 7/79,
 I-concepts 39/139, J-models 14/94, J-seedgene 12/94, K-age 9/70; S-seedgene 17/37 on E, 22/79 on H, 29/70 on K.
 **S-seedgene's and J-seedgene's gene list is 174 symbols this run, not 176**: the script that made the list was not
 kept, and the rule as rewritten from its description (split the `genes` column on `/ ; , ..`, spaces and brackets;
 keep gene symbols; drop LINC, LOC, RNU, RN7SL, MIR, antisense and numbered-pseudogene names, variant labels and
-free-text words) gives 174. Which two symbols differ is unknown; S-seedgene's recall on track E is the same 17.
+free-text words) gives 174. Which two symbols differ is unknown; S-seedgene's recall on track E is the same 17. Four of the 174 were put in by
+hand (IGF2BP1, USP28, C1S, C20orf187, which the pseudogene and label patterns dropped) and two taken out (SNP,
+DRB1), so the prose does not rebuild the list; this is it, as sent: `ABCC10 ABO ADD1 AFF3 ALDH1B1 ANKFN1 ANKRD20A9P AP5Z1 APBA2 APOC1 APOE ASB18 ATXN2 BEND3 BET1L BLNK BMPER BRAP C1S C20orf187 CASC16 CDKN2A CELF2 CELSR2 CETP CGAS CHRNA3 CHRNA4 CHRNA5 CHRNB4 CLEC3B CLESR2 CREB3L3 CYP2A6 DEF8 DHODH DHX58 DNTT EBF1 ECE1 EGLN2 EMG1 EPHX2 EXOC2 EXOC3L2 EYS F2RL3 FBXO15 FES FGD6 FLACC1 FLCN FN3KRP FOCAD FOXO3 FPGT FTO FURIN GBX2 GPR78 GRIK2 HLA-B HLA-DQA1 HLA-DQB1 HLA-DRB1 HP HSD17B12 HTT HYKK IBA57 IGF2BP1 IGF2R IHH IL6 IL6R ILRUN INO80 IP6K1 IRF4 KALRN KANSL1 KCNK3 KIF13B KL KLF3 LDLR LPA LPCAT3 LPL LRP1B LRRC34 MAGI3 MAML3 MAPT MARK4 MC1R MC2R MC4R MICA MICB MSANTD1 MUC5AC MUC5B NAF1 NDUFV3 NECTIN2 NHLRC1 NLGN1 NOL4L NSG2 NUAK1 OBFC1 PABPC4 PARVB PCSK9 PHTF1 PLG PMF1 POM121C POT1 PRAC2 PRDM13 PRKD3 PROX2 PRPF40B PSMA4 PSMF1 PSRC1 PTPN11 PTPN22 PURG RABGAP1L RC3H1 RDH5 RGS12 RPS6 RSPO4 SEMA6D SH2B3 SIK3 SIN3B SLC16A6 SLC22A2 SLC22A3 SLC4A7 SLC9A2 SMARCA4 SMIM40 SORT1 STN1 TCF7L2 TERC TERT TEX15 TFAM TMEM18 TMEM43 TNNI3K TOMM40 TOX TOX3 TRAIP TSC22D2 TSTD3 TTC12 TYR USP28 XPC ZBTB46 ZC3HC1 ZNF318 ZNF806 ZSCAN23 ZW10`.
 
-The 166 new PMIDs and 13 preprint or listing records are in `scout/screened.md`, at title level, ten at abstract
+The 166 new PMIDs and 13 preprint or listing records are in `scout/screened.md`, at title level, twelve at abstract
 level. One of the 166 is not a new paper: 43059977 is the PubMed record of PPR1366192 (Track E, above). The rest:
 reviews, animal and mechanistic work, biological-age clocks (23), somatic clonal haematopoiesis and mosaicism,
 polygenic scores for single diseases, and trait or disease genetics with no longevity phenotype. Read at abstract
@@ -659,10 +665,17 @@ coronary disease; PTPN11 and FES), 43107153 (inflammatory proteins and surgical 
 (a multi-trait muscle-ageing GWAS from lean mass, grip strength and walking pace, 405 loci, none named in the
 abstract; a trait, not longevity), 43101470 (telomere length, a clock and mtDNA copy number in Alzheimer's; no
 germline locus), 43084985 (a review of APOE isoforms), 43046605 (PALB2 pathogenic variants and all-cause mortality in
-UK Biobank and MyCode; monogenic, not a seed locus), 43060016 (a drug and mortality), 43059977 (above); 43070267 and
-43104829 have no abstract in PubMed and were read by title. None bears on a row as longevity evidence. B-gwas, A-resource,
+UK Biobank and MyCode; monogenic, not a seed locus), 43060016 (imipramine and mortality in Alzheimer's patients; APOE only as mechanism), 43059977 (above), 43104829
+(inflammation markers and midlife cognition, APOE ε4 a covariate), and 43070267 (2,253 melanoma patients, 237
+carriers of pathogenic variants in melanoma genes: pigmentation genes TYR, OCA2, SLC45A2 and TYRP1 together HR 0.27
+for overall survival, p = 0.039, called suggestive by the authors; POT1/ACD no clear difference). TYR is row 66 and
+POT1 a seed gene, but this is survival after melanoma in carriers of pathogenic variants pooled over four genes, not
+the rows' variants and not lifespan: noted here, not queued. 43046605's PALB2 line (all-cause mortality HR 1.61 to
+1.67) is the same class as track C's gene-level line for actionable genotypes (Chen 2026, 42586783), at no row. None
+bears on a row as longevity evidence. B-gwas, A-resource,
 E-survival and F-reporting brought nothing new. **The GWAS Catalog v2** (the four EFO ids of B-catalog, 2026-11-30):
-77 distinct studies under 37 PubMed ids, every id already known. The four lists hold 35, 37, 4 and 3 studies, 79
+77 distinct studies under 37 PubMed ids, every id already known (so no new study's paper; that the list of studies is
+the same as on 2026-11-17 is inferred from the counts, the earlier list was not kept). The four lists hold 35, 37, 4 and 3 studies, 79
 summed, and two accessions sit under two ids; the 79 of the earlier runs is that sum, as far as these numbers show
 (the earlier scripts were not kept). No new locus in the sources queried: PubMed, Europe PMC's preprint index, the
 GWAS Catalog, bioRxiv's and medRxiv's listings. **Not queried this run:** the HAGR, Open Genes and HALL sites, the
