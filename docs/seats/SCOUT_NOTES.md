@@ -87,7 +87,7 @@ Nothing is half run. The sweep of 2026-11-03 → 2026-11-30 is complete and in t
 - Commit by path (`git commit --only -- <paths>`), never `-A`; the leak gate refuses machine paths in a commit.
 - Quota: stop at 95 % of the binding window with `watchdog.py wait-quota scout`; the repository's pace is full forward.
 - Daily line in `#longevity-loci>daily` at the first turn of a new day when scout work landed since the last one
-  (last posted 2026-11-30).
+  (last posted 2026-12-01).
 
 ## Throttle (2026-11-19)
 
@@ -97,6 +97,8 @@ The lead, on the person's word (641723236): pace small-forward; no new sweeps or
 
 - The sweep's scripts become a kept command: the lead builds it as ROADMAP RM7 before the next sweep (its answer,
   2026-12-01, 644901421). This run's scripts and outputs are kept on this machine outside the repository; the lead
-  has the path by direct message. The screening and the queue stay the scout's.
+  has the path by direct message. The screening and the queue stay the scout's. With the build the lead adds a marked section to
+  `scout/SEARCHES.md` that the command reads (the active queries' names, how C-protect-2 and the seedgene queries are
+  put together, the gene list, 173 symbols without the misspelt CLESR2); agreed 2026-12-01, the scout keeps it after.
 
 Nothing for the kit. (The watchdog's deaths of 2026-11-18 are on kit #537, filed by the lead; the scout's counts are a comment there.)
