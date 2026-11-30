@@ -221,7 +221,9 @@ mechanical consensus of the research tracks, to be confirmed or overturned by th
 
 ## In hand
 
-Nothing (2026-11-20). The scout's 2015–2026 backfill (c0a8726, D41) is read through: rows 170 to 177, the
+Nothing (2026-12-01). Alvarez Sirvent 2026's preprint, its full text open since 2026-12-01, is re-read at full text
+and supplement into its note; rows 135 and 38 name what it shows (DRB1*15:01 flat in the 100-plus Study's centenarians,
+P 0.83; no cell moves). Before that (2026-11-20): The scout's 2015–2026 backfill (c0a8726, D41) is read through: rows 170 to 177, the
 Catalog lines closed without a row and Yashin 2015's closures (each line above), and the APOE entry's two preprints
 named in row 96; batch eighteen's corrections (D43) applied. The seed loci are all rowed; v1's remaining rsIDs wait on D6.
 

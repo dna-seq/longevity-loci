@@ -28,9 +28,13 @@ verdict_reason: >-
   0.98). Foote 2025's disability factor at rs9271423 (r² 1.00) has G more disabled (P 1.1e-7): healthspan − (D31.4).
   Zenin 2019's healthspan flat (A a little healthier, P 0.14). The literature search by the tag (Europe PMC, OpenAlex,
   PubMed, Crossref, preprints; Semantic Scholar answered 429) and by the allele name (OpenAlex answered 400, Semantic
-  Scholar 429) finds this paper alone among longevity tests of DRB1*15:01; the 1990s serotype reports it cites went
-  unreplicated, and a 2026 Dutch preprint names the DRB1*15:01 haplotype for brain microglial activation, not
-  longevity. Exceptional survival + (the discovery, the Danish men and UK Biobank's long-lived parents), lifespan −
+  Scholar 429) finds this paper alone among published longevity tests of DRB1*15:01; the 1990s serotype reports it cites went
+  unreplicated. A 2026 Dutch preprint (Alvarez Sirvent; doi-10.64898_2026.08.24.26361177, full text and supplement
+  read 2026-12-01) tests the imputed allele in the 100-plus Study's cognitively healthy centenarians, a cohort Deelen
+  2019 already holds: 14.1 % of 419 centenarians' alleles against 15.2 % of 3,048 controls', P 0.83, an odds ratio for
+  being a centenarian of 0.97 (0.71 to 1.31, derived); in men P 0.51 with 126 centenarians, which its authors call too
+  small. Tested, flat and too wide to contradict either side (the interval holds the German both-sexes 0.87 and 1.00
+  alike); a preprint, so no study entry, and nothing moves. Exceptional survival + (the discovery, the Danish men and UK Biobank's long-lived parents), lifespan −
   (AncestryDNA's fathers and the chained Pilling flag), healthspan − (Foote's disability factor). No sex token (D31.5):
   UK Biobank's mothers pass on their own (adjusted P 0.010) and AncestryDNA's fathers go the other way; the men's OR
   0.63 (G 1.59) stays in prose, the variant carries the both-sexes OR. Mechanism ageing in general (D25.7, as row 37's

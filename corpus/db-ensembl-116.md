@@ -4411,3 +4411,17 @@ cached genotype records (population q1174; derived): rs4426183 T on 430, rs71378
 rs11065979 T on 442, with rs4426183's T on 278 (r +0.361); rs12828640 G on 581, rs10774625 A on 480, both on 177
 (r −0.404); rs12828640 G with rs4426183 C on 570 of C's 576 (r +0.965). The one-person genotype lines q1227 to q1229,
 q1231 and q1232 are no longer the row's cites. For row 171.
+
+## Reading 2026-12-01, record
+
+> [q1269] [0] d_prime 0.981486 population_name 1000GENOMES:phase_3:EUR variation1 rs4335021 variation2 rs3135388 r2 0.202040
+
+> [q1270] [0] variation1 rs35472547 r2 0.068417 variation2 rs1049053 d_prime 0.999950 population_name 1000GENOMES:phase_3:EUR
+
+> [q1271] [0] variation1 rs9275152 r2 0.490281 variation2 rs35472547 population_name 1000GENOMES:phase_3:EUR d_prime 0.928161
+
+Pairwise LD in 1000 Genomes' Europeans for Alvarez Sirvent 2026's haplotype leads (doi-10.64898_2026.08.24.26361177):
+its Hap-Y lead rs4335021 to row 135's rs3135388, r² 0.20 (q1269); its Hap-B lead rs35472547 to row 103's rs1049053,
+r² 0.07 (q1270), and to Timmers 2019's rs9275152 as the paper lists it, r² 0.49 (q1271). The pair calls for row 38's
+rs34967069 against rs35472547, rs9469112 and rs9275152, and for rs9469112 against rs1049053, came back with no record
+(`fetch-supp`: no_text), so those are unknown, not zero. For rows 135 and 38.

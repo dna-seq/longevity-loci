@@ -4,31 +4,12 @@ The curator seat's working state, rewritten to the present before a reset (`docs
 
 ## State (2026-11-30, 23Z, at a fresh sitting on this machine)
 
-**In hand: one re-read, blocked on a tool (below).** 172 rows (A 15, B 75, C 44, D 38): the 161 seed loci, the second signals (162 to 169) and the
+**In hand: nothing.** 172 rows (A 15, B 75, C 44, D 38): the 161 seed loci, the second signals (162 to 169) and the
 2015 to 2026 backfill's rows (170 to 177). The scout's queue has no open entry, batch eighteen's corrections (D43)
 are applied (868ec1e to 2433a4e, then 77a9472), and the module is built from them (9d87300, signature 997b3356,
 just-dna-lite #37). `scripts/dashboard.py --left` prints 0. v1's remaining rsIDs wait on D6 (the person's); row 46's
 paywalled paper waits on a person to fetch it. Next work comes from the lead (a correction batch) or the scout's
 queue. The block below is the state as of 2026-11-16, kept for its rules and waits; its row counts are superseded.
-
-**Half read, 2026-12-01: Alvarez Sirvent 2026's full text** (doi-10.64898_2026.08.24.26361177; rows 135 and 38; the
-scout's 644902741). Waits on the lead: `loci fetch-supp` is refused with HTTP 403 by medRxiv for the `.full` page, the
-`.full.pdf` and the supplement workbook (`…/DC1/embed/media-1.xlsx?download=true`), while plain curl gets 200 for all
-three; `fetch.py`'s `_get` sends urllib's default client name (asked in #longevity-loci > curation, 644903030). Nothing
-is quoted and no row is touched until the files are cached (D39.9). Read outside the cache, so to be re-read from the
-cached rendering before any quote: no cell should move. Supplementary Table 1 has DRB1*15:01 at 14.1 % in 419
-centenarians against 15.2 % in 3,048 controls, OR 1.03 (0.76 to 1.40), P 0.83; the men (126 centenarians) OR 1.20 (0.70
-to 2.04), P 0.51, called too small by the authors. For row 135 that is tested, flat and too wide to contradict (row 8's
-WHI shape), and the 100-plus Study is inside Deelen 2019 (pmid-31413261 q377), so not a sample outside it. Row 135's
-verdict has two sentences to replace, with cites: the preprint "names the DRB1*15:01 haplotype for brain microglial
-activation, not longevity", and Mendoza-Mejía "alone among longevity tests". Take rsIDs and numbers from the workbook:
-the page fuses reference numbers onto rsIDs (rs927515214 is rs9275152 and reference 14). Read no direction from the
-Hap-Y lead rs4335021's line (its β sign disagrees with its printed frequencies). Row 38: Hap-B's lead rs35472547 is
-listed in LD with Timmers 2019's rs9275152, which no note or row holds, and is flat in centenarians (P 0.82); Hap-R
-(DR1, P 0.021 uncorrected) is a note finding; the paper states no LD with Joshi 2017's signal. LD of the two leads to
-rows 38, 103, 135, 159, 37 and 165 is unknown until cached and quoted. The note gets a dated reading below the old
-one (next id q5, heading `supplement`), prose and cites in the rows, no study entry (row 96's preprints). The queue's
-closing line is the scout's: send it the commit.
 
 ## State as of 2026-11-16, 20Z (written whole before the move to genie's organisation)
 
@@ -92,6 +73,7 @@ record, never left empty; multi-line text edits want whitespace-tolerant matches
 70 min and belongs to the runner; this repo has no tooling seat, so tooling wishes go to the lead.
 
 ## Log (from 2026-11-10)
+- 2026-12-01, Alvarez Sirvent 2026 re-read at full text and supplement (rows 135 and 38, prose only, no cell moves): medRxiv answers 403 to urllib's default client name and 200 to a named one (the lead's c8f40ad; retry the hosts that refused before, Research Square at row 151, when they matter). A journal page fuses reference numbers onto rsIDs and words (rs927515214 is rs9275152 and reference 14): take identifiers and numbers from the workbook. Read the paper's sentence on which group an odds ratio is for before turning it, and write the turned one as derived. A lead SNP's line can disagree with its own frequencies (Hap-Y's rs4335021): compare on the imputed allele's line. Before calling a cohort a sample outside a meta-analysis, read that meta-analysis's cohort list (the 100-plus Study is in Deelen 2019, q377). The scout's queue line is the scout's to close.
 - **Batch eighteen's corrections, D43.1 to D43.11** (2026-11-20; 868ec1e to 2433a4e), no tier moves. Lessons: a conditioned read applies to a flag as to a pass (D39.18): 171's flag came off once Wright's fathers were conditioned on 71's line. A flag scaled from an effect the row calls overfit tests the artefact (D31.11 over 41's practice). Say what "overfit" rests on (the reference misfit, a within-cohort sex difference in frequency), and quote the authors' own checks when they passed. Two odds ratios of different contrasts need a printed conversion before D21 runs (73). A mechanism follows the signal's own sets, not its seed's (D30.9). In a scripted edit, strip cites after the targeted replacements, or assert each replacement (171's study tests kept the HG00096 cites). Take a discovery SE from the printed SE, never back it out of a P of another method. Compute heterogeneity with the sign checked against a known value (46's first run flipped it). Every withdrawn claim in a note gets a dated superseding reading, not only the row. A heading's depth must be one of the note format's words ("superseding" is refused).
 - **71 ATXN2, Foote's seven factors** (2026-11-20; 28584a1, then the correction), owed since row 171. Factor 6 (disability) is genome-wide at the lead's r² 0.81 proxy rs7137828 (P 2.8e-10); healthspan 0 to +, tier B unchanged (D27.3). Lessons: the position regex was a digit short again (11.2 Mb read for 112 Mb, as at row 87): count nine digits for a position above 100 Mb, and check the fetched range before reading a window as empty. A new genome-wide line at a seed row's proxy reopens every conditioned read of its second-signal row: 171's F6 read conditioned flips T to less frail (EUR P 0.14, CEU 0.010), put to the lead. Say whose allele a sentence means when the proxy's shorter-life allele shares a letter with the lead's longer-life one. A factor's name and the Q filter come from the deposit's own `-meta.yaml` (fetch `GCST…tsv-meta.yaml`), never another row's data line. A genome-wide Foote line gets a study entry (rows 51, 83), or `loci export` never emits the line that fills the cell. Gap bounds in a deposit: fetch a wide window and quote the last line before and the first after.
 
