@@ -12,7 +12,7 @@ file): `[seat.liaison.watch.registry]` says each new tag.
 
 ## Read mark
 
-**`v0.35.0`**, read whole from its changelog on 2026-11-30 with `v0.34.1` to `v0.34.4` (below); both instances serve it (registry 0.35.0, format and compiler 0.9.0, read from `/api/v1/version` on 2026-11-30). Before it **`v0.34.0`** (tagged 2026-11-18, `8c53d21`), read whole (below); `v0.33.1` (2026-11-18, `c965700`), `v0.33.0` (2026-11-18, `da53225`), `v0.32.1` (2026-11-17), `v0.32.0` (2026-11-15), `v0.31.1` (2026-11-13), `v0.31.0` and `v0.30.1` before it. Before it, **`v0.30.0`** (2026-11-12): the release the module seat first ran against, its first rehearsal on the polygon
+**`v0.35.0`** (`f8c6013`, 2026-11-27), read whole from its changelog on 2026-11-30 with `v0.34.1` to `v0.34.4` (below); both instances serve it (registry 0.35.0, format and compiler 0.9.0, read from `/api/v1/version` on 2026-11-30). Before it **`v0.34.0`** (tagged 2026-11-18, `8c53d21`), read whole (below); `v0.33.1` (2026-11-18, `c965700`), `v0.33.0` (2026-11-18, `da53225`), `v0.32.1` (2026-11-17), `v0.32.0` (2026-11-15), `v0.31.1` (2026-11-13), `v0.31.0` and `v0.30.1` before it. Before it, **`v0.30.0`** (2026-11-12): the release the module seat first ran against, its first rehearsal on the polygon
 (`test-longevity-loci/longevitymap@2.0.0`, our 0fa5e77; strict validate and compile green). Tags before it are
 fast-forwarded past, read only by their changelog headings as listed below; nothing here used them.
 
@@ -42,8 +42,8 @@ re-rehearsed once per curation batch.
 - **`v0.34.1` to `v0.35.0`** (2026-11-19 to 2026-11-28).
   - *Breaks us:* 0.35.0 floors the trio at 0.9.0, and an instance refuses a client on another 0.x format minor: the
     module seat's publish and download were refused from 2026-11-28 until our plugin pin moved (`docs/UPSTREAM_PLUGIN.md`).
-  - *Fixed what we waited on:* both instances are past 0.32, so `registry_claims` folds spellings (S32) and the
-    plugin's caveat on an empty claims answer lifts; told the lead and the curator. A lane lookup compares a key as the
+  - *Fixed what we waited on:* both instances are past 0.32, where `registry_claims` folds spellings (S32), the
+    wait this seat's notes held; said to the lead with the adoption. A lane lookup compares a key as the
     lane's own reader does (S36, 0.35.0), so `apoe` finds `APOE` and says it folded.
   - *Lever:* `rotate_key` (0.34.1), through the plugin's `registry_rotate_key`.
   - *Open, the module seat's finding of 2026-11-30:* the polygon holds a `2.0.1` of our module that the registry's own
@@ -107,6 +107,10 @@ None yet.
 - **The automated upgrade rewrote authored cells of our module on the polygon** (found by the module seat, 2026-11-30;
   `docs/seats/MODULE_NOTES.md`). `test-longevity-loci/longevitymap@2.0.1`, made by the registry itself on
   2026-11-17T01:40:56Z from our 2.0.0 of that day: `variants.csv` rewritten (`stat_significance` on 54 rows, columns
-  `clin_sig`, `pathogenic`, `benign` added), content_signature 01379ffd, and it is `latest_version`. Not yet a defect:
-  ours or theirs is unsettled, and so is whether it is intended (an upgrade of pre-0.3 axes). Verdict: none yet.
-  Filed: not filed; asked of `just-dna-registry/liaison` first (step 2). Last checked: 2026-11-30.
+  `clin_sig`, `pathogenic`, `benign` added), content_signature 01379ffd, and it is `latest_version`. Their
+  `docs/UPGRADE.md` (at v0.35.0) documents it: `upgrade` back-populates the 0.3 axes from the legacy `state` and
+  boolean cells, "rewritten authored data is by definition new content", published as a new patch, the predecessor
+  kept. So the mechanism is intended. What is not settled: why a spec authored on format 0.8 carried 54 rows the
+  upgrade read as legacy, and whether production would do the same to a published 2.0.0. Verdict: none yet.
+  Filed: not filed; asked of `just-dna-registry/liaison` in `#agent-chat` on 2026-12-01 (step 2). Last checked:
+  2026-12-01.

@@ -17,7 +17,7 @@ compiler's `0.8` branch); reuse it at the cut, and tell that liaison where our u
 
 ## Read mark
 
-**`v0.9.0`** (tagged after its PyPI publish; the trio 0.9.0 on PyPI, read 2026-11-30 from its changelog and `docs/INTEGRATION_0_9.md` at the tag, with `v0.8.10` (2026-11-19) on the way). **In use: `0.9.0`**, the trio, since 2026-11-30, adopted with the plugin's `v0.48.25`. Before it **`v0.8.9`** (tagged 2026-11-18, `13b3be36`; the trio, on PyPI the same day; read from their `main` changelog before the tag). Before it **`v0.8.8`** (tagged 2026-11-16, `655f1ebc`; the enricher alone, on PyPI 2026-11-17), patches on 0.8.0 read by their changelog headings and "After
+**`v0.9.0`** (`93160691`, cut 2026-11-26; the trio 0.9.0 on PyPI, read 2026-11-30 from its changelog and `docs/INTEGRATION_0_9.md` at the tag, with `v0.8.10` (2026-11-19) on the way). **In use: `0.9.0`**, the trio, since 2026-11-30, adopted with the plugin's `v0.48.25`. Before it **`v0.8.9`** (tagged 2026-11-18, `13b3be36`; the trio, on PyPI the same day; read from their `main` changelog before the tag). Before it **`v0.8.8`** (tagged 2026-11-16, `655f1ebc`; the enricher alone, on PyPI 2026-11-17), patches on 0.8.0 read by their changelog headings and "After
 upgrading" lines; read whole at our adoption. **In use: `v0.8.8`** (the enricher; format and compiler 0.8.6) since 2026-11-18, `v0.8.7` since 2026-11-16, `v0.8.6` since 2026-11-14 (0.8.5 from 2026-11-13, 0.8.4 from 2026-11-12), the trio in `uv.lock`,
 adopted with the plugin's `v0.48.7`; 0.7.3 (enricher), 0.7.2 and 0.7.1 before it. The first mark, `v0.7.3` (3dd8c2a),
 was fast-forwarded: no release before it was read.
@@ -102,7 +102,7 @@ read mark stays at `v0.7.3` until the cut; the cut is read again in full.
 - **`just-dna-enricher`, `just-dna-compiler`, `just-dna-format` `>=0.9.0,<0.10`** (2026-11-30): the plugin's range
   from its `v0.48.23`. Lifted that day: `<0.9`. The next minor, 0.10, is the one their INTEGRATION_0_9 § 1.0 names as
   an old-reader break (a new warning code, RM460): the cap holds it off until the plugin takes it.
-- **`just-dna-enricher`, `just-dna-compiler`, `just-dna-format` `>=0.8.4,<0.9`** (2026-11-12): the plugin's
+- *Lifted 2026-11-30 (the cap `<0.9`):* **`just-dna-enricher`, `just-dna-compiler`, `just-dna-format` `>=0.8.4,<0.9`** (2026-11-12): the plugin's
   `v0.48.7` range. The two caps below 0.8 that follow are lifted that day. The enricher cache on this machine held
   no lane (`cache status`: every lane absent), so nothing was moved aside; the first `cache pull --only ensembl`, or
   the plugin's `provision_caches`, writes the 0.8 lane fresh. The module is a header-only scaffold (no artifact, no
@@ -146,10 +146,13 @@ here as the first import lands.
     no recompile and no re-derivation for 0.9's sake.
   - *Tried here, 2026-11-30, on the 0.9.0 lock* (branch `deps/just-dna-0.9`): the suite 159 passed, its 8 warnings all
     `ResourceWarning`s from our own tests and none a deprecation; `module/` as tracked (enriched by 0.8.8, 9d87300)
-    compiled `--strict` by compiler 0.9.0: fully resolved over 513 variant rows, **content_signature 997b3356**, the
-    rehearsed build's. **Not tried: an enrich on 0.9.** The enricher's command line saw every cache lane absent in
-    this repository's environment (the plugin's server holds the caches' location), so the first re-enrich on 0.9 is the
-    module seat's, through the plugin; whether its bytes move is unknown until then. We pass from enricher 0.8.8 over
+    compiled `--strict` twice into scratch, by compiler 0.8.6 (the old lock) and by 0.9.0: both fully resolved over
+    513 variant rows, and both print the same `digest` (5485d5ff), **content_signature 997b3356** (the rehearsed
+    build's) and `resolution_signature` (e8a8cf7d). So RM449 and RM453, which we pass over, move nothing in our
+    artifact as enriched today. **Not tried: an enrich on 0.9.** `just-dna-enricher cache status` here said every lane
+    absent; this repository keeps no `.env` and sets no cache variable, and where the plugin's server keeps its caches
+    was not chased. The first re-enrich on 0.9 is the module seat's, through the plugin; whether its bytes move is
+    unknown until then. We pass from enricher 0.8.8 over
     0.8.9's RM448 and RM449 (our four mirrored indels) and 0.8.10's RM453, so a move there would be theirs, not 0.9's.
   - *Levers:* the Ensembl rsID index, a local derived lane built only when named (`just-dna-enricher cache rebuild
     --only ensembl_rsid_index`, about 42 minutes and 6 GB; one rsID in 0.15 s against 6.2 s scanned): our registry
