@@ -142,6 +142,11 @@ verdicts only.
 - `uv run loci export [OUTDIR]`: the rows projected onto just-dna-format 0.8's `variants.csv` and `studies.csv`
   (default `module/`), with `quote_sources.csv`; what 0.8 has no place for is listed by reason with a count
   (docs/FORMATS.md, "Export").
+- `uv run loci sweep queries`: the queries a sweep sends, built from `scout/SEARCHES.md` and nothing sent: each
+  name the ledger's marked section runs, with its text read from the ledger's own items, the composed ones built, and
+  the seed gene list as the section holds it. Exit 0 read, 1 the ledger refused (a section line of no form, a query
+  missing, one written twice with two texts), 2 no ledger. Run it after any edit of the ledger. It does not run a
+  sweep yet (ROADMAP RM7).
 - `uv run loci check quotes`: every note's quote is found verbatim in `$LOCI_CACHE`. Exit 0 passed, 1 a failure,
   2 no cache set, 4 some quotes could not be checked (unknown, not passed). `--since REV` or `--key KEY` checks only
   those notes (what a seat runs after a row); a progress line per note goes to stderr (`-q` silences it).

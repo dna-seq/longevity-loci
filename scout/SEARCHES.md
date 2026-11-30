@@ -25,6 +25,46 @@ The literal requests, so a run can be rebuilt without the script:
 **Recall check.** A query is tested by running it without dates, restricted to the PMIDs of its track's evidence CSV
 (`AND (<pmid>[uid] OR …)`), and recorded as k of n. A query with poor recall is changed as a new line with its reason.
 
+## The sweep's queries, as `loci sweep` reads them
+
+`uv run loci sweep` runs the queries named here and reads each one's text from this file: the first backticked text
+of the item `- **NAME** …` in the track sections below. The fenced lines are read by the program, and a line that is
+none of these forms is refused:
+
+- `pubmed:` the PubMed queries of a sweep, in the order they run and are reported; `europepmc:` the preprint query.
+- `wrap: NAME = BASE`: NAME is BASE's query in brackets, then the one backticked `AND …` clause of NAME's own item.
+- `gene-list:` each named query is the gene list as `(G[tiab] OR …)`, then the one backticked `AND …` clause of its item.
+- `recall: NAME = TRACKS`: the tracks a query's recall is taken on, where they are not the track of its first letter.
+- `genes:` the seed gene symbols, as sent. The list is kept here and derived nowhere: it was rebuilt from
+  `seed_variants.csv` by a script rewritten at each run and moved from 176 to 174 symbols (Third pass, below); 173
+  since CLESR2, a misspelling of CELSR2, went out.
+
+A query replaced by a new one is a new item under a new name, and the `pubmed:` line then names the new one. A name
+written in two places with two texts is refused, not guessed (the queries written 2026-11-10 stand both in their
+track's section and in the list at the end).
+
+<!-- loci sweep: begin -->
+```text
+pubmed: E-core E-survival E-clock E-somatic-2 E-heritability A-resource A-db A-pgs B-gwas C-rare C-mito
+pubmed: C-monogenic C-somatic-germline D-healthspan D-clocks D-multimorbidity-2 F-reporting G-finemap H-pleiotropy I-concepts J-models K-age C-protect-2 S-seedgene J-seedgene
+europepmc: E-preprint
+wrap: C-protect-2 = C-protect
+gene-list: S-seedgene J-seedgene
+recall: S-seedgene = E H K
+genes: ABCC10 ABO ADD1 AFF3 ALDH1B1 ANKFN1 ANKRD20A9P AP5Z1 APBA2 APOC1 APOE ASB18 ATXN2 BEND3 BET1L BLNK
+genes: BMPER BRAP C1S C20orf187 CASC16 CDKN2A CELF2 CELSR2 CETP CGAS CHRNA3 CHRNA4 CHRNA5 CHRNB4 CLEC3B
+genes: CREB3L3 CYP2A6 DEF8 DHODH DHX58 DNTT EBF1 ECE1 EGLN2 EMG1 EPHX2 EXOC2 EXOC3L2 EYS F2RL3 FBXO15 FES
+genes: FGD6 FLACC1 FLCN FN3KRP FOCAD FOXO3 FPGT FTO FURIN GBX2 GPR78 GRIK2 HLA-B HLA-DQA1 HLA-DQB1 HLA-DRB1
+genes: HP HSD17B12 HTT HYKK IBA57 IGF2BP1 IGF2R IHH IL6 IL6R ILRUN INO80 IP6K1 IRF4 KALRN KANSL1 KCNK3
+genes: KIF13B KL KLF3 LDLR LPA LPCAT3 LPL LRP1B LRRC34 MAGI3 MAML3 MAPT MARK4 MC1R MC2R MC4R MICA MICB
+genes: MSANTD1 MUC5AC MUC5B NAF1 NDUFV3 NECTIN2 NHLRC1 NLGN1 NOL4L NSG2 NUAK1 OBFC1 PABPC4 PARVB PCSK9
+genes: PHTF1 PLG PMF1 POM121C POT1 PRAC2 PRDM13 PRKD3 PROX2 PRPF40B PSMA4 PSMF1 PSRC1 PTPN11 PTPN22 PURG
+genes: RABGAP1L RC3H1 RDH5 RGS12 RPS6 RSPO4 SEMA6D SH2B3 SIK3 SIN3B SLC16A6 SLC22A2 SLC22A3 SLC4A7 SLC9A2
+genes: SMARCA4 SMIM40 SORT1 STN1 TCF7L2 TERC TERT TEX15 TFAM TMEM18 TMEM43 TNNI3K TOMM40 TOX TOX3 TRAIP
+genes: TSC22D2 TSTD3 TTC12 TYR USP28 XPC ZBTB46 ZC3HC1 ZNF318 ZNF806 ZSCAN23 ZW10
+```
+<!-- loci sweep: end -->
+
 ## Backfill, 2015-01-01 → 2026-10-20 (run 2026-11-17)
 
 Asked by the lead for the person (#longevity-loci>scout, 2026-11-17): the window first set at 2023, then moved to

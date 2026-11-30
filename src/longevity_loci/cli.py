@@ -14,6 +14,7 @@ from dotenv import load_dotenv
 from longevity_loci.supp import fetch_supplement
 from longevity_loci.fetch import Outcome, fetch
 from longevity_loci.export import ExportError, export, write
+from longevity_loci.sweep import LedgerError, Queries, read_ledger
 from longevity_loci.check import FAILING, UNKNOWN, Finding, Kind, check_quotes, check_rows, load_seed, summary
 
 app = typer.Typer(no_args_is_help=True, help="Checks over the curated rows, the corpus and the article cache.")
@@ -23,6 +24,12 @@ check_app = typer.Typer(
     "(or everything) could not be checked.",
 )
 app.add_typer(check_app, name="check")
+sweep_app = typer.Typer(
+    no_args_is_help=True,
+    help="The scout's sweep: the queries the ledger names, read the same way at every run. Exit 0 done, 1 the ledger "
+    "refused (a line of its section, a missing query, one written twice with two texts), 2 no ledger.",
+)
+app.add_typer(sweep_app, name="sweep")
 
 ROOT = Path.cwd()
 SEED = ROOT / "docs" / "longevitymap_v2" / "data" / "seed_variants.csv"
@@ -178,3 +185,39 @@ def export_cmd(
     for reason, details in grouped.items():
         named = [f"{d} ×{n}" if n > 1 else d for d, n in details if d]
         typer.echo(f"{sum(n for _, n in details):5}  {reason}" + (f": {', '.join(named)}" if named else ""))
+
+
+def _queries(ledger: Path) -> Queries:
+    """The ledger's queries, or the exit its refusal asks: the refusal's own words, nothing run on a guess."""
+    try:
+        return read_ledger(ledger)
+    except FileNotFoundError as e:
+        typer.echo(f"no ledger: {ledger}", err=True)
+        raise typer.Exit(2) from e
+    except LedgerError as e:
+        typer.echo(f"the ledger is refused, nothing run: {e}", err=True)
+        raise typer.Exit(1) from e
+
+
+@sweep_app.command("queries")
+def sweep_queries_cmd(
+    ledger: Path = typer.Option(ROOT / "scout" / "SEARCHES.md", help="the scout's ledger"),
+    show: list[str] = typer.Option([], "--show", help="print this query's text whole (repeatable)"),
+) -> None:
+    """The queries a sweep sends, built from the ledger, nothing sent: a line per query with its length and the
+    tracks its recall is taken on, then the gene list's size. What to run after any edit of the ledger."""
+    q = _queries(ledger)
+    texts = q.pubmed | q.europepmc
+    unknown = sorted(set(show) - set(texts))
+    if unknown:
+        typer.echo(f"not a query the section runs: {' '.join(unknown)}", err=True)
+        raise typer.Exit(1)
+    if show:
+        for name in show:
+            typer.echo(texts[name])
+        return
+    for name, text in q.pubmed.items():
+        typer.echo(f"pubmed     {name:20} {len(text):5} chars  recall on {' '.join(q.recall[name])}")
+    for name, text in q.europepmc.items():
+        typer.echo(f"europepmc  {name:20} {len(text):5} chars")
+    typer.echo(f"{len(q.pubmed)} PubMed queries, {len(q.europepmc)} Europe PMC, {len(q.genes)} gene symbols")
