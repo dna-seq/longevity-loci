@@ -18,7 +18,8 @@
 - ❓ A flag in the app for a second signal near an existing locus (the person, desk #46; default: none).
 - ❓ Marking the field's consensus top loci: a flag, a tier, or nothing (the person, desk #47; default: nothing built).
 - ⏳ just-dna-lite's pull request #37 is read by that repository's lead (nothing to fix, merges clean, 2026-11-30); merge and publish are the person's.
-- ⏳ The registries moved to format 0.9.0 and refuse our 0.8.6 tools' uploads; the liaison tests our module on 0.9 and moves the pin (the module's content is expected unchanged; unknown until its run is read).
+- 🟢 The registries moved to format 0.9.0; this repository's tools followed (2026-11-30) and the module compiles to the same content on 0.9, so the pull request's spec stands. An enrichment on 0.9 has not run yet.
+- 🔨 A kept command for the scout's literature sweep, in place of scripts rewritten at every run (the lead, before the next sweep, about 2026-12-14).
 - ⏳ The test registry made a 2.0.1 of its own from the earlier 164-row build; the liaison asks upstream why (production holds nothing of ours).
 - ⏳ Row 46 (LPA, A): a paywalled paper may carry a failed replication; needs a person to fetch it (default: unknown, A held).
 - ⏳ v1's own rsIDs beyond the seed loci wait on D6.
