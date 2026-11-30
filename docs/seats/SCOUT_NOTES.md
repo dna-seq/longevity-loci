@@ -50,6 +50,12 @@ Nothing is half run. The sweep of 2026-11-03 → 2026-11-30 is complete and in t
 
 ## How a sweep is run (the scripts were scratch, not committed: rewrite them from this)
 
+**The queries are a kept command since 2026-12-01** (c6ab120, RM7's first part): `uv run loci sweep queries` builds all
+26 from the marked section of `scout/SEARCHES.md` and sends nothing (`--show NAME` prints one whole). Run it after any
+edit of the ledger: it refuses a missing name, a name with two texts, a section line of no known form. The run itself
+(PubMed, preprints, the known set, the Catalog, the listings, the watch) is the lead's next part of RM7; until it
+lands the steps below are how it is done by hand.
+
 - **PubMed**: E-utilities `esearch` by entry date (`datetype=edat`, `mindate`, `maxdate`, `retmax=500`), sent by
   **POST**: S-seedgene and other long queries get 414 on GET. Then `esummary` for titles. Python via `uv run python`,
   `-I` for anything reading fetched files; every request through the proxy (env vars set in `~/.bashrc`).
@@ -62,8 +68,8 @@ Nothing is half run. The sweep of 2026-11-03 → 2026-11-30 is complete and in t
 - **Dedupe**: union the query outputs by PMID (and preprint id), drop those already in `screened.md` and in
   `backfill_2015_2026.tsv`, and match preprint PMIDs to published versions (PubMed indexes medRxiv), then screen
   the rest at title or abstract level; one row per record with its verdict.
-- **The seed gene list** for S-seedgene and J-seedgene: 174 symbols by the rule in SEARCHES.md (Third pass); the
-  first script gave 176 and was not kept. The queries are read out of SEARCHES.md by name, never retyped.
+- **The seed gene list** for S-seedgene and J-seedgene: 173 symbols, the `genes:` lines of the sweep's section in
+  SEARCHES.md, derived nowhere at a run. The queries are built by the command, never retyped.
 - **Truncation**: compare esearch's `count` with the ids returned (`retmax=500`); page when it is over.
 - A track PMID whose PubMed record loses its abstract drops out of a `[tiab]` query's recall (42586783, 2026-11-30).
 - A PMID is never taken from memory: only from a search result, its title checked.
