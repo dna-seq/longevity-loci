@@ -20,12 +20,19 @@ docs/seats/MODULE_NOTES.md module/`); the last section keeps only what is still 
 - **Since that build nothing in `rows/`, `corpus/` or `src/longevity_loci/export.py` changed** (checked at 4d52bdc).
   The rehearsal is current. Curation is done, the queue is empty; RM2 (just-dna-lite#37, which carries 997b3356)
   is the lead's.
-- **An unrecorded 2.0.1 sits on the polygon and is its `latest_version`** (found 2026-11-30): created
-  2026-11-17T01:40:56Z, content_signature 01379ffd, compiled by the server, 489 weight rows and 679 studies, so
-  batch seventeen's content under another version. No file or commit here records publishing it, and
-  `published.json` does not list it. Who made it is unknown. Whoever takes "latest" from the polygon gets the
-  batch-seventeen content, not the 172-locus build. Not deleted: asked of the lead first; default, delete it at
-  the next rehearsal. Step 7 below read `versions[0]`, which is now 2.0.1: read the entry whose version is 2.0.0.
+- **A 2.0.1 this seat never published sits on the polygon and is its `latest_version`** (found 2026-11-30): the
+  registry's own job made it, 2026-11-17T01:40:56Z, compiled by the server. Its changelog, verbatim: "Automated
+  upgrade of 2.0.0: back-populated the 0.3 axes for 54 variant row(s): rewrote stat_significance on 54 row(s);
+  added column(s) clin_sig, pathogenic, benign, empty where the spec said nothing." Its studies.csv and
+  module_spec.yaml are byte-equal to 3ee0bbb's (batch seventeen; the spec inside still says 2.0.0), its
+  variants.csv is the registry's rewrite (sha256 c3d672fa, ours a3c37dbe), content_signature 01379ffd.
+  `published.json` does not list it, rightly. So whoever takes "latest" from the polygon gets batch seventeen
+  with 54 `stat_significance` cells that are not ours, not the 172-locus build. It touches neither RM2 (#37
+  carries the spec, not the registry's latest) nor production (nothing of ours is there). Which 54 cells and to
+  what: not read yet. Told to the lead and the liaison (2026-11-30, the repository's channel); kept as the
+  liaison's reproduction; default, deleted at the next rehearsal, beside 2.0.0. Whether production's registry
+  would do the same to a published 2.0.0 is the question for upstream, the liaison's. Step 7 below read
+  `versions[0]`, which is now 2.0.1: read the entry whose version is 2.0.0.
 - **Nothing is unpushed** for this seat. The RM6 re-export that waited on the quota hold (the lead, 641730437) is
   superseded by 9d87300.
 
@@ -36,8 +43,9 @@ docs/seats/MODULE_NOTES.md module/`); the last section keeps only what is still 
 - **Production is the person's alone**, on their explicit word for that version. "Publish it" from a seat is not
   that word.
 - **The production route, the person 2026-11-19 (desk #56, relayed by the lead 641719095)**: a pull request into
-  just-dna-lite carrying the ready module, superseding the v1 port (1.2.0 stays frozen). The lead opens it with
-  module/ at 3ee0bbb (the 12c673f rehearsal, signature aebf5e38), without published.json. This seat answered
+  just-dna-lite carrying the ready module, superseding the v1 port (1.2.0 stays frozen). The lead opened it with
+  module/ at 3ee0bbb (the 12c673f rehearsal, signature aebf5e38), without published.json; since ffcfdfe (theirs)
+  it carries the 172-locus build, 997b3356. This seat answered
   (641719261): no licence in the spec, not closed, the spec comment and provenance still call D1/D3 pending
   defaults; each waits on a word. The compiler trio 0.8.9 (RM449, our four mirrored indels) is on PyPI, not yet in
   the plugin's lock. The PR is just-dna-lite#37 (the lead, 641721970), our four points open in its "before
@@ -56,13 +64,17 @@ docs/seats/MODULE_NOTES.md module/`); the last section keeps only what is still 
   - production publish of 2.0.0;
   - closing the module (`close_module`);
   - a licence for `module_spec.yaml` (left out until they name one);
+  - **APOE (desk #90)**: drop the ε-pair tables (haplotypes.csv, diplotypes.csv) and point to the published APOE
+    module, or keep them until just-dna-lite reads them. Default: kept (D33). The lead's question; its answer
+    changes the export and so the next build.
   - **how the app (just-dna-lite) shows the ε pairs and the 19 studies at rs429358/rs7412** (studies with no
     variants.csv row, kept in studies.parquet with no warning). Unchecked; this seat runs the app only on an ask.
     Say so in every rehearsal report.
 - **The lead**: the next batch's close, which triggers the next rebuild. No batch is open now.
-- **The registry**: v0.32.0 is tagged and on PyPI, not yet served (polygon 0.30.0, production 0.31.0). Under it,
-  `curated` counts only a verified review by someone with no role on the namespace, so we cannot mark our own
-  module curated; variant claims fold spellings and say `matched`.
+- **The registry**: which release each instance serves is unknown as of 2026-11-30 (last read 2026-11-16: polygon
+  0.30.0, production 0.31.0; v0.34.0 is tagged, docs/UPSTREAM_REGISTRY.md). Since v0.32 `curated` counts only a
+  verified review by someone with no role on the namespace, so we cannot mark our own module curated. The polygon
+  runs an automated upgrade that mints a patch version (Now, above).
 
 ## The rehearsal routine (each batch the lead closes)
 
