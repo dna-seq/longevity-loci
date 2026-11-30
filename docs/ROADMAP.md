@@ -11,11 +11,10 @@ person's word in desk #56): the rehearsed 2.0.0 spec, the report's routing fix, 
 supplements. Review is just-dna-lite's lead's, merge and publication Anton's. Its "before publishing" list names
 what is open (HF folder for 1.2.0, licence, closing, the study-note shorthand, the report-voice review).
 Read by just-dna-lite's lead at e023a0f (2026-11-26, and again on 2026-11-30 against its main: merges clean, its
-report suite passes, nothing to fix here); its roadmap looks again on 2026-12-03. Since about 2026-11-28 both
-registries serve just-dna-format 0.9.0 and refuse a 0.8.6 client's download or publish (the module seat and the
-liaison, 2026-11-30); #37 carries a 0.8.6 build. The liaison tests our module on the 0.9 trio (branch
-deps/just-dna-0.9) and moves the pin; if the signature moves from 997b3356, #37 is rebuilt, by the module seat and
-carried into #37 by the lead.
+report suite passes, nothing to fix here); its roadmap looks again on 2026-12-03. The registries serve just-dna-format 0.9.0 and
+refuse a 0.8.6 client; this repository is on the 0.9 trio since 6d5d834 (the liaison, 2026-11-30), and `module/` as
+tracked compiles strict to the same content signature, 997b3356, on 0.8.6 and 0.9.0 alike, so #37's spec stands.
+Not run: an enrich on 0.9; the module seat's next re-enrich is the first, and a move there is unknown until then.
 
 ## RM3 — the field's consensus loci, marked or not
 
@@ -28,3 +27,10 @@ carried into #37 by the lead.
 ## RM5 — the trust register, asked again
 
 **State:** waits until 2026-12-10. **Owner:** lead. The person: "trust register reask in a month" (desk #200, old desk).
+
+## RM7 — the scout's sweep as a kept command
+
+**State:** building. **Owner:** lead. The scout rewrites its sweep scripts from its notes at every run, and one
+rewrite moved the seed gene list from 176 to 174 symbols (its ask, 2026-11-30). A kept command runs the named
+queries of `scout/SEARCHES.md` over a window, checks truncation and recall, and drops what is already screened;
+the screening stays the scout's. Wanted before the next sweep, about 2026-12-14.
