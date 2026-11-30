@@ -2,7 +2,16 @@
 
 The curator seat's working state, rewritten to the present before a reset (`docs/seats/CURATOR.md`).
 
-## State (2026-11-16, 20Z, written whole before the move to genie's organisation)
+## State (2026-11-30, 23Z, at a fresh sitting on this machine)
+
+**In hand: nothing.** 172 rows (A 15, B 75, C 44, D 38): the 161 seed loci, the second signals (162 to 169) and the
+2015 to 2026 backfill's rows (170 to 177). The scout's queue has no open entry, batch eighteen's corrections (D43)
+are applied (868ec1e to 2433a4e, then 77a9472), and the module is built from them (9d87300, signature 997b3356,
+just-dna-lite #37). `scripts/dashboard.py --left` prints 0. v1's remaining rsIDs wait on D6 (the person's); row 46's
+paywalled paper waits on a person to fetch it. Next work comes from the lead (a correction batch) or the scout's
+queue. The block below is the state as of 2026-11-16, kept for its rules and waits; its row counts are superseded.
+
+## State as of 2026-11-16, 20Z (written whole before the move to genie's organisation)
 
 Transcripts do not move with the seats (the person, via the lead, 640872406); this block is what a new holder needs.
 
