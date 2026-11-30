@@ -42,7 +42,7 @@ Nothing is half run. The sweep of 2026-11-03 → 2026-11-30 is complete and in t
    overlap), while the quota is under the hold point. With it: the GWAS Catalog; the preprint watch (the thirteen of
    track E's CSV, of which Chang's is published as PMID 42987714; PPR1366192 = PMID 43059977, cognitive superagers'
    exome; the queue's APOE preprint 10.64898/2026.06.18.26355781), each checked three ways. **Alvarez Sirvent 2026** (doi 10.64898/2026.08.24.26361177, v2): its full text opened on medRxiv's own page
-   (200 on 2026-12-01; Europe PMC's still 500); the curator was told that day and the queue entry says so. Still
+   (200 on 2026-12-01; Europe PMC's still 500); the curator re-read it that day (d913fd1, no cell moved in rows 135 and 38; the queue entry is closed again). Still
    watched for a published version. A flag (`inEPMC`, `isOpenAccess`) never settles reachability: request the page.
 2. With it: bioRxiv's and medRxiv's own listings from 2026-11-30 on, through
    `https://api.biorxiv.org/details/{server}/{from}/{to}/{cursor}`, screened by the two term lists in SEARCHES.md
