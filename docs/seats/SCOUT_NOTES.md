@@ -7,7 +7,11 @@ person: "Make sure they commit all to notes, transcripts are not moving"). A fre
 
 ## In hand
 
-Nothing is half run. The backfill is complete, bioRxiv included (2026-11-18).
+**Half run, started 2026-11-30:** the sweep of every track (E set, A to D, F to K, S-seedgene, J-seedgene) over
+2026-11-03 → 2026-11-30, then the GWAS Catalog, the preprint watch and bioRxiv's and medRxiv's listings from
+2026-11-17. Nothing of it is in `scout/SEARCHES.md` or `scout/screened.md` until their commit says so: a session
+that finds this line and no such commit reruns the whole window. The backfill is complete, bioRxiv included
+(2026-11-18).
 
 ## State of the work
 
