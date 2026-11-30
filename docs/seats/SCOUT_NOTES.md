@@ -87,7 +87,7 @@ Nothing is half run. The sweep of 2026-11-03 → 2026-11-30 is complete and in t
 - Commit by path (`git commit --only -- <paths>`), never `-A`; the leak gate refuses machine paths in a commit.
 - Quota: stop at 95 % of the binding window with `watchdog.py wait-quota scout`; the repository's pace is full forward.
 - Daily line in `#longevity-loci>daily` at the first turn of a new day when scout work landed since the last one
-  (last posted 2026-11-19).
+  (last posted 2026-11-30).
 
 ## Throttle (2026-11-19)
 
@@ -95,8 +95,8 @@ The lead, on the person's word (641723236): pace small-forward; no new sweeps or
 
 ## To file
 
-- `unattended`, to the lead (code is not in the scout's grant): the sweep's scripts are rewritten from these notes at
-  every run (three times so far), and the rewrite moved the seed gene list from 176 to 174 symbols. Ask whether a
-  `scripts/scout_sweep.py` may be kept in the repository, written by whoever holds code.
+- Asked of the lead 2026-11-30 (#longevity-loci>scout, 644901208), no answer needed to go on: whether a
+  `scripts/scout_sweep.py` may be kept in the repository, written by whoever holds code (the sweep's scripts are
+  rewritten from these notes at every run, and the rewrite moved the seed gene list from 176 to 174 symbols).
 
 Nothing for the kit. (The watchdog's deaths of 2026-11-18 are on kit #537, filed by the lead; the scout's counts are a comment there.)
