@@ -12,7 +12,7 @@ file): `[seat.liaison.watch.plugin]` says each new tag.
 
 ## Read mark
 
-**`v0.48.15`**, the tag `.claude/settings.json` pins (2026-11-19). The first mark, `v0.48.0` (3dd8c2a), was
+**`v0.48.25`**, the tag `.claude/settings.json` pins (2026-11-30); `v0.48.16` to `v0.48.25` read in one sitting, the seat having stood from 2026-11-20 to 2026-11-30 on the quota hold. Before it `v0.48.15` (2026-11-19). The first mark, `v0.48.0` (3dd8c2a), was
 fast-forwarded: no release before it was read.
 
 **The pin does not bind on this machine.** The person's user settings declare the marketplace `just-dna` with no
@@ -56,6 +56,27 @@ switch with it (2026-11-05, their 6c5e4ad). State that day: 0.8.0 on PyPI; both 
 registry 0.27.0, format 0.7.1, compiler 0.7.2. Our caps (`docs/UPSTREAM_COMPILER.md`, "Caps") lift with it.
 
 ## Inbound verdicts
+
+- **`v0.48.16` to `v0.48.25`** (2026-11-20 to 2026-11-30, read 2026-11-30 from its changelog, `git diff v0.48.15..v0.48.25`).
+  - *Breaks us, and the reason the pin moves:* **`v0.48.23` takes just-dna 0.9.0 and the registry client 0.35.0**, since
+    both registry instances serve format 0.9.0 from 2026-11-28 and refuse a client on another 0.x minor on every guarded
+    call. Our `v0.48.15` server (format 0.8.6) was refused: `registry_download` on the polygon answered "HTTP 409:
+    just-dna-format contract mismatch: server 0.9.0, client 0.8.6" (the module seat, 2026-11-30; reads still answered).
+    Our lock follows: the trio to 0.9.0, floors `>=0.9.0`, caps `<0.10` (`docs/UPSTREAM_COMPILER.md`). Its lock keeps
+    polars 1.44.2 and duckdb 1.5.6, so our two caps below 2 stay.
+  - *Levers, for the module seat:* `compile_module` returns `next_step` when strict refuses unplaced rows (0.48.18, F171);
+    `enrich_module` lists a row whose rsID and coordinate are two different variants in `different_events`, where it
+    answered a clean success (0.48.25, F181); `lookup_variant` by coordinate warns when the ClinVar answer is empty and
+    names the rsID to ask by (0.48.25, F179); a table-level `record_override` keeps each move as its own record (0.48.24,
+    F175); `registry_lane_lookup` says which lane release answered and how each key column was compared (0.48.16,
+    0.48.23); `registry_rotate_key` for a leaked key (0.48.22); `provision_caches` says `fits: null` where the caches
+    cannot go, and offers a `stale` lane again (0.48.17, 0.48.23).
+  - *Changed under the seats:* fastmcp 4.2.5 and the MCP SDK 2.3.0 (0.48.19): on the wire Claude Code negotiates, a token
+    given to `authenticate` is not stored on stdio (the message names the environment variable and the saved account),
+    and `record_decision(basis="author")` asks the person through the host's input-required result (0.48.20, F172).
+  - *Nothing for us:* 0.48.16's benchmark-identity test (F168), 0.48.24's six table dossiers and the two
+    `check_identifiers` fixes for a module without `variants.csv` (ours has one), 0.48.21's and 0.48.17's 0.8.10 and 0.8.9
+    floors (passed over: we go from 0.8.8 to 0.9.0).
 
 - **`v0.48.15`** (2026-11-19). Its lock moves no package of ours (trio 0.8.8/0.8.6), so nothing here moves but the
   pin. RM32: `record_decision(basis="author")` asks the person to approve the paraphrase from inside the tool; a seat

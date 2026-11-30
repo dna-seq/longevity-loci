@@ -17,7 +17,7 @@ compiler's `0.8` branch); reuse it at the cut, and tell that liaison where our u
 
 ## Read mark
 
-**`v0.8.9`** (tagged 2026-11-18, `13b3be36`; the trio, on PyPI the same day; read from their `main` changelog before the tag). Before it **`v0.8.8`** (tagged 2026-11-16, `655f1ebc`; the enricher alone, on PyPI 2026-11-17), patches on 0.8.0 read by their changelog headings and "After
+**`v0.9.0`** (tagged after its PyPI publish; the trio 0.9.0 on PyPI, read 2026-11-30 from its changelog and `docs/INTEGRATION_0_9.md` at the tag, with `v0.8.10` (2026-11-19) on the way). **In use: `0.9.0`**, the trio, since 2026-11-30, adopted with the plugin's `v0.48.25`. Before it **`v0.8.9`** (tagged 2026-11-18, `13b3be36`; the trio, on PyPI the same day; read from their `main` changelog before the tag). Before it **`v0.8.8`** (tagged 2026-11-16, `655f1ebc`; the enricher alone, on PyPI 2026-11-17), patches on 0.8.0 read by their changelog headings and "After
 upgrading" lines; read whole at our adoption. **In use: `v0.8.8`** (the enricher; format and compiler 0.8.6) since 2026-11-18, `v0.8.7` since 2026-11-16, `v0.8.6` since 2026-11-14 (0.8.5 from 2026-11-13, 0.8.4 from 2026-11-12), the trio in `uv.lock`,
 adopted with the plugin's `v0.48.7`; 0.7.3 (enricher), 0.7.2 and 0.7.1 before it. The first mark, `v0.7.3` (3dd8c2a),
 was fast-forwarded: no release before it was read.
@@ -99,6 +99,9 @@ read mark stays at `v0.7.3` until the cut; the cut is read again in full.
 
 ## Caps
 
+- **`just-dna-enricher`, `just-dna-compiler`, `just-dna-format` `>=0.9.0,<0.10`** (2026-11-30): the plugin's range
+  from its `v0.48.23`. Lifted that day: `<0.9`. The next minor, 0.10, is the one their INTEGRATION_0_9 § 1.0 names as
+  an old-reader break (a new warning code, RM460): the cap holds it off until the plugin takes it.
 - **`just-dna-enricher`, `just-dna-compiler`, `just-dna-format` `>=0.8.4,<0.9`** (2026-11-12): the plugin's
   `v0.48.7` range. The two caps below 0.8 that follow are lifted that day. The enricher cache on this machine held
   no lane (`cache status`: every lane absent), so nothing was moved aside; the first `cache pull --only ensembl`, or
@@ -135,6 +138,28 @@ of rsIDs and coordinates. No code under `src/` or `tests/` imports any of the th
 here as the first import lands.
 
 ## Inbound verdicts
+
+- **0.9.0, the trio (a minor; PyPI and both registry instances by 2026-11-28), with 0.8.10 (2026-11-19) on the way.**
+  Read first-hand: the changelog's 0.9.0 and 0.8.10 headings and INTEGRATION_0_9 § 1.0, 1.5, 1.6, 1.10, 1.11, 2 and 4.
+  - *Their claim:* no old-reader break (no new warning code, manifest field, parquet column or verification reason);
+    the compiler's source did not move; `enrich` without the new arguments writes 0.8.10's bytes, clock fields aside;
+    no recompile and no re-derivation for 0.9's sake.
+  - *Tried here, 2026-11-30, on the 0.9.0 lock* (branch `deps/just-dna-0.9`): the suite 159 passed, its 8 warnings all
+    `ResourceWarning`s from our own tests and none a deprecation; `module/` as tracked (enriched by 0.8.8, 9d87300)
+    compiled `--strict` by compiler 0.9.0: fully resolved over 513 variant rows, **content_signature 997b3356**, the
+    rehearsed build's. **Not tried: an enrich on 0.9.** The enricher's command line saw every cache lane absent in
+    this repository's environment (the plugin's server holds the caches' location), so the first re-enrich on 0.9 is the
+    module seat's, through the plugin; whether its bytes move is unknown until then. We pass from enricher 0.8.8 over
+    0.8.9's RM448 and RM449 (our four mirrored indels) and 0.8.10's RM453, so a move there would be theirs, not 0.9's.
+  - *Levers:* the Ensembl rsID index, a local derived lane built only when named (`just-dna-enricher cache rebuild
+    --only ensembl_rsid_index`, about 42 minutes and 6 GB; one rsID in 0.15 s against 6.2 s scanned): our registry
+    S145's ask 4, shipped local-only as RM431. For the lead and the runner to weigh; nothing needs it.
+  - *Not in 0.9:* RM435 (`effect_direction` on a study row, our S148) is in 0.10's scope
+    (`docs/ROADMAP_0_10.md`), so the export keeps direction in `conclusion`. RM441 with RM399 also 0.10.
+  - *Nothing for us:* remote reads and `KEY_COMPARES` (RM430), the keyed readers (RM431 asks 5 and 6), `lane_status`
+    locations (RM443), the Ensembl column groups (RM437), `enrich(clients=, sequences=)` (RM404), the publish commands
+    (RM412), ClinVar-GKM's `v1/1.2` line (RM470), the `compat` extra, the private names gone (we import none: the
+    suite is green), 0.8.10's RM455 and RM456.
 
 - **0.8.9, the trio (PyPI 2026-11-18; RM446-RM449, RM451, RM452).** Format 0.8.9 changes only its release record, so a
   0.8.6 reader still reads 0.8.9 manifests; the intra-trio floors are all `>=0.8.9`, no third-party floor moved.
@@ -192,4 +217,4 @@ None yet.
   Then: RM434 on their `main` as 5e124dfb, for the 0.8.5 cut; `stat_significance` is described as the authors'
   verdict at their own test's threshold, so a pre-specified look-up that passes is `significant` (the export's
   choice, the lead's, 2026-11-12), and `p_value_num` is thresholded for a common scale; a fifth `nominal` level
-  declined. RM435 is on their 0.9 roadmap.
+  declined. RM435 was on their 0.9 roadmap and is in 0.10's scope since the 0.9.0 cut (read 2026-11-30).
