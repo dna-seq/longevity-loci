@@ -133,9 +133,22 @@ None: nothing before `v0.7.3` is read, since nothing here used it.
 
 ## What this repository uses
 
-A dependency only: `just-dna-enricher` (bringing the compiler and the format), the module toolchain's enrichment
-of rsIDs and coordinates. No code under `src/` or `tests/` imports any of the three yet; the symbols are listed
-here as the first import lands.
+Kept current: the duty run upstream-read is handed this section, "Caps" and the register below (docs/seats/LIAISON.md).
+
+- **The three packages in `uv.lock`** (`just-dna-format`, `just-dna-compiler`, `just-dna-enricher`), at the range
+  "Caps" gives, which follows the module-creator plugin's lock.
+- **Imports, all in `src/longevity_loci/export.py`** (and `tests/` for the two row models): from `just_dna_format.spec`
+  `VariantRow` and `StudyRow`; from `just_dna_format.pgx` `HaplotypeRow` and `DiplotypeRow`; and two private functions
+  of the compiler, `just_dna_compiler.compiler.allele_checks._check_p_value_num` and
+  `just_dna_compiler.compiler.table_checks._distinct_study_rows`, which a release may rename or move without notice.
+- **The authored shape `loci export` writes** into `module/`: `variants.csv`, `studies.csv`, `haplotypes.csv` and
+  `diplotypes.csv` (APOE as diplotypes), beside `module_spec.yaml`. A change to a column, a vocabulary, a required
+  field or a validation code of these tables, or of the spec file, touches it. The study row's `conclusion` carries
+  the effect's direction until the compiler's RM435 gives it a field.
+- **Enrich and strict compile of `module/`**, run by the module seat through the plugin: `resolution.csv`,
+  `licensing.csv`, `verification.json`, `provenance.json`, and the artifact's content signature, which a rehearsal
+  compares with the registry's. A change to what the enricher derives, to its Ensembl or ClinVar lanes and their
+  cache on this machine, to a warning or error code of the compile, or to the bytes of the artifact touches it.
 
 ## Inbound verdicts
 

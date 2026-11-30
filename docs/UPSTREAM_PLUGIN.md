@@ -32,9 +32,21 @@ None: nothing before `v0.48.0` is read, since nothing here used it.
 
 ## What this repository uses
 
-The plugin `just-module-creator@just-dna`, enabled for every clone (`.claude/settings.json`): its skills
-(`find-evidence`, the module authoring guides) and its MCP server's literature and schema tools. Which of them the
-module and curator seats call is filled in as they start; not yet seen loaded in a session.
+Kept current: the duty run upstream-read is handed this section and the register below (docs/seats/LIAISON.md).
+
+The plugin `just-module-creator@just-dna`, enabled for every clone and pinned at a tag in `.claude/settings.json`,
+loaded by every seat's session. Which single tools each seat calls is not counted here; by seat:
+
+- **The curator and the scout**: the skill `find-evidence` and the server's literature tools (search, a citation or
+  an identifier looked up, open-access full text, a paper's supplementary files).
+- **The module seat**: the authoring and publishing skills, and the server's tools to describe tables, lint,
+  validate, enrich and compile `module/` strict, compute its signature, and the registry tools (health, validate,
+  check, publish, download) against the test instance.
+- **Its lock sets ours**: the versions of `just-dna-format`, `just-dna-compiler`, `just-dna-enricher`, polars and
+  duckdb its server runs are the ones our `uv.lock` follows, since the server shares this machine's enricher cache
+  and a polars or duckdb difference changes artifact bytes. A release that moves any of them, or the registry client
+  it carries, moves our floors and caps.
+- **Its server on this machine** (the section below): how it starts, its `.venv`, its proxy and cache settings.
 
 ## Its server on this machine
 

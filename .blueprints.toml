@@ -115,20 +115,27 @@ wake_from = "longevity-loci/lead longevity-loci/module longevity-loci/curator ju
 cmd = "sh kit:bin/py.sh kit:classes/desk/watch-answers.py longevity-loci liaison"
 
 # The upstreams' new tags, one watcher each, from clones outside the repository named by their lines in the
-# liaison state file (kit classes/liaison/watch-upstream.sh): the ledgers docs/UPSTREAM_<NAME>.md.
+# liaison state file (kit classes/liaison/watch-upstream.sh): the ledgers docs/UPSTREAM_<NAME>.md. Each release line
+# is read first by the kit's duty run upstream-read (kit D220), against the sections docs/seats/LIAISON.md declares;
+# a run that cannot be made (no Codex CLI on the machine) is unknown and wakes the seat with the line, as before.
 [seat.liaison.watch.plugin]
 cmd = "sh kit:classes/liaison/watch-upstream.sh plugin --tags"
+duty = "upstream-read"
 
 [seat.liaison.watch.compiler]
 cmd = "sh kit:classes/liaison/watch-upstream.sh compiler --tags"
+duty = "upstream-read"
 
 [seat.liaison.watch.registry]
 cmd = "sh kit:classes/liaison/watch-upstream.sh registry --tags"
+duty = "upstream-read"
 
 # The key upstreams' releases from the package index (the kit's L136, L143; duty upstream-index): the compiler's
 # three packages, which uv.lock carries; final releases only (--final, kit #470), the clone watchers say tags. Not polars or duckdb: their caps move with the plugin's lock, not a release.
 [seat.liaison.watch.upstream-index]
+# Its published lines go to the same duty run, which gathers no notes for the index yet: unknown, a wake as before.
 cmd = "sh kit:bin/py.sh kit:drivers/pypi/watch-pypi.py --upstream --final just-dna-format just-dna-compiler just-dna-enricher"
+duty = "upstream-read"
 
 # The weekly dependency bump of uv.lock, while the person is away (kit classes/liaison/LIAISON.md).
 [seat.liaison.watch.nightly]
