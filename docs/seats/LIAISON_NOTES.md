@@ -99,6 +99,13 @@ Kit copy: `K=~/.claude/plugins/cache/agent-seat-blueprints/seats/<pinned version
 
 ## Open
 
+- **The kit's duty `upstream-read`** (role text, new between v0.1.253 and v0.1.306, D220): each release watcher carries
+  `duty = "upstream-read"` in `.blueprints.toml`, and the priming declares each upstream's files
+  (`<!-- upstream-read NAME: PATH "PATH#HEADING" -->`), so a small model reads a release first. Not wired here yet: the
+  four watchers (plugin, compiler, registry, upstream-index) and the priming's declarations. State: unattended; read
+  `classes/liaison/duties/UPSTREAM_READ.md` first. The priming's lines go through the skill `change-priming`.
+- **Auto-mode rules**: the kit's mover named allow rules 21, 23 and 34 as older or missing after the move to v0.1.306;
+  `automode.py --apply` writes permission settings, so it is left for the automode watcher or the person.
 - The priming's grant still names "appending to an upstream's consumer inbox, uncommitted", a route the compiler's
   and registry's triages replaced with `bin/hand.sh` (2026-11-12); the priming's upstream list says the new route
   (62c5ae4). The grant line is the person's text and is left as it is; it permits nothing the route now needs.
