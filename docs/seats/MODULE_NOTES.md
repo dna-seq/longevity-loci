@@ -5,22 +5,29 @@ The module seat's whole working state, rewritten 2026-11-16 for the move to anot
 priming `docs/seats/MODULE.md`, `CLAUDE.md` and the base. The history of every build is in git (`git log --
 docs/seats/MODULE_NOTES.md module/`); the last section keeps only what is still worth reading.
 
-## Now (2026-11-16, evening)
+## Now (2026-11-30)
 
-- **Holding at the batch-seventeen rehearsal**, trunk 12c673f, commit 3ee0bbb. Version 2.0.0 of
-  `test-longevity-loci/longevitymap` is on the registry's **test instance only** (the polygon,
-  https://module-polygon.just-dna.life), published 2026-11-16T16:51:55Z, content_signature
-  `sha256:aebf5e38c20414a8bd766e1c92950c4a838092bdeeda6b9d3526789c2d9a44d1`, equal locally and on the polygon.
-- **What it holds**: 164 rows (A 15, B 73, C 41, D 35): the 161 seed loci in 156 rows plus the eight second
-  signals 162 to 169. 489 variant rows, 679 studies, 6 haplotypes (APOE ε2, ε3, ε4), 12 diplotype results (six
-  ε pairs, a lifespan and an Alzheimer's result each). 245 rsIDs resolved, none unresolved, no ref or allele
-  mismatch.
-- **Warnings, unchanged in kind since batch twelve**: 20 `vrs_id_unverifiable` lines (21 indel alleles, carried;
-  no edit clears them), `module_not_closed`, one `dataset_currency` finding (ClinVar).
-- **Since the rehearsal, nothing in `rows/` or `src/longevity_loci/export.py` changed** (checked at 1ffba5f): only
-  the lead's quote-check code, a corpus note (Pisanu 2026, FURIN, telomere length not mvAge) and notes files. The
-  rehearsal is current. The scout's queue is empty and every seed locus has a row (the curator, 640847775).
-- **Nothing is unpushed** for this seat.
+- **Holding at the batch-eighteen rehearsal**, built and rehearsed by the lead in this seat's place while it was
+  stopped on a usage-limit message (2026-11-20 to 2026-11-30, kit #589): rebuilt at 95db966 (9d87300), re-enriched
+  with `resolution.csv` moved aside and rehearsed (125b2f2). `test-longevity-loci/longevitymap@2.0.0` is on the
+  registry's **test instance only** (the polygon, https://module-polygon.just-dna.life), created
+  2026-11-25T22:18:33Z, content_signature
+  `sha256:997b3356f554793d149cc9c2f128dd8115741f96255605891826f7d658b1c024`, read back from the polygon by this
+  seat 2026-11-30T22:55Z.
+- **What it holds**: 172 rows (A 15, B 75, C 44, D 38), 513 variant rows, 697 studies, 6 haplotypes, 12 diplotype
+  results. The changelog's entry for 125b2f2 says what the re-enrichment found (five deletion alleles
+  `authored_event: undecided`; ClinVar places 27 of the 245 resolved rsIDs, the rest stand on Ensembl alone).
+- **Since that build nothing in `rows/`, `corpus/` or `src/longevity_loci/export.py` changed** (checked at 4d52bdc).
+  The rehearsal is current. Curation is done, the queue is empty; RM2 (just-dna-lite#37, which carries 997b3356)
+  is the lead's.
+- **An unrecorded 2.0.1 sits on the polygon and is its `latest_version`** (found 2026-11-30): created
+  2026-11-17T01:40:56Z, content_signature 01379ffd, compiled by the server, 489 weight rows and 679 studies, so
+  batch seventeen's content under another version. No file or commit here records publishing it, and
+  `published.json` does not list it. Who made it is unknown. Whoever takes "latest" from the polygon gets the
+  batch-seventeen content, not the 172-locus build. Not deleted: asked of the lead first; default, delete it at
+  the next rehearsal. Step 7 below read `versions[0]`, which is now 2.0.1: read the entry whose version is 2.0.0.
+- **Nothing is unpushed** for this seat. The RM6 re-export that waited on the quota hold (the lead, 641730437) is
+  superseded by 9d87300.
 
 ## Standing orders
 
@@ -71,7 +78,7 @@ docs/seats/MODULE_NOTES.md module/`); the last section keeps only what is still 
 6. `registry_delete_version` test-longevity-loci/longevitymap@2.0.0 on target test, then `registry_publish` (target
    test, a changelog continuing the last). The tool's returned receipt is stale: ignore it.
 7. Verify by GET `https://module-polygon.just-dna.life/api/v1/modules/test-longevity-loci/longevitymap`:
-   `versions[0].content_signature` must equal the local compile's; `artifact_digest` differs every time (the
+   the `versions` entry for 2.0.0 (not `versions[0]`, see Now): its `content_signature` must equal the local compile's; `artifact_digest` differs every time (the
    server recompiles with its own toolchain) and that is expected. `latest_manifest.published_at` is the time.
 8. `module/published.json`: set `deleted_at` on the last entry to the new published_at, append the new entry
    (target, canonical_id, namespace, name, version, owner `longevity-loci`, artifact_digest and content_signature
@@ -155,6 +162,7 @@ eleven's was 101's proxy allele).
 | 15 | c483cf3 | 429 | 634 | da319d43 |
 | 16 (seed complete) | ed22ea4 | 465 | 652 | 35d1122a |
 | 17 (second signals) | 12c673f | 489 | 679 | aebf5e38 |
+| 18 (the sweep's rows, D43; by the lead) | 95db966 | 513 | 697 | 997b3356 |
 
 The APOE probe `test_apoe_probe@0.0.1` was published and deleted (desk #307 settled). The legacy v1.2.0 on
 production (528 rsIDs, 671 studies, compiled on 0.7.0) is R-LEGACY-1's research-view layer, not built into 2.0.0.
@@ -187,6 +195,5 @@ production (528 rsIDs, 671 studies, compiled on 0.7.0) is R-LEGACY-1's research-
   left closed), JMC_TRACE=0, re-enriched to attest. Only studies.csv and verification.json move; no id tokens left.
   variants 489, studies 679, haplotypes 6, diplotypes 12; strict green, warnings as usual. content_signature
   2b3f2e01. Not published.
-- Pending (the lead, 641730437), waits until the quota hold lifts, not before: one last RM6 re-export, the recipe of
-  4c357a2 (rows and corpus at 12c673f plus 72f7810) plus a845413's edits to rows 53, 59 and 101 (173 stays out);
-  compile strict, commit module/, tell the lead the signature for #37.
+- 2026-11-30: the seat taken again after the usage-limit stop. Plugin pin v0.48.15, kit v0.1.253 (the toolchain
+  section above is as of 2026-11-19).
