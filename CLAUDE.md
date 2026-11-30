@@ -108,7 +108,8 @@ module/      the module's spec directory (module_spec.yaml and its tables), the 
 runs/        the runner seat's LOG.md (one entry per batch job) and STATUS.md (what runs now, what is queued)
 src/longevity_loci/   the formats' models and the checks (`loci`)
 tests/       pytest, on the fixtures in assets/
-assets/      fixtures that travel: one example row and one note
+assets/      fixtures that travel: one example row and one note; sweep/SEARCHES.md, the scout's ledger as it stood
+             on 2026-12-01, which the sweep's tests read
 docs/        all markdown except this file and README.md; docs/FORMATS.md the row and note formats;
              docs/longevitymap_v2/ the research design, moved in from just-dna-lite unchanged
              docs/format08_reference/ just-dna-format 0.8's longevity reference example and shape audit,

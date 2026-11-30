@@ -1,5 +1,6 @@
-"""The sweep's reading of the scout's ledger, on the ledger itself: `scout/SEARCHES.md` as committed, and copies of
-it broken one way each. Expected texts are taken from the file's raw text here, not from the reader under test."""
+"""The sweep's reading of the scout's ledger, on the ledger as it stood on 2026-12-01 (`assets/sweep/SEARCHES.md`,
+a copy, so a tidy of the live file breaks no test here) and copies of it broken one way each; one test reads the
+live `scout/SEARCHES.md`. Expected texts are taken from the file's raw text here, not from the reader under test."""
 
 from __future__ import annotations
 
@@ -13,7 +14,8 @@ from longevity_loci.cli import app
 from longevity_loci.sweep import BEGIN, END, LedgerError, Refusal, parse_section, read_ledger, split_ledger
 
 ROOT = Path(__file__).resolve().parents[1]
-LEDGER = ROOT / "scout" / "SEARCHES.md"
+LIVE = ROOT / "scout" / "SEARCHES.md"
+LEDGER = ROOT / "assets" / "sweep" / "SEARCHES.md"
 EVIDENCE = ROOT / "docs" / "longevitymap_v2" / "evidence"
 RAW = LEDGER.read_text(encoding="utf-8")
 SECTION = parse_section(split_ledger(RAW)[0])
@@ -157,3 +159,15 @@ def test_the_catalogs_ids_and_the_listings_patterns_are_the_sections_own() -> No
     q = read_ledger(LEDGER)
     assert " ".join(q.catalog) == section_line("catalog").partition(":")[2].strip() and q.catalog
     assert dict(q.listing) == {n: section_line("listing-" + n).partition(":")[2].strip() for n in ("longevity", "genetic", "human")}
+
+
+def test_the_live_ledger_reads_and_each_text_is_its_own() -> None:
+    raw = LIVE.read_text(encoding="utf-8")
+    section = parse_section(split_ledger(raw)[0])
+    q = read_ledger(LIVE)
+    assert list(q.pubmed) == list(section.pubmed) and q.genes == section.genes
+    for name, text in (q.pubmed | q.europepmc).items():
+        if name in section.gene_list:
+            assert re.findall(r"([A-Za-z0-9-]+)\[tiab\]", text.partition(") AND ")[0]) == list(section.genes), name
+        elif name not in section.wrap:
+            assert f"**{name}**" in raw and f"`{text}`" in raw, name

@@ -315,12 +315,12 @@ def sweep_catalog_cmd(
     if not queries.catalog:
         typer.echo("the ledger's section has no `catalog:` line: no trait ids to list", err=True)
         raise typer.Exit(1)
+    target = _out(out, f"catalog_{date.today().isoformat()}.json")
     try:
         got = catalog(queries, root)
     except FileNotFoundError as e:
         typer.echo(str(e), err=True)
         raise typer.Exit(2) from e
-    target = _out(out, f"catalog_{date.today().isoformat()}.json")
     target.write_text(json.dumps({"studies": got.studies, "by_pmid": got.by_pmid, "unknown_pmids": got.unknown_pmids,
                                   "traits": [{"efo": t.efo, "total": t.total, "fetched": len(t.studies), "failure": t.failure, "detail": t.detail} for t in got.traits]},
                                  indent=1, ensure_ascii=False) + "\n", encoding="utf-8")
@@ -355,12 +355,12 @@ def sweep_listing_cmd(
     if not queries.listing:
         typer.echo("the ledger's section has no `listing-…` lines: no patterns to match by", err=True)
         raise typer.Exit(1)
+    target = _out(out, f"listing_{lo.isoformat()}_{hi.isoformat()}.json")
     try:
         got = [listing(queries, root, s, lo, hi) for s in server]
     except FileNotFoundError as e:
         typer.echo(str(e), err=True)
         raise typer.Exit(2) from e
-    target = _out(out, f"listing_{lo.isoformat()}_{hi.isoformat()}.json")
     target.write_text(json.dumps({g.server: asdict(g) for g in got}, indent=1, ensure_ascii=False) + "\n", encoding="utf-8")
     for g in got:
         typer.echo(f"{g.server:8} records {g.records} of {'unknown' if g.total is None else g.total}, {g.dois} DOIs, {len(g.matched)} matched")

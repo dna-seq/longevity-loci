@@ -22,7 +22,7 @@ from longevity_loci.sweep_run import known_set
 from longevity_loci.sweep_sources import catalog, catalog_known, listing, track_preprints, watch_one
 
 ROOT = Path(__file__).resolve().parents[1]
-QUERIES = read_ledger(ROOT / "scout" / "SEARCHES.md")
+QUERIES = read_ledger(ROOT / "assets" / "sweep" / "SEARCHES.md")  # the ledger as it stood on 2026-12-01
 LO, HI = date(2026, 11, 17), date(2026, 11, 30)
 
 

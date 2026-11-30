@@ -27,7 +27,7 @@ from longevity_loci.sweep import read_ledger
 from longevity_loci.sweep_run import CEILING, FORM, PAGE, esearch, known_set, recall, run, track_pmids
 
 ROOT = Path(__file__).resolve().parents[1]
-LEDGER = ROOT / "scout" / "SEARCHES.md"
+LEDGER = ROOT / "assets" / "sweep" / "SEARCHES.md"  # the ledger as it stood on 2026-12-01
 WINDOW = ("2026/11/03", "2026/11/30")
 
 
