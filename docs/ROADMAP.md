@@ -27,13 +27,3 @@ Not run: an enrich on 0.9; the module seat's next re-enrich is the first, and a 
 ## RM5 — the trust register, asked again
 
 **State:** waits until 2026-12-10. **Owner:** lead. The person: "trust register reask in a month" (desk #200, old desk).
-
-## RM7 — the scout's sweep as a kept command
-
-**State:** building. **Owner:** lead. The scout rewrites its sweep scripts from its notes at every run, and one
-rewrite moved the seed gene list from 176 to 174 symbols (its ask, 2026-11-30). A kept command runs the named
-queries of `scout/SEARCHES.md` over a window, checks truncation and recall, and drops what is already screened;
-the screening stays the scout's. Wanted before the next sweep, about 2026-12-14.
-Landed: the ledger's marked section and its reader (`loci sweep queries`), which ends the drift; the PubMed and
-Europe PMC run (`loci sweep run`), which repeats the 2026-11-30 run's record exactly. Left: the GWAS Catalog, the
-bioRxiv and medRxiv listings and the watched preprints, each checked against that run's output.

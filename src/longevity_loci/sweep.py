@@ -18,6 +18,8 @@ END = "<!-- loci sweep: end -->"
 NAME = re.compile(r"[A-Z]-[a-z0-9-]+")
 SYMBOL = re.compile(r"[A-Z][A-Za-z0-9-]*")
 TRACK = re.compile(r"[A-K]")
+TRAIT = re.compile(r"[A-Z]+_[A-Z]*\d+")  # a GWAS Catalog trait id: EFO_0007796, OBA_VT0005372
+LISTING = ("longevity", "genetic", "human")
 SPAN = re.compile(r"`([^`\n]+)`")
 
 
@@ -49,6 +51,8 @@ class Section:
     gene_list: tuple[str, ...]  # each is the gene list as (G[tiab] OR …) and its own `AND …` clause
     recall: dict[str, tuple[str, ...]]  # NAME -> the tracks its recall is taken on, where not its first letter's
     genes: tuple[str, ...]  # the seed gene symbols, as written
+    catalog: tuple[str, ...] = ()  # the GWAS Catalog trait ids whose studies are listed
+    listing: tuple[tuple[str, str], ...] = ()  # the preprint listing's patterns, by name, as written
 
 
 @dataclass(frozen=True)
@@ -59,6 +63,8 @@ class Queries:
     europepmc: dict[str, str]
     recall: dict[str, tuple[str, ...]]  # every PubMed name -> its tracks
     genes: tuple[str, ...]
+    catalog: tuple[str, ...] = ()
+    listing: tuple[tuple[str, str], ...] = ()
 
 
 def split_ledger(text: str) -> tuple[list[str], str]:
@@ -83,13 +89,15 @@ def _names(value: str, what: str, pattern: re.Pattern[str]) -> tuple[str, ...]:
 
 
 def parse_section(lines: list[str]) -> Section:
-    """The section's lines, each one of six forms; any other line is refused, never skipped."""
+    """The section's lines, each one of its forms; any other line is refused, never skipped."""
     pubmed: list[str] = []
     europepmc: list[str] = []
     gene_list: list[str] = []
     genes: list[str] = []
+    catalog: list[str] = []
     wrap: dict[str, str] = {}
     recall: dict[str, tuple[str, ...]] = {}
+    listing: dict[str, str] = {}
     for line in lines:
         key, sep, value = line.partition(":")
         if not sep:
@@ -98,6 +106,17 @@ def parse_section(lines: list[str]) -> Section:
             {"pubmed": pubmed, "europepmc": europepmc, "gene-list": gene_list}[key].extend(_names(value, key, NAME))
         elif key == "genes":
             genes.extend(_names(value, key, SYMBOL))
+        elif key == "catalog":
+            catalog.extend(_names(value, key, TRAIT))
+        elif key.removeprefix("listing-") in LISTING and key.startswith("listing-"):
+            pattern = value.strip()
+            try:
+                re.compile(pattern)
+            except re.error as e:
+                raise LedgerError(Refusal.BAD_LINE, f"{key}: no regular expression ({e}): {line!r}") from e
+            if not pattern or key in listing:
+                raise LedgerError(Refusal.BAD_LINE, f"{key}: one pattern, once: {line!r}")
+            listing[key] = pattern
         elif key in ("wrap", "recall"):
             left, eq, right = value.partition("=")
             name = _names(left, key, NAME)
@@ -112,7 +131,7 @@ def parse_section(lines: list[str]) -> Section:
                 recall[name[0]] = _names(right, key, TRACK)
         else:
             raise LedgerError(Refusal.BAD_LINE, f"no form of the section: {line!r}")
-    for what, seq in (("pubmed and europepmc", pubmed + europepmc), ("gene-list", gene_list), ("genes", genes)):
+    for what, seq in (("pubmed and europepmc", pubmed + europepmc), ("gene-list", gene_list), ("genes", genes), ("catalog", catalog)):
         twice = sorted({n for n in seq if seq.count(n) > 1})
         if twice:
             raise LedgerError(Refusal.BAD_SECTION, f"{what}: written twice: {' '.join(twice)}")
@@ -126,7 +145,10 @@ def parse_section(lines: list[str]) -> Section:
         raise LedgerError(Refusal.BAD_SECTION, f"both wrapped and a gene-list query: {' '.join(both)}")
     if gene_list and not genes:
         raise LedgerError(Refusal.BAD_SECTION, "a gene-list query and no genes line")
-    return Section(tuple(pubmed), tuple(europepmc), wrap, tuple(gene_list), recall, tuple(genes))
+    if listing and set(listing) != {"listing-" + n for n in LISTING}:
+        raise LedgerError(Refusal.BAD_SECTION, f"the listing takes its {len(LISTING)} patterns together ({', '.join(LISTING)}); written: {' '.join(sorted(listing))}")
+    return Section(tuple(pubmed), tuple(europepmc), wrap, tuple(gene_list), recall, tuple(genes), tuple(catalog),
+                   tuple((n, listing["listing-" + n]) for n in LISTING if listing))
 
 
 def _items(prose: str, name: str) -> list[str]:
@@ -187,7 +209,7 @@ def build(section: Section, prose: str) -> Queries:
     no_track = sorted(n for n, tracks in recall.items() if any(not TRACK.fullmatch(t) for t in tracks))
     if no_track:
         raise LedgerError(Refusal.BAD_SECTION, f"no track A to K by its first letter, and no recall line: {' '.join(no_track)}")
-    return Queries(pubmed, europepmc, recall, section.genes)
+    return Queries(pubmed, europepmc, recall, section.genes, section.catalog, section.listing)
 
 
 def read_ledger(path: Path) -> Queries:

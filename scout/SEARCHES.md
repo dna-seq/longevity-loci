@@ -35,6 +35,10 @@ none of these forms is refused:
 - `wrap: NAME = BASE`: NAME is BASE's query in brackets, then the one backticked `AND …` clause of NAME's own item.
 - `gene-list:` each named query is the gene list as `(G[tiab] OR …)`, then the one backticked `AND …` clause of its item.
 - `recall: NAME = TRACKS`: the tracks a query's recall is taken on, where they are not the track of its first letter.
+- `catalog:` the GWAS Catalog trait ids whose studies `loci sweep catalog` lists (B-catalog, Track B).
+- `listing-longevity:`, `listing-genetic:`, `listing-human:` the three patterns of `loci sweep listing`, regular
+  expressions over a preprint's title and abstract, case-insensitive: a record is listed when the first two both
+  match, and the third only marks it. As run on 2026-11-30 (Track E), whose script was the first kept.
 - `genes:` the seed gene symbols, as sent. The list is kept here and derived nowhere: it was rebuilt from
   `seed_variants.csv` by a script rewritten at each run and moved from 176 to 174 symbols (Third pass, below); 173
   since CLESR2, a misspelling of CELSR2, went out.
@@ -51,6 +55,10 @@ europepmc: E-preprint
 wrap: C-protect-2 = C-protect
 gene-list: S-seedgene J-seedgene
 recall: S-seedgene = E H K
+catalog: EFO_0007796 OBA_VT0005372 EFO_0009762 EFO_0005056
+listing-longevity: lifespan|life span|longevity|centenarian|age at death|healthspan|all-cause mortality|nonagenarian|long-lived
+listing-genetic: gwas|genome-wide|variant|allele|polymorphism|\bsnps?\b|exome|whole-genome|polygenic|haplotype|heritab|mendelian randomi|\bloci\b|\blocus\b|genotyp|germline
+listing-human: \b(human|humans|patient|patients|participant|participants|biobank|people|persons|centenarians|nonagenarians|women|men|adults|children|ancestry|population-based)\b
 genes: ABCC10 ABO ADD1 AFF3 ALDH1B1 ANKFN1 ANKRD20A9P AP5Z1 APBA2 APOC1 APOE ASB18 ATXN2 BEND3 BET1L BLNK
 genes: BMPER BRAP C1S C20orf187 CASC16 CDKN2A CELF2 CELSR2 CETP CGAS CHRNA3 CHRNA4 CHRNA5 CHRNB4 CLEC3B
 genes: CREB3L3 CYP2A6 DEF8 DHODH DHX58 DNTT EBF1 ECE1 EGLN2 EMG1 EPHX2 EXOC2 EXOC3L2 EYS F2RL3 FBXO15 FES

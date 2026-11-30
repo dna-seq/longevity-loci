@@ -130,6 +130,11 @@ def test_refusals(tmp_path: Path) -> None:
         "a composed query run plain": (section_with(section_line("wrap"), ""), Refusal.MISSING),
         "a wrapped query's clause gone": (re.sub(r"(^- \*\*" + re.escape(wrapped) + r"\*\*[^`]*)`AND ", r"\1`", RAW, flags=re.M), Refusal.NO_CLAUSE),
         "a wrapped query with two clauses": (re.sub(r"(^- \*\*" + re.escape(wrapped) + r"\*\*[^`]*`AND [^`]+`)", r"\1 or `AND humans[mh]`", RAW, flags=re.M), Refusal.NO_CLAUSE),
+        "a trait id that is none": (section_with(section_line("catalog"), section_line("catalog") + " longevity"), Refusal.BAD_LINE),
+        "a trait id twice": (section_with("", "catalog: " + SECTION.catalog[0]), Refusal.BAD_SECTION),
+        "a pattern that is no regular expression": (section_with(section_line("listing-human"), "listing-human: (human"), Refusal.BAD_LINE),
+        "a pattern twice": (section_with("", section_line("listing-genetic")), Refusal.BAD_LINE),
+        "two of the listing's three patterns": (section_with(section_line("listing-human"), ""), Refusal.BAD_SECTION),
         "a gene-list query's clause gone": (re.sub(r"(^- \*\*" + re.escape(listed) + r"\*\*.*?)`AND ", r"\1`", RAW, count=1, flags=re.M | re.S), Refusal.NO_CLAUSE),
     }
     got = {what: refused(tmp_path, text) for what, (text, _) in cases.items()}
@@ -146,3 +151,9 @@ def test_the_command_says_the_refusal_and_exits_by_kind(tmp_path: Path) -> None:
     assert bad.exit_code == 1 and "no_section" in bad.output
     assert run.invoke(app, ["sweep", "queries", "--ledger", str(tmp_path / "none.md")]).exit_code == 2
     assert run.invoke(app, ["sweep", "queries", "--ledger", str(LEDGER), "--show", "Z-nowhere"]).exit_code == 1
+
+
+def test_the_catalogs_ids_and_the_listings_patterns_are_the_sections_own() -> None:
+    q = read_ledger(LEDGER)
+    assert " ".join(q.catalog) == section_line("catalog").partition(":")[2].strip() and q.catalog
+    assert dict(q.listing) == {n: section_line("listing-" + n).partition(":")[2].strip() for n in ("longevity", "genetic", "human")}

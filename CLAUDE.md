@@ -153,8 +153,13 @@ verdicts only.
   default `$LOCI_CACHE/sweeps/`, never into the tree; `--ledger` and `--root` say whose queries and whose known
   records (apart, so a past run can be repeated against the tree as it stood). Exit 0 whole, 1 the ledger refused,
   2 an input missing, 3 a request went unanswered after its retries (that part is unknown and named, never counted
-  as zero), 4 all answered but a count not fetched whole (PubMed gives the first 9,999 records of a query). The
-  GWAS Catalog, the bioRxiv and medRxiv listings and the watched preprints are not in it yet (ROADMAP RM7).
+  as zero), 4 all answered but a count not fetched whole (PubMed gives the first 9,999 records of a query).
+- `uv run loci sweep catalog`: every GWAS Catalog study under the trait ids of the ledger's `catalog:` line, and the
+  PubMed ids among them that no file of the tree names. `uv run loci sweep listing SINCE UNTIL`: bioRxiv's and
+  medRxiv's own listings over the window, through their API, with the records whose title and abstract match the
+  ledger's `listing-…` patterns. `uv run loci sweep watch [--doi DOI]`: track E's preprints with no PMID, and any DOI
+  named, each asked four ways for a published or newer version. All three write or print JSON outside the tree and
+  exit as `sweep run` does (3 a part unknown, 4 a count not fetched whole).
 - `uv run loci check quotes`: every note's quote is found verbatim in `$LOCI_CACHE`. Exit 0 passed, 1 a failure,
   2 no cache set, 4 some quotes could not be checked (unknown, not passed). `--since REV` or `--key KEY` checks only
   those notes (what a seat runs after a row); a progress line per note goes to stderr (`-q` silences it).

@@ -2,8 +2,10 @@
 
 from __future__ import annotations
 
+import json
 import logging
 import os
+from dataclasses import asdict
 from datetime import date
 from collections import Counter
 import subprocess
@@ -17,6 +19,7 @@ from longevity_loci.fetch import Outcome, fetch
 from longevity_loci.export import ExportError, export, write
 from longevity_loci.sweep import LedgerError, Queries, read_ledger
 from longevity_loci.sweep_run import as_json, run as run_sweep
+from longevity_loci.sweep_sources import SERVERS, catalog, listing, track_preprints, watch_one
 from longevity_loci.check import FAILING, UNKNOWN, Finding, Kind, check_quotes, check_rows, load_seed, summary
 
 app = typer.Typer(no_args_is_help=True, help="Checks over the curated rows, the corpus and the article cache.")
@@ -279,3 +282,113 @@ def sweep_run_cmd(
         raise typer.Exit(3)
     if sweep.short:
         raise typer.Exit(4)
+
+
+def _out(out: Path | None, name: str) -> Path:
+    target = out if out is not None else _cache() / "sweeps" / name
+    target.parent.mkdir(parents=True, exist_ok=True)
+    return target
+
+
+def _closing(unknown: list[str], short: list[str]) -> None:
+    """The exits every sweep command shares: 3 a part unknown, 4 a count not fetched whole."""
+    for line in unknown:
+        typer.echo(f"unknown      {line}")
+    for line in short:
+        typer.echo(f"not whole    {line}")
+    if unknown:
+        typer.echo("not all answered: what is named above is unknown, neither found nor absent")
+        raise typer.Exit(3)
+    if short:
+        raise typer.Exit(4)
+
+
+@sweep_app.command("catalog")
+def sweep_catalog_cmd(
+    ledger: Path = typer.Option(ROOT / "scout" / "SEARCHES.md", help="the scout's ledger, whose `catalog:` line names the trait ids"),
+    root: Path = typer.Option(ROOT, help="the tree whose records are the known ones"),
+    out: Path | None = typer.Option(None, help="the run's JSON; by default $LOCI_CACHE/sweeps/catalog_<today>.json"),
+) -> None:
+    """Every GWAS Catalog study under the ledger's trait ids (the Catalog gives no date filter, so the whole list),
+    and the PubMed ids among them that no file of the tree names. Exits as `sweep run`."""
+    queries = _queries(ledger)
+    if not queries.catalog:
+        typer.echo("the ledger's section has no `catalog:` line: no trait ids to list", err=True)
+        raise typer.Exit(1)
+    try:
+        got = catalog(queries, root)
+    except FileNotFoundError as e:
+        typer.echo(str(e), err=True)
+        raise typer.Exit(2) from e
+    target = _out(out, f"catalog_{date.today().isoformat()}.json")
+    target.write_text(json.dumps({"studies": got.studies, "by_pmid": got.by_pmid, "unknown_pmids": got.unknown_pmids,
+                                  "traits": [{"efo": t.efo, "total": t.total, "fetched": len(t.studies), "failure": t.failure, "detail": t.detail} for t in got.traits]},
+                                 indent=1, ensure_ascii=False) + "\n", encoding="utf-8")
+    for t in got.traits:
+        typer.echo(f"{t.efo:16} studies {'unknown' if t.total is None else t.total:>5}  fetched {len(t.studies):5}")
+    typer.echo(f"{len(got.studies)} distinct studies under {len(got.by_pmid)} PubMed ids, {len(got.unknown_pmids)} not known; written to {target}")
+    for p in got.unknown_pmids:
+        s = got.studies[got.by_pmid[p][0]]
+        typer.echo(f"not known    pmid {p}  {' '.join(got.by_pmid[p])}  {s.get('pub_date') or ''}  {s.get('first_author') or ''}  {s.get('disease_trait') or ''}".rstrip())
+    _closing([f"{t.efo}: {t.failure.value}, {t.detail}" for t in got.traits if t.failure is not None],
+             [f"{t.efo}: {len(t.studies)} of {t.total}" for t in got.traits if t.complete is False])
+
+
+@sweep_app.command("listing")
+def sweep_listing_cmd(
+    since: str = typer.Argument(..., help="the window's first day, YYYY-MM-DD"),
+    until: str = typer.Argument(..., help="the window's last day, YYYY-MM-DD"),
+    server: list[str] = typer.Option(list(SERVERS), "--server", help="medrxiv, biorxiv (repeatable; both by default)"),
+    ledger: Path = typer.Option(ROOT / "scout" / "SEARCHES.md", help="the scout's ledger, whose `listing-…` lines are the patterns"),
+    root: Path = typer.Option(ROOT, help="the tree whose DOIs are the known ones"),
+    out: Path | None = typer.Option(None, help="the run's JSON; by default $LOCI_CACHE/sweeps/listing_<since>_<until>.json"),
+) -> None:
+    """bioRxiv's and medRxiv's own listings over the window, through their API: every record, and those whose title
+    and abstract hold a longevity and a genetic term by the ledger's patterns, each marked for a human word and a
+    DOI the tree already names. Exits as `sweep run`."""
+    lo, hi = _day(since, "since"), _day(until, "until")
+    bad = sorted(set(server) - set(SERVERS))
+    if bad or hi < lo:
+        typer.echo(f"not a server: {' '.join(bad)}" if bad else f"the window ends before it begins: {since} to {until}", err=True)
+        raise typer.Exit(2)
+    queries = _queries(ledger)
+    if not queries.listing:
+        typer.echo("the ledger's section has no `listing-…` lines: no patterns to match by", err=True)
+        raise typer.Exit(1)
+    try:
+        got = [listing(queries, root, s, lo, hi) for s in server]
+    except FileNotFoundError as e:
+        typer.echo(str(e), err=True)
+        raise typer.Exit(2) from e
+    target = _out(out, f"listing_{lo.isoformat()}_{hi.isoformat()}.json")
+    target.write_text(json.dumps({g.server: asdict(g) for g in got}, indent=1, ensure_ascii=False) + "\n", encoding="utf-8")
+    for g in got:
+        typer.echo(f"{g.server:8} records {g.records} of {'unknown' if g.total is None else g.total}, {g.dois} DOIs, {len(g.matched)} matched")
+        for d in g.matched:
+            marks = ("human" if d["human"] else "no human word") + (", known" if d["known"] else "")
+            typer.echo(f"  {d['doi']} v{d.get('version')} {d.get('date')}  {marks}  published: {d.get('published')}  {d.get('title', '')[:140]}")
+    typer.echo(f"written to {target}")
+    _closing([f"{g.server}: {g.failure.value}, {g.detail}" for g in got if g.failure is not None],
+             [f"{g.server}: {g.records} of {g.total}" for g in got if g.complete is False])
+
+
+@sweep_app.command("watch")
+def sweep_watch_cmd(
+    doi: list[str] = typer.Option([], "--doi", help="a preprint's DOI to check beside track E's (repeatable)"),
+    root: Path = typer.Option(ROOT, help="the tree whose track E evidence CSV names the preprints"),
+) -> None:
+    """Track E's preprints (its evidence rows with no PMID) and any DOI named, each asked four ways for a published
+    or newer version: Crossref's relations, the bioRxiv and medRxiv API, a Europe PMC title search outside
+    preprints, Europe PMC's record of the DOI. A JSON line per preprint. Exit 0 all asked, 2 no track E file, 3 a
+    check did not run (it reads `unknown: …`, neither a version nor none)."""
+    try:
+        watched = track_preprints(root) + [("", d, "") for d in doi]
+    except FileNotFoundError as e:
+        typer.echo(str(e), err=True)
+        raise typer.Exit(2) from e
+    unknown: list[str] = []
+    for who, d, title in watched:
+        got = watch_one(who, d, title)
+        typer.echo(json.dumps(asdict(got), ensure_ascii=False))
+        unknown += got.unknown
+    _closing(unknown, [])
