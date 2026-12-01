@@ -107,8 +107,8 @@ Kit copy: `K=~/.claude/plugins/cache/agent-seat-blueprints/seats/<pinned version
   SUBJECT" --client claude --root . --seat longevity-loci/liaison --dir CLONE --upstream NAME` (a hand run's receipt
   feeds the wired run's 24 h cooldown for that line). Keep the three sections current with each inbound verdict that
   changes our use. State: waits on kit #767; read at the kit release that answers it.
-- **Auto-mode rules**: the kit's mover named allow rules 21, 23 and 34 as older or missing after the move to v0.1.306;
-  `automode.py --apply` writes permission settings, so it is left for the automode watcher or the person.
+- **Auto-mode rules**: all applied (the automode watcher's line, 2026-12-01: 29 allow rules, the kit's of 2026-11-30,
+  revision 2); not by this seat. A classifier refusal from here on is a rule gap, filed with `report-to-kit`.
 - The priming's grant still names "appending to an upstream's consumer inbox, uncommitted", a route the compiler's
   and registry's triages replaced with `bin/hand.sh` (2026-11-12); the priming's upstream list says the new route
   (62c5ae4). The grant line is the person's text and is left as it is; it permits nothing the route now needs.
