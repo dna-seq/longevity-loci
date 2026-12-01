@@ -44,9 +44,12 @@ Kit copy: `K=~/.claude/plugins/cache/agent-seat-blueprints/seats/<pinned version
   never an upstream tag alone** (the plugin's server shares this machine's enricher cache, and a polars or duckdb
   difference changes artifact bytes).
 - **Instances**: the plugin's `registry_health(target=test|prod)` says which registry version and format each serves.
-- **Weekly deps bump**: watcher `nightly` (`nightly.py deps`), while the person is away.
+- **Weekly deps bump**: watcher `nightly` (`nightly.py deps`), while the person is away; this seat's day is Thursday.
+  Last: 2026-12-01 (b1ce916, 15 packages, suite 206 green, the same warnings on both locks). In a worktree
+  (`sh $K/bin/wt.sh deps/DATE`), `uv lock --upgrade`, the suite with `-W default` on both locks, fast-forward `main`,
+  `uv sync` in the clone, remove the worktree, `nightly.py done deps --seat longevity-loci/liaison`.
 - **Daily line**: `$W send liaison '#longevity-loci>daily' "..."`, at most 150 characters, only on a day with landed
-  work (last: 2026-11-16).
+  work (last: 2026-12-01, the upstream-read wiring; the deps bump and plugin v0.48.26 are not yet in a daily line).
 - **Commits**: `git commit -q -m "...\n\nSeat: liaison\n\nCo-Authored-By: ..." --only -- <paths>` (`-m` before
   `--only --`), then `git pull -q --ff-only; git push -q origin main`. Ledger edits by a short script asserting each
   replaced string occurs once.
@@ -59,9 +62,11 @@ Kit copy: `K=~/.claude/plugins/cache/agent-seat-blueprints/seats/<pinned version
 
 - **The compiler's RM435** (`effect_direction` on the study row, our S148), in their 0.10 scope since the 0.9.0 cut. When it ships: tell
   the lead the export can stop writing direction into `conclusion`.
-- **The registry's answer on the polygon's 2.0.1** (the module seat's finding; `docs/UPSTREAM_REGISTRY.md`, Outbound):
-  asked of `just-dna-registry/liaison` in `#agent-chat` on 2026-12-01. Their UPGRADE.md documents the back-population;
-  open is why our 0.8-authored spec had 54 rows it read as legacy, and what production would do.
+- **The registry's answer on the polygon's 2.0.1** (`docs/UPSTREAM_REGISTRY.md`, Outbound): asked of
+  `just-dna-registry/liaison` in `#agent-chat > upstream just-dna-registry` on 2026-12-01 (644901230), narrowed the
+  same day (644933002) after the module seat showed the upgrade only filled our 54 empty `stat_significance` cells with
+  `unknown`. Open: would production mint a 2.0.1 the same way. When it comes: the ledger's Outbound, the module seat
+  (it deletes the polygon's 2.0.1 once answered) and the lead, who decides whether the export writes `unknown` itself.
 - **Compiler RM441** (with RM399; the registry's S156, which enricher release last changed a derivation): placed in
   compiler 0.10. Nothing for us to do; read at its tag.
 - **The person: drop `just-dna` from their user-level `extraKnownMarketplaces`** (their answer, 2026-11-06; still
@@ -104,11 +109,13 @@ Kit copy: `K=~/.claude/plugins/cache/agent-seat-blueprints/seats/<pinned version
   machine has no Codex CLI, the client the kit's duty file names, so each run ends unknown (`client-missing`) and the
   line wakes the seat as before: filed as kit #767 (a per-machine client, a fallback, or `client-missing` counted
   apart). By hand it runs on Claude: `sh $K/bin/py.sh $K/bin/duty-run.py upstream-read --line "tag T pushed: SHA
-  SUBJECT" --client claude --root . --seat longevity-loci/liaison --dir CLONE --upstream NAME` (a hand run's receipt
-  feeds the wired run's 24 h cooldown for that line). Keep the three sections current with each inbound verdict that
-  changes our use. State: waits on kit #767; read at the kit release that answers it.
-- **Auto-mode rules**: all applied (the automode watcher's line, 2026-12-01: 29 allow rules, the kit's of 2026-11-30,
-  revision 2); not by this seat. A classifier refusal from here on is a rule gap, filed with `report-to-kit`.
+  SUBJECT" --client claude --root . --seat longevity-loci/liaison --dir CLONE --upstream NAME` (from the kit's v0.1.308 a hand run on
+  another client no longer answers the wired run's cooldown). Keep the three sections current with each inbound verdict that
+  changes our use. State: waits on kit #767's second half, which client a duty runs on where Codex is missing (their lead's L274).
+  The first wired line came on 2026-12-01 (plugin v0.48.26): unknown, `client-missing`, read by hand.
+- **Auto-mode rules**: after the move to v0.1.309 the mover named allow rules 1, 8 and 10 as needing a refill;
+  `automode.py --apply` writes permission settings and is left to the automode watcher, which applied the last set
+  itself on 2026-12-01.
 - The priming's grant still names "appending to an upstream's consumer inbox, uncommitted", a route the compiler's
   and registry's triages replaced with `bin/hand.sh` (2026-11-12); the priming's upstream list says the new route
   (62c5ae4). The grant line is the person's text and is left as it is; it permits nothing the route now needs.
