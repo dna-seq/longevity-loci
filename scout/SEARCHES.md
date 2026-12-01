@@ -696,6 +696,11 @@ in the Runs tables under the first query that found it, in the tables' order (E,
 it is the one lost is inferred, the earlier list of misses was not kept), C-protect-2 20/94, C-mito 9/94, C-monogenic 4/94, C-somatic-germline 11/94,
 D-healthspan 17/60, D-clocks 16/60, D-multimorbidity-2 6/60, F-reporting 1/68, G-finemap 0/87, H-pleiotropy 7/79,
 I-concepts 39/139, J-models 14/94, J-seedgene 12/94, K-age 9/70; S-seedgene 17/37 on E, 22/79 on H, 29/70 on K.
+**Rerun of the same window by the kept command, 2026-12-01** (`uv run loci sweep run 2026-11-03 2026-11-30`, the lead's
+check of RM7, 0d78f37): every query's count, ids and recall as on 2026-11-30, and one record more, PMID 43112224
+(H-pleiotropy), indexed after that run. Screened on its abstract: out of scope (a hamster model of leptospirosis).
+Nothing queued. From the next sweep on the four `loci sweep` commands run the repeating part.
+
 **S-seedgene's and J-seedgene's gene list is 174 symbols this run, not 176**: the script that made the list was not
 kept, and the rule as rewritten from its description (split the `genes` column on `/ ; , ..`, spaces and brackets;
 keep gene symbols; drop LINC, LOC, RNU, RN7SL, MIR, antisense and numbered-pseudogene names, variant labels and

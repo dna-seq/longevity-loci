@@ -48,13 +48,15 @@ Nothing is half run. The sweep of 2026-11-03 → 2026-11-30 is complete and in t
    `https://api.biorxiv.org/details/{server}/{from}/{to}/{cursor}`, screened by the two term lists in SEARCHES.md
    (Track E, the listings of 2026-11-30).
 
-## How a sweep is run (the scripts were scratch, not committed: rewrite them from this)
+## How a sweep is run
 
-**The queries are a kept command since 2026-12-01** (c6ab120, RM7's first part): `uv run loci sweep queries` builds all
-26 from the marked section of `scout/SEARCHES.md` and sends nothing (`--show NAME` prints one whole). Run it after any
-edit of the ledger: it refuses a missing name, a name with two texts, a section line of no known form. The run itself
-(PubMed, preprints, the known set, the Catalog, the listings, the watch) is the lead's next part of RM7; until it
-lands the steps below are how it is done by hand.
+**The repeating part is a kept command since 2026-12-01** (RM7, 0d78f37; `CLAUDE.md` §4, and the priming's sweep
+duty names it): `uv run loci sweep run SINCE UNTIL` (PubMed and Europe PMC, paged, recall with the PMIDs missed, the new
+records with titles), `loci sweep catalog`, `loci sweep listing SINCE UNTIL`, `loci sweep watch [--doi DOI]` (track E's
+preprints with no PMID; the queue's preprints go in by `--doi`). Each writes JSON under `$LOCI_CACHE/sweeps/` and exits
+3 when a part is unknown, 4 when a count was not fetched whole: neither is a clean sweep. `loci sweep queries` after any
+edit of the ledger's section (it also holds the `catalog:` and `listing-…` lines). Screening, the ledger lines and the
+queue stay by hand. The steps below are what the commands do, kept for reading their output.
 
 - **PubMed**: E-utilities `esearch` by entry date (`datetype=edat`, `mindate`, `maxdate`, `retmax=500`), sent by
   **POST**: S-seedgene and other long queries get 414 on GET. Then `esummary` for titles. Python via `uv run python`,
@@ -101,10 +103,6 @@ The lead, on the person's word (641723236): pace small-forward; no new sweeps or
 
 ## To file
 
-- The sweep's scripts become a kept command: the lead builds it as ROADMAP RM7 before the next sweep (its answer,
-  2026-12-01, 644901421). This run's scripts and outputs are kept on this machine outside the repository; the lead
-  has the path by direct message. The screening and the queue stay the scout's. With the build the lead adds a marked section to
-  `scout/SEARCHES.md` that the command reads (the active queries' names, how C-protect-2 and the seedgene queries are
-  put together, the gene list, 173 symbols without the misspelt CLESR2); agreed 2026-12-01, the scout keeps it after.
+- Nothing of the scout's own: the sweep's scripts are `loci sweep` now (RM7, done by the lead 2026-12-01).
 
 Nothing for the kit. (The watchdog's deaths of 2026-11-18 are on kit #537, filed by the lead; the scout's counts are a comment there.)
