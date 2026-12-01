@@ -61,7 +61,8 @@ def real() -> tuple[list[Row], Export]:
 
 
 def header(path: Path) -> list[str]:
-    return next(csv.reader(path.open(encoding="utf-8")))
+    with path.open(encoding="utf-8") as f:
+        return next(csv.reader(f))
 
 
 def citation(note) -> str:
@@ -191,7 +192,8 @@ def test_sorted_and_byte_identical(tmp_path: Path) -> None:
     for f in ("variants.csv", "studies.csv", "quote_sources.csv"):
         assert (tmp_path / "a" / f).read_bytes() == (tmp_path / "b" / f).read_bytes()
     for f, second in (("variants.csv", "genotype"), ("studies.csv", "pmid"), ("quote_sources.csv", "pmid")):
-        got = [(int(r["rsid"][2:]), r[second]) for r in csv.DictReader((tmp_path / "a" / f).open(encoding="utf-8"))]
+        with (tmp_path / "a" / f).open(encoding="utf-8") as table:
+            got = [(int(r["rsid"][2:]), r[second]) for r in csv.DictReader(table)]
         assert got == sorted(got), f
 
 

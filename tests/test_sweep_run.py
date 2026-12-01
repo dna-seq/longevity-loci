@@ -83,6 +83,7 @@ def test_a_form_is_sent_as_a_form_and_json_as_json() -> None:
     form = urllib.parse.urlencode({"term": '(a[tiab] OR "b c"[tiab]) AND d*[tiab]'}).encode()
     assert _request(url, 10, form, FORM).outcome is None and _request(url, 10, b"{}").outcome is None
     server.shutdown()
+    server.server_close()
     assert seen == [(FORM, form), ("application/json", b"{}")]
     assert sweep_run.ask(url.replace(str(server.server_port), "1"), {"a": "b"}).failure is Outcome.UNREACHABLE
 

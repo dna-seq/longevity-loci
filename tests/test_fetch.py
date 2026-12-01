@@ -143,6 +143,7 @@ def test_a_request_names_its_own_client_not_urllibs_default():
         got = [_request(url, 10), _request(url, 10, b"{}")]
     finally:
         server.shutdown()
+        server.server_close()
     assert [r.outcome for r in got] == [None, None]
     assert {r.body.decode() for r in got} == {USER_AGENT}
     assert "urllib" not in USER_AGENT.lower()

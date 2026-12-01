@@ -4,6 +4,7 @@ Newest first.
 
 ## Unreleased
 
+- A request that ends in an HTTP error closes the error's response, so its socket is released at once; the tests close their local servers and the tables they read. The suite runs with no resource warning (11 before).
 - The weekly dependency bump (the liaison, 2026-12-01): 15 packages forward within the declared caps, among them httpx 0.29.0, pydantic 2.14.4, pypdf 7.2.0, typer 0.29.3 and huggingface-hub 2.5.0; just-dna, polars and duckdb did not move. The suite passes on the new lock (206) with the same warnings as on the old one, all `ResourceWarning`s of our own tests.
 - The module-creator plugin pinned at `v0.48.26`, by the liaison: `enrich_module` now names the Y twins of pseudoautosomal rsIDs it leaves out (none in our module today); its lock keeps just-dna 0.9.0, polars and duckdb where ours are, so nothing else here moves (docs/UPSTREAM_PLUGIN.md).
 - The scout's priming names `loci sweep` as what usually runs a sweep's repeating part (RM7), in place of a script written for each run; screening stays the scout's.

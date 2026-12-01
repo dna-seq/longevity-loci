@@ -100,6 +100,7 @@ def _request(url: str, timeout: float, body: bytes | None = None, content_type: 
             return _Reply(None, _get(url, timeout))
         return _Reply(None, _get(url, timeout, body) if content_type is None else _get(url, timeout, body, content_type))
     except urllib.error.HTTPError as e:
+        e.close()  # the error holds the response's socket
         kind = Outcome.UNREACHABLE if e.code in RETRYABLE_HTTP else Outcome.REFUSED
         return _Reply(kind, status=e.code, detail=f"HTTP {e.code} from {url}")
     except (OSError, TimeoutError) as e:  # URLError, a reset or a timeout while reading
