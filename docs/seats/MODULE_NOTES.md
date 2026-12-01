@@ -29,8 +29,12 @@ docs/seats/MODULE_NOTES.md module/`); the last section keeps only what is still 
   where the spec said nothing." Batch seventeen's content (studies.csv and spec byte-equal to 3ee0bbb's) with a
   variants.csv the server rewrote, content_signature 01379ffd; not in `published.json`, rightly. The liaison
   asked the registry's liaison about it (644901230: would production rewrite an authored stat_significance),
-  so it stays as their reproduction; **delete it once that is answered**, or at the next rehearsal after. Which
-  54 cells: not read (a download now works on 0.9; do it if the registry's answer needs it). Step 7 reads the
+  so it stays as their reproduction; **delete it once that is answered**, or at the next rehearsal after. **Which
+  54 cells, read 2026-12-01** (2.0.1 downloaded from the polygon, its variants.csv against 3ee0bbb's): exactly the
+  54 rows whose `stat_significance` we left empty (18 rsIDs, three genotype rows each), each now `unknown`; no
+  filled cell (suggestive 87, significant 339, not_significant 9) moved, no other column differs, and the three
+  added columns are empty on all 489 rows. So the upgrade wrote `unknown` into blanks, it did not overwrite an
+  authored value. Told to the liaison. Still open for the registry: whether production does the same. Step 7 reads the
   `versions` entry for 2.0.0, never `versions[0]`.
 - **Nothing is unpushed** for this seat.
 
