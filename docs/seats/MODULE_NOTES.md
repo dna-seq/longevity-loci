@@ -8,7 +8,8 @@ docs/seats/MODULE_NOTES.md module/`); the last section keeps only what is still 
 ## Now (2026-12-01)
 
 - **Holding at the batch-eighteen content, rehearsed again on the 0.9 toolchain** (plugin v0.48.25, trio 0.9.0,
-  6d5d834 by the liaison). `test-longevity-loci/longevitymap@2.0.0` is on the registry's **test instance only**
+  6d5d834 by the liaison; pinned on to v0.48.26, d18c289, 2026-12-01: enrich lists dropped Y twins of
+  pseudoautosomal rsIDs, and resolution.csv has no X or Y row, so nothing moves). `test-longevity-loci/longevitymap@2.0.0` is on the registry's **test instance only**
   (the polygon, https://module-polygon.just-dna.life), created 2026-11-30T23:30:48Z, compiled there by
   just-dna-compiler 0.9.0, content_signature
   `sha256:997b3356f554793d149cc9c2f128dd8115741f96255605891826f7d658b1c024`, equal to the local compile's and to
