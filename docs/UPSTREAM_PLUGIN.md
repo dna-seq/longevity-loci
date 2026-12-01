@@ -12,7 +12,7 @@ file): `[seat.liaison.watch.plugin]` says each new tag.
 
 ## Read mark
 
-**`v0.48.25`**, the tag `.claude/settings.json` pins (2026-11-30); `v0.48.16` to `v0.48.25` read in one sitting, the seat having stood from 2026-11-20 to 2026-11-30 on the quota hold. Before it `v0.48.15` (2026-11-19). The first mark, `v0.48.0` (3dd8c2a), was
+**`v0.48.26`**, the tag `.claude/settings.json` pins (2026-12-01). Before it `v0.48.25` (2026-11-30); `v0.48.16` to `v0.48.25` read in one sitting, the seat having stood from 2026-11-20 to 2026-11-30 on the quota hold. Before it `v0.48.15` (2026-11-19). The first mark, `v0.48.0` (3dd8c2a), was
 fast-forwarded: no release before it was read.
 
 **The pin does not bind on this machine.** The person's user settings declare the marketplace `just-dna` with no
@@ -22,8 +22,9 @@ ref, and that entry outranks the project's: the client refused `marketplace add 
 while the pin named v0.48.1; updated, it is 0.48.2 at `1b622ff`, the tag plus one notes commit, the same code.
 The person's answer (2026-11-06): drop the user-level entry, so the repository's pin binds; theirs to do,
 since it is their settings file. Still present on 2026-11-09, so the copy is updated by hand to the pinned
-release: `claude plugin update just-module-creator@just-dna --scope project` installed 0.48.25 on 2026-12-01 at
-`ae4bbb8`, main's head: the tag `ef9ed0c` plus four notes commits, the same code (0.48.15 on 2026-11-19 before it). The
+release: `claude plugin update just-module-creator@just-dna --scope project` installed 0.48.26 on 2026-12-01 at
+`40d41f9`, main's head: the tag `a313e4b` plus three commits of notes and docs, the same code (0.48.25 at `ae4bbb8`
+earlier that day, 0.48.15 on 2026-11-19 before it). The
 user-level entry was still present that day.
 
 ## Backlog
@@ -70,6 +71,16 @@ registry 0.27.0, format 0.7.1, compiler 0.7.2. Our caps (`docs/UPSTREAM_COMPILER
 
 ## Inbound verdicts
 
+- **`v0.48.26`** (2026-12-01, read that day from its changelog, `git diff v0.48.25..v0.48.26`; the duty run
+  upstream-read could not run, no Codex CLI here, kit #767).
+  - *Breaks us:* nothing. Its lock keeps just-dna 0.9.0 (all three), the registry client 0.35.0, polars 1.44.2 and
+    duckdb 1.5.6, so our lock and caps stand; the weekly bump moved 19 other packages (fastmcp 4.2.6, httpx 0.29.0).
+  - *Lever, for the module seat:* `enrich_module` lists in `par_twins_dropped` each Y twin of a pseudoautosomal rsID
+    it recorded on X only, where it answered `warnings: []`, and `keep_par_twin=true` records both (F182). Our
+    `module/resolution.csv` holds no row on X or Y today, so nothing changes in the build; it matters the day a locus
+    in a pseudoautosomal region is curated.
+  - Installed and its server's environment rebuilt (`uv sync --no-dev --reinstall`), `import
+    just_module_creator.server` passes. No suite run here: nothing of ours moved but the pin.
 - **`v0.48.16` to `v0.48.25`** (2026-11-20 to 2026-11-30, read 2026-11-30 from its changelog, `git diff v0.48.15..v0.48.25`).
   - *Breaks us, and the reason the pin moves:* **`v0.48.23` takes just-dna 0.9.0 and the registry client 0.35.0**, since
     both registry instances serve format 0.9.0 from 2026-11-28 and refuse a client on another 0.x minor on every guarded
