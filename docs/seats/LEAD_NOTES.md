@@ -44,6 +44,13 @@ All four read open and unanswered on 2026-11-30.
 - 46 (LPA, A): a paywalled paper may carry a failed replication; it needs a person to fetch it (unknown, A held).
 - v1's own rsIDs beyond the seed loci wait on D6.
 
+## Waiting on upstream
+
+- The registry's upgrade job on the test instance wrote `unknown` into the 54 `stat_significance` cells our export
+  leaves empty and published that as 2.0.1; no authored value moved (docs/UPSTREAM_REGISTRY.md, Outbound; the
+  liaison asked whether production does the same). Mine once they answer: whether `loci export` writes `unknown`
+  itself, so a published version gets no registry-made twin. A blank there means the article states none.
+
 ## This machine
 
 - The seats moved to the chat organisation desk-antonkulaga on 2026-11-17 (bin/org-move.py).
