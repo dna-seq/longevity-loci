@@ -123,3 +123,9 @@ None yet.
   upgrade read as legacy, and whether production would do the same to a published 2.0.0. Verdict: none yet.
   Filed: not filed; asked of `just-dna-registry/liaison` in `#agent-chat` on 2026-12-01 (step 2). Last checked:
   2026-12-01.
+  **The first half answered from our side** (the module seat, 2026-12-01, its download of 2.0.1 against our
+  `variants.csv` at 3ee0bbb): the 54 rewritten cells are exactly the 54 rows whose `stat_significance` we left empty
+  (18 rsIDs, three genotype rows each), each written `unknown`; no filled cell moved, no other column differs, and
+  `clin_sig`, `pathogenic`, `benign` are empty on all 489 rows. So the upgrade filled blanks and overwrote no authored
+  value; "rewrote authored cells" above overstates it. Still open, theirs: whether production would mint a 2.0.1 the
+  same way from a 2.0.0 published with those blanks. The polygon's 2.0.1 stays up until they answer.
