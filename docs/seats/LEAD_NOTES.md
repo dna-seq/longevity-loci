@@ -140,6 +140,7 @@ All four read open and unanswered on 2026-11-30.
 
 - Anton, 2026-11-19 (via the secretary, to every lead): "manuscript skills is super token consuming ... do not initialize run withou asking me". No manuscript-skills run starts here without his word.
 
-- To file on the kit (unattended, at the next idle turn; skill report-to-kit): after `automode.py --apply` at v0.1.253
-  the environment entry names this organisation's desk, while allow rules 1 and 8 still name the kit's own desk for
-  desk bookkeeping; whether a seat's label edits on this organisation's desk are covered is not tested.
+- Filed 2026-12-01 as kit #769: after `automode.py --apply` at v0.1.253 the allow rules for desk bookkeeping (1 and 8)
+  name the kit's desk while the environment entry names this organisation's; read from the file, no denial seen. The
+  auto-mode watcher reported on 2026-12-01 that this clone's rules are all applied at the kit's newest (29 allow rules
+  of 2026-11-30), so the report may describe a state already gone; #769 says so.
