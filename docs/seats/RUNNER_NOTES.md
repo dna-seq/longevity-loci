@@ -58,7 +58,9 @@ session can carry on from these notes, `docs/seats/RUNNER.md` (the priming), `ru
 
 ## To file
 
-- Nothing open. Kit #438 (empty cold-start jobs line) fixed in v0.1.190; kit #410 fixed in v0.1.182 (and unneeded since
+- Kit #806 (filed 2026-12-02): on Claude Code a needless wake cannot end with no text (the client demands a visible
+  line), and the watchdog reports that one line each time. Until it is fixed, answer such a wake with one short line.
+- Nothing else open. Kit #438 (empty cold-start jobs line) fixed in v0.1.190; kit #410 fixed in v0.1.182 (and unneeded since
   the prefix watcher, kit #380); kit #398 filed by the lead.
 
 - 2026-11-17: moved to the chat organisation desk-antonkulaga (bin/org-move.py).
