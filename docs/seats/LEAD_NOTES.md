@@ -4,7 +4,7 @@ The lead seat's working state, rewritten to the present before a reset (`docs/se
 Rewritten whole on 2026-11-16 for the org move, its state sections again on 2026-11-30 (the person: "Make sure they commit all to notes, transcripts are not
 moving"): a fresh session carries on from this file, `docs/seats/LEAD_STATE.md` and `docs/DECISIONS.md` alone.
 
-## Now (2026-11-30)
+## Now (2026-12-01)
 
 A fresh session took the seat on 2026-11-30 (every seat of the repository was started again that evening). Nothing
 landed between 2026-11-25 and then; the trunk was at 296ba99, level with origin.
@@ -59,9 +59,18 @@ All four read open and unanswered on 2026-11-30.
   the module seat rebuilds and the lead carries it into #37 (ROADMAP RM2).
 - 2026-12-01: this repository is on the 0.9 trio (6d5d834, the liaison); #37's spec stands (same signature on
   compile); an enrich on 0.9 has not run. The curator's fetch ask is done (c8f40ad: a client name of our own).
-- **In flight: RM7**, the scout's sweep as `loci sweep`, designed and not started; the design, in build order, is
-  in the handoff this session gave itself on 2026-12-01 (the scout's scripts as run are in the folder its direct
-  message 644902759 names). The scout is told a marked section comes into `scout/SEARCHES.md` with the build.
+- 2026-12-01: RM7 landed whole (c6ab120, 86bda2b, 8eed296, cd9fa46; on main at 0d78f37): `loci sweep queries`, `run`,
+  `catalog`, `listing`, `watch`, each checked against the scout's 2026-11-30 files (kept by the scout outside the
+  tree; its direct message 644902759 names the folder). The ledger's marked section in `scout/SEARCHES.md` is the
+  scout's to keep; the tests read a frozen copy, `assets/sweep/SEARCHES.md`, and one reads the live file. The scout's
+  priming names the commands (8fb9470). Nothing of RM7 is open. Not built, by choice: a diff of one Catalog run's
+  study list against the last (each run's JSON is kept under `$LOCI_CACHE/sweeps/`), and a tightening of the known
+  set's loose 7-or-8-digit match over the tracks' CSVs (it would need its diff shown).
+- 2026-12-01: the module seat's first enrich on 0.9 moved only `verification.json` (signature 997b3356 as before,
+  rehearsed again on the test instance); #37 stands at e023a0f, nothing to carry. The curator's re-read of rows 135
+  and 38 from Alvarez Sirvent 2026's full text (d913fd1) moved prose only.
+- `bin/land.sh` wants `Seat: longevity-loci/lead` in the commit's trailer block, with no blank line before
+  `Co-Authored-By`; a changelog conflict on landing is merged by hand in the worktree, both lines kept.
 - The module seat found a 2.0.1 on the test registry that the registry's own job made from the batch-seventeen build
   (its notes, 2026-11-30); it is the liaison's question for upstream, and it touches neither #37 nor production.
 - The lead's encryption subkey: it read "until 2026-11-30" on 2026-11-16 and reads 2026-12-08 now, so something

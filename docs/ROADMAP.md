@@ -14,7 +14,9 @@ Read by just-dna-lite's lead at e023a0f (2026-11-26, and again on 2026-11-30 aga
 report suite passes, nothing to fix here); its roadmap looks again on 2026-12-03. The registries serve just-dna-format 0.9.0 and
 refuse a 0.8.6 client; this repository is on the 0.9 trio since 6d5d834 (the liaison, 2026-11-30), and `module/` as
 tracked compiles strict to the same content signature, 997b3356, on 0.8.6 and 0.9.0 alike, so #37's spec stands.
-Not run: an enrich on 0.9; the module seat's next re-enrich is the first, and a move there is unknown until then.
+The first enrich on 0.9 (the module seat, 2026-11-30) moved only `verification.json`: the same signature locally and
+on the test registry, the export byte-equal, also after the curator's re-read of rows 135 and 38 (d913fd1, prose
+only). Nothing to carry into #37.
 
 ## RM3 — the field's consensus loci, marked or not
 
