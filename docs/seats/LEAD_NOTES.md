@@ -151,3 +151,5 @@ All four read open and unanswered on 2026-11-30.
   name the kit's desk while the environment entry names this organisation's; read from the file, no denial seen. The
   auto-mode watcher reported on 2026-12-01 that this clone's rules are all applied at the kit's newest (29 allow rules
   of 2026-11-30), so the report may describe a state already gone; #769 says so.
+
+- reflect after 2026-12-09: classes/base/BASE.md as of v0.1.316 (telling a poster to rotate a secret now opens with six red exclamation marks and names what rotating stops).
