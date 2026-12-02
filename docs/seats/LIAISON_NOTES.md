@@ -91,6 +91,10 @@ Kit copy: `K=~/.claude/plugins/cache/agent-seat-blueprints/seats/<pinned version
 - **The kit's `move-to-tag.py` refuses a tag below the machine's marketplace record** (#517) and says the tag to take.
 - Our own code's wishes (`loci check quotes`, `loci fetch-supp`) are the lead's, not an upstream's: this repository has
   no tooling seat, and the lead owns `src/longevity_loci`.
+- **Issues and pull requests are written as full URLs in anything Anton reads** (a message, a desk question, a
+  report), never a bare `#118`, our own repository's too. Anton, 2026-12-03, relayed to every seat by
+  `desk-antonkulaga/secretary` (645599180): "please tell all agents to give issues not as names like #118 but as urls
+  I can actually click on".
 
 ## Contacts
 
