@@ -19,7 +19,7 @@ Every upstream release up to today is read and, where it moves our use, taken:
 - **Registry** `dna-seq/just-dna-registry`: read mark **v0.35.0**, ledger `docs/UPSTREAM_REGISTRY.md`.
   Nothing here imports it; the plugin's server does. On 2026-11-30 both instances served registry 0.35.0, format and
   compiler 0.9.0 (`/api/v1/version`); an instance refuses a client on another 0.x format minor (HTTP 409).
-- **Kit**: this clone's pin (`.claude/settings.local.json`, untracked) moved to **v0.1.318** on 2026-12-02 (from v0.1.317 earlier that day, v0.1.316 of 2026-12-01; v0.1.311 to v0.1.315 were held for the daily Claude batch and taken with it; from v0.1.310, v0.1.309, v0.1.307 and v0.1.306 earlier that day, itself from v0.1.253 of 2026-11-20, 53 releases in one move after the quota hold; the mover then named auto-mode allow rules 21, 23 and 34 as older or missing, `automode.py --apply` not run by this seat; v0.1.252 on 2026-11-19, v0.1.251, v0.1.250, v0.1.249 and v0.1.248 earlier that day, v0.1.247 on 2026-11-18, v0.1.244, v0.1.243, v0.1.242, v0.1.240, v0.1.236, v0.1.235 and v0.1.234 earlier that day; v0.1.232 and v0.1.231 on 2026-11-17, v0.1.227 on 2026-11-16) by
+- **Kit**: this clone's pin (`.claude/settings.local.json`, untracked) moved to **v0.1.324** on 2026-12-02 (v0.1.319 to v0.1.323 were held for the daily Claude batch; from v0.1.318 and v0.1.317 earlier that day, v0.1.316 of 2026-12-01; v0.1.311 to v0.1.315 were held for the daily Claude batch and taken with it; from v0.1.310, v0.1.309, v0.1.307 and v0.1.306 earlier that day, itself from v0.1.253 of 2026-11-20, 53 releases in one move after the quota hold; the mover then named auto-mode allow rules 21, 23 and 34 as older or missing, `automode.py --apply` not run by this seat; v0.1.252 on 2026-11-19, v0.1.251, v0.1.250, v0.1.249 and v0.1.248 earlier that day, v0.1.247 on 2026-11-18, v0.1.244, v0.1.243, v0.1.242, v0.1.240, v0.1.236, v0.1.235 and v0.1.234 earlier that day; v0.1.232 and v0.1.231 on 2026-11-17, v0.1.227 on 2026-11-16) by
   `move-to-tag.py --take`, on the lead's ask for the org move (rule 24 needs v0.1.226 or later; the machine's
   marketplace record already named v0.1.227, so v0.1.226 would have taken it back). The other seats of this clone
   move their own seats. Since the move, this seat keeps the clone's kit pin at the newest release (the lead asked it
@@ -113,7 +113,7 @@ Kit copy: `K=~/.claude/plugins/cache/agent-seat-blueprints/seats/<pinned version
   another client no longer answers the wired run's cooldown). Keep the three sections current with each inbound verdict that
   changes our use. State: waits on kit #767's second half, which client a duty runs on where Codex is missing (their lead's L274).
   The first wired line came on 2026-12-01 (plugin v0.48.26): unknown, `client-missing`, read by hand.
-- **Auto-mode rules**: after the move to v0.1.318 the mover named allow rule 34 as older than the kit's, rules 1, 8, 10 and 24 as needing a refill and rule 35 as missing;
+- **Auto-mode rules**: after the move to v0.1.324 the mover named allow rule 34 as older than the kit's, rules 1, 8, 10 and 24 as needing a refill and rules 35, 36 and 37 as missing;
   `automode.py --apply` writes permission settings and is left to the automode watcher, which applied the last set
   itself on 2026-12-01.
 - The priming's grant still names "appending to an upstream's consumer inbox, uncommitted", a route the compiler's
