@@ -153,3 +153,4 @@ All four read open and unanswered on 2026-11-30.
   of 2026-11-30), so the report may describe a state already gone; #769 says so.
 
 - reflect after 2026-12-09: classes/base/BASE.md as of v0.1.316 (telling a poster to rotate a secret now opens with six red exclamation marks and names what rotating stops).
+- reflect after 2026-12-11: classes/base/BASE.md as of v0.1.330 (rewritten at length; new for this seat: a `done:` or `info:` post names its object first, a post whose answer is awaited opens `wait:`, an item named for a person is a link).
