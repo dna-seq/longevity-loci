@@ -28,7 +28,7 @@ Every upstream release up to today is read and, where it moves our use, taken:
 
 ## Next (written 2026-12-07)
 
-- **Done 2026-12-07 12:05 UTC**: after this session's reload onto plugin v0.48.27, `registry_health` is
+- **Done 2026-12-07 11:00 UTC**: after this session's reload onto plugin v0.48.27, `registry_health` is
   `contract_compatible: true` for test and prod. The lead built `effect_direction` into the export (3efb565, issue 8):
   the next export moves the signature from 997b3356 (13 study rows). The module seat runs its first enrich and rehearsal on 0.10;
   its report goes into the compiler ledger's 0.10.0 verdict ("Not tried: an enrich on 0.10").

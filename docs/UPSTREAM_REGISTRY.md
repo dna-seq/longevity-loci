@@ -52,7 +52,7 @@ from our 2.0.0); the namespace and claim rules; the rules of a `curated` status;
   - *Broke us for some hours:* it floors the trio at 0.10.0, and both instances served format 0.10.0 while our
     plugin (`v0.48.26`) ran 0.9.0: `registry_health` answered `contract_compatible: false` for test and prod at
     2026-12-07 09:05 UTC, every publish, validate, check and download refused with 409. Closed by the plugin's
-    `v0.48.27` the same day: after this session's reload, at 12:05 UTC, `registry_health` answers
+    `v0.48.27` the same day: after this session's reload, at 11:00 UTC, `registry_health` answers
     `contract_compatible: true` for test and prod (server and client format 0.10.0).
   - *What its own upgrade job did to our module on the polygon:* nothing new, read 2026-12-07 with `get_module`:
     still `2.0.1` (2026-11-17, the registry's) and `2.0.0` (2026-11-30, ours, content_signature 997b3356), both
