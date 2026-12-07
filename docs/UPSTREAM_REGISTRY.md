@@ -171,3 +171,5 @@ None yet.
   2026-12-06T23:43:35Z, was not applied. All 48 current versions on the polygon read `would_upgrade`, none `current`:
   the 0.36 sweep's apply has not run there, and when it does it republishes ours as a further patch
   (`docs/UPGRADE.md` at v0.36.0: "every version compiled before 0.10 republishes as a PATCH on the contract gap").
+  **Decided by the lead, 2026-12-07** (0c43dfe): the export writes `unknown` in those cells, 54 rows; `needs_upgrade`
+  is false on every variant row of its scratch export. The next build of `module/` is the module seat's.

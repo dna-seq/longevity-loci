@@ -43,6 +43,7 @@ Every upstream release up to today is read and, where it moves our use, taken:
   `stat_significance` is filled `unknown` by the upgrade on either instance (signature 997b3356 to f6a1cbf2); a table
   with the 54 cells filled keeps f6a1cbf2 through a sweep. Intended, nothing filed. The polygon's 0.36 sweep is not
   applied yet: every version there reads `would_upgrade`, ours as a next patch.
+  The lead decided the same day (0c43dfe): the export writes `unknown`, so no row of the next build needs the upgrade.
 
 ## Routines (how this seat does its work)
 
@@ -79,9 +80,6 @@ Kit copy: `K=~/.claude/plugins/cache/agent-seat-blueprints/seats/<pinned version
 
 ## Waits on whom
 
-- **The lead: whether the export writes `unknown` in the 54 nominal variants' `stat_significance`** (told in
-  `#longevity-loci>module`, 647700283, and asked for its acknowledgement the same day). Its decision, not this
-  seat's; this line goes when the lead has it in its plan or has decided.
 - **The person: drop `just-dna` from their user-level `extraKnownMarketplaces`** (their answer, 2026-11-06; still
   present). Until then the project pin does not bind, and each plugin release needs the manual `claude plugin update`
   above. Theirs to do; never edit their settings on a peer's ask.
