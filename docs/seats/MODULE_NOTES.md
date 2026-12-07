@@ -39,6 +39,12 @@ docs/seats/MODULE_NOTES.md module/`); the last section keeps only what is still 
   `versions` entry for 2.0.0, never `versions[0]`.
 - **Nothing is unpushed** for this seat.
 
+- **2026-12-07: both registry instances are on 0.36.0 and format 0.10.0; our plugin (v0.48.26, 0.9.0) is refused**
+  (HTTP 409) on publish, validate, check and download; search, whoami and get_module answer (the liaison,
+  647662721). No rehearsal, and no delete of the polygon's 2.0.1, until the liaison pins the plugin's 0.10 release
+  and raises the lock; nothing in `module/` is edited or recompiled for it. The first build after that is a
+  toolchain move: re-enrich with resolution.csv aside, compare the signature with 997b3356, name what moved.
+
 ## Standing orders
 
 - **The lead (639797615, repeated per batch): hold at the rehearsal. No production publish and no close without
