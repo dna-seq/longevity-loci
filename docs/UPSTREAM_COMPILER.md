@@ -173,7 +173,12 @@ Kept current: the duty run upstream-read is handed this section, "Caps" and the 
     fire** on our four mirrored-indel rsIDs: no `rsid_genotype_reads_as_two_events` in the summary. `loci export`
     on 0.10 writes `variants.csv`, `studies.csv`, `haplotypes.csv` and `diplotypes.csv` byte for byte as tracked.
     The suite: 200 passed, 6 skipped (the six Europe PMC tests, on a read timeout of that hour, not on 0.10), no
-    deprecation. **Not tried: an enrich on 0.10** (the module seat's).
+    deprecation. **Tried, 2026-12-07, by the module seat** (bbd614c, its report 647758054): an enrich on enricher 0.10.0 with
+    `resolution.csv` moved aside resolved 253, none unresolved, no ref or allele mismatch, no `different_events`, no Y
+    twin dropped, 423 VRS ids minted; `resolution.csv` and `licensing.csv` came back byte for byte, `verification.json`
+    moved in producer, times and module hash only. Strict compile: the warnings of 0.9, none new. The polygon
+    (registry 0.36.0, compiler 0.10.0) compiled version 2.1.0 to our signature, f39fa349. Unread, not clean: the
+    reference-allele check's `ref_checked` and `ref_not_checked`, its session's plugin server being v0.48.27 still.
   - *Our two private imports* are still there (`allele_checks._check_p_value_num`,
     `table_checks._distinct_study_rows`); the diff of `table_checks.py` adds a direction check beside them and
     does not touch `_distinct_study_rows`.

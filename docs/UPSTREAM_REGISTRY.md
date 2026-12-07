@@ -12,7 +12,7 @@ file): `[seat.liaison.watch.registry]` says each new tag.
 
 ## Read mark
 
-**`v0.36.0`** (`38f92f5`, 2026-12-06), read whole from its changelog on 2026-12-07; both instances serve it (registry 0.36.0, format and compiler 0.10.0, read from `/api/v1/version` and `registry_health` on 2026-12-07 at 09:05 UTC). Before it **`v0.35.0`** (`f8c6013`, 2026-11-27), read whole from its changelog on 2026-11-30 with `v0.34.1` to `v0.34.4` (below); both instances serve it (registry 0.35.0, format and compiler 0.9.0, read from `/api/v1/version` on 2026-11-30). Before it **`v0.34.0`** (tagged 2026-11-18, `8c53d21`), read whole (below); `v0.33.1` (2026-11-18, `c965700`), `v0.33.0` (2026-11-18, `da53225`), `v0.32.1` (2026-11-17), `v0.32.0` (2026-11-15), `v0.31.1` (2026-11-13), `v0.31.0` and `v0.30.1` before it. Before it, **`v0.30.0`** (2026-11-12): the release the module seat first ran against, its first rehearsal on the polygon
+**`v0.36.2`** (`256dcfa`, 2026-12-07), read whole from its changelog that day with `v0.36.1` (`140968f`); which version the instances serve was not read again. Before it **`v0.36.0`** (`38f92f5`, 2026-12-06), read whole from its changelog on 2026-12-07; both instances serve it (registry 0.36.0, format and compiler 0.10.0, read from `/api/v1/version` and `registry_health` on 2026-12-07 at 09:05 UTC). Before it **`v0.35.0`** (`f8c6013`, 2026-11-27), read whole from its changelog on 2026-11-30 with `v0.34.1` to `v0.34.4` (below); both instances serve it (registry 0.35.0, format and compiler 0.9.0, read from `/api/v1/version` on 2026-11-30). Before it **`v0.34.0`** (tagged 2026-11-18, `8c53d21`), read whole (below); `v0.33.1` (2026-11-18, `c965700`), `v0.33.0` (2026-11-18, `da53225`), `v0.32.1` (2026-11-17), `v0.32.0` (2026-11-15), `v0.31.1` (2026-11-13), `v0.31.0` and `v0.30.1` before it. Before it, **`v0.30.0`** (2026-11-12): the release the module seat first ran against, its first rehearsal on the polygon
 (`test-longevity-loci/longevitymap@2.0.0`, our 0fa5e77; strict validate and compile green). Tags before it are
 fast-forwarded past, read only by their changelog headings as listed below; nothing here used them.
 
@@ -47,6 +47,12 @@ the local build's; what an instance's own upgrade job does to a module already p
 from our 2.0.0); the namespace and claim rules; the rules of a `curated` status; yank, delete and immutability.
 
 ## Inbound verdicts
+
+- **`v0.36.1`, `v0.36.2`** (2026-12-07; client surface unchanged in both; the duty run could not run, kit #767).
+  - *Nothing for us:* 0.36.1 corrects the first line `registry upgrade` prints about held indel modules, an
+    operator's reading; 0.36.2 makes a lane lookup's gene compare upstream's `gene_key` casefold, which differs from
+    lower case only outside ASCII. Neither moves a dependency (`pyproject.toml`: its own version only), a stored
+    module, or the upgrade planner our Outbound entry read at v0.36.0 (`services/upgrade.py` is not in the diff).
 
 - **`v0.36.0`** (2026-12-06; "upstream 0.10, all three tiers"; client surface unchanged).
   - *Broke us for some hours:* it floors the trio at 0.10.0, and both instances served format 0.10.0 while our

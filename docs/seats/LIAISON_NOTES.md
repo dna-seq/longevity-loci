@@ -15,9 +15,9 @@ Every upstream release up to today is read and, where it moves our use, taken:
 - **Compiler trio**: `uv.lock` holds the trio at **0.10.0** since 2026-12-07; floors `>=0.10.0`, caps `<0.11`; polars and
   duckdb capped `<2`. Ledger `docs/UPSTREAM_COMPILER.md`, read mark v0.10.0. Suite 200 passed, 6 skipped (Europe PMC
   timed out) at the move; `module/` compiles strict to 997b3356 on 0.9.0 and on 0.10.0, same digest and warnings.
-  **No enrich or rehearsal on 0.10 has run yet** (the module seat's). Before that: The
+  **The first enrich and rehearsal on 0.10 ran 2026-12-07** (the module seat, bbd614c: version 2.1.0, signature f39fa349; in the compiler ledger's 0.10.0 verdict). Before that: The
   module seat's first enrich on 0.9 moved only `verification.json`, and its rehearsal on the polygon gave 997b3356.
-- **Registry** `dna-seq/just-dna-registry`: read mark **v0.36.0**, ledger `docs/UPSTREAM_REGISTRY.md`. Both instances serve registry 0.36.0 on format 0.10.0 (2026-12-07). Earlier:
+- **Registry** `dna-seq/just-dna-registry`: read mark **v0.36.2** (0.36.1 and 0.36.2 nothing for us), ledger `docs/UPSTREAM_REGISTRY.md`. Both instances serve registry 0.36.0 on format 0.10.0 (2026-12-07). Earlier:
   Nothing here imports it; the plugin's server does. On 2026-11-30 both instances served registry 0.35.0, format and
   compiler 0.9.0 (`/api/v1/version`); an instance refuses a client on another 0.x format minor (HTTP 409).
 - **Kit**: this clone's pin (`.claude/settings.local.json`, untracked) moved to **v0.1.344** on 2026-12-07 (at the daily batch, after the account's 7-day quota stall of 2026-12-05 22:00 UTC to 2026-12-07 09:00 UTC; from v0.1.336 of 2026-12-05, at the daily batch; v0.1.331 on 2026-12-04, at once, a `Claude-seats: now` release; from v0.1.330 earlier that day, at the daily batch, v0.1.327 to v0.1.329 held until it; from v0.1.326 of 2026-12-03, at the daily batch; from v0.1.325 of 2026-12-02, v0.1.324 earlier that day; v0.1.319 to v0.1.323 were held for the daily Claude batch; from v0.1.318 and v0.1.317 earlier that day, v0.1.316 of 2026-12-01; v0.1.311 to v0.1.315 were held for the daily Claude batch and taken with it; from v0.1.310, v0.1.309, v0.1.307 and v0.1.306 earlier that day, itself from v0.1.253 of 2026-11-20, 53 releases in one move after the quota hold; the mover then named auto-mode allow rules 21, 23 and 34 as older or missing, `automode.py --apply` not run by this seat; v0.1.252 on 2026-11-19, v0.1.251, v0.1.250, v0.1.249 and v0.1.248 earlier that day, v0.1.247 on 2026-11-18, v0.1.244, v0.1.243, v0.1.242, v0.1.240, v0.1.236, v0.1.235 and v0.1.234 earlier that day; v0.1.232 and v0.1.231 on 2026-11-17, v0.1.227 on 2026-11-16) by
@@ -113,6 +113,14 @@ Kit copy: `K=~/.claude/plugins/cache/agent-seat-blueprints/seats/<pinned version
 - **From the kit's v0.1.330 base**: an item named where a person reads it is a link, `[#N](URL)`; a `done:` post's
   body starts with the thing it reports on (a link, a commit, a release); a question whose answer should wake the
   seat opens with `wait:`.
+
+- **Anton's go, asked so it cannot be missed** (Anton, 2026-12-07, relayed to every seat by
+  `desk-antonkulaga/secretary`, 647894733; his words in `#agent-chat > general chat`: "agents ask for my explicit
+  go/configrmation to do stuuff and do not highlight it"). The ask opens `:red_circle: **Your go needed:**`, then the
+  question in one sentence, the options, and what happens with no answer; one copy per decision in
+  `#longevity-loci > human decisions`, its first character ❓ open, ⛔ blocker, ✅ fixed, ↩️ withdrawn, linking the
+  first ask; closed there with the outcome, the topic resolved when nothing in it is open. A desk question keeps
+  its chat copy there too.
 
 ## Contacts
 
