@@ -209,9 +209,10 @@ just-dna-compiler's triage by the liaison, not losses hidden here:
   the study's effect allele increases or decreases the study's own measured trait, never whether that is good. Where a
   study has allele, direction and P but no effect size (D13, D15, D20) and its `trait_efo_id` is one whose increase is
   the longer-lived side (lifespan OBA_VT0005372, parental lifespan EFO_0007796, healthspan EFO_0009762), the export
-  writes `increase` for protective and `decrease` for risk, `effect_size` and `conclusion` empty. Where such a study's
-  trait is another or none (a marker's, a multivariate ageing phenotype), the cell stays empty and `conclusion` says
-  "<allele> on the longer-lived side" (or the shorter-lived), as before 0.10. Where a study has an effect size, the
+  writes `increase` for protective and `decrease` for risk, `effect_size` empty. Where such a study's trait is another
+  or none (a marker's, a multivariate ageing phenotype), the cell stays empty. On both kinds `conclusion` still says
+  "<allele> on the longer-lived side" (or the shorter-lived), as before 0.10: just-dna-lite reads no
+  `effect_direction` (its main, 2026-12-07), and the sentence leaves the rows that state the column once it does. Where a study has an effect size, the
   column is not written: the direction stands in the size's sign, read with `effect_allele` and `effect_unit` (a
   hazard's sign convention, "positive = earlier", is said only in `effect_unit`). The column stands last in
   `studies.csv`, after the reference example's header, which has none.

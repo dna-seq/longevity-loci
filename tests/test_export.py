@@ -165,7 +165,8 @@ def test_direction_without_effect_goes_to_effect_direction(real) -> None:
     """A study with allele, direction and P but no effect size states its direction in 0.10's `effect_direction`, as
     the effect allele's direction on the study's own trait: increase for the longer-lived side of lifespan, parents'
     lifespan or healthspan, decrease for the shorter-lived. Where the trait is none of those (a marker's, or none),
-    the cell stays empty and `conclusion` says the side, as before. A study with an effect size states neither."""
+    the cell stays empty. `conclusion` says the side on both kinds, since the app reads no `effect_direction` yet. A
+    study with an effect size states neither."""
     rows, result = real
     longer_is_more = {"OBA_VT0005372", "EFO_0007796", "EFO_0009762"}  # lifespan, parental lifespan, healthspan
     trend = {Direction.PROTECTIVE: "increase", Direction.RISK: "decrease"}
@@ -177,14 +178,15 @@ def test_direction_without_effect_goes_to_effect_direction(real) -> None:
     for s in sizeless:
         x = written[(s.rsid, s.p_value or "", s.effect_allele)]
         if x["trait_efo_id"] in longer_is_more:
-            assert (x["effect_direction"], x["conclusion"]) == (trend[s.direction], ""), s.rsid
+            assert (x["effect_direction"], x["conclusion"]) == (trend[s.direction], f"{s.effect_allele} on the {side[s.direction]} side"), s.rsid
             stated += 1
         else:
             assert (x["effect_direction"], x["conclusion"]) == ("", f"{s.effect_allele} on the {side[s.direction]} side"), s.rsid
             said += 1
     assert stated and said  # the real tree holds both kinds
     assert sum(1 for x in result.studies if x["effect_direction"]) == stated
-    assert sum(1 for x in result.studies if x["conclusion"]) == said == gap_total(result, Gap.DIRECTION_IN_CONCLUSION)
+    assert sum(1 for x in result.studies if x["conclusion"]) == stated + said
+    assert gap_total(result, Gap.DIRECTION_IN_CONCLUSION) == said
     assert all(x["effect_size"] == "" and x["effect_allele"] for x in result.studies if x["effect_direction"] or x["conclusion"])
     assert {x["effect_direction"] for x in result.studies} <= {"", "increase", "decrease"}
 

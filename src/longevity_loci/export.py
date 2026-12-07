@@ -73,7 +73,7 @@ STUDY_TRAIT: dict[PhenotypeClass, str] = {  # as the reference example's studies
 # trait above is one where more is the longer-lived side (lifespan, parents' lifespan, healthspan), so there a study's
 # protective is `increase` and its risk `decrease`. A marker's trait, or no trait, has no polarity the export knows.
 TREND: dict[Direction, str] = {Direction.PROTECTIVE: "increase", Direction.RISK: "decrease"}
-LONGER_IS_MORE: frozenset[str] = frozenset(STUDY_TRAIT.values())
+LONGER_IS_MORE: frozenset[str] = frozenset({"OBA_VT0005372", "EFO_0007796", "EFO_0009762"})  # named, so a trait added above gets no polarity undecided
 PRIORITY: dict[Tier, str] = {Tier.A: "high", Tier.B: "medium", Tier.C: "low", Tier.D: "low"}
 # Tokens 0.8 computes downstream (tradeoff, the European-only flag, causal and effector confidences, the LD pair):
 # never authored into the module.
@@ -103,7 +103,7 @@ class Gap(StrEnum):
     COMPUTED_TOKEN = "computed token withheld from flags"
     STUDY_NOMINAL = "study nominal written significant, said not genome-wide in statistical_test (0.8 has no nominal; RM434)"
     ONE_SIDED = "study p_one_sided: no column, written into statistical_test"
-    DIRECTION_IN_CONCLUSION = ("study direction (no effect size) written into conclusion, not effect_direction: "
+    DIRECTION_IN_CONCLUSION = ("study direction (no effect size) written into conclusion only, not effect_direction: "
                                "its trait is none whose increase the export knows to be the longer-lived side")
     DIRECTION_BY_EFFECT = ("study direction not written: it stands in effect_size's sign, read with "
                            "effect_allele and effect_unit (a hazard's sign convention is said only in effect_unit)")
@@ -300,10 +300,11 @@ def _study_row(s: Study, note: Note, out: Export, locus: Locus | None = None, ma
     conclusion = trend = None
     if s.direction is not None:
         if s.effect_size is None and s.effect_allele and s.direction in SIDE:
+            # just-dna-lite reads no effect_direction yet (2026-12-07), so the sentence stays beside the column
+            conclusion = f"{s.effect_allele} on the {SIDE[s.direction]} side"
             if trait in LONGER_IS_MORE:
                 trend = TREND[s.direction]
             else:
-                conclusion = f"{s.effect_allele} on the {SIDE[s.direction]} side"
                 out.gap(Gap.DIRECTION_IN_CONCLUSION, s.phenotype_class.value)
         elif s.effect_size is not None and s.effect_allele:
             out.gap(Gap.DIRECTION_BY_EFFECT)
