@@ -67,7 +67,7 @@ Kit copy: `K=~/.claude/plugins/cache/agent-seat-blueprints/seats/<pinned version
   (`sh $K/bin/wt.sh deps/DATE`), `uv lock --upgrade`, the suite with `-W default` on both locks, fast-forward `main`,
   `uv sync` in the clone, remove the worktree, `nightly.py done deps --seat longevity-loci/liaison`.
 - **Daily line**: `$W send liaison '#longevity-loci>daily' "..."`, at most 150 characters, only on a day with landed
-  work (last: 2026-12-02, the deps bump and plugin v0.48.26).
+  work (last: 2026-12-07, just-dna 0.10 and the registry question closed).
 - **Commits**: `git commit -q -m "...\n\nSeat: liaison\n\nCo-Authored-By: ..." --only -- <paths>` (`-m` before
   `--only --`), then `git pull -q --ff-only; git push -q origin main`. Ledger edits by a short script asserting each
   replaced string occurs once.
