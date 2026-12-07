@@ -52,6 +52,7 @@ STUDY_COLUMNS: tuple[str, ...] = (
     "effect_measure", "effect_unit", "p_value", "p_value_num", "sample_size", "sample_unit", "n_cases", "age_min",
     "age_max", "age_of", "stratum", "stratum_level", "ancestry", "population", "study_design", "statistical_test",
     "conclusion", "provenance_quote", "curator", "stat_significance", "chrom", "start", "ref",
+    "effect_direction",  # format 0.10 (the compiler's RM435); after the reference example's header, which lacks it
 )
 QUOTE_COLUMNS: tuple[str, ...] = ("rsid", "pmid", "doi", "note", "quote_id", "reading", "depth", "quote_absent")
 # D33: a locus scored as pairs of named versions (APOE's ε pairs), in 0.8's tables and its column names.
@@ -68,6 +69,11 @@ STUDY_TRAIT: dict[PhenotypeClass, str] = {  # as the reference example's studies
     PhenotypeClass.EXTREME_SURVIVAL_CC: "OBA_VT0005372",
     PhenotypeClass.OWN_SURVIVAL: "OBA_VT0005372",
 }
+# `effect_direction` is the effect allele's direction on the study's measured trait, never on lifespan as such. Each
+# trait above is one where more is the longer-lived side (lifespan, parents' lifespan, healthspan), so there a study's
+# protective is `increase` and its risk `decrease`. A marker's trait, or no trait, has no polarity the export knows.
+TREND: dict[Direction, str] = {Direction.PROTECTIVE: "increase", Direction.RISK: "decrease"}
+LONGER_IS_MORE: frozenset[str] = frozenset(STUDY_TRAIT.values())
 PRIORITY: dict[Tier, str] = {Tier.A: "high", Tier.B: "medium", Tier.C: "low", Tier.D: "low"}
 # Tokens 0.8 computes downstream (tradeoff, the European-only flag, causal and effector confidences, the LD pair):
 # never authored into the module.
@@ -97,10 +103,11 @@ class Gap(StrEnum):
     COMPUTED_TOKEN = "computed token withheld from flags"
     STUDY_NOMINAL = "study nominal written significant, said not genome-wide in statistical_test (0.8 has no nominal; RM434)"
     ONE_SIDED = "study p_one_sided: no column, written into statistical_test"
-    DIRECTION_IN_CONCLUSION = "study direction (no effect size) written into conclusion: no direction column"
-    DIRECTION_BY_EFFECT = ("study direction not written: no column; it stands in effect_size's sign, read with "
+    DIRECTION_IN_CONCLUSION = ("study direction (no effect size) written into conclusion, not effect_direction: "
+                               "its trait is none whose increase the export knows to be the longer-lived side")
+    DIRECTION_BY_EFFECT = ("study direction not written: it stands in effect_size's sign, read with "
                            "effect_allele and effect_unit (a hazard's sign convention is said only in effect_unit)")
-    DIRECTION_UNWRITTEN = "study direction not written: no column, and no effect size or allele to carry it"
+    DIRECTION_UNWRITTEN = "study direction not written: no effect size or allele to carry it"
     TRAIT_UNMAPPED = "study trait_efo_id empty: the reference example names no trait for its phenotype_class"
     DERIVED_EFFECT = "study effect derived, not printed: effect_unit says so in the lead's sentence"
     COX_BAND_CASES = "study n_cases withheld: a Cox model's age-band row counts events, not cases"
@@ -287,11 +294,17 @@ def _study_row(s: Study, note: Note, out: Export, locus: Locus | None = None, ma
         out.gap(Gap.ONE_SIDED)
     if s.statistical_test:
         tests.append(s.statistical_test)
-    conclusion = None
+    trait = marker if marker and s.phenotype_class is PhenotypeClass.BIOMARKER else STUDY_TRAIT.get(s.phenotype_class)
+    if trait is None:
+        out.gap(Gap.TRAIT_UNMAPPED, s.phenotype_class.value)
+    conclusion = trend = None
     if s.direction is not None:
         if s.effect_size is None and s.effect_allele and s.direction in SIDE:
-            conclusion = f"{s.effect_allele} on the {SIDE[s.direction]} side"
-            out.gap(Gap.DIRECTION_IN_CONCLUSION)
+            if trait in LONGER_IS_MORE:
+                trend = TREND[s.direction]
+            else:
+                conclusion = f"{s.effect_allele} on the {SIDE[s.direction]} side"
+                out.gap(Gap.DIRECTION_IN_CONCLUSION, s.phenotype_class.value)
         elif s.effect_size is not None and s.effect_allele:
             out.gap(Gap.DIRECTION_BY_EFFECT)
         else:
@@ -304,9 +317,6 @@ def _study_row(s: Study, note: Note, out: Export, locus: Locus | None = None, ma
     if n_cases is not None and s.study_design in COX and (s.age_min is not None or s.age_max is not None):
         n_cases = None
         out.gap(Gap.COX_BAND_CASES)
-    trait = marker if marker and s.phenotype_class is PhenotypeClass.BIOMARKER else STUDY_TRAIT.get(s.phenotype_class)
-    if trait is None:
-        out.gap(Gap.TRAIT_UNMAPPED, s.phenotype_class.value)
     quote = None
     if s.quote is None:
         out.gap(Gap.QUOTE_ABSENT, s.quote_absent.value if s.quote_absent else "")
@@ -322,7 +332,7 @@ def _study_row(s: Study, note: Note, out: Export, locus: Locus | None = None, ma
         "age_of": s.age_of, "stratum": s.stratum, "stratum_level": s.stratum_level, "ancestry": list(s.ancestry),
         "population": s.population, "study_design": s.study_design, "statistical_test": "; ".join(tests) or None,
         "conclusion": conclusion, "provenance_quote": quote, "curator": s.curator, "stat_significance": sig,
-        **_locus(locus),
+        **_locus(locus), "effect_direction": trend,
     }
     for k in READER_CELLS:
         values[k] = reader_text(values[k], names)

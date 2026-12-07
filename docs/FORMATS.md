@@ -205,11 +205,16 @@ just-dna-compiler's triage by the liaison, not losses hidden here:
   no direction is claimed, since some nominal studies are direction unknown or derived reads, D37.13). Never `unknown`
   for a known P. A nominal variant (8-IL6R today) leaves `stat_significance` empty: a variant row has no
   `statistical_test` to say it is not genome-wide.
-- **A study's direction (S148; the compiler's RM435, an `effect_direction` column, increase or decrease, due in a
-  minor release).** Until it ships, 0.8 has no study-level direction beside `effect_allele`. Where a study has an
-  effect size, the direction stands in its sign, read with `effect_allele` and `effect_unit` (a hazard's sign
-  convention, "positive = earlier", is said only in `effect_unit`). Where it has allele, direction and P but no effect size
-  (D13, D15, D20), `conclusion` says "<allele> on the longer-lived side" (or the shorter-lived), `effect_size` empty.
+- **A study's direction (S148; the compiler's RM435, `effect_direction`, in format 0.10).** The column says whether
+  the study's effect allele increases or decreases the study's own measured trait, never whether that is good. Where a
+  study has allele, direction and P but no effect size (D13, D15, D20) and its `trait_efo_id` is one whose increase is
+  the longer-lived side (lifespan OBA_VT0005372, parental lifespan EFO_0007796, healthspan EFO_0009762), the export
+  writes `increase` for protective and `decrease` for risk, `effect_size` and `conclusion` empty. Where such a study's
+  trait is another or none (a marker's, a multivariate ageing phenotype), the cell stays empty and `conclusion` says
+  "<allele> on the longer-lived side" (or the shorter-lived), as before 0.10. Where a study has an effect size, the
+  column is not written: the direction stands in the size's sign, read with `effect_allele` and `effect_unit` (a
+  hazard's sign convention, "positive = earlier", is said only in `effect_unit`). The column stands last in
+  `studies.csv`, after the reference example's header, which has none.
 
 The export also names, without changing either value, a study whose `p_value` and `p_value_num` disagree by more
 than 1 % (the compiler's check, an error under strict), and two analyses of one article that no narrowing cell

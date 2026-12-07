@@ -161,19 +161,32 @@ def test_nominal_is_significant_and_said(real) -> None:
     assert others == held and "unknown" not in others
 
 
-def test_direction_without_effect_goes_to_conclusion(real) -> None:
-    """The lead's rule: a study with allele, direction and P but no effect size writes its direction into
-    `conclusion`, effect_size empty; one with an effect size leaves conclusion empty (the sign is the effect's)."""
+def test_direction_without_effect_goes_to_effect_direction(real) -> None:
+    """A study with allele, direction and P but no effect size states its direction in 0.10's `effect_direction`, as
+    the effect allele's direction on the study's own trait: increase for the longer-lived side of lifespan, parents'
+    lifespan or healthspan, decrease for the shorter-lived. Where the trait is none of those (a marker's, or none),
+    the cell stays empty and `conclusion` says the side, as before. A study with an effect size states neither."""
     rows, result = real
+    longer_is_more = {"OBA_VT0005372", "EFO_0007796", "EFO_0009762"}  # lifespan, parental lifespan, healthspan
+    trend = {Direction.PROTECTIVE: "increase", Direction.RISK: "decrease"}
     side = {Direction.PROTECTIVE: "longer-lived", Direction.RISK: "shorter-lived"}
-    expected = Counter((s.rsid, s.p_value or "", f"{s.effect_allele} on the {side[s.direction]} side")
-                       for r in rows for s in r.studies
-                       if s.effect_size is None and s.effect_allele and s.direction in side)
-    assert expected
-    got = Counter((x["rsid"], x["p_value"], x["conclusion"]) for x in result.studies if x["conclusion"])
-    assert got == expected
-    assert all(x["effect_size"] == "" for x in result.studies if x["conclusion"])
-    assert gap_total(result, Gap.DIRECTION_IN_CONCLUSION) == sum(expected.values())
+    sizeless = [s for r in rows for s in r.studies if s.effect_size is None and s.effect_allele and s.direction in side]
+    assert sizeless
+    written = {(x["rsid"], x["p_value"], x["effect_allele"]): x for x in result.studies if x["effect_size"] == "" and x["effect_allele"]}
+    stated = said = 0
+    for s in sizeless:
+        x = written[(s.rsid, s.p_value or "", s.effect_allele)]
+        if x["trait_efo_id"] in longer_is_more:
+            assert (x["effect_direction"], x["conclusion"]) == (trend[s.direction], ""), s.rsid
+            stated += 1
+        else:
+            assert (x["effect_direction"], x["conclusion"]) == ("", f"{s.effect_allele} on the {side[s.direction]} side"), s.rsid
+            said += 1
+    assert stated and said  # the real tree holds both kinds
+    assert sum(1 for x in result.studies if x["effect_direction"]) == stated
+    assert sum(1 for x in result.studies if x["conclusion"]) == said == gap_total(result, Gap.DIRECTION_IN_CONCLUSION)
+    assert all(x["effect_size"] == "" and x["effect_allele"] for x in result.studies if x["effect_direction"] or x["conclusion"])
+    assert {x["effect_direction"] for x in result.studies} <= {"", "increase", "decrease"}
 
 
 def test_every_cell_parses_in_08(tree) -> None:

@@ -141,7 +141,8 @@ verdicts only.
   watcher `dashboard` keeps posted; `--left` prints only the unblocked seed loci with no row, the `queue` count by which the
   watchdog wakes the lead and the curator when idle 2 h with work left (kit D200).
 - `uv run loci export [OUTDIR]`: the rows projected onto just-dna-format 0.8's `variants.csv` and `studies.csv`
-  (default `module/`), with `quote_sources.csv`; what 0.8 has no place for is listed by reason with a count
+  (default `module/`), with `quote_sources.csv` and, from format 0.10, a study's `effect_direction` where it
+  has a direction and no effect size; what the format has no place for is listed by reason with a count
   (docs/FORMATS.md, "Export").
 - `uv run loci sweep queries`: the queries a sweep sends, built from `scout/SEARCHES.md` and nothing sent: each
   name the ledger's marked section runs, with its text read from the ledger's own items, the composed ones built, and
