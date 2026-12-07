@@ -46,6 +46,10 @@ All four read open and unanswered on 2026-11-30.
 
 ## Waiting on upstream
 
+- Both registry instances serve format 0.10.0 since 2026-12-07; our plugin is on 0.9.0, so publish, validate, check
+  and download are refused (HTTP 409) until the plugin's 0.10 release. The liaison takes the tag, raises the lock and
+  reports the module's strict compile and signature on 0.10 in the ledger. Mine after its verdict: if the signature
+  moves, RM2's spec in just-dna-lite's pull request 37 and the state board follow; if not, nothing.
 - The registry's upgrade job on the test instance wrote `unknown` into the 54 `stat_significance` cells our export
   leaves empty and published that as 2.0.1; no authored value moved (docs/UPSTREAM_REGISTRY.md, Outbound; the
   liaison asked whether production does the same). Mine once they answer: whether `loci export` writes `unknown`
