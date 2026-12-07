@@ -5,57 +5,42 @@ The module seat's whole working state, rewritten 2026-11-16 for the move to anot
 priming `docs/seats/MODULE.md`, `CLAUDE.md` and the base. The history of every build is in git (`git log --
 docs/seats/MODULE_NOTES.md module/`); the last section keeps only what is still worth reading.
 
-## Now (2026-12-01)
+## Now (2026-12-07)
 
-- **Holding at the batch-eighteen content, rehearsed again on the 0.9 toolchain** (plugin v0.48.25, trio 0.9.0,
-  6d5d834 by the liaison; pinned on to v0.48.26, d18c289, 2026-12-01: enrich lists dropped Y twins of
-  pseudoautosomal rsIDs, and resolution.csv has no X or Y row, so nothing moves). `test-longevity-loci/longevitymap@2.0.0` is on the registry's **test instance only**
-  (the polygon, https://module-polygon.just-dna.life), created 2026-11-30T23:30:48Z, compiled there by
-  just-dna-compiler 0.9.0, content_signature
-  `sha256:997b3356f554793d149cc9c2f128dd8115741f96255605891826f7d658b1c024`, equal to the local compile's and to
-  the 0.8 builds' (9d87300, 125b2f2 by the lead).
-- **What the 0.9 run showed**: the export is byte-equal to the tracked tables (also after d913fd1's prose in rows
-  135 and 38). A full re-enrichment with `resolution.csv` moved aside (enricher 0.9.0, 253 resolved, none
-  unresolved, no ref or allele mismatch, no `different_events`) gave back `resolution.csv` and `licensing.csv`
-  byte for byte; only `verification.json` moved (the producer, and ClinVar's superseding release now
-  clinvar_2026-11-29). The enricher's count reads 253 where the changelog said 245 under 0.8.8: the table is the
-  same, so it is the count's definition, not looked into. Strict compile green: 513 variant rows, 697 studies, 6
-  haplotypes, 12 diplotypes; 20 `vrs_id_unverifiable` (carried), `module_not_closed`, one recorded finding
-  (dataset_currency, ClinVar).
-- **What it holds**: 172 rows (A 15, B 75, C 44, D 38). Curation is done, the queue is empty; RM2
-  (just-dna-lite#37, which carries 997b3356) is the lead's.
-- **The polygon's 2.0.1 is still up and still its `latest_version`**: the registry's own upgrade job made it,
-  2026-11-17T01:40:56Z. Its changelog, verbatim: "Automated upgrade of 2.0.0: back-populated the 0.3 axes for 54
-  variant row(s): rewrote stat_significance on 54 row(s); added column(s) clin_sig, pathogenic, benign, empty
-  where the spec said nothing." Batch seventeen's content (studies.csv and spec byte-equal to 3ee0bbb's) with a
-  variants.csv the server rewrote, content_signature 01379ffd; not in `published.json`, rightly. The liaison
-  asked the registry's liaison about it (644901230: would production rewrite an authored stat_significance),
-  so it stays as their reproduction; **delete it once that is answered**, or at the next rehearsal after. **Which
-  54 cells, read 2026-12-01** (2.0.1 downloaded from the polygon, its variants.csv against 3ee0bbb's): exactly the
-  54 rows whose `stat_significance` we left empty (18 rsIDs, three genotype rows each), each now `unknown`; no
-  filled cell (suggestive 87, significant 339, not_significant 9) moved, no other column differs, and the three
-  added columns are empty on all 489 rows. So the upgrade wrote `unknown` into blanks, it did not overwrite an
-  authored value. Told to the liaison. Still open for the registry: whether production does the same. Step 7 reads the
-  `versions` entry for 2.0.0, never `versions[0]`.
+- **Version 2.1.0 is built on just-dna 0.10.0 and rehearsed.** `test-longevity-loci/longevitymap@2.1.0` is on the
+  registry's **test instance only** (the polygon, https://module-polygon.just-dna.life), created
+  2026-12-07T14:10:29Z, compiled there by the registry's 0.10.0, content_signature
+  `sha256:f39fa349b193a3c9ce5292ae7d14835508392ae8c2c5319df6dcafb6d3b21770`, equal to the local compile's and to
+  the lead's scratch figure. It is the only version there: 2.0.0 and the registry's own 2.0.1 were deleted after
+  2.1.0 was read back. A patch the registry's 0.36 sweep mints later is the registry's, to name, not to chase.
+- **What moved against 2.0.0 (997b3356)**, checked column by column on the export: `unknown` in the 54
+  `variants.csv` rows whose `stat_significance` was empty (0c43dfe), and a new `studies.csv` column
+  `effect_direction` filled on 13 studies (3efb565; 12 increase, 1 decrease: rs10455872 at 29030599). Nothing
+  else: no row, genotype, state or conclusion. On the tracked 2.0.0 content the 0.10 signature was still
+  997b3356, so the toolchain moved nothing by itself. The version field does not enter the signature.
+- **The compiled output, read for the lead (647684008)**: `studies.parquet` carries `effect_direction` on the same
+  13 (rsid, pmid) pairs with the same values as `studies.csv` (set equality), null on the other 684;
+  `weights.parquet` reads `unknown` on 54 rows (significant 360, suggestive 90, not_significant 9).
+  `study_effect_direction_withheld` 0.
+- **The first enrich on 0.10** (resolution.csv moved aside; enricher 0.10.0, run by the plugin's server at
+  v0.48.27, so without v0.48.28's `ref_checked` and `ref_not_checked`): 253 resolved, none unresolved, no ref or
+  allele mismatch, no `different_events`, no Y twin dropped, 423 VRS ids minted. `answer_usage`: dbSNP
+  Build250306-1408.1, stored 0, live 245, and 22 seqrepo lines all live. `resolution.csv` and `licensing.csv`
+  (three rows) came back byte for byte; only `verification.json` moved (producer, times, the module hash). Strict
+  compile green: 513 variant rows, 697 studies, 6 haplotypes, 12 diplotypes, 3 sources; 20 `vrs_id_unverifiable`
+  (carried), `module_not_closed`, one recorded finding (dataset_currency). No warning new on 0.10.
+- **What it holds**: 172 rows (A 15, B 75, C 44, D 38). Curation is done, the queue is empty. RM2
+  (https://github.com/dna-seq/just-dna-lite/pull/37) still carries 2.0.0 at 997b3356; whether it takes 2.1.0 is
+  the lead's.
+- **`module_spec.yaml` says 2.1.0** (the field and the header comment), logged with `record_override`. That
+  tool keeps one record per (file, field): the first call replaced the 2026-11-10 record of the title in
+  `provenance.json`, so the record now names both the title default (D3) and the version. `logs/authoring.log`
+  keeps all three lines.
+- **`JMC_TRACE=0` before a command does not stop the trace hook** (it reads the session's environment, "where
+  the host runs"): the export left `module/logs/trace/2026-12-07-3afa6d22.jsonl`, untracked. Moved out of
+  `module/` before the compile and the publish, so it did not ship. Told to the liaison. Until the variable is in
+  the session's settings: after every Bash write into `module/`, look for `logs/trace` and move it out.
 - **Nothing is unpushed** for this seat.
-
-- **2026-12-07: both registry instances are on 0.36.0 and format 0.10.0; our plugin (v0.48.26, 0.9.0) is refused**
-  (HTTP 409) on publish, validate, check and download; search, whoami and get_module answer (the liaison,
-  647662721). No rehearsal, and no delete of the polygon's 2.0.1, until the liaison pins the plugin's 0.10 release
-  and raises the lock; nothing in `module/` is edited or recompiled for it. The first build after that is a
-  toolchain move: re-enrich with resolution.csv aside, compare the signature with 997b3356, name what moved.
-
-- **Next, not started (stopped by the usage limit, 2026-12-07 ~12:30 UTC)**: the build on 0.10. This session's
-  plugin is v0.48.27 and `registry_health` test reads `contract_compatible: true`. One regeneration carries the
-  lead's two export changes (3efb565 `effect_direction` on 13 studies; 0c43dfe `unknown` in the 54 blank
-  `stat_significance` cells); the lead's scratch copy gave signature f39fa349, strict validation green, compile and
-  enrich not run. The lead: a new minor version, not 2.0.0 (just-dna-lite's pull request stays at 997b3356), the
-  version this seat's: take 2.1.0 in module_spec.yaml (its header comment too), `module-revise` read first. Then
-  the routine from step 1, enrich with resolution.csv moved aside (first enrich on 0.10: read `answer_usage`,
-  check licensing.csv keeps its three rows), read the compiled output for the 13 rsIDs with `effect_direction`
-  (the lead's ask, 647684008), publish 2.1.0 to test. The polygon's 2.0.1 no longer waits on an answer (the
-  liaison, 46e65e7): delete it and 2.0.0 in that rehearsal; the registry's 0.36 sweep may mint a patch of the
-  latest there.
 
 ## Standing orders
 
@@ -82,7 +67,7 @@ docs/seats/MODULE_NOTES.md module/`); the last section keeps only what is still 
 ## Waits on whom
 
 - **The person**:
-  - production publish of 2.0.0;
+  - production publish (2.0.0 is what just-dna-lite's pull request carries; 2.1.0 is the rehearsed build);
   - closing the module (`close_module`);
   - a licence for `module_spec.yaml` (left out until they name one);
   - **APOE (desk #90)**: drop the ε-pair tables (haplotypes.csv, diplotypes.csv) and point to the published APOE
@@ -92,7 +77,7 @@ docs/seats/MODULE_NOTES.md module/`); the last section keeps only what is still 
     variants.csv row, kept in studies.parquet with no warning). Unchecked; this seat runs the app only on an ask.
     Say so in every rehearsal report.
 - **The lead**: the next batch's close, which triggers the next rebuild. No batch is open now.
-- **The registry**: both instances serve 0.35.0 on format 0.9.0 (the liaison, 2026-11-30). Since v0.32 `curated` counts only a
+- **The registry**: both instances serve 0.36.0 on format 0.10.0 (2026-12-07). Since v0.32 `curated` counts only a
   verified review by someone with no role on the namespace, so we cannot mark our own module curated. The polygon
   runs an automated upgrade that mints a patch version (Now, above).
 
@@ -101,23 +86,25 @@ docs/seats/MODULE_NOTES.md module/`); the last section keeps only what is still 
 1. `git pull --ff-only` (its "Cannot fast-forward to multiple branches" is harmless); `uv run loci check rows`.
 2. `git status`: **no uncommitted row edits in the tree.** The clone is shared and the export reads the working
    tree, so a curator's uncommitted edit rides along (it happened once, at 7040f7d).
-3. `JMC_TRACE=0 uv run loci export` (writes `module/`; since plugin v0.48.15 the trace hook also catches Bash writes, so
-   without the variable this session leaves `module/logs/trace/*.jsonl`, tracked and shipped). Read its summary of what 0.8 has no place for, against the last
+3. `uv run loci export` (writes `module/`; the plugin's trace hook catches Bash writes and a `JMC_TRACE=0` prefix
+   does not stop it, see Now: move `module/logs/trace/` out before the compile, or it ships). Read its summary of what 0.8 has no place for, against the last
    build's; a moved count is a row change to name in the report.
-4. Remove the previous build output (a `2.0.0` folder on the data volume, outside the repo).
+4. Remove the previous build output (the version's folder on the data volume, outside the repo).
 5. `enrich_module` on `module/` (runs a few minutes in the background), then `compile_module` strict into that
    folder. Read `warnings_summary`, `carried`, `actionable`, `resolution_subjects`, `fully_resolved`.
-6. `registry_delete_version` test-longevity-loci/longevitymap@2.0.0 on target test, then `registry_publish` (target
-   test, a changelog continuing the last). The tool's returned receipt is stale: ignore it.
+6. Same version again: `registry_delete_version` it on target test, then `registry_publish` (target test, a
+   changelog continuing the last). A new version: publish first, read it back (step 7), then delete the old ones.
+   The publish appends its own entry to `published.json` with `owner` null and its own clock: correct both.
 7. Verify by GET `https://module-polygon.just-dna.life/api/v1/modules/test-longevity-loci/longevitymap`:
-   the `versions` entry for 2.0.0 (not `versions[0]`, see Now): its `content_signature` must equal the local compile's; `artifact_digest` differs every time (the
+   the `versions` entry for the version published (not `versions[0]`): its `content_signature` must equal the local compile's; `artifact_digest` differs every time (the
    server recompiles with its own toolchain) and that is expected. `latest_manifest.published_at` is the time.
-8. `module/published.json`: set `deleted_at` on the last entry to the new published_at, append the new entry
+8. `module/published.json`: set `deleted_at` on the entry deleted (the delete's own time), append the new entry
    (target, canonical_id, namespace, name, version, owner `longevity-loci`, artifact_digest and content_signature
    from the registry, registry_url, published_at).
 9. A line in this file; `git commit --only -- module/variants.csv module/studies.csv module/quote_sources.csv
    module/resolution.csv module/verification.json module/published.json module/haplotypes.csv
-   module/diplotypes.csv docs/seats/MODULE_NOTES.md` (wait out `.git/index.lock` first), push.
+   module/diplotypes.csv docs/seats/MODULE_NOTES.md` (and `module/module_spec.yaml`, `module/provenance.json`,
+   `module/logs/authoring.log`, `docs/CHANGELOG.md` when they moved) (wait out `.git/index.lock` first), push.
 10. Reply to the lead: counts, warnings and anything new, the content_signature, the app-display line.
 
 **Trial builds** (rows landed, batch not closed): copy `module/` to the scratchpad, `uv run loci export DIR`,
@@ -151,8 +138,8 @@ eleven's was 101's proxy allele).
 
 ## Toolchain and registry
 
-- **Since 2026-12-01: plugin v0.48.25, the trio at 0.9.0, both registries on 0.35.0 and format 0.9.0; kit
-  v0.1.306.** The two entries below are history.
+- **Since 2026-12-07: plugin pinned v0.48.28 (this session's server still ran v0.48.27), the trio at 0.10.0, both
+  registries on 0.36.0 and format 0.10.0; kit v0.1.344.** The entries below are history.
 - Plugin `just-module-creator` pinned by the liaison at v0.48.13 (96ad6e1, 2026-11-17; enricher 0.8.7, format and
   compiler 0.8.6). New in it: `registry_publish` refuses a spec whose module_spec.yaml names another name or version
   than the publish (ours: longevitymap 2.0.0, matching); the log check reads every shipped `logs/` file. The
@@ -198,6 +185,7 @@ eleven's was 101's proxy allele).
 | 17 (second signals) | 12c673f | 489 | 679 | aebf5e38 |
 | 18 (the sweep's rows, D43; by the lead) | 95db966 | 513 | 697 | 997b3356 |
 | 18 again, on just-dna 0.9.0 | d913fd1 | 513 | 697 | 997b3356 |
+| 2.1.0, on just-dna 0.10.0 (effect_direction, unknown) | aca8de6 | 513 | 697 | f39fa349 |
 
 The APOE probe `test_apoe_probe@0.0.1` was published and deleted (desk #307 settled). The legacy v1.2.0 on
 production (528 rsIDs, 671 studies, compiled on 0.7.0) is R-LEGACY-1's research-view layer, not built into 2.0.0.
