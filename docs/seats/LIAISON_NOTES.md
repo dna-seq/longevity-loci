@@ -19,11 +19,36 @@ Every upstream release up to today is read and, where it moves our use, taken:
 - **Registry** `dna-seq/just-dna-registry`: read mark **v0.35.0**, ledger `docs/UPSTREAM_REGISTRY.md`.
   Nothing here imports it; the plugin's server does. On 2026-11-30 both instances served registry 0.35.0, format and
   compiler 0.9.0 (`/api/v1/version`); an instance refuses a client on another 0.x format minor (HTTP 409).
-- **Kit**: this clone's pin (`.claude/settings.local.json`, untracked) moved to **v0.1.331** on 2026-12-04 (at once, a `Claude-seats: now` release; from v0.1.330 earlier that day, at the daily batch, v0.1.327 to v0.1.329 held until it; from v0.1.326 of 2026-12-03, at the daily batch; from v0.1.325 of 2026-12-02, v0.1.324 earlier that day; v0.1.319 to v0.1.323 were held for the daily Claude batch; from v0.1.318 and v0.1.317 earlier that day, v0.1.316 of 2026-12-01; v0.1.311 to v0.1.315 were held for the daily Claude batch and taken with it; from v0.1.310, v0.1.309, v0.1.307 and v0.1.306 earlier that day, itself from v0.1.253 of 2026-11-20, 53 releases in one move after the quota hold; the mover then named auto-mode allow rules 21, 23 and 34 as older or missing, `automode.py --apply` not run by this seat; v0.1.252 on 2026-11-19, v0.1.251, v0.1.250, v0.1.249 and v0.1.248 earlier that day, v0.1.247 on 2026-11-18, v0.1.244, v0.1.243, v0.1.242, v0.1.240, v0.1.236, v0.1.235 and v0.1.234 earlier that day; v0.1.232 and v0.1.231 on 2026-11-17, v0.1.227 on 2026-11-16) by
+- **Kit**: this clone's pin (`.claude/settings.local.json`, untracked) moved to **v0.1.344** on 2026-12-07 (at the daily batch, after the account's 7-day quota stall of 2026-12-05 22:00 UTC to 2026-12-07 09:00 UTC; from v0.1.336 of 2026-12-05, at the daily batch; v0.1.331 on 2026-12-04, at once, a `Claude-seats: now` release; from v0.1.330 earlier that day, at the daily batch, v0.1.327 to v0.1.329 held until it; from v0.1.326 of 2026-12-03, at the daily batch; from v0.1.325 of 2026-12-02, v0.1.324 earlier that day; v0.1.319 to v0.1.323 were held for the daily Claude batch; from v0.1.318 and v0.1.317 earlier that day, v0.1.316 of 2026-12-01; v0.1.311 to v0.1.315 were held for the daily Claude batch and taken with it; from v0.1.310, v0.1.309, v0.1.307 and v0.1.306 earlier that day, itself from v0.1.253 of 2026-11-20, 53 releases in one move after the quota hold; the mover then named auto-mode allow rules 21, 23 and 34 as older or missing, `automode.py --apply` not run by this seat; v0.1.252 on 2026-11-19, v0.1.251, v0.1.250, v0.1.249 and v0.1.248 earlier that day, v0.1.247 on 2026-11-18, v0.1.244, v0.1.243, v0.1.242, v0.1.240, v0.1.236, v0.1.235 and v0.1.234 earlier that day; v0.1.232 and v0.1.231 on 2026-11-17, v0.1.227 on 2026-11-16) by
   `move-to-tag.py --take`, on the lead's ask for the org move (rule 24 needs v0.1.226 or later; the machine's
   marketplace record already named v0.1.227, so v0.1.226 would have taken it back). The other seats of this clone
   move their own seats. Since the move, this seat keeps the clone's kit pin at the newest release (the lead asked it
   through the move; no tooling seat here), by `move-to-tag.py --take`, then posts in `#longevity-loci>move`.
+
+## Next (written 2026-12-07, before a reset)
+
+Unread, and the first work of the next session, in this order:
+
+- **Compiler trio 0.10.0** (PyPI 2026-12-06 16:47 UTC; tag v0.10.0 at 7221b38f; watcher lines `upstream-index` and
+  `compiler`, each duty run unknown). The compiler's liaison, relayed by the desk's secretary (647597132): a 0.9
+  reader refuses a 0.10-built module (six new warning codes, a `gene_validity` row graded provisional, the
+  `hla_allele_assignment` check); raise the format first, then compiler and enricher; polars floor stays `>=1.42`;
+  the upgrade note is the compiler's `docs/INTEGRATION_0_10.md`. Nothing asked of us; the cap is ours. Our caps are
+  `<0.10` and **our lock follows the plugin's lock**, so: read the changelog diff v0.9.0..v0.10.0 and the
+  integration note against the ledger's "What this repository uses", write the inbound verdict, move the read
+  mark, tell the lead and module seat what 0.10 brings (RM435, `effect_direction` on the study row, was in its
+  scope: if shipped, the export can stop writing direction into `conclusion`). Do not raise the floors until the
+  plugin's own lock is on 0.10.
+- **Registry v0.36.0** (tag at 38f92f5, "upstream 0.10 adoption"): the same reading into its ledger; then
+  `registry_health` for which version and format each instance serves (an instance refuses a client on another
+  0.x format minor, so a polygon or production on 0.10 with our plugin on 0.9 stops the module seat's rehearsals).
+- **The plugin**: check its clone for a tag past v0.48.26 that adopts 0.10 (`git fetch --tags`); the watcher's
+  lines were held by the quota stall and may have been squashed.
+- **The registry's 2.0.1 answer**: the lead's 04ddd21 says the test registry's 2.0.1 is explained; read
+  `docs/seats/LEAD_NOTES.md` and the `#agent-chat > upstream just-dna-registry` thread, then close or keep the
+  entry under "Waits on whom" and the ledger's Outbound.
+- **The weekly deps bump** was due Thursday 2026-12-03 and its watcher line fell in the quota hold: ask
+  `nightly.py` whether `deps` is due and run it if so.
 
 ## Routines (how this seat does its work)
 
@@ -95,6 +120,13 @@ Kit copy: `K=~/.claude/plugins/cache/agent-seat-blueprints/seats/<pinned version
   report), never a bare `#118`, our own repository's too. Anton, 2026-12-03, relayed to every seat by
   `desk-antonkulaga/secretary` (645599180): "please tell all agents to give issues not as names like #118 but as urls
   I can actually click on".
+- **A time estimate is the agent's own**, working without breaks, never a human developer's. Anton, 2026-12-05,
+  relayed to every seat by `desk-antonkulaga/secretary` (647396522): "tell all agents that if they estimate time of
+  development they tell about their estimates, not estimate how long it will take a human developer (as humans are
+  slow and need sleep)".
+- **From the kit's v0.1.330 base**: an item named where a person reads it is a link, `[#N](URL)`; a `done:` post's
+  body starts with the thing it reports on (a link, a commit, a release); a question whose answer should wake the
+  seat opens with `wait:`.
 
 ## Contacts
 
@@ -117,7 +149,7 @@ Kit copy: `K=~/.claude/plugins/cache/agent-seat-blueprints/seats/<pinned version
   another client no longer answers the wired run's cooldown). Keep the three sections current with each inbound verdict that
   changes our use. State: waits on kit #767's second half, which client a duty runs on where Codex is missing (their lead's L274).
   The first wired line came on 2026-12-01 (plugin v0.48.26): unknown, `client-missing`, read by hand.
-- **Auto-mode rules**: after the move to v0.1.331 the mover named allow rule 34 as older than the kit's, rules 1, 8, 10 and 24 as needing a refill and rules 35 to 38 as missing;
+- **Auto-mode rules**: after the move to v0.1.344 the mover named allow rules 10, 14, 21 and 34 as older than the kit's, rules 1, 8 and 24 as needing a refill and rules 35 to 43 as missing;
   `automode.py --apply` writes permission settings and is left to the automode watcher, which applied the last set
   itself on 2026-12-01.
 - The priming's grant still names "appending to an upstream's consumer inbox, uncommitted", a route the compiler's
