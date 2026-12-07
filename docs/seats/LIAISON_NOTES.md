@@ -28,9 +28,9 @@ Every upstream release up to today is read and, where it moves our use, taken:
 
 ## Next (written 2026-12-07)
 
-- **After the sessions reload onto plugin v0.48.27**: read `registry_health` for test and prod again
-  (`contract_compatible` must be true; this session's server process still ran 0.9.0 when the tag was taken), and
-  say the result in `#longevity-loci>module`. The module seat then runs its first enrich and rehearsal on 0.10;
+- **Done 2026-12-07 12:05 UTC**: after this session's reload onto plugin v0.48.27, `registry_health` is
+  `contract_compatible: true` for test and prod. The lead built `effect_direction` into the export (3efb565, issue 8):
+  the next export moves the signature from 997b3356 (13 study rows). The module seat runs its first enrich and rehearsal on 0.10;
   its report goes into the compiler ledger's 0.10.0 verdict ("Not tried: an enrich on 0.10").
 - **Issue 8 on our tracker** (the export and `effect_direction`, RM435) is the lead's; nothing of it is this seat's.
 - **The weekly deps bump** was due Thursday 2026-12-03 and its watcher line fell in the quota hold: ask
