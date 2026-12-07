@@ -244,16 +244,22 @@ def test_cli_writes_and_refuses(tmp_path: Path) -> None:
     assert missing.exit_code == 2
 
 
-def test_nominal_variant_leaves_significance_empty(real) -> None:
-    """The lead's rule: a variant row has no statistical_test to say "not genome-wide", so a nominal variant's
-    stat_significance is left empty rather than written significant."""
+def test_variant_significance_is_never_left_empty(real) -> None:
+    """A variant row has no statistical_test to say "not genome-wide", so a nominal variant is not written
+    significant: it is written `unknown`, the format's own reading of an empty cell, and counted as a gap. So is a
+    variant with none stated. No cell is left for the registry's upgrade to fill (`VariantRow.needs_upgrade`)."""
     rows, result = real
-    nominal = {v.rsid for r in rows for v in r.variants if v.stat_significance is StatSignificance.NOMINAL}
+    nominal = {v.rsid for r in rows for v in r.variants if v.genotypes and v.stat_significance is StatSignificance.NOMINAL}
+    unstated = {v.rsid for r in rows for v in r.variants if v.genotypes and v.stat_significance is None}
+    stated = {v.rsid: v.stat_significance.value for r in rows for v in r.variants
+              if v.genotypes and v.stat_significance not in (None, StatSignificance.NOMINAL)}
     if not nominal:
         pytest.skip("no row holds a nominal variant today")
-    written = {x["stat_significance"] for x in result.variants if x["rsid"] in nominal}
-    assert written == {""}
+    assert {x["rsid"] for x in result.variants if x["stat_significance"] == "unknown"} == nominal | unstated
+    assert {x["rsid"]: x["stat_significance"] for x in result.variants if x["rsid"] in stated} == stated
     assert gap_total(result, Gap.VARIANT_NOMINAL) == len(nominal)
+    parsed = [VariantRow.model_validate({k: v for k, v in x.items() if v != ""}) for x in result.variants]
+    assert not [p.rsid for p in parsed if p.needs_upgrade]
 
 
 def test_authored_locus_is_written_only_where_a_row_states_one(real) -> None:

@@ -81,6 +81,7 @@ COMPUTED_EXACT = frozenset({"tradeoff", "eur_only_evidence"})
 COMPUTED_PREFIXES = ("causal:", "effector:", "ld_proxy_of:")
 COX = frozenset({StudyDesign.PARENTAL_LIFESPAN_COX, StudyDesign.OWN_SURVIVAL_COX, StudyDesign.HEALTHSPAN_COX})
 PERCENTILE = {StudyDesign.PERCENTILE_CC_P90: "90th", StudyDesign.PERCENTILE_CC_P99: "99th"}
+UNSTATED_SIGNIFICANCE = "unknown"  # the format's word for a variant row whose significance it cannot state
 NOMINAL_TEST = "nominal (p < 0.05), not genome-wide"  # no direction claimed: some are direction unknown or derived reads (D37.13)
 DERIVED_UNIT = "crude odds ratio derived from the printed allele frequencies, not printed by the source"
 DERIVED = re.compile(r"\bderived here\b")  # the curator's own words for an effect computed, not printed (D25.10)
@@ -92,7 +93,7 @@ class Gap(StrEnum):
 
     NO_GENOTYPES = "variant has no genotype states: no variants.csv row"
     VARIANT_TRAIT = "variant's trait_efo_id not written: the variant carries OBA_VT0005372 (the reference's rule)"
-    VARIANT_NOMINAL = "variant stat_significance nominal left empty (0.8 has no nominal, RM434, and a variant row has no statistical_test to say it is not genome-wide)"
+    VARIANT_NOMINAL = "variant stat_significance nominal written unknown (the format has no nominal, RM434, and a variant row has no statistical_test to say it is not genome-wide)"
     GENOTYPE_SORTED = "genotype's alleles written sorted, as 0.8 requires (the row holds them unsorted)"
     VARIANT_DIRECTION = "variant direction (the effect allele's) written per genotype as the row's state, as 0.8 reads it"
     UNHARMONISED = "variant direction risk: effect_allele not harmonised to the lifespan-increasing allele (written)"
@@ -185,10 +186,12 @@ def _variant_rows(row: Row, v: Variant, flags: str, out: Export) -> list[dict[st
         out.gap(Gap.VARIANT_TRAIT, v.trait_efo_id)
     if v.direction is Direction.RISK:
         out.gap(Gap.UNHARMONISED)
-    sig = v.stat_significance
-    if sig is StatSignificance.NOMINAL:
+    # The format reads an empty cell as `unknown`, and the registry's upgrade writes that in, minting a version we
+    # did not sign: so the export states it, for a nominal variant (counted as a gap) and for one with none stated.
+    sig: str = UNSTATED_SIGNIFICANCE if v.stat_significance is None else v.stat_significance.value
+    if v.stat_significance is StatSignificance.NOMINAL:
         out.gap(Gap.VARIANT_NOMINAL)
-        sig = None
+        sig = UNSTATED_SIGNIFICANCE
     shared = {
         "rsid": v.rsid, "gene": v.gene or None, "trait_efo_id": trait,
         "negatives": v.negatives, "priority": PRIORITY[row.axes.tier.value], "phenotype": v.phenotype,

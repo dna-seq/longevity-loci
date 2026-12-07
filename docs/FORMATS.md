@@ -203,8 +203,13 @@ just-dna-compiler's triage by the liaison, not losses hidden here:
   look-up failed. So a nominal study is written `significant`, its `p_value` and
   `p_value_num` exactly as held, and its `statistical_test` says "nominal (p < 0.05), not genome-wide; D11/D13" (after the percentile, where there is one;
   no direction is claimed, since some nominal studies are direction unknown or derived reads, D37.13). Never `unknown`
-  for a known P. A nominal variant (8-IL6R today) leaves `stat_significance` empty: a variant row has no
-  `statistical_test` to say it is not genome-wide.
+  for a study's known P. A nominal variant (17 today) is written `unknown`, and counted in the export's report: a
+  variant row has no `statistical_test` to say it is not genome-wide, so `significant` would overstate it. Until
+  2026-12-07 the cell was left empty; the format reads an empty cell as `unknown` all the same, and the registry's
+  upgrade writes that in and republishes the module as a patch whose content signature is not the one we published
+  (docs/UPSTREAM_REGISTRY.md). An empty cell kept nothing a reader of the module could see, so the export states the
+  word itself, for a variant with no significance stated too (one today); `needs_upgrade` is then false on every
+  variant row.
 - **A study's direction (S148; the compiler's RM435, `effect_direction`, in format 0.10).** The column says whether
   the study's effect allele increases or decreases the study's own measured trait, never whether that is good. Where a
   study has allele, direction and P but no effect size (D13, D15, D20) and its `trait_efo_id` is one whose increase is
