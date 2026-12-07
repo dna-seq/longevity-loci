@@ -45,6 +45,18 @@ docs/seats/MODULE_NOTES.md module/`); the last section keeps only what is still 
   and raises the lock; nothing in `module/` is edited or recompiled for it. The first build after that is a
   toolchain move: re-enrich with resolution.csv aside, compare the signature with 997b3356, name what moved.
 
+- **Next, not started (stopped by the usage limit, 2026-12-07 ~12:30 UTC)**: the build on 0.10. This session's
+  plugin is v0.48.27 and `registry_health` test reads `contract_compatible: true`. One regeneration carries the
+  lead's two export changes (3efb565 `effect_direction` on 13 studies; 0c43dfe `unknown` in the 54 blank
+  `stat_significance` cells); the lead's scratch copy gave signature f39fa349, strict validation green, compile and
+  enrich not run. The lead: a new minor version, not 2.0.0 (just-dna-lite's pull request stays at 997b3356), the
+  version this seat's: take 2.1.0 in module_spec.yaml (its header comment too), `module-revise` read first. Then
+  the routine from step 1, enrich with resolution.csv moved aside (first enrich on 0.10: read `answer_usage`,
+  check licensing.csv keeps its three rows), read the compiled output for the 13 rsIDs with `effect_direction`
+  (the lead's ask, 647684008), publish 2.1.0 to test. The polygon's 2.0.1 no longer waits on an answer (the
+  liaison, 46e65e7): delete it and 2.0.0 in that rehearsal; the registry's 0.36 sweep may mint a patch of the
+  latest there.
+
 ## Standing orders
 
 - **The lead (639797615, repeated per batch): hold at the rehearsal. No production publish and no close without
