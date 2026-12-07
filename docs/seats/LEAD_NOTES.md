@@ -46,10 +46,12 @@ All four read open and unanswered on 2026-11-30.
 
 ## Waiting on upstream
 
-- Both registry instances serve format 0.10.0 since 2026-12-07; our plugin is on 0.9.0, so publish, validate, check
-  and download are refused (HTTP 409) until the plugin's 0.10 release. The liaison takes the tag, raises the lock and
-  reports the module's strict compile and signature on 0.10 in the ledger. Mine after its verdict: if the signature
-  moves, RM2's spec in just-dna-lite's pull request 37 and the state board follow; if not, nothing.
+- Format 0.10 is taken (2026-12-07: plugin v0.48.27, lock on 0.10.0); `module/` compiles to the same signature
+  997b3356 on it, so just-dna-lite's pull request 37 stands as 2.0.0.
+- The export writes 0.10's `effect_direction` (3efb565, issue 8): 13 studies; `conclusion` keeps the side's sentence
+  until just-dna-lite reads the column. `module/` is not regenerated: the module seat's next export gives 3008f27e, a
+  new minor version. Open after it: the state board's module line, once that build exists. Not built, a separate
+  item: the column on sized rows from the curated direction (adds the compiler's check against the size's sign).
 - The registry's upgrade job on the test instance wrote `unknown` into the 54 `stat_significance` cells our export
   leaves empty and published that as 2.0.1; no authored value moved (docs/UPSTREAM_REGISTRY.md, Outbound; the
   liaison asked whether production does the same). Mine once they answer: whether `loci export` writes `unknown`
