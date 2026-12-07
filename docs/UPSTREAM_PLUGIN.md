@@ -12,7 +12,7 @@ file): `[seat.liaison.watch.plugin]` says each new tag.
 
 ## Read mark
 
-**`v0.48.27`**, the tag `.claude/settings.json` pins (2026-12-07). Before it `v0.48.26` (2026-12-01). Before it `v0.48.25` (2026-11-30); `v0.48.16` to `v0.48.25` read in one sitting, the seat having stood from 2026-11-20 to 2026-11-30 on the quota hold. Before it `v0.48.15` (2026-11-19). The first mark, `v0.48.0` (3dd8c2a), was
+**`v0.48.28`**, the tag `.claude/settings.json` pins (2026-12-07). Before it `v0.48.27` (2026-12-07). Before it `v0.48.26` (2026-12-01). Before it `v0.48.25` (2026-11-30); `v0.48.16` to `v0.48.25` read in one sitting, the seat having stood from 2026-11-20 to 2026-11-30 on the quota hold. Before it `v0.48.15` (2026-11-19). The first mark, `v0.48.0` (3dd8c2a), was
 fast-forwarded: no release before it was read.
 
 **The pin does not bind on this machine.** The person's user settings declare the marketplace `just-dna` with no
@@ -70,6 +70,20 @@ switch with it (2026-11-05, their 6c5e4ad). State that day: 0.8.0 on PyPI; both 
 registry 0.27.0, format 0.7.1, compiler 0.7.2. Our caps (`docs/UPSTREAM_COMPILER.md`, "Caps") lift with it.
 
 ## Inbound verdicts
+
+- **`v0.48.28`** (2026-12-07, read that day from its changelog, `git diff v0.48.27..v0.48.28`; the duty run
+  upstream-read could not run, no Codex CLI here, kit #767).
+  - *Moves our lock:* nothing. Its `pyproject.toml` and `uv.lock` move only its own version; it runs just-dna
+    0.10.0, polars 1.44.2 and duckdb 1.5.6 as before. Installed and its server's import checked.
+  - *Levers, for the module seat:* `enrich_module` now says what the reference-allele check did: `ref_checked`
+    counts the rows compared, `ref_not_checked` says why it did not run, and upstream's VRS shortfall (how many
+    alleles carry no id, and why) stands beside `vrs_minted`. Before, a FASTA left unread read as a clean pass:
+    read both on the first enrich on 0.10. With `sequence_uri`, one warning names the contigs the FASTA does not
+    supply, grouped by reason. `different_events` calls a Y pseudoautosomal twin one place on two contigs.
+  - *Nothing for us:* the same contig warning on `draft_from_cpic` and `draft_from_civic` (we draft from neither).
+  - *Reads our file by its name:* `audit_module`'s derivation signal names the licence table as the file on disk,
+    `licensing.csv` in `module/`, where it said `sources.csv`.
+  - *Breaks:* nothing read in the diff; no tool of ours was run on it yet.
 
 - **`v0.48.27`** (2026-12-07, read that day from its changelog, `git diff v0.48.26..v0.48.27`; the duty run
   upstream-read could not run, no Codex CLI here, kit #767).

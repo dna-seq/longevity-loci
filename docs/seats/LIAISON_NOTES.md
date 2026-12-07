@@ -9,8 +9,8 @@ moving"), so a fresh session can carry on from this file and the three ledgers a
 The seat stood from 2026-11-20 to 2026-11-30 on the quota hold; the backlog of those days is read and taken (6d5d834).
 Every upstream release up to today is read and, where it moves our use, taken:
 
-- **Plugin** `dna-seq/just-module-creator`: pinned and installed at **v0.48.27** (2026-12-07)
-  (`.claude/settings.json`), ledger `docs/UPSTREAM_PLUGIN.md`, read mark v0.48.27. It runs just-dna 0.10.0 and the
+- **Plugin** `dna-seq/just-module-creator`: pinned and installed at **v0.48.28** (2026-12-07; v0.48.27 earlier that day)
+  (`.claude/settings.json`), ledger `docs/UPSTREAM_PLUGIN.md`, read mark v0.48.28. It runs just-dna 0.10.0 and the
   registry client 0.36.0.
 - **Compiler trio**: `uv.lock` holds the trio at **0.10.0** since 2026-12-07; floors `>=0.10.0`, caps `<0.11`; polars and
   duckdb capped `<2`. Ledger `docs/UPSTREAM_COMPILER.md`, read mark v0.10.0. Suite 200 passed, 6 skipped (Europe PMC
