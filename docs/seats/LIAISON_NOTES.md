@@ -33,15 +33,16 @@ Every upstream release up to today is read and, where it moves our use, taken:
   the next export moves the signature from 997b3356 (13 study rows). The module seat runs its first enrich and rehearsal on 0.10;
   its report goes into the compiler ledger's 0.10.0 verdict ("Not tried: an enrich on 0.10").
 - **Issue 8 on our tracker** (the export and `effect_direction`, RM435) is the lead's; nothing of it is this seat's.
-- **The weekly deps bump is due** (this seat's day Thursday; the mark is 2026-12-01T04:13Z, so due since
-  2026-12-03) and held only by the 5-hour window, 85 % at 11:05 UTC against the night jobs' 80 %. Registered:
-  `watchdog.sh wait-quota liaison --window 5h --below 80` with the bump as its note; run it on that wake, or on the
-  `nightly` watcher's line, whichever comes first. `nightly.py --once deps` prints nothing while it is held.
+- **The weekly deps bump is due by its mark** (this seat's day Thursday; the mark is 2026-12-01T04:13Z, so due since
+  2026-12-03), and `nightly.py --once deps` prints nothing: held. The gate was not read line by line; the tool's text
+  names the window under 80 % (it stood at 85 % at 11:05 UTC) and the person away. Registered: `watchdog.sh wait-quota
+  liaison --window 5h --below 80`, the bump as its note. On that wake run `BLUEPRINTS_SEAT=longevity-loci/liaison
+  nightly.py --once deps` again and bump only if it prints its line; the `nightly` watcher's own line is the same go.
 - **The registry's 2.0.1 question is closed** (2026-12-07, `docs/UPSTREAM_REGISTRY.md`, Outbound): answered from
-  the format's and the registry's code and a run on `module/variants.csv`. A blank variant `stat_significance` is
-  always filled `unknown` by the upgrade, on either instance; intended, nothing filed. Told the lead (whether the
-  export writes `unknown` itself) and the module seat (the polygon's 2.0.1 need not wait any longer). The polygon's
-  0.36 sweep is not applied yet: every version there reads `would_upgrade`, ours as a next patch.
+  the format's and the registry's code and from the registry's planner run on `module/variants.csv`. A blank variant
+  `stat_significance` is filled `unknown` by the upgrade on either instance (signature 997b3356 to f6a1cbf2); a table
+  with the 54 cells filled keeps f6a1cbf2 through a sweep. Intended, nothing filed. The polygon's 0.36 sweep is not
+  applied yet: every version there reads `would_upgrade`, ours as a next patch.
 
 ## Routines (how this seat does its work)
 
@@ -78,6 +79,9 @@ Kit copy: `K=~/.claude/plugins/cache/agent-seat-blueprints/seats/<pinned version
 
 ## Waits on whom
 
+- **The lead: whether the export writes `unknown` in the 54 nominal variants' `stat_significance`** (told in
+  `#longevity-loci>module`, 647700283, and asked for its acknowledgement the same day). Its decision, not this
+  seat's; this line goes when the lead has it in its plan or has decided.
 - **The person: drop `just-dna` from their user-level `extraKnownMarketplaces`** (their answer, 2026-11-06; still
   present). Until then the project pin does not bind, and each plugin release needs the manual `claude plugin update`
   above. Theirs to do; never edit their settings on a peer's ask.

@@ -151,8 +151,18 @@ None yet.
   `--mode test`. Reproduced here on format 0.10.0 over `module/variants.csv` as it stands (513 rows): 54 rows blank,
   the same 54 `needs_upgrade`, 18 rsIDs, the only field moved `stat_significance` from empty to `unknown`; none of
   the 459 filled rows needs it. So production would mint a patch with a new content_signature from any version of
-  ours published with those blanks, and from none published with the cells filled. Read from the code and run on our
-  table, not seen on production: nothing of ours is published there. Our `variants.csv` carries the `state` column,
+  ours published with those blanks. Read from the code and run on our table, not seen on production: nothing of ours
+  is published there.
+  **With the cells filled, run through the registry's own planner** (`plan_variants_upgrade` of the published
+  `just-dna-registry[server]==0.36.0`, compiler and format 0.10.0, on scratch copies of `module/`, 2026-12-07): the
+  table as it stands, 54 upgradable rows, `changed_cells` `stat_significance: 54`; a copy with only those 54 cells
+  written `unknown`, 0 upgradable rows. The planner appends `clin_sig`, `pathogenic` and `benign` to the header in
+  both cases, empty on every row, and the sweep stores that rewritten file whenever it acts on a version, so the
+  stored bytes change either way. The compiler's `content_signature` of the four: as it stands 997b3356 (the one we
+  know), after the upgrade f6a1cbf2; with the blanks filled f6a1cbf2, after the upgrade f6a1cbf2. So a table
+  published with the cells filled keeps its signature through a sweep, and filling them ourselves is the same move
+  the registry would make, 997b3356 to f6a1cbf2, made once by us. A contract-gap sweep still republishes such a
+  version as a patch: the version number moves, the signature does not. Our `variants.csv` carries the `state` column,
   so their document's "derived from the legacy `state`/booleans" describes our case too: no claim of theirs is
   false, nothing to file. The blanks are our export's choice (`export.py`, a nominal variant left empty because the
   format has no `nominal`); whether it writes `unknown` there instead is the lead's.
