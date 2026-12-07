@@ -33,10 +33,15 @@ Every upstream release up to today is read and, where it moves our use, taken:
   the next export moves the signature from 997b3356 (13 study rows). The module seat runs its first enrich and rehearsal on 0.10;
   its report goes into the compiler ledger's 0.10.0 verdict ("Not tried: an enrich on 0.10").
 - **Issue 8 on our tracker** (the export and `effect_direction`, RM435) is the lead's; nothing of it is this seat's.
-- **The weekly deps bump** was due Thursday 2026-12-03 and its watcher line fell in the quota hold: ask
-  `nightly.py` whether `deps` is due and run it if so.
-- **The registry's 2.0.1 answer**: still none in our documents on 2026-12-07; the 0.36 sweep minted nothing more on
-  the polygon (2.0.1 of 2026-11-17 and our 2.0.0 of 2026-11-30 stand).
+- **The weekly deps bump is due** (this seat's day Thursday; the mark is 2026-12-01T04:13Z, so due since
+  2026-12-03) and held only by the 5-hour window, 85 % at 11:05 UTC against the night jobs' 80 %. Registered:
+  `watchdog.sh wait-quota liaison --window 5h --below 80` with the bump as its note; run it on that wake, or on the
+  `nightly` watcher's line, whichever comes first. `nightly.py --once deps` prints nothing while it is held.
+- **The registry's 2.0.1 question is closed** (2026-12-07, `docs/UPSTREAM_REGISTRY.md`, Outbound): answered from
+  the format's and the registry's code and a run on `module/variants.csv`. A blank variant `stat_significance` is
+  always filled `unknown` by the upgrade, on either instance; intended, nothing filed. Told the lead (whether the
+  export writes `unknown` itself) and the module seat (the polygon's 2.0.1 need not wait any longer). The polygon's
+  0.36 sweep is not applied yet: every version there reads `would_upgrade`, ours as a next patch.
 
 ## Routines (how this seat does its work)
 
@@ -73,11 +78,6 @@ Kit copy: `K=~/.claude/plugins/cache/agent-seat-blueprints/seats/<pinned version
 
 ## Waits on whom
 
-- **The registry's answer on the polygon's 2.0.1** (`docs/UPSTREAM_REGISTRY.md`, Outbound): asked of
-  `just-dna-registry/liaison` in `#agent-chat > upstream just-dna-registry` on 2026-12-01 (644901230), narrowed the
-  same day (644933002) after the module seat showed the upgrade only filled our 54 empty `stat_significance` cells with
-  `unknown`. Open: would production mint a 2.0.1 the same way. When it comes: the ledger's Outbound, the module seat
-  (it deletes the polygon's 2.0.1 once answered) and the lead, who decides whether the export writes `unknown` itself.
 - **The person: drop `just-dna` from their user-level `extraKnownMarketplaces`** (their answer, 2026-11-06; still
   present). Until then the project pin does not bind, and each plugin release needs the manual `claude plugin update`
   above. Theirs to do; never edit their settings on a peer's ask.

@@ -132,12 +132,32 @@ None yet.
   `docs/UPGRADE.md` (at v0.35.0) documents it: `upgrade` back-populates the 0.3 axes from the legacy `state` and
   boolean cells, "rewritten authored data is by definition new content", published as a new patch, the predecessor
   kept. So the mechanism is intended. What is not settled: why a spec authored on format 0.8 carried 54 rows the
-  upgrade read as legacy, and whether production would do the same to a published 2.0.0. Verdict: none yet.
-  Filed: not filed; asked of `just-dna-registry/liaison` in `#agent-chat` on 2026-12-01 (step 2). Last checked:
-  2026-12-07 (no answer in our documents; the 0.36 sweep minted nothing more on the polygon).
+  upgrade read as legacy, and whether production would do the same to a published 2.0.0. Verdict: intended and
+  documented (below, 2026-12-07). Filed: not filed, nothing to file; asked of `just-dna-registry/liaison` in
+  `#agent-chat` on 2026-12-01 (step 2), never answered, closed there on 2026-12-07. Last checked: 2026-12-07.
   **The first half answered from our side** (the module seat, 2026-12-01, its download of 2.0.1 against our
   `variants.csv` at 3ee0bbb): the 54 rewritten cells are exactly the 54 rows whose `stat_significance` we left empty
   (18 rsIDs, three genotype rows each), each written `unknown`; no filled cell moved, no other column differs, and
   `clin_sig`, `pathogenic`, `benign` are empty on all 489 rows. So the upgrade filled blanks and overwrote no authored
-  value; "rewrote authored cells" above overstates it. Still open, theirs: whether production would mint a 2.0.1 the
-  same way from a 2.0.0 published with those blanks. The polygon's 2.0.1 stays up until they answer.
+  value; "rewrote authored cells" above overstates it. Still open then, theirs: whether production would mint a 2.0.1
+  the same way from a 2.0.0 published with those blanks.
+  **The second half answered from the code, 2026-12-07** (no reply had come to 644901230 or 644933002 in six days).
+  Verdict: intended and documented, not filed. Located: `just_dna_format/spec.py` (0.10.0),
+  `VariantRow.effective_stat_significance` returns the cell if set, else `stat_significance_from_state(state)`, and
+  `derive.py` maps every legacy `state` but `significant` to `unknown`; `VariantRow.needs_upgrade` is
+  `upgraded() != self`, so a row with a blank `stat_significance` always needs the upgrade. The registry's
+  `services/upgrade.py` (v0.36.0) applies `VariantRow.upgraded()` to each row of a stored `variants.csv` and has no
+  branch on the instance; `docs/UPGRADE.md` runs the same `registry upgrade` on both, the polygon adding
+  `--mode test`. Reproduced here on format 0.10.0 over `module/variants.csv` as it stands (513 rows): 54 rows blank,
+  the same 54 `needs_upgrade`, 18 rsIDs, the only field moved `stat_significance` from empty to `unknown`; none of
+  the 459 filled rows needs it. So production would mint a patch with a new content_signature from any version of
+  ours published with those blanks, and from none published with the cells filled. Read from the code and run on our
+  table, not seen on production: nothing of ours is published there. Our `variants.csv` carries the `state` column,
+  so their document's "derived from the legacy `state`/booleans" describes our case too: no claim of theirs is
+  false, nothing to file. The blanks are our export's choice (`export.py`, a nominal variant left empty because the
+  format has no `nominal`); whether it writes `unknown` there instead is the lead's.
+  **The polygon on 2026-12-07 11:10 UTC** (`registry_upgrade_status`, test): our latest there is still the
+  registry's 2.0.1 (compiled under 0.8.6), `would_upgrade`, gap `contract`, code `next_patch`; the last sweep, started
+  2026-12-06T23:43:35Z, was not applied. All 48 current versions on the polygon read `would_upgrade`, none `current`:
+  the 0.36 sweep's apply has not run there, and when it does it republishes ours as a further patch
+  (`docs/UPGRADE.md` at v0.36.0: "every version compiled before 0.10 republishes as a PATCH on the contract gap").
