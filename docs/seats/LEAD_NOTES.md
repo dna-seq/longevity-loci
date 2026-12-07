@@ -93,7 +93,9 @@ All four read open and unanswered on 2026-11-30.
 - Pacing and quota measurements stay out of the repository (the person, 2026-11-11: "Keep pacing/quota measures
   uncommited, only rules commited").
 - The milestones duty is held acting (L139, no pm seat). The state post comes from `docs/seats/LEAD_STATE.md` via
-  `watchdog.sh keep lead state '#longevity-loci>state' FILE`.
+  `watchdog.sh keep lead state '#longevity-loci>state' FILE`. When the state changes in a way Anton cares about, repost it instead of
+  editing (Anton, 2026-12-05, relayed by the desk secretary: "Maybe you delete and repost instead?"; an edited post
+  never shows as unread): `keep lead --forget state`, then the keep line with `--prune`. Small changes are edited in place.
 - The job prefix is `ll-`, set in the machine's `slurm.toml` under `[slurm.repo.longevity-loci]`.
 - Never chain an edit onto `git pull &&`: a failed pull silently skips the edit.
 - My own mistakes this run, all caught by the adversarial reads: D39.18 skipped §4.5/D16's co-occurring lifespan gate
