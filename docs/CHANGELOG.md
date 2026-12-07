@@ -4,6 +4,7 @@ Newest first.
 
 ## Unreleased
 
+- just-dna 0.10.0 adopted with the module-creator plugin's `v0.48.27`, by the liaison: the trio at `>=0.10.0,<0.11`, polars and duckdb where they were. Both registry instances serve format 0.10.0 and refused the 0.9 client until this move. `module/` compiles strict to the same digest, content signature (997b3356) and warnings on 0.9.0 and 0.10.0, `loci export` writes the same four tables, and the suite passes (200, the six Europe PMC tests skipped on a timeout). Format 0.10 gives a study row an optional `effect_direction`; the export does not write it yet (docs/UPSTREAM_COMPILER.md).
 - A request that ends in an HTTP error closes the error's response, so its socket is released at once; the tests close their local servers and the tables they read. The suite runs with no resource warning (11 before).
 - The weekly dependency bump (the liaison, 2026-12-01): 15 packages forward within the declared caps, among them httpx 0.29.0, pydantic 2.14.4, pypdf 7.2.0, typer 0.29.3 and huggingface-hub 2.5.0; just-dna, polars and duckdb did not move. The suite passes on the new lock (206) with the same warnings as on the old one, all `ResourceWarning`s of our own tests.
 - The module-creator plugin pinned at `v0.48.26`, by the liaison: `enrich_module` now names the Y twins of pseudoautosomal rsIDs it leaves out (none in our module today); its lock keeps just-dna 0.9.0, polars and duckdb where ours are, so nothing else here moves (docs/UPSTREAM_PLUGIN.md).

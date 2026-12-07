@@ -12,7 +12,7 @@ file): `[seat.liaison.watch.plugin]` says each new tag.
 
 ## Read mark
 
-**`v0.48.26`**, the tag `.claude/settings.json` pins (2026-12-01). Before it `v0.48.25` (2026-11-30); `v0.48.16` to `v0.48.25` read in one sitting, the seat having stood from 2026-11-20 to 2026-11-30 on the quota hold. Before it `v0.48.15` (2026-11-19). The first mark, `v0.48.0` (3dd8c2a), was
+**`v0.48.27`**, the tag `.claude/settings.json` pins (2026-12-07). Before it `v0.48.26` (2026-12-01). Before it `v0.48.25` (2026-11-30); `v0.48.16` to `v0.48.25` read in one sitting, the seat having stood from 2026-11-20 to 2026-11-30 on the quota hold. Before it `v0.48.15` (2026-11-19). The first mark, `v0.48.0` (3dd8c2a), was
 fast-forwarded: no release before it was read.
 
 **The pin does not bind on this machine.** The person's user settings declare the marketplace `just-dna` with no
@@ -70,6 +70,20 @@ switch with it (2026-11-05, their 6c5e4ad). State that day: 0.8.0 on PyPI; both 
 registry 0.27.0, format 0.7.1, compiler 0.7.2. Our caps (`docs/UPSTREAM_COMPILER.md`, "Caps") lift with it.
 
 ## Inbound verdicts
+
+- **`v0.48.27`** (2026-12-07, read that day from its changelog, `git diff v0.48.26..v0.48.27`; the duty run
+  upstream-read could not run, no Codex CLI here, kit #767).
+  - *Moves our lock:* just-dna 0.10 adopted, the trio at `>=0.10.0,<0.11`, the registry client 0.36.0; polars
+    1.44.2 and duckdb 1.5.6 as before. Ours follows the same day (docs/UPSTREAM_COMPILER.md, the 0.10.0 verdict).
+    Installed and its server's import checked on 0.10.0.
+  - *Fixed what stopped us:* the 409 both instances gave the 0.9 client since they moved to format 0.10.0.
+  - *Levers, for the module seat:* `enrich_module` says per source how many answers came from the host's stored
+    copy and how many live (`answer_usage`; the lookups and `refresh_sidecar` too);
+    `audit_module(enriched_with="0.9.0")` names the derived tables a later enricher derives differently;
+    `enrich_module(sequence_uri=...)` reads an indexed GRCh38 FASTA on the host for offline indels.
+  - *Nothing for us:* `draft_from_clinvar`'s `panel_provenance:` block, `sequence_uri` on the CPIC and CIViC
+    drafters, the IPD-IMGT/HLA wording, `refresh_sidecar` running STRchive's pass, F179's warning dropped, the
+    pseudoautosomal line, pytest-xdist in its dev group.
 
 - **`v0.48.26`** (2026-12-01, read that day from its changelog, `git diff v0.48.25..v0.48.26`; the duty run
   upstream-read could not run, no Codex CLI here, kit #767).

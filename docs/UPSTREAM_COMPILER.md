@@ -17,7 +17,7 @@ compiler's `0.8` branch); reuse it at the cut, and tell that liaison where our u
 
 ## Read mark
 
-**`v0.9.0`** (`93160691`, cut 2026-11-26; the trio 0.9.0 on PyPI, read 2026-11-30 from its changelog and `docs/INTEGRATION_0_9.md` at the tag, with `v0.8.10` (2026-11-19) on the way). **In use: `0.9.0`**, the trio, since 2026-11-30, adopted with the plugin's `v0.48.25`. Before it **`v0.8.9`** (tagged 2026-11-18, `13b3be36`; the trio, on PyPI the same day; read from their `main` changelog before the tag). Before it **`v0.8.8`** (tagged 2026-11-16, `655f1ebc`; the enricher alone, on PyPI 2026-11-17), patches on 0.8.0 read by their changelog headings and "After
+**`v0.10.0`** (`7221b38f`, cut again 2026-12-04; the trio 0.10.0 on PyPI 2026-12-06, read 2026-12-07 from its changelog, `git diff v0.9.0..v0.10.0`, and `docs/INTEGRATION_0_10.md` at the tag, whole). **In use: `0.10.0`**, the trio, since 2026-12-07, adopted with the plugin's `v0.48.27`. Before it **`v0.9.0`** (`93160691`, cut 2026-11-26; the trio 0.9.0 on PyPI, read 2026-11-30 from its changelog and `docs/INTEGRATION_0_9.md` at the tag, with `v0.8.10` (2026-11-19) on the way). **In use: `0.9.0`**, the trio, since 2026-11-30, adopted with the plugin's `v0.48.25`. Before it **`v0.8.9`** (tagged 2026-11-18, `13b3be36`; the trio, on PyPI the same day; read from their `main` changelog before the tag). Before it **`v0.8.8`** (tagged 2026-11-16, `655f1ebc`; the enricher alone, on PyPI 2026-11-17), patches on 0.8.0 read by their changelog headings and "After
 upgrading" lines; read whole at our adoption. **In use: `v0.8.8`** (the enricher; format and compiler 0.8.6) since 2026-11-18, `v0.8.7` since 2026-11-16, `v0.8.6` since 2026-11-14 (0.8.5 from 2026-11-13, 0.8.4 from 2026-11-12), the trio in `uv.lock`,
 adopted with the plugin's `v0.48.7`; 0.7.3 (enricher), 0.7.2 and 0.7.1 before it. The first mark, `v0.7.3` (3dd8c2a),
 was fast-forwarded: no release before it was read.
@@ -99,7 +99,11 @@ read mark stays at `v0.7.3` until the cut; the cut is read again in full.
 
 ## Caps
 
-- **`just-dna-enricher`, `just-dna-compiler`, `just-dna-format` `>=0.9.0,<0.10`** (2026-11-30): the plugin's range
+- **`just-dna-enricher`, `just-dna-compiler`, `just-dna-format` `>=0.10.0,<0.11`** (2026-12-07): the plugin's range
+  from its `v0.48.27`. Lifted that day: `<0.10`, which from 2026-12-06 or 2026-12-07 (both instances on format
+  0.10.0, first read here 2026-12-07 09:05 UTC) until the plugin's tag cost every guarded registry call an HTTP 409.
+  Whether 0.11 breaks an old reader is not read yet; the cap holds it off until the plugin takes it.
+- *Lifted 2026-12-07 (the cap `<0.10`):* **`just-dna-enricher`, `just-dna-compiler`, `just-dna-format` `>=0.9.0,<0.10`** (2026-11-30): the plugin's range
   from its `v0.48.23`. Lifted that day: `<0.9`. The next minor, 0.10, is the one their INTEGRATION_0_9 § 1.0 names as
   an old-reader break (a new warning code, RM460): the cap holds it off until the plugin takes it.
 - *Lifted 2026-11-30 (the cap `<0.9`):* **`just-dna-enricher`, `just-dna-compiler`, `just-dna-format` `>=0.8.4,<0.9`** (2026-11-12): the plugin's
@@ -144,13 +148,54 @@ Kept current: the duty run upstream-read is handed this section, "Caps" and the 
 - **The authored shape `loci export` writes** into `module/`: `variants.csv`, `studies.csv`, `haplotypes.csv` and
   `diplotypes.csv` (APOE as diplotypes), beside `module_spec.yaml`. A change to a column, a vocabulary, a required
   field or a validation code of these tables, or of the spec file, touches it. The study row's `conclusion` carries
-  the effect's direction until the compiler's RM435 gives it a field.
+  the effect's direction; format 0.10 has a field for it, `effect_direction` on `studies.csv` (RM435), which the
+  export does not write yet (the lead's, #8).
 - **Enrich and strict compile of `module/`**, run by the module seat through the plugin: `resolution.csv`,
   `licensing.csv`, `verification.json`, `provenance.json`, and the artifact's content signature, which a rehearsal
   compares with the registry's. A change to what the enricher derives, to its Ensembl or ClinVar lanes and their
   cache on this machine, to a warning or error code of the compile, or to the bytes of the artifact touches it.
 
 ## Inbound verdicts
+
+- **0.10.0, the trio (a minor; tag `v0.10.0`, PyPI 2026-12-06; both registry instances on it by 2026-12-07).**
+  Read first-hand: the changelog's headings from RM471 (2026-11-27) to the cut of 2026-12-04, and INTEGRATION_0_10
+  whole.
+  - *Breaks an old reader, not us once moved:* a 0.9 format reader refuses a 0.10 manifest that counts one of six
+    new warning codes, a `provisional` gene-validity grade or the `hla_allele_assignment` check, and a 0.9 compiler
+    refuses the new authored fields. Both instances moved to format 0.10.0 before the plugin did, so from our
+    plugin `v0.48.26` every publish, validate, check and download was refused (HTTP 409) until `v0.48.27`.
+  - *Tried here, 2026-12-07, on the 0.10.0 lock* (polars 1.44.2 and duckdb 1.5.6 on both sides, the answer store
+    off, `JUST_DNA_ANSWER_STORE=`): `module/` as tracked (3e48d05) compiled `--strict` into scratch by 0.9.0 and by
+    0.10.0: both fully resolved over 513 variant rows, the same `artifact.digest` (5485d5ff), **content_signature
+    997b3356** and `resolution_signature` (e8a8cf7d), the same 22 warning lines and the same `warnings_summary`
+    (`module_not_closed` 1, `verification_findings_recorded` 1, `vrs_id_unverifiable` 20). So their record holds on
+    polars 1.x too: only the manifest moves, gaining the key `panel_provenance` (null). **RM460's new code does not
+    fire** on our four mirrored-indel rsIDs: no `rsid_genotype_reads_as_two_events` in the summary. `loci export`
+    on 0.10 writes `variants.csv`, `studies.csv`, `haplotypes.csv` and `diplotypes.csv` byte for byte as tracked.
+    The suite: 200 passed, 6 skipped (the six Europe PMC tests, on a read timeout of that hour, not on 0.10), no
+    deprecation. **Not tried: an enrich on 0.10** (the module seat's).
+  - *Our two private imports* are still there (`allele_checks._check_p_value_num`,
+    `table_checks._distinct_study_rows`); the diff of `table_checks.py` adds a direction check beside them and
+    does not touch `_distinct_study_rows`.
+  - *Re-derive, asked of the enricher's own record* (`needs_rederive("0.9.0", "0.10.0", table)`):
+    `resolution.csv` False; `licensing.csv` True, which is their `sources.csv` under our file's name, for RM350
+    (the IPD-IMGT/HLA citation written where `allele_function.csv` holds HLA names: we have no such table, so a
+    re-derive should write the same three rows; not run here). `verification.json` and `provenance.json` are not
+    tables the record knows (`ValueError`), so it says nothing of them: unknown, not clear.
+  - *Lever, for the lead:* **RM435 shipped**, our S148: `studies.csv` takes an optional `effect_direction`
+    (`increase` or `decrease`). Stating it moves `content_signature`; a direction with no `effect_allele` warns
+    `paired_field_half_stated`; one that disagrees with a printed size warns
+    `study_effect_direction_disagrees_with_size`, under strict too. Filed on our tracker as #8.
+  - *Levers, for the module seat:* the enricher keeps live answers between runs in a host-wide SQLite file under
+    the cache base, on by default (RM468; `JUST_DNA_ANSWER_STORE=` turns it off), and the report says per source
+    how many subjects came from the store; `conclusion_lay` and `conclusion_concise` beside `conclusion` on
+    variants and diplotypes (RM302), which move the signature only when stated; offline left-alignment of an
+    indel against a host's own indexed GRCh38 FASTA (RM385), which no lane publishes.
+  - *Known issue that names our shape:* RM475, the HLA name check reads `allele_function.csv` only (we carry no
+    HLA names). RM481, one mirrored site counted twice under the new code, does not reach us today.
+  - *Nothing for us:* `panel_provenance:` (RM265; we draft no panel), STRchive's grades in `gene_validity.csv`
+    (RM294, RM498; no repeat loci), the HLA check and its lane (RM350), `fasta index` (S167), RM490 to RM494 and
+    RM499 (lookup, PAR twins, heteroplasmy, `clinvar_draft`, the ClinVar-GKM line), RM471, RM487, RM488.
 
 - **0.9.0, the trio (a minor; PyPI and both registry instances by 2026-11-28), with 0.8.10 (2026-11-19) on the way.**
   Read first-hand: the changelog's 0.9.0 and 0.8.10 headings and INTEGRATION_0_9 § 1.0, 1.5, 1.6, 1.10, 1.11, 2 and 4.

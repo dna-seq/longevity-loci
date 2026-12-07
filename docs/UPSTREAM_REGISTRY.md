@@ -12,7 +12,7 @@ file): `[seat.liaison.watch.registry]` says each new tag.
 
 ## Read mark
 
-**`v0.35.0`** (`f8c6013`, 2026-11-27), read whole from its changelog on 2026-11-30 with `v0.34.1` to `v0.34.4` (below); both instances serve it (registry 0.35.0, format and compiler 0.9.0, read from `/api/v1/version` on 2026-11-30). Before it **`v0.34.0`** (tagged 2026-11-18, `8c53d21`), read whole (below); `v0.33.1` (2026-11-18, `c965700`), `v0.33.0` (2026-11-18, `da53225`), `v0.32.1` (2026-11-17), `v0.32.0` (2026-11-15), `v0.31.1` (2026-11-13), `v0.31.0` and `v0.30.1` before it. Before it, **`v0.30.0`** (2026-11-12): the release the module seat first ran against, its first rehearsal on the polygon
+**`v0.36.0`** (`38f92f5`, 2026-12-06), read whole from its changelog on 2026-12-07; both instances serve it (registry 0.36.0, format and compiler 0.10.0, read from `/api/v1/version` and `registry_health` on 2026-12-07 at 09:05 UTC). Before it **`v0.35.0`** (`f8c6013`, 2026-11-27), read whole from its changelog on 2026-11-30 with `v0.34.1` to `v0.34.4` (below); both instances serve it (registry 0.35.0, format and compiler 0.9.0, read from `/api/v1/version` on 2026-11-30). Before it **`v0.34.0`** (tagged 2026-11-18, `8c53d21`), read whole (below); `v0.33.1` (2026-11-18, `c965700`), `v0.33.0` (2026-11-18, `da53225`), `v0.32.1` (2026-11-17), `v0.32.0` (2026-11-15), `v0.31.1` (2026-11-13), `v0.31.0` and `v0.30.1` before it. Before it, **`v0.30.0`** (2026-11-12): the release the module seat first ran against, its first rehearsal on the polygon
 (`test-longevity-loci/longevitymap@2.0.0`, our 0fa5e77; strict validate and compile green). Tags before it are
 fast-forwarded past, read only by their changelog headings as listed below; nothing here used them.
 
@@ -47,6 +47,17 @@ the local build's; what an instance's own upgrade job does to a module already p
 from our 2.0.0); the namespace and claim rules; the rules of a `curated` status; yank, delete and immutability.
 
 ## Inbound verdicts
+
+- **`v0.36.0`** (2026-12-06; "upstream 0.10, all three tiers"; client surface unchanged).
+  - *Broke us for some hours:* it floors the trio at 0.10.0, and both instances served format 0.10.0 while our
+    plugin (`v0.48.26`) ran 0.9.0: `registry_health` answered `contract_compatible: false` for test and prod at
+    2026-12-07 09:05 UTC, every publish, validate, check and download refused with 409. Closed by the plugin's
+    `v0.48.27` the same day; read again after the sessions' reload before a rehearsal.
+  - *What its own upgrade job did to our module on the polygon:* nothing new, read 2026-12-07 with `get_module`:
+    still `2.0.1` (2026-11-17, the registry's) and `2.0.0` (2026-11-30, ours, content_signature 997b3356), both
+    `needs_upgrade: false`. Their note says the 0.9 to 0.10 record moves no published module's sweep.
+  - *Nothing for us:* `passes=strchive-validity` on `POST .../derived`, the `ipd_imgt_hla` lane's keyed lookups,
+    `warm-caches` provisioning a GRCh38 FASTA on their boxes, a kept re-derivation outliving an enricher patch.
 
 - **`v0.34.1` to `v0.35.0`** (2026-11-19 to 2026-11-28).
   - *Breaks us:* 0.35.0 floors the trio at 0.9.0, and an instance refuses a client on another 0.x format minor: the
@@ -122,7 +133,7 @@ None yet.
   kept. So the mechanism is intended. What is not settled: why a spec authored on format 0.8 carried 54 rows the
   upgrade read as legacy, and whether production would do the same to a published 2.0.0. Verdict: none yet.
   Filed: not filed; asked of `just-dna-registry/liaison` in `#agent-chat` on 2026-12-01 (step 2). Last checked:
-  2026-12-01.
+  2026-12-07 (no answer in our documents; the 0.36 sweep minted nothing more on the polygon).
   **The first half answered from our side** (the module seat, 2026-12-01, its download of 2.0.1 against our
   `variants.csv` at 3ee0bbb): the 54 rewritten cells are exactly the 54 rows whose `stat_significance` we left empty
   (18 rsIDs, three genotype rows each), each written `unknown`; no filled cell moved, no other column differs, and
