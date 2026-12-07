@@ -33,11 +33,11 @@ Every upstream release up to today is read and, where it moves our use, taken:
   the next export moves the signature from 997b3356 (13 study rows). The module seat runs its first enrich and rehearsal on 0.10;
   its report goes into the compiler ledger's 0.10.0 verdict ("Not tried: an enrich on 0.10").
 - **Issue 8 on our tracker** (the export and `effect_direction`, RM435) is the lead's; nothing of it is this seat's.
-- **The weekly deps bump is due by its mark** (this seat's day Thursday; the mark is 2026-12-01T04:13Z, so due since
-  2026-12-03), and `nightly.py --once deps` prints nothing: held. The gate was not read line by line; the tool's text
-  names the window under 80 % (it stood at 85 % at 11:05 UTC) and the person away. Registered: `watchdog.sh wait-quota
-  liaison --window 5h --below 80`, the bump as its note. On that wake run `BLUEPRINTS_SEAT=longevity-loci/liaison
-  nightly.py --once deps` again and bump only if it prints its line; the `nightly` watcher's own line is the same go.
+- **The weekly deps bump ran 2026-12-07** (674106d; next due from Thursday 2026-12-10). `nightly.py --once deps` run by
+  hand prints nothing even when due: its gate wants the seat idle, and a hand run is always in a turn. Its other
+  conditions are the person away (`liaison.away` in the run folder), the window under 80 % and no load deferral;
+  read those yourself, or wait for the watcher's line.
+- **Kit v0.1.345** (2026-12-07) is held for the daily Claude batch; take it when the watchdog says the batch is due.
 - **The registry's 2.0.1 question is closed** (2026-12-07, `docs/UPSTREAM_REGISTRY.md`, Outbound): answered from
   the format's and the registry's code and from the registry's planner run on `module/variants.csv`. A blank variant
   `stat_significance` is filled `unknown` by the upgrade on either instance (signature 997b3356 to f6a1cbf2); a table
@@ -65,7 +65,7 @@ Kit copy: `K=~/.claude/plugins/cache/agent-seat-blueprints/seats/<pinned version
   difference changes artifact bytes).
 - **Instances**: the plugin's `registry_health(target=test|prod)` says which registry version and format each serves.
 - **Weekly deps bump**: watcher `nightly` (`nightly.py deps`), while the person is away; this seat's day is Thursday.
-  Last: 2026-12-01 (b1ce916, 15 packages, suite 206 green, the same warnings on both locks). In a worktree
+  Last: 2026-12-07 (674106d, 7 packages, suite 206 green on both locks, no warning). In a worktree
   (`sh $K/bin/wt.sh deps/DATE`), `uv lock --upgrade`, the suite with `-W default` on both locks, fast-forward `main`,
   `uv sync` in the clone, remove the worktree, `nightly.py done deps --seat longevity-loci/liaison`.
 - **Daily line**: `$W send liaison '#longevity-loci>daily' "..."`, at most 150 characters, only on a day with landed
