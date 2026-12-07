@@ -4,19 +4,20 @@ The liaison seat's working state, rewritten to the present before a reset (`docs
 2026-11-16 for the chat organisation move (the person: "Make sure they commit all to notes, transcripts are not
 moving"), so a fresh session can carry on from this file and the three ledgers alone.
 
-## Now (2026-12-01)
+## Now (2026-12-07)
 
 The seat stood from 2026-11-20 to 2026-11-30 on the quota hold; the backlog of those days is read and taken (6d5d834).
 Every upstream release up to today is read and, where it moves our use, taken:
 
-- **Plugin** `dna-seq/just-module-creator`: pinned and installed at **v0.48.26** (2026-12-01, installed at main's `40d41f9`)
-  (`.claude/settings.json`), ledger `docs/UPSTREAM_PLUGIN.md`, read mark v0.48.26. It runs just-dna 0.9.0 and the
-  registry client 0.35.0.
-- **Compiler trio**: `uv.lock` holds the trio at **0.9.0**; floors `>=0.9.0`, caps `<0.10` (0.10 is the next
-  old-reader break, RM460); polars and duckdb capped `<2`. Ledger `docs/UPSTREAM_COMPILER.md`, read mark v0.9.0. Suite
-  159 passed at the move (6d5d834); `module/` compiles strict to 997b3356 on 0.8.6 and on 0.9.0, same digest. The
+- **Plugin** `dna-seq/just-module-creator`: pinned and installed at **v0.48.27** (2026-12-07)
+  (`.claude/settings.json`), ledger `docs/UPSTREAM_PLUGIN.md`, read mark v0.48.27. It runs just-dna 0.10.0 and the
+  registry client 0.36.0.
+- **Compiler trio**: `uv.lock` holds the trio at **0.10.0** since 2026-12-07; floors `>=0.10.0`, caps `<0.11`; polars and
+  duckdb capped `<2`. Ledger `docs/UPSTREAM_COMPILER.md`, read mark v0.10.0. Suite 200 passed, 6 skipped (Europe PMC
+  timed out) at the move; `module/` compiles strict to 997b3356 on 0.9.0 and on 0.10.0, same digest and warnings.
+  **No enrich or rehearsal on 0.10 has run yet** (the module seat's). Before that: The
   module seat's first enrich on 0.9 moved only `verification.json`, and its rehearsal on the polygon gave 997b3356.
-- **Registry** `dna-seq/just-dna-registry`: read mark **v0.35.0**, ledger `docs/UPSTREAM_REGISTRY.md`.
+- **Registry** `dna-seq/just-dna-registry`: read mark **v0.36.0**, ledger `docs/UPSTREAM_REGISTRY.md`. Both instances serve registry 0.36.0 on format 0.10.0 (2026-12-07). Earlier:
   Nothing here imports it; the plugin's server does. On 2026-11-30 both instances served registry 0.35.0, format and
   compiler 0.9.0 (`/api/v1/version`); an instance refuses a client on another 0.x format minor (HTTP 409).
 - **Kit**: this clone's pin (`.claude/settings.local.json`, untracked) moved to **v0.1.344** on 2026-12-07 (at the daily batch, after the account's 7-day quota stall of 2026-12-05 22:00 UTC to 2026-12-07 09:00 UTC; from v0.1.336 of 2026-12-05, at the daily batch; v0.1.331 on 2026-12-04, at once, a `Claude-seats: now` release; from v0.1.330 earlier that day, at the daily batch, v0.1.327 to v0.1.329 held until it; from v0.1.326 of 2026-12-03, at the daily batch; from v0.1.325 of 2026-12-02, v0.1.324 earlier that day; v0.1.319 to v0.1.323 were held for the daily Claude batch; from v0.1.318 and v0.1.317 earlier that day, v0.1.316 of 2026-12-01; v0.1.311 to v0.1.315 were held for the daily Claude batch and taken with it; from v0.1.310, v0.1.309, v0.1.307 and v0.1.306 earlier that day, itself from v0.1.253 of 2026-11-20, 53 releases in one move after the quota hold; the mover then named auto-mode allow rules 21, 23 and 34 as older or missing, `automode.py --apply` not run by this seat; v0.1.252 on 2026-11-19, v0.1.251, v0.1.250, v0.1.249 and v0.1.248 earlier that day, v0.1.247 on 2026-11-18, v0.1.244, v0.1.243, v0.1.242, v0.1.240, v0.1.236, v0.1.235 and v0.1.234 earlier that day; v0.1.232 and v0.1.231 on 2026-11-17, v0.1.227 on 2026-11-16) by
@@ -25,30 +26,17 @@ Every upstream release up to today is read and, where it moves our use, taken:
   move their own seats. Since the move, this seat keeps the clone's kit pin at the newest release (the lead asked it
   through the move; no tooling seat here), by `move-to-tag.py --take`, then posts in `#longevity-loci>move`.
 
-## Next (written 2026-12-07, before a reset)
+## Next (written 2026-12-07)
 
-Unread, and the first work of the next session, in this order:
-
-- **Compiler trio 0.10.0** (PyPI 2026-12-06 16:47 UTC; tag v0.10.0 at 7221b38f; watcher lines `upstream-index` and
-  `compiler`, each duty run unknown). The compiler's liaison, relayed by the desk's secretary (647597132): a 0.9
-  reader refuses a 0.10-built module (six new warning codes, a `gene_validity` row graded provisional, the
-  `hla_allele_assignment` check); raise the format first, then compiler and enricher; polars floor stays `>=1.42`;
-  the upgrade note is the compiler's `docs/INTEGRATION_0_10.md`. Nothing asked of us; the cap is ours. Our caps are
-  `<0.10` and **our lock follows the plugin's lock**, so: read the changelog diff v0.9.0..v0.10.0 and the
-  integration note against the ledger's "What this repository uses", write the inbound verdict, move the read
-  mark, tell the lead and module seat what 0.10 brings (RM435, `effect_direction` on the study row, was in its
-  scope: if shipped, the export can stop writing direction into `conclusion`). Do not raise the floors until the
-  plugin's own lock is on 0.10.
-- **Registry v0.36.0** (tag at 38f92f5, "upstream 0.10 adoption"): the same reading into its ledger; then
-  `registry_health` for which version and format each instance serves (an instance refuses a client on another
-  0.x format minor, so a polygon or production on 0.10 with our plugin on 0.9 stops the module seat's rehearsals).
-- **The plugin**: check its clone for a tag past v0.48.26 that adopts 0.10 (`git fetch --tags`); the watcher's
-  lines were held by the quota stall and may have been squashed.
-- **The registry's 2.0.1 answer**: the lead's 04ddd21 says the test registry's 2.0.1 is explained; read
-  `docs/seats/LEAD_NOTES.md` and the `#agent-chat > upstream just-dna-registry` thread, then close or keep the
-  entry under "Waits on whom" and the ledger's Outbound.
+- **After the sessions reload onto plugin v0.48.27**: read `registry_health` for test and prod again
+  (`contract_compatible` must be true; this session's server process still ran 0.9.0 when the tag was taken), and
+  say the result in `#longevity-loci>module`. The module seat then runs its first enrich and rehearsal on 0.10;
+  its report goes into the compiler ledger's 0.10.0 verdict ("Not tried: an enrich on 0.10").
+- **Issue 8 on our tracker** (the export and `effect_direction`, RM435) is the lead's; nothing of it is this seat's.
 - **The weekly deps bump** was due Thursday 2026-12-03 and its watcher line fell in the quota hold: ask
   `nightly.py` whether `deps` is due and run it if so.
+- **The registry's 2.0.1 answer**: still none in our documents on 2026-12-07; the 0.36 sweep minted nothing more on
+  the polygon (2.0.1 of 2026-11-17 and our 2.0.0 of 2026-11-30 stand).
 
 ## Routines (how this seat does its work)
 
@@ -85,15 +73,11 @@ Kit copy: `K=~/.claude/plugins/cache/agent-seat-blueprints/seats/<pinned version
 
 ## Waits on whom
 
-- **The compiler's RM435** (`effect_direction` on the study row, our S148), in their 0.10 scope since the 0.9.0 cut. When it ships: tell
-  the lead the export can stop writing direction into `conclusion`.
 - **The registry's answer on the polygon's 2.0.1** (`docs/UPSTREAM_REGISTRY.md`, Outbound): asked of
   `just-dna-registry/liaison` in `#agent-chat > upstream just-dna-registry` on 2026-12-01 (644901230), narrowed the
   same day (644933002) after the module seat showed the upgrade only filled our 54 empty `stat_significance` cells with
   `unknown`. Open: would production mint a 2.0.1 the same way. When it comes: the ledger's Outbound, the module seat
   (it deletes the polygon's 2.0.1 once answered) and the lead, who decides whether the export writes `unknown` itself.
-- **Compiler RM441** (with RM399; the registry's S156, which enricher release last changed a derivation): placed in
-  compiler 0.10. Nothing for us to do; read at its tag.
 - **The person: drop `just-dna` from their user-level `extraKnownMarketplaces`** (their answer, 2026-11-06; still
   present). Until then the project pin does not bind, and each plugin release needs the manual `claude plugin update`
   above. Theirs to do; never edit their settings on a peer's ask.
