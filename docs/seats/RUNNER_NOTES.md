@@ -56,6 +56,13 @@ session can carry on from these notes, `docs/seats/RUNNER.md` (the priming), `ru
   `nothing`.
 - An embassy message marked sensitive is described in `#embassy-review` with the secret cut out, after handling.
 
+## Pending
+
+- **Decisions backfill** (the kit's D267, the secretary's post 648311314, 2026-12-08): `waits until` this session
+  runs kit v0.1.351 or later and the quota window is under 80 %. Then run `rules/DECISIONS_BACKFILL.md` over the
+  runner's own past sessions from the first (2026-11-10), one week a night, oldest first, each of the person's
+  decisions as an entry in `docs/DECISIONS.md`. From then on every decision the person makes to this seat goes there.
+
 ## To file
 
 - Kit #806 (filed 2026-12-02): on Claude Code a needless wake cannot end with no text (the client demands a visible
