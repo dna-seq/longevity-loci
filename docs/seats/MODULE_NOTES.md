@@ -45,7 +45,15 @@ docs/seats/MODULE_NOTES.md module/`); the last section keeps only what is still 
   Default until answered: after every Bash write into `module/`, look for `logs/trace` and move it out.
 - **The plugin's server in a session**: `/reload-plugins` does not restart a connected server; `watchdog.sh
   reload --mcp` does (the liaison). Run it when `registry_health` or the server's banner names an older plugin
-  than the pin.
+  than the pin. On 2026-12-08 the session after a `/clear` still read v0.48.27 in the server's banner against
+  the pin v0.48.28; `reload --mcp` asked. The kit's skill `kit-tools` says a reconnect does not restart a server
+  that is still connected (kit #307), against the liaison's line above: read the banner (or `registry_health`)
+  before the next enrich, and if it is still v0.48.27 tell the liaison, since no kit command restarts it.
+- **Unattended since 2026-12-08 (the wake, D90), read then**: nothing of this seat's waits on the person in chat
+  (no ask of his go in `human decisions`), and the desk holds no question of this seat's; the four open ones
+  for this repository (45, 46, 47, 90) are the lead's. Publish, close and licence are in #37's "before publishing"
+  list. No row, corpus or export code moved since bbd614c, so no build is owed. The daily line for 2.1.0 went
+  out 2026-12-07.
 - **Nothing is unpushed** for this seat.
 
 ## Standing orders
@@ -164,8 +172,9 @@ eleven's was 101's proxy allele).
 - Plugin caches live on the data volume (`remember_setting JUST_DNA_PIPELINES_CACHE_DIR`, user config); the
   Ensembl lane (about 15 GB) is there. `$HOME` is the small volume.
 - Polygon account `longevity-loci`, namespace `test-longevity-loci` claimed there. Production's existing
-  longevitymap 1.2.1 is under `just-dna-seq`; the namespace for a production 2.0.0 is the person's call with the
-  publish (asked 2026-11-12, not answered).
+  longevitymap 1.2.1 is under `just-dna-seq`; the lead's runbook in just-dna-lite#37
+  (`docs/LONGEVITYMAP_V2_RELEASE.md`) publishes 2.0.0 as `just-dna-seq/longevitymap`, the lead's text and not the
+  person's word: the namespace is settled by their word for the publish itself, so it is not asked apart.
 - The name `longevitymap` is not test-prefixed, so the operator's sweep keeps it: always delete before republishing.
 - Enrich's GWAS pass: an empty GWAS result is unknown, never "no associations".
 
