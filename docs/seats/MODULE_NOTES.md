@@ -5,7 +5,7 @@ The module seat's whole working state, rewritten 2026-11-16 for the move to anot
 priming `docs/seats/MODULE.md`, `CLAUDE.md` and the base. The history of every build is in git (`git log --
 docs/seats/MODULE_NOTES.md module/`); the last section keeps only what is still worth reading.
 
-## Now (2026-12-07)
+## Now (2026-12-08)
 
 - **Version 2.1.0 is built on just-dna 0.10.0 and rehearsed.** `test-longevity-loci/longevitymap@2.1.0` is on the
   registry's **test instance only** (the polygon, https://module-polygon.just-dna.life), created
@@ -46,9 +46,11 @@ docs/seats/MODULE_NOTES.md module/`); the last section keeps only what is still 
 - **The plugin's server in a session**: `/reload-plugins` does not restart a connected server; `watchdog.sh
   reload --mcp` does (the liaison). Run it when `registry_health` or the server's banner names an older plugin
   than the pin. On 2026-12-08 the session after a `/clear` still read v0.48.27 in the server's banner against
-  the pin v0.48.28; `reload --mcp` asked. The kit's skill `kit-tools` says a reconnect does not restart a server
-  that is still connected (kit #307), against the liaison's line above: read the banner (or `registry_health`)
-  before the next enrich, and if it is still v0.48.27 tell the liaison, since no kit command restarts it.
+  the pin v0.48.28; `reload --mcp` was typed and answered "No MCP servers need reconnecting", the server still
+  v0.48.27 (its process path names the version: `pstree -ap <session pid>`). So the line above is wrong for a
+  connected server, as the kit's `kit-tools` says (kit #307): only a new client process starts the pinned one.
+  Before the next enrich, read the banner; if it is older than the pin, say so in the build's report and read
+  `ref_checked` and `ref_not_checked` as not run.
 - **Unattended since 2026-12-08 (the wake, D90), read then**: nothing of this seat's waits on the person in chat
   (no ask of his go in `human decisions`), and the desk holds no question of this seat's; the four open ones
   for this repository (45, 46, 47, 90) are the lead's. Publish, close and licence are in #37's "before publishing"
