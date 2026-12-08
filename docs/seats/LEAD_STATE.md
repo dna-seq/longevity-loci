@@ -1,10 +1,10 @@
 **1. Results page:** https://claude.ai/artifact/9Ga73vyTsg4ZjwJSg4M7Q4 (tabs: tiers, all loci, by mechanism; from the rows at 96fe362, before the literature sweep's rows).
 
-**2. Where it stands** (2026-12-07; unchanged since 2026-12-01 apart from the test registry's line)
+**2. Where it stands** (2026-12-08)
 - 🟢 Curation done: all 161 seed loci, the scout's second signals and the literature sweep's new loci, in 172 rows, each claim citing a quote checked verbatim against its article.
 - 🟢 Eighteen batches read adversarially (D1 to D43), every correction applied; no tier of the earlier 164 rows moved in the last read.
-- 🟢 The module is rebuilt strict green at 9d87300 (signature 997b3356) and is in just-dna-lite's [pull request #37](https://github.com/dna-seq/just-dna-lite/pull/37), which supersedes the 1.2.0 port; merge and publish are the person's.
-- 🟢 This build is re-enriched (from the local Ensembl snapshot, signature unchanged) and rehearsed on the registry's test instance (2026-11-25; the registry reads back 997b3356), by the lead while the module seat was stopped (2026-11-20 to 2026-11-30); that seat is back and read the same signature from the registry on 2026-11-30.
+- 🟢 The module is version 2.1.0 (signature f39fa349, built on format 0.10 and rehearsed on the test registry by the module seat, 2026-12-07) and is in just-dna-lite's [pull request #37](https://github.com/dna-seq/just-dna-lite/pull/37) since 2026-12-08, which supersedes the 1.2.0 port; merge and publish are the person's.
+- 🟢 Against 2.0.0, which was never on production, two columns differ and no row: `unknown` in 54 variant rows' significance, and format 0.10's `effect_direction` on 13 studies. In just-dna-lite's report 18 variants now show "Statistical significance: unknown".
 - 🟢 The literature since HAGR's last data (2015 to Oct 2026) is swept and its loci are in.
 
 **3. Headline results**
@@ -17,9 +17,9 @@
 - ❓ Keep the loosened rule that let APOE keep tier A despite one null study (the person, desk [#45](https://github.com/longevity-genie/desk/issues/45); default: it stays).
 - ❓ A flag in the app for a second signal near an existing locus (the person, desk [#46](https://github.com/longevity-genie/desk/issues/46); default: none).
 - ❓ Marking the field's consensus top loci: a flag, a tier, or nothing (the person, desk [#47](https://github.com/longevity-genie/desk/issues/47); default: nothing built).
-- ⏳ just-dna-lite's [pull request #37](https://github.com/dna-seq/just-dna-lite/pull/37) is read by that repository's lead (nothing to fix, merges clean, 2026-11-30); merge and publish are the person's.
-- 🟢 The registries moved to format 0.9.0; this repository's tools followed (2026-11-30) and the module compiles to the same content on 0.9, so the pull request's spec stands. The first enrichment on 0.9 (the module seat, 2026-11-30) changed nothing in the module's content, and it is rehearsed again on the test registry with the same signature, 997b3356.
+- 🔴 just-dna-lite's [pull request #37](https://github.com/dna-seq/just-dna-lite/pull/37) carries 2.1.0 and merges clean; its lead's reading (2026-11-30) was of the 2.0.0 build and is asked again. Merge and publish are the person's.
+- 🟢 The registries and this repository are on format 0.10.0 (the liaison, 2026-12-07).
 - 🟢 The scout's literature sweep is a kept command (`loci sweep`, 2026-12-01) in place of scripts rewritten at every run; it repeats the 2026-11-30 sweep's record exactly. The next sweep, about 2026-12-14, is the scout's.
-- 🟢 The export states `unknown` where it left a variant's `stat_significance` empty, and format 0.10's `effect_direction` on 13 studies ([0c43dfe](https://github.com/dna-seq/longevity-loci/commit/0c43dfe), [3efb565](https://github.com/dna-seq/longevity-loci/commit/3efb565), 2026-12-07). The registry's upgrade job filled those 54 cells itself and published the result as 2.0.1 on the test registry; it now finds nothing to fill. The module seat's next build carries both changes as a new minor version; the pull request above stays 2.0.0.
+- 🟢 The export states `unknown` where it left a variant's `stat_significance` empty, so the registry's upgrade job has nothing to fill and a patch it mints keeps our signature ([0c43dfe](https://github.com/dna-seq/longevity-loci/commit/0c43dfe)).
 - ⏳ Row 46 (LPA, A): a paywalled paper may carry a failed replication; needs a person to fetch it (default: unknown, A held).
 - ⏳ v1's own rsIDs beyond the seed loci wait on D6.

@@ -14,10 +14,9 @@ B 75, C 44, D 38. Eighteen batches are read adversarially (D1 to D43), every cor
 empty and `scripts/dashboard.py --left` reports 0. `loci check rows` is clean of errors (ok 9791; shared_quote 2,
 ungrained 142, unharmonised 4, unsupported 264 are its standing counts).
 
-The module is rebuilt strict green at 9d87300 (signature 997b3356: 513 genotype rows, 697 studies), re-enriched and
-rehearsed on the test instance on 2026-11-25 by the lead in the module seat's place (125b2f2). It sits in
-dna-seq/just-dna-lite#37 (last commit e023a0f, 2026-11-25), open, one review comment of 2026-11-19 answered, no
-review since; review is just-dna-lite's lead's, merge and publication Anton's.
+The module is 2.1.0 (bbd614c, signature f39fa349: 513 genotype rows, 697 studies), built and rehearsed on the test
+instance by the module seat on 2026-12-07. It sits in dna-seq/just-dna-lite#37 (last commit f76aec9, 2026-12-08),
+open, mergeable, its lead's reading of e023a0f asked again; review is just-dna-lite's lead's, merge and publication Anton's.
 **Nothing is on production; nothing goes there without the person's explicit word.**
 
 The module seat was stopped on a usage-limit message from 2026-11-20 (kit #589, closed 2026-11-22); it is seated
@@ -54,9 +53,16 @@ All four read open and unanswered on 2026-11-30.
 - The export writes `unknown` in a variant's `stat_significance`, never an empty cell (0c43dfe, 2026-12-07, my
   call on the liaison's measurement): 17 nominal variants and 1 with none stated, 54 rows. The registry's upgrade
   then finds nothing to fill, so a patch it mints carries our signature. Studies unchanged.
-- `module/` is not regenerated: the module seat's next export carries both changes and gives f39fa349 on a scratch
-  copy, a new minor version (told in `#longevity-loci>module`, 647704603). Open after it: the state board's module
-  line, once that build exists.
+- The module is 2.1.0 (the module seat, bbd614c, 2026-12-07: both changes, f39fa349, rehearsed on the test
+  registry, which holds 2.1.0 only). Carried into just-dna-lite#37 on 2026-12-08 (f76aec9 there, after a merge of its
+  main; title, body, runbook say 2.1.0). In its report the 54 rows now print "Statistical significance: unknown"
+  where they printed no line: a cost of 0c43dfe I had not seen when I decided it; the registry's patch would have
+  shown the same. Not repeated on 2.1.0: the annotate run on the demo genome. The module seat's two observations
+  (KL's two studies with opposite alleles both `increase`; rs10973748 `increase` at P 0.3) are the rows as held: the
+  column says what each study reports, as a sized row's sign does at any P; no export change.
+- The plugin's trace (`module/logs/trace/`): my call, 2026-12-08: it does not ship (no build so far carried one, and
+  it records shell commands, which name this machine); the liaison is asked to set `JMC_TRACE=0` in the clone's
+  settings.
 
 ## This machine
 
