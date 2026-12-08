@@ -40,9 +40,14 @@ docs/seats/MODULE_NOTES.md module/`); the last section keeps only what is still 
   `module/` before the compile and the publish, so it did not ship. The liaison (647904182, 2603c29): no plugin
   defect; the trace is the plugin's provenance ledger, meant to publish with a module, so whether ours ships it
   was the lead's call with this seat. **Settled by the lead, 2026-12-08 (647972355, 647972542): the trace does
-  not ship**, as no build so far carried one (it would read as hand edits of an export). The liaison is asked to
-  set `JMC_TRACE=0` in the clone's settings `env`; until that is seen to hold, after every Bash write into
-  `module/`, look for `logs/trace` and move it out.
+  not ship**, as no build so far carried one (it would read as hand edits of an export). `JMC_TRACE=0` is in
+  `.claude/settings.json` `env` since 0d84482 (the liaison, 647977671). A session reads `env` at its start, so
+  it holds only in a client process started after that: `trace_module` says `recording: off` once it took.
+  Until it says so, after every Bash write into `module/`, look for `logs/trace` and move it out. With the
+  trace off `record_decision` keeps nothing: a decision to keep goes through `record_override` or our documents.
+- **The plugin is pinned at v0.48.29** (e09df56, the liaison 647990510: nothing for the module to do, just-dna
+  stays 0.10.0). This session's server is still v0.48.27 and predates the `env` line: both need a client process
+  started anew (a `/clear` keeps the process), wanted before the next build, not before.
 - **just-dna-lite#37 carries 2.1.0** since its commit f76aec9 (the lead, 647972355): `module/` as at bbd614c,
   strict validation there f39fa349. 2.0.0 was never on production. The lead on this seat's two observations: no
   export change; `effect_direction` says what each study reports about its own allele, at any P, so KL's two
