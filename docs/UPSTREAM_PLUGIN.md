@@ -12,7 +12,7 @@ file): `[seat.liaison.watch.plugin]` says each new tag.
 
 ## Read mark
 
-**`v0.48.28`**, the tag `.claude/settings.json` pins (2026-12-07). Before it `v0.48.27` (2026-12-07). Before it `v0.48.26` (2026-12-01). Before it `v0.48.25` (2026-11-30); `v0.48.16` to `v0.48.25` read in one sitting, the seat having stood from 2026-11-20 to 2026-11-30 on the quota hold. Before it `v0.48.15` (2026-11-19). The first mark, `v0.48.0` (3dd8c2a), was
+**`v0.48.29`**, the tag `.claude/settings.json` pins (2026-12-08). Before it `v0.48.28` (2026-12-07). Before it `v0.48.27` (2026-12-07). Before it `v0.48.26` (2026-12-01). Before it `v0.48.25` (2026-11-30); `v0.48.16` to `v0.48.25` read in one sitting, the seat having stood from 2026-11-20 to 2026-11-30 on the quota hold. Before it `v0.48.15` (2026-11-19). The first mark, `v0.48.0` (3dd8c2a), was
 fast-forwarded: no release before it was read.
 
 **The pin does not bind on this machine.** The person's user settings declare the marketplace `just-dna` with no
@@ -76,6 +76,14 @@ registry 0.27.0, format 0.7.1, compiler 0.7.2. Our caps (`docs/UPSTREAM_COMPILER
 
 ## Inbound verdicts
 
+- **`v0.48.29`** (2026-12-08, read that day from its changelog and `git diff v0.48.28..v0.48.29`; the duty run
+  upstream-read could not run, no Codex CLI here). Pinned and installed (0.48.29, the server imports). **Nothing
+  moves here.** Its lock keeps just-dna 0.10.0 (format, compiler, enricher), polars 1.44.2 and duckdb 1.5.6, where
+  ours are, and the registry client at 0.36.0; its weekly bump moved 16 packages of its server only (fastmcp 4.2.7).
+  F188: the enrich pass's unread-contigs warning now says that online a `sequence_uri` FASTA replaces the remote
+  reference, so a row on a contig the FASTA does not bind gets no bases; our spec names no `sequence_uri`, so the
+  line does not arise for us. F189: a draft that wrote nothing says so, and `draft_from_civic` warns when no gene
+  asked had a row; we draft from no source. The change is in `tools/passes.py` and two guides only.
 - **`v0.48.28`** (2026-12-07, read that day from its changelog, `git diff v0.48.27..v0.48.28`; the duty run
   upstream-read could not run, no Codex CLI here, kit #767).
   - *Moves our lock:* nothing. Its `pyproject.toml` and `uv.lock` move only its own version; it runs just-dna
