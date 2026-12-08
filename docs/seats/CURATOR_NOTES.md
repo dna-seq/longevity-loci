@@ -11,6 +11,11 @@ just-dna-lite #37). `scripts/dashboard.py --left` prints 0. v1's remaining rsIDs
 paywalled paper waits on a person to fetch it. Next work comes from the lead (a correction batch) or the scout's
 queue. The block below is the state as of 2026-11-16, kept for its rules and waits; its row counts are superseded.
 
+**Owed, unattended (2026-12-09):** the decisions backfill (kit D267; the secretary's notice 648311314): once this
+session runs kit v0.1.351 or later, run the kit's `rules/DECISIONS_BACKFILL.md` over the curator's own past sessions,
+one week a night, oldest first, into `docs/DECISIONS.md`. Night work: it waits for an idle seat and room in the quota
+(the Fable weekly window was past its 85 % hold when this was written). Not started.
+
 ## State as of 2026-11-16, 20Z (written whole before the move to genie's organisation)
 
 Transcripts do not move with the seats (the person, via the lead, 640872406); this block is what a new holder needs.
