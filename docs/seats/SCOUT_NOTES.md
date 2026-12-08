@@ -94,6 +94,14 @@ queue stay by hand. The steps below are what the commands do, kept for reading t
   main` then `git merge --ff-only origin/main` works.
 - Commit by path (`git commit --only -- <paths>`), never `-A`; the leak gate refuses machine paths in a commit.
 - Quota: stop at 95 % of the binding window with `watchdog.py wait-quota scout`; the repository's pace is full forward.
+- Messages since the base's rewrite (v0.1.330): a `done:` or `info:` post opens its body with what it reports on (an
+  issue link, a commit, a message id); a post whose answer is waited for opens `wait:`; an issue or pull request named
+  to a person is a link, never a bare number.
+- An ask for the person's go (2026-12-07, his words in the machine's corrections file): the message opens with the red
+  circle and "Your go needed:" (the base, v0.1.347, says "Decision needed:" for a fork), the question, the options with
+  their drawbacks, the default; copied to `#longevity-loci > human decisions` (first character ❓ open, ⛔ blocker,
+  ✅ fixed, ↩️ withdrawn) with a link, and closed there with its outcome. None of the scout's is open.
+- A time estimate is the agent's own, never a human developer's (the person, 2026-12-05).
 - Daily line in `#longevity-loci>daily` at the first turn of a new day when scout work landed since the last one
   (last posted 2026-12-02).
 
