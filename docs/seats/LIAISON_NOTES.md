@@ -37,7 +37,11 @@ Every upstream release up to today is read and, where it moves our use, taken:
   hand prints nothing even when due: its gate wants the seat idle, and a hand run is always in a turn. Its other
   conditions are the person away (`liaison.away` in the run folder), the window under 80 % and no load deferral;
   read those yourself, or wait for the watcher's line.
-- **Kit v0.1.345** (2026-12-07) is held for the daily Claude batch; take it when the watchdog says the batch is due.
+- **Kit v0.1.345 and v0.1.346** (2026-12-07, 2026-12-08) are held for the daily Claude batch; take the newest with
+  `move-to-tag.py --take` when the watchdog says the batch is due.
+- **`JMC_TRACE=0`** is in `.claude/settings.json` `env` since 2026-12-08 (0d84482, the lead's ask 647972355): the
+  plugin's provenance trace is off for every seat. Not checked: that a running session takes it without a restart;
+  the module seat was told to read `trace_module`'s `recording: off` and move the file out until then.
 - **The registry's 2.0.1 question is closed** (2026-12-07, `docs/UPSTREAM_REGISTRY.md`, Outbound): answered from
   the format's and the registry's code and from the registry's planner run on `module/variants.csv`. A blank variant
   `stat_significance` is filled `unknown` by the upgrade on either instance (signature 997b3356 to f6a1cbf2); a table
