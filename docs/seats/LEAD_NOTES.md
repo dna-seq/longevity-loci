@@ -43,6 +43,8 @@ All four read open and unanswered on 2026-11-30.
 - 46 (LPA, A): a paywalled paper may carry a failed replication; it needs a person to fetch it (unknown, A held).
 - v1's own rsIDs beyond the seed loci wait on D6.
 
+- Owed once this seat runs kit v0.1.351 or later (the seat-builder, 2026-12-08, D267): each decision the person makes goes into docs/DECISIONS.md as one entry, and `rules/DECISIONS_BACKFILL.md` is run over my past sessions, one week a night, oldest first; night work, when idle and the quota has room (weekly window at 86 % on 2026-12-09).
+
 ## Waiting on upstream
 
 - Format 0.10 is taken (2026-12-07: plugin v0.48.27, lock on 0.10.0); `module/` compiles to the same signature
