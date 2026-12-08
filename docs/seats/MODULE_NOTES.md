@@ -46,8 +46,10 @@ docs/seats/MODULE_NOTES.md module/`); the last section keeps only what is still 
   Until it says so, after every Bash write into `module/`, look for `logs/trace` and move it out. With the
   trace off `record_decision` keeps nothing: a decision to keep goes through `record_override` or our documents.
 - **The plugin is pinned at v0.48.29** (e09df56, the liaison 647990510: nothing for the module to do, just-dna
-  stays 0.10.0). This session's server is still v0.48.27 and predates the `env` line: both need a client process
-  started anew (a `/clear` keeps the process), wanted before the next build, not before.
+  stays 0.10.0). The `/reload-plugins` typed for kit v0.1.347 (2026-12-08) restarted the plugin's server: this
+  session runs v0.48.29 since (`pstree -ap <session pid>` names it), so a reload after a pin move does restart
+  it, where a reconnect did not. Whether the `env` line took in this session is unknown: `trace_module` on
+  `module/` gave no `recording` field (v0.48.29; no ledger, every row not_traceable), so the move-out check stays.
 - **just-dna-lite#37 carries 2.1.0** since its commit f76aec9 (the lead, 647972355): `module/` as at bbd614c,
   strict validation there f39fa349. 2.0.0 was never on production. The lead on this seat's two observations: no
   export change; `effect_direction` says what each study reports about its own allele, at any P, so KL's two
