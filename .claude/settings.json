@@ -10,5 +10,8 @@
   },
   "enabledPlugins": {
     "just-module-creator@just-dna": true
+  },
+  "env": {
+    "JMC_TRACE": "0"
   }
 }
