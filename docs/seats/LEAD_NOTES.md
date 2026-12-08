@@ -57,7 +57,9 @@ All four read open and unanswered on 2026-11-30.
   registry, which holds 2.1.0 only). Carried into just-dna-lite#37 on 2026-12-08 (f76aec9 there, after a merge of its
   main; title, body, runbook say 2.1.0). In its report the 54 rows now print "Statistical significance: unknown"
   where they printed no line: a cost of 0c43dfe I had not seen when I decided it; the registry's patch would have
-  shown the same. Not repeated on 2.1.0: the annotate run on the demo genome. The module seat's two observations
+  shown the same. just-dna-lite's lead fixed the report instead (953411b on its main: nothing printed for
+  `unknown`), read #37 again at f76aec9 (clean, 294 tests) and holds the merge on desk #134 and #149; the runbook
+  and body follow (999940b there). Not repeated on 2.1.0: the annotate run on the demo genome. The module seat's two observations
   (KL's two studies with opposite alleles both `increase`; rs10973748 `increase` at P 0.3) are the rows as held: the
   column says what each study reports, as a sized row's sign does at any P; no export change.
 - The plugin's trace (`module/logs/trace/`): my call, 2026-12-08: it does not ship (no build so far carried one, and

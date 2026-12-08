@@ -4,7 +4,7 @@
 - 🟢 Curation done: all 161 seed loci, the scout's second signals and the literature sweep's new loci, in 172 rows, each claim citing a quote checked verbatim against its article.
 - 🟢 Eighteen batches read adversarially (D1 to D43), every correction applied; no tier of the earlier 164 rows moved in the last read.
 - 🟢 The module is version 2.1.0 (signature f39fa349, built on format 0.10 and rehearsed on the test registry by the module seat, 2026-12-07) and is in just-dna-lite's [pull request #37](https://github.com/dna-seq/just-dna-lite/pull/37) since 2026-12-08, which supersedes the 1.2.0 port; merge and publish are the person's.
-- 🟢 Against 2.0.0, which was never on production, two columns differ and no row: `unknown` in 54 variant rows' significance, and format 0.10's `effect_direction` on 13 studies. In just-dna-lite's report 18 variants now show "Statistical significance: unknown".
+- 🟢 Against 2.0.0, which was never on production, two columns differ and no row: `unknown` in 54 variant rows' significance, and format 0.10's `effect_direction` on 13 studies. just-dna-lite's report reads the same as before: it prints nothing for `unknown` (its lead's fix, 2026-12-08).
 - 🟢 The literature since HAGR's last data (2015 to Oct 2026) is swept and its loci are in.
 
 **3. Headline results**
@@ -17,7 +17,7 @@
 - ❓ Keep the loosened rule that let APOE keep tier A despite one null study (the person, desk [#45](https://github.com/longevity-genie/desk/issues/45); default: it stays).
 - ❓ A flag in the app for a second signal near an existing locus (the person, desk [#46](https://github.com/longevity-genie/desk/issues/46); default: none).
 - ❓ Marking the field's consensus top loci: a flag, a tier, or nothing (the person, desk [#47](https://github.com/longevity-genie/desk/issues/47); default: nothing built).
-- 🔴 just-dna-lite's [pull request #37](https://github.com/dna-seq/just-dna-lite/pull/37) carries 2.1.0 and merges clean; its lead's reading (2026-11-30) was of the 2.0.0 build and is asked again. Merge and publish are the person's.
+- 🔴 just-dna-lite's [pull request #37](https://github.com/dna-seq/just-dna-lite/pull/37) carries 2.1.0; its lead read it again on 2026-12-08 (merges clean, 294 tests pass on the merged tree). Merge and publish are the person's (desk [#134](https://github.com/longevity-genie/desk/issues/134), [#149](https://github.com/longevity-genie/desk/issues/149)).
 - 🟢 The registries and this repository are on format 0.10.0 (the liaison, 2026-12-07).
 - 🟢 The scout's literature sweep is a kept command (`loci sweep`, 2026-12-01) in place of scripts rewritten at every run; it repeats the 2026-11-30 sweep's record exactly. The next sweep, about 2026-12-14, is the scout's.
 - 🟢 The export states `unknown` where it left a variant's `stat_significance` empty, so the registry's upgrade job has nothing to fill and a patch it mints keeps our signature ([0c43dfe](https://github.com/dna-seq/longevity-loci/commit/0c43dfe)).
