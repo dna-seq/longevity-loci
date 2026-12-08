@@ -98,6 +98,14 @@ docs/seats/MODULE_NOTES.md module/`); the last section keeps only what is still 
   not be posted (the new account may not post in the old organisation's `embassy-review`), so it is moot.
 - The registry token is never repeated, quoted or stored; it lives in the plugin's local state on this machine.
 
+## Pending, this seat's own
+
+- **The decisions backfill (kit D267, the secretary 648311314, for the person)**: `unattended`, night work, after
+  this session runs kit v0.1.351 or later (it ran v0.1.347 on 2026-12-09) and while the quota has room (the weekly
+  window was held at 86 % then). Run the kit's `rules/DECISIONS_BACKFILL.md` over this seat's own past sessions
+  from the first, one week a night, oldest first; each decision of the person's goes into `docs/DECISIONS.md`, one
+  entry each, their words quoted. From now on a decision the person makes with this seat is recorded there too.
+
 ## Waits on whom
 
 - **The person**:
