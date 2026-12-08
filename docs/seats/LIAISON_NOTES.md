@@ -37,6 +37,10 @@ Every upstream release up to today is read and, where it moves our use, taken:
   hand prints nothing even when due: its gate wants the seat idle, and a hand run is always in a turn. Its other
   conditions are the person away (`liaison.away` in the run folder), the window under 80 % and no load deferral;
   read those yourself, or wait for the watcher's line.
+- **Kit v0.1.348 to v0.1.351** are held for the daily Claude batch (due 2026-12-09 10:01 CET); take the newest with
+  `move-to-tag.py --take` when the watchdog says so. **Once on v0.1.351** (base rule D267, the secretary's 648311314):
+  each decision of the person goes into `docs/DECISIONS.md`, one entry each, and `rules/DECISIONS_BACKFILL.md` is run
+  over this seat's past sessions, one week a night, oldest first, as night work (idle seat, room in the quota).
 - **`JMC_TRACE=0`** is in `.claude/settings.json` `env` since 2026-12-08 (0d84482, the lead's ask 647972355): the
   plugin's provenance trace is off for every seat. Not checked: that a running session takes it without a restart;
   the module seat was told to read `trace_module`'s `recording: off` and move the file out until then.
@@ -71,7 +75,7 @@ Kit copy: `K=~/.claude/plugins/cache/agent-seat-blueprints/seats/<pinned version
   (`sh $K/bin/wt.sh deps/DATE`), `uv lock --upgrade`, the suite with `-W default` on both locks, fast-forward `main`,
   `uv sync` in the clone, remove the worktree, `nightly.py done deps --seat longevity-loci/liaison`.
 - **Daily line**: `$W send liaison '#longevity-loci>daily' "..."`, at most 150 characters, only on a day with landed
-  work (last: 2026-12-08, the plugin pin v0.48.28, the weekly bump and module 2.1.0 on record).
+  work (last: 2026-12-09, the plugin pin v0.48.29 and the trace switch).
 - **Commits**: `git commit -q -m "...\n\nSeat: liaison\n\nCo-Authored-By: ..." --only -- <paths>` (`-m` before
   `--only --`), then `git pull -q --ff-only; git push -q origin main`. Ledger edits by a short script asserting each
   replaced string occurs once.
