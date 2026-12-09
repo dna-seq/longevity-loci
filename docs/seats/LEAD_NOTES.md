@@ -43,7 +43,7 @@ All four read open and unanswered on 2026-11-30.
 - 46 (LPA, A): a paywalled paper may carry a failed replication; it needs a person to fetch it (unknown, A held).
 - v1's own rsIDs beyond the seed loci wait on D6.
 
-- Owed once this seat runs kit v0.1.351 or later (the seat-builder, 2026-12-08, D267): each decision the person makes goes into docs/DECISIONS.md as one entry, and `rules/DECISIONS_BACKFILL.md` is run over my past sessions, one week a night, oldest first; night work, when idle and the quota has room (weekly window at 86 % on 2026-12-09).
+- Owed now, this seat running v0.1.353 since 2026-12-09 (the seat-builder, 2026-12-08, D267; not started, the weekly window at 95 %): each decision the person makes goes into docs/DECISIONS.md as one entry, and `rules/DECISIONS_BACKFILL.md` is run over my past sessions, one week a night, oldest first; night work, when idle and the quota has room (weekly window at 86 % on 2026-12-09).
 
 ## Waiting on upstream
 
@@ -174,3 +174,4 @@ All four read open and unanswered on 2026-11-30.
 - reflect after 2026-12-09: classes/base/BASE.md as of v0.1.316 (telling a poster to rotate a secret now opens with six red exclamation marks and names what rotating stops).
 - reflect after 2026-12-11: classes/base/BASE.md as of v0.1.330 (rewritten at length; new for this seat: a `done:` or `info:` post names its object first, a post whose answer is awaited opens `wait:`, an item named for a person is a link).
 - reflect after 2026-12-15: classes/base/BASE.md as of v0.1.347 (a real fork asked in chat opens with a red circle and "Decision needed:", options each with its drawback, and the default).
+- reflect after 2026-12-16: classes/base/BASE.md as of v0.1.353 (a decision the person makes is written into docs/DECISIONS.md by the seat they gave it to, one entry, their words quoted).
