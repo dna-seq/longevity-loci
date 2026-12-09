@@ -101,8 +101,8 @@ docs/seats/MODULE_NOTES.md module/`); the last section keeps only what is still 
 ## Pending, this seat's own
 
 - **The decisions backfill (kit D267, the secretary 648311314, for the person)**: `unattended`, night work, after
-  this session runs kit v0.1.351 or later (it ran v0.1.347 on 2026-12-09) and while the quota has room (the weekly
-  window was held at 86 % then). Run the kit's `rules/DECISIONS_BACKFILL.md` over this seat's own past sessions
+  this session runs kit v0.1.351 or later (it runs v0.1.353 since 2026-12-09) and while the quota has room (the
+  weekly window was at 95 % then; `wait-quota module --window 7d` is pulled and wakes this seat with the note). Run the kit's `rules/DECISIONS_BACKFILL.md` over this seat's own past sessions
   from the first, one week a night, oldest first; each decision of the person's goes into `docs/DECISIONS.md`, one
   entry each, their words quoted. From now on a decision the person makes with this seat is recorded there too.
 
