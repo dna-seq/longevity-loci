@@ -36,7 +36,10 @@ verdict_reason: >-
   it called 56,840 of the about 67,900 genome alleles and 394,998 of the about 1,104,000 exome alleles it calls
   elsewhere. T is at 75 % in 1000 Genomes, 64 % in gnomAD's genomes, 50 % in its exomes and 0.67 in Zenin's
   British sample, and gnomAD's genomes hold 16,555 heterozygotes where their own allele frequency expects about
-  13,150 (derived). So the reference stays T/T, the commonest genotype in 1000 Genomes and no rarer than C/T by
+  13,150 (derived). The panel chosen has the opposite oddity, the one recorded at rs9275160 (row 159): 1000
+  Genomes shows 108 heterozygotes where its own allele frequency (C 24.7 %) expects about 187 under random pairing
+  (derived from 325, 108 and 70; the reviewer's caution on 3.0.1, 2026-12-14); the cause is not established, and
+  it does not move the reference. So the reference stays T/T, the commonest genotype in 1000 Genomes and no rarer than C/T by
   Zenin's own allele frequency (the curator's reading of the lead's rule, put to the lead; no state moves against
   3.0.0). The conclusions give 1000 Genomes' shares and say the panels disagree. In this HLA stretch no panel is
   safe, and the cause of the differences is not established.
