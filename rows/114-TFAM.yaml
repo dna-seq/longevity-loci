@@ -68,6 +68,9 @@ variants:
           Large studies link each copy of A with slightly fewer copies of mitochondrial DNA in blood cells, under a
           tenth of the usual spread between people per copy. That is a tendency in a marker whose reading only means
           something against your calendar age, which this report does not have, so it is not read here as good or bad.
+          This position's high evidence grade (tier A) is for its link with the amount of mitochondrial DNA in
+          blood; it
+          does not grade a link with how long people live.
       - genotype: A/G
         state: neutral
         conclusion: >-
@@ -76,6 +79,9 @@ variants:
           position sits just before TFAM, the gene that packages and copies the DNA of the cell's power stations, the
           mitochondria. Their DNA copy number in blood is a marker whose reading only means something against your
           calendar age, which this report does not have, so it is not read here as good or bad.
+          This position's high evidence grade (tier A) is for its link with the amount of mitochondrial DNA in
+          blood; it
+          does not grade a link with how long people live.
       - genotype: G/G
         state: neutral
         conclusion: >-
@@ -83,6 +89,9 @@ variants:
           Large studies link each copy of G with slightly more copies of mitochondrial DNA in blood cells. That is a
           tendency in a marker whose reading only means something against your calendar age, which this report does
           not have, so it is not read here as good or bad.
+          This position's high evidence grade (tier A) is for its link with the amount of mitochondrial DNA in
+          blood; it
+          does not grade a link with how long people live.
 studies:
   - rsid: rs12247015
     note: pmid-37587338

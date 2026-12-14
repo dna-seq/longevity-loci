@@ -62,6 +62,8 @@ variants:
           enzyme that rebuilds telomeres, the protective caps at the ends of chromosomes. Telomere length is a marker
           whose reading only means something against your calendar age, which this report does not have, so this
           result is not read here as good or bad.
+          This position's high evidence grade (tier A) is for its link with telomere length; it
+          does not grade a link with how long people live.
       - genotype: A/C
         state: neutral
         conclusion: >-
@@ -69,6 +71,8 @@ variants:
           Large studies link it with slightly longer telomeres in white blood cells, under a tenth of the usual spread
           between people. That is a tendency in a marker whose reading only means something against your calendar age,
           which this report does not have, so it is not read here as good or bad.
+          This position's high evidence grade (tier A) is for its link with telomere length; it
+          does not grade a link with how long people live.
       - genotype: A/A
         state: neutral
         conclusion: >-
@@ -76,6 +80,8 @@ variants:
           Each copy is linked in large studies with slightly longer telomeres in white blood cells. That is a tendency
           in a marker whose reading only means something against your calendar age, which this report does not have,
           so it is not read here as good or bad.
+          This position's high evidence grade (tier A) is for its link with telomere length; it
+          does not grade a link with how long people live.
 studies:
   - rsid: rs7705526
     note: pmid-32109421
