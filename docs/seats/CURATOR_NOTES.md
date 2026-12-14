@@ -11,10 +11,25 @@ just-dna-lite #37). `scripts/dashboard.py --left` prints 0. v1's remaining rsIDs
 paywalled paper waits on a person to fetch it. Next work comes from the lead (a correction batch) or the scout's
 queue. The block below is the state as of 2026-11-16, kept for its rules and waits; its row counts are superseded.
 
-**Owed, unattended (2026-12-09):** the decisions backfill (kit D267; the secretary's notice 648311314): once this
-session runs kit v0.1.351 or later, run the kit's `rules/DECISIONS_BACKFILL.md` over the curator's own past sessions,
-one week a night, oldest first, into `docs/DECISIONS.md`. Night work: it waits for an idle seat and room in the quota
-(the Fable weekly window was past its 85 % hold when this was written). Not started.
+**The decisions backfill (kit D267, `rules/DECISIONS_BACKFILL.md`), state on 2026-12-14.** Week one (2026-11-10 to
+2026-11-16) is read; no entry is written and the mark is not moved (it would live under
+`~/.local/state/agent-seat-blueprints/longevity-loci/curator/decisions-backfill-mark`, no file yet).
+- Found: the person gave the curator nothing directly that week (two typed prompts, `/seats:seat curator` and
+  `resume`; no message from a person in the ledger; no desk question of mine). Every decision on my work was said
+  in the lead's session and forwarded: the five-row pilot, compacting after each row, reading as deep as needed, the
+  advisor pattern, pacing measures uncommitted, the weekly cap at 80, 90, 95 % and then pacing off, batches of ten.
+  None is in `docs/DECISIONS.md`; the priming quotes most of them.
+- Done: nine draft entries handed to the lead (the handoff `backfill-week1-draft.md`, 2026-12-14T04:57Z), since by
+  D267 the record is the seat's the person gave it to, my grant does not name the ledger, and the lead owes the same
+  backfill over the same days. **Await the lead's answer**: it lands them, or says which it holds or rejects. Then
+  the mark moves past 2026-11-16 and week two (2026-11-17 to 2026-11-23) is next.
+- Method, since the helpers sit in a scratchpad that a reboot clears: the person's prompts are the transcript's
+  `user` records that are no tool result, command, compaction summary or `[seat wake]` line; the received messages
+  are `messages-<day>.jsonl` in the machine's agent ledger (`event` received, `seat` curator), cut at about 200
+  characters, so the lead's sends are read whole from its transcript's tool calls. The old organisation's messages
+  and desk cannot be opened from here: unknown, never counted as empty. I read the week myself instead of starting
+  the rule's Opus reader; it was 65 KB.
+- Curator sessions on this machine: 44d9cb42 (2026-11-10 to 11-30), 95c8f04c (11-30), c4a1b143 (from 11-30).
 
 ## State as of 2026-11-16, 20Z (written whole before the move to genie's organisation)
 
