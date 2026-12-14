@@ -18,9 +18,9 @@
 - ❓ A flag in the app for a second signal near an existing locus (the person, desk [#46](https://github.com/longevity-genie/desk/issues/46); default: none).
 - ❓ Marking the field's consensus top loci: a flag, a tier, or nothing (the person, desk [#47](https://github.com/longevity-genie/desk/issues/47); default: nothing built).
 - 🟢 Our module spec is level with the published 2.1.0 again (2026-12-14, same content signature 344eb274).
-- 🔴 The next version, 3.0.0, carries the reviewers' other points ([issue 9](https://github.com/dna-seq/longevity-loci/issues/9)). It is a major version because eight loci change their answer: the commonest genotype becomes the reference, as the requirements say. The rows are nearly done; the build and rehearsal are the module seat's next.
-- ❓ The voice of a variant's one-line result, where two guides disagree (the person, `#longevity-loci > human decisions`; meanwhile a plain trait phrase).
-- ❓ A trust register for this repository, yes or no (the person, `#longevity-loci > human decisions`; default: none).
+- 🔴 Version 3.0.0 is built, rehearsed on the test registry and waits in just-dna-lite's [pull request #43](https://github.com/dna-seq/just-dna-lite/pull/43) for the person's merge and publish. It answers the reviewers' points ([issue 9](https://github.com/dna-seq/longevity-loci/issues/9)); eight loci change their answer, the commonest genotype becoming the reference. The rendered report was not looked at again on this build.
+- ❓ The voice of a variant's one-line result, where two guides disagree (the person, desk [#195](https://github.com/longevity-genie/desk/issues/195); meanwhile a plain trait phrase).
+- ❓ A trust register for this repository, yes or no (the person, desk [#194](https://github.com/longevity-genie/desk/issues/194); default: none).
 - 🟢 The registries and this repository are on format 0.10.0 (the liaison, 2026-12-07).
 - 🟢 The scout's literature sweep is a kept command (`loci sweep`, 2026-12-01) in place of scripts rewritten at every run; it repeats the 2026-11-30 sweep's record exactly. The next sweep, about 2026-12-14, is the scout's.
 - 🟢 The export states `unknown` where it left a variant's `stat_significance` empty, so the registry's upgrade job has nothing to fill and a patch it mints keeps our signature ([0c43dfe](https://github.com/dna-seq/longevity-loci/commit/0c43dfe)).

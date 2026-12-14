@@ -73,6 +73,9 @@ All four read open and unanswered on 2026-11-30.
   variant, the curator's); a result per genotype (the row format, export, FORMATS.md: mine) waits on the person's
   pick of voice, kept post hd-voice (❓). Point 10: no edit. APOE pairs' empty `phenotype`: to raise with
   just-dna-lite's lead (its `called_conclusions` sorts on it).
+- 3.0.0 is built (c26957f, db39484d) and is just-dna-lite's pull request 43 (branch longevitymap-v3 in the clone
+  beside this one; its lead asked for a reading, 649852414, a wait). Kept posts: hd-pr43 (❓ merge and publish),
+  hd-voice (❓, desk 195, RM8), hd-trust (❓, desk 194, RM5). RM9 is the scout's gap in `loci sweep watch`.
 - Sync to main (Anton, 2026-12-11): reported 2026-12-14, nothing to land; five `seat/<name>` remote branches of
   2026-11-05 left (no grant to delete); the other account's clone is its owner's.
 - `human decisions` (Anton, 2026-12-11): each question is a kept post (`keep lead hd-<short> ...`) opening with its
