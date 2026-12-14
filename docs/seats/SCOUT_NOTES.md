@@ -8,21 +8,15 @@ person: "Make sure they commit all to notes, transcripts are not moving"). A fre
 ## In hand
 
 Nothing is half run. The sweep of 2026-11-17 → 2026-12-14 is complete and in the ledger (2026-12-14, "Fourth pass").
-**The decisions backfill** (the kit's `rules/DECISIONS_BACKFILL.md`) is half run, 2026-12-14, every week in one run
-as the runner did (the source is nearly empty). The seat's first session is 2026-11-10 (transcript bbce9c98), not
-2026-11-04, the date of the person's words in the priming. Found so far, by my own read of the four transcripts that
-held the seat (bbce9c98, a94fdd56, 9dd98f98, b6595f53): the person typed nothing here but the seat command; the seat
-filed no desk question; the two decisions relayed to it are recorded (the backfill's range, D41; the throttle of
-2026-11-19, D57). The priming's two quotes of 2026-11-04 (the sweep's purpose, the 95 % pause) are in no ledger entry
-and in no transcript on this machine (the lead's starts 2026-11-05): the priming's first commit, 24e6ebe, is their
-only witness, and an entry must say so. Organisation-wide forwards (manuscript-skills 2026-11-19, 641950130; push to
-main 2026-12-03, 645935672) are the lead's: one `info:` line to it in `#longevity-loci>decisions`. Unknown: the old
-organisation's messenger (before 2026-11-17), and the messenger beyond what the transcripts show. **Left to do:** an
-Opus reader was started on a fuller extract and writes `bf/findings.md` in that session's scratchpad (lost with it:
-rerun if absent); check its findings against the sources, fetch and re-read the ledger's tail, claim numbers with
-the kit's `bin/claim.sh D`, write the entries, the mark (`decisions-backfill-mark` in this seat's state folder, which
-does not exist yet), these notes, and one `done:` line in `#longevity-loci>decisions` with the count, the dates and
-the unknowns.
+**The decisions backfill is done** (2026-12-14, the kit's D267; 32ec42d): two decisions recorded, D58 (the seat's
+purpose) and D59 (the stop at 95 % of the binding window), both the person's words of 2026-11-04 as the priming quotes
+them, not read at source (no transcript here holds that session; each entry says so). Read: the four transcripts
+that held the seat, 2026-11-10 (its first session) to 2026-12-08, by me and by one Opus reader on a fuller extract
+(user turns, hook listings, messenger reads), every week in one run since the source is nearly empty. The person
+typed nothing here but the seat command; the seat filed no desk question; what was relayed to it is recorded (D41,
+D57). The lead has the list of what is its to record (649852017). Unknown: the old organisation's messenger before
+2026-11-17, and the messenger beyond what the transcripts show. The mark is in this seat's state folder. From now on
+a decision the person makes to this seat goes into `docs/DECISIONS.md` in the commit that acts on it.
 
 ## State of the work
 
@@ -38,8 +32,9 @@ the unknowns.
   preprint 10.1101/2025.03.30.25324899** (Alvarez Sirvent 2025, npj Aging 2026 Aug 20), matched by hand: `sweep watch`
   says "no relation" for it, so a "none" from the watch means none by a registered relation or the same title. Told
   to the lead. 43173215 (Brazilian centenarians, Mol Psychiatry) is unknown: no abstract, not open access.
-- **Queue (`scout/queue.md`): two entries of 2026-12-14 open** (pmid-43119958 for rows 159 and 38; pmid-43137207, a
-  conference abstract of the Long Life Family Study at APOE, row 96), **and the backfill's 13** (2026-11-17). Before them: Alvarez Sirvent 2026 (HLA-II fine-mapping, a preprint, Europe PMC
+- **Queue (`scout/queue.md`): nothing open.** The two entries of 2026-12-14 (pmid-43119958, rows 159, 38, 135, 130;
+  pmid-43137207, row 96) were closed by the curator that day (c8cbfbb; Closed lines 3cda72e), no cell moves; the
+  backfill's 13 (2026-11-17) are all taken or closed, the Yashin rows (176, 177) and row 96's two preprints included. Before them: Alvarez Sirvent 2026 (HLA-II fine-mapping, a preprint, Europe PMC
   PPR1306907), queued 2026-11-17 for rows 135 and 38, was closed by the curator the same day at abstract depth (0b389c2).
   The eight second-signal candidates (D25.6) were all taken by the
   curator as rows 162 to 169 under D39.14 (`second_signal_of`); each entry has a **Taken** line naming its row.
