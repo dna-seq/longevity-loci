@@ -60,6 +60,10 @@ verdict_reason: >-
   carriers of the T allele (the abstract does not say of which SNP; read as the lead's T, an inference) with lower
   survival to 85 (p 0.04; Shadyab 2017, pmid-27707806 q3), against the European T: another ancestry
   (D22.3), not a contradiction. No cell moves.
+  Genotypes: T is the minor allele at 0.35 in Europeans, so C/T, the commonest genotype (about half; C/C about 4
+  in 10, T/T about 1 in 8), is the reference (§6.2): T/T protective, C/C risk. C/C had been the reference, with
+  C/T protective (corrected 2026-12-14, issue 9 point 4: the states now follow §6.2 as rows 24 and 78 apply it; no
+  tier, effect or study cell moves).
 axes:
   tier: {value: B, cites: [pmid-24688116#q1, pmid-24688116#q2, pmid-24688116#q3, pmid-24688116#q4, pmid-24688116#q5, pmid-24688116#q6, pmid-24688116#q7, pmid-24688116#q8, pmid-30642433#q93, pmid-30642433#q94, pmid-30642433#q95, pmid-30642433#q13, pmid-30642433#q96, pmid-30642433#q97, pmid-30642433#q12, pmid-30642433#q91, pmid-30642433#q92, pmid-31413261#q88, pmid-31413261#q80, pmid-31413261#q89, pmid-33657282#q14, pmid-28100865#q1, pmid-29030599#q16, pmid-29030599#q17, pmid-30729179#q51]}
   mechanism: {value: general_ageing, cites: [pmid-24688116#q11, pmid-24688116#q14]}
@@ -85,19 +89,21 @@ variants:
     direction: protective
     genotypes:
       - genotype: C/C
+        state: risk
+        conclusion: >-
+          You carry two copies of the more common version of this DNA region, as about 4 in 10 people of
+          European ancestry do. In a large European study, people who reached 90 carried this version slightly
+          less often than younger people did, and a study of more than half a million people's parents found
+          each copy went with a little shorter life, by a smaller amount than first reported. The same version
+          goes with higher blood pressure and more deaths from stroke, though that does not seem to explain
+          all of the effect. It is a small tendency, not destiny.
+      - genotype: C/T
         state: neutral
         conclusion: >-
-          You carry two copies of the more common version of this DNA region, as about 4 in 10 people of European
-          ancestry do. It is the reference the other combinations are compared with. The region, on chromosome 5,
-          lies between genes, and which gene it acts through is not known.
-      - genotype: C/T
-        state: protective
-        conclusion: >-
-          You carry one copy of a version of this DNA region that about half of people of European ancestry carry
-          once. In a large European study, people who reached 90 carried it slightly more often than younger
-          people did, and a study of more than half a million people's parents found they lived a little longer, by a smaller
-          amount than first reported. The same version goes with lower blood pressure and fewer deaths from stroke, though
-          that does not seem to explain all of the effect. It is a small tendency, not a guarantee.
+          You carry one copy of each of the two versions of this DNA region, the most common combination
+          (about half of people of European ancestry have it). It is the reference the other combinations are
+          compared with. The region, on chromosome 5, lies between genes, and which gene it acts through is
+          not known.
       - genotype: T/T
         state: protective
         conclusion: >-
