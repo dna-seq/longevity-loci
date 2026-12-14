@@ -1642,16 +1642,18 @@ claimed there. Rejected: option 1 (the person pastes an existing test-instance t
 message) and option 3 (no rehearsals; the seat builds and checks locally and the person rehearses before a real
 publish), which was the default on silence. Production stays the person's alone, on their word for a version.
 
-## D45 — the module is built for format 0.8, and waits for its release (2026-11-05)
+## D45 — the module waits for format 0.8 (2026-11-05)
 
-Recorded 2026-12-14 by the liaison seat's decisions backfill (the kit's D267). The person, typed into the liaison's
-first session on 2026-11-05 00:30 UTC, while it was reading the compiler's packages at 0.7: "We're waiting on 0.8
-release, it is tailored towards longevitymap v2 specs from -lite's draft". What it settled: the module's tables are
-written for just-dna-format 0.8, the release shaped by just-dna-lite's draft of the longevity map's second version,
-and nothing is built against 0.7 meanwhile. The liaison read 0.8 before its cut and held the dependency caps until
-the module-creator plugin took it (docs/UPSTREAM_COMPILER.md, "Waiting on 0.8"); `loci export` has projected onto
-0.8's tables since. No alternative was stated; the one it rules out is a module authored on 0.7 and migrated later.
-Source: the liaison's transcript `06c3f2c0`, the one prompt a person typed into any of this seat's sessions.
+Recorded 2026-12-14 by the liaison seat's decisions backfill (the kit's D267). The person's words, typed into the
+liaison's first session on 2026-11-05 00:30 UTC, while it was reading the compiler's packages at 0.7, are all of the
+decision: "We're waiting on 0.8 release, it is tailored towards longevitymap v2 specs from -lite's draft". They
+stated no reason beyond that sentence and no alternative.
+
+*The liaison's reading, not the person's words:* the module's tables are written for just-dna-format 0.8, and
+nothing was to be built against 0.7 meanwhile. Acting on it, the liaison read 0.8 before its cut and held the
+dependency caps until the module-creator plugin took it (docs/UPSTREAM_COMPILER.md, "Waiting on 0.8"); `loci
+export` has projected onto 0.8's tables since. Source: the liaison's transcript `06c3f2c0`, the one prompt a person
+typed into any of this seat's sessions.
 
 ## D46 — the repository's pin of the module-creator plugin is to bind: the user-level marketplace entry goes (2026-11-09)
 

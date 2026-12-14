@@ -20,7 +20,7 @@ ref, and that entry outranks the project's: the client refused `marketplace add 
 --scope project` ("its source doesn't match its extraKnownMarketplaces entry in user or managed settings"), and
 `plugin update` installs `main`'s head. Seen 2026-11-06: the installed copy was 0.48.0 at `d0f710b` (not the tag)
 while the pin named v0.48.1; updated, it is 0.48.2 at `1b622ff`, the tag plus one notes commit, the same code.
-The person's answer (2026-11-06): drop the user-level entry, so the repository's pin binds; theirs to do,
+The person's answer (asked 2026-11-06, answered 2026-11-09; docs/DECISIONS.md D46): drop the user-level entry, so the repository's pin binds; theirs to do,
 since it is their settings file. Still present on 2026-11-09, so the copy is updated by hand to the pinned
 release: `claude plugin update just-module-creator@just-dna --scope project` installed 0.48.26 on 2026-12-01 at
 `40d41f9`, main's head: the tag `a313e4b` plus three commits of notes and docs, the same code (0.48.25 at `ae4bbb8`
@@ -78,7 +78,10 @@ registry 0.27.0, format 0.7.1, compiler 0.7.2. Our caps (`docs/UPSTREAM_COMPILER
 
 - **`v0.48.30` to `v0.48.33`** (2026-12-10 to 2026-12-13, read 2026-12-14 from its changelog, `git diff
   v0.48.29..v0.48.33`; the duty run could not run, no Codex CLI here). Pinned and installed at 0.48.33 (the server
-  imports; it runs just-dna 0.11.0, registry client 0.38.0, polars 1.44.2, duckdb 1.5.6).
+  imports; it runs just-dna 0.11.0, registry client 0.38.0, polars 1.44.2, duckdb 1.5.6). The pin does not bind
+  ("Read mark"), so the install is main's head: the tag plus ten commits, of which one touches what ships, a
+  wording fix in `skills/module-101/references/SYMPTOMS.md` (F221); the code is the tag's. Checked 2026-12-14 from
+  the install's own client: `assert_compatible()` passes against both instances (registry 0.38.3, format 0.11.0).
   - **`v0.48.33` moves our lock**: just-dna 0.11 (`>=0.11.0,<0.12`) and registry client `>=0.38.0`, since both
     instances serve format 0.11 from 2026-12-13 and answered a 0.10 plugin's `registry_check`, validate, publish and
     download with HTTP 409. Our floors moved with it (docs/UPSTREAM_COMPILER.md, the 0.11.0 verdict). A session

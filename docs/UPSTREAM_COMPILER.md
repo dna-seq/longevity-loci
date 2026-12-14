@@ -103,8 +103,7 @@ read mark stays at `v0.7.3` until the cut; the cut is read again in full.
   from its `v0.48.33`. Lifted that day: `<0.11`, which from 2026-12-13 (both instances on format 0.11.0) until this
   move cost every guarded registry call an HTTP 409. The registry's 0.38.0 says format 0.12 was previewed and will
   break an old reader again; the cap holds it off until the plugin takes it.
-- *Lifted 2026-12-14 (the cap `<0.11`):* the entry below.
-- **`just-dna-enricher`, `just-dna-compiler`, `just-dna-format` `>=0.10.0,<0.11`** (2026-12-07): the plugin's range
+- *Lifted 2026-12-14 (the cap `<0.11`; what 0.11 breaks for an old reader is in its verdict below):* **`just-dna-enricher`, `just-dna-compiler`, `just-dna-format` `>=0.10.0,<0.11`** (2026-12-07): the plugin's range
   from its `v0.48.27`. Lifted that day: `<0.10`, which from 2026-12-06 or 2026-12-07 (both instances on format
   0.10.0, first read here 2026-12-07 09:05 UTC) until the plugin's tag cost every guarded registry call an HTTP 409.
   Whether 0.11 breaks an old reader is not read yet; the cap holds it off until the plugin takes it.
@@ -175,7 +174,12 @@ Kept current: the duty run upstream-read is handed this section, "Caps" and the 
     from the new `dbsnp_history` lane and marked `withdrawn`, which refuses in both modes. The lane is asked only
     for an rsID the Ensembl snapshot lacks. Our `module/resolution.csv` (written by enricher 0.10.0) has 253 rows,
     all `resolved`, `rsid_status=live`, `authority=ensembl`, from the snapshot; none was a miss, so the lane has
-    nothing to place for the module as it stands. Not run here: an enrich on 0.11 (the module seat's).
+    nothing to place for the module as it stands. Not run here: an enrich on 0.11 (the module seat's). **Unknown:
+    whether the `dbsnp_history` lane is provisioned in the cache the plugin's server reads.** `cache status` in this
+    repository's own environment shows every lane absent, Ensembl included, while our table says `source=cache`, so
+    the server reads another cache base, not looked at here. The registry's 0.38.0 notes that the enricher only
+    logs the lane's absence and a table re-derived without it is final: the module seat provisions it
+    (`provision_caches`) before its first enrich on 0.11.
   - *The two release questions, asked of the installed packages:* `needs_recompile("0.10.0", "0.11.0")` declares
     `parquet_schema` and `parquet_bytes` moved (placement structs gain `dbsnp_history_release`,
     `literature.parquet` gains `supplementary_files`) and `content_signature`, warnings and manifest fields not: a
