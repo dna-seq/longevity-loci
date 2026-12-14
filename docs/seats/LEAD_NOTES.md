@@ -218,3 +218,11 @@ All four read open and unanswered on 2026-11-30.
   merge of its pull request 43, when its lead puts our tier legend into its `modules.yaml` description. A full suite
   took 16 minutes on a loaded machine: run it in the background to a file, never under a 2-minute limit chained to
   the commit.
+
+- 2026-12-14, Anton's ask (649934832): an independent review by just-dna-curation's model-reviewer (asked, 649935230;
+  findings to come as our issues), a practice exchange with just-dna-curation's lead (opened, 649935251), and the
+  reports on Anton and Livia in the state post (the two HTMLs of 3.0.0 asked of just-dna-lite's lead, 649935265; attach
+  them to the state post when they come). Open with him, kept post hd-inferred ❓: inferred reference homozygotes read
+  risk or protective in 3.0.0; default on silence is `requires_callable` on those rows, built as 3.0.1 into pull
+  request 43 once he is away (the module seat builds, I carry). The curator checks three study lines with no ancestry
+  code (649935413).
