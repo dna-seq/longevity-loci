@@ -12,7 +12,7 @@ file): `[seat.liaison.watch.registry]` says each new tag.
 
 ## Read mark
 
-**`v0.36.2`** (`256dcfa`, 2026-12-07), read whole from its changelog that day with `v0.36.1` (`140968f`); which version the instances serve was not read again. Before it **`v0.36.0`** (`38f92f5`, 2026-12-06), read whole from its changelog on 2026-12-07; both instances serve it (registry 0.36.0, format and compiler 0.10.0, read from `/api/v1/version` and `registry_health` on 2026-12-07 at 09:05 UTC). Before it **`v0.35.0`** (`f8c6013`, 2026-11-27), read whole from its changelog on 2026-11-30 with `v0.34.1` to `v0.34.4` (below); both instances serve it (registry 0.35.0, format and compiler 0.9.0, read from `/api/v1/version` on 2026-11-30). Before it **`v0.34.0`** (tagged 2026-11-18, `8c53d21`), read whole (below); `v0.33.1` (2026-11-18, `c965700`), `v0.33.0` (2026-11-18, `da53225`), `v0.32.1` (2026-11-17), `v0.32.0` (2026-11-15), `v0.31.1` (2026-11-13), `v0.31.0` and `v0.30.1` before it. Before it, **`v0.30.0`** (2026-11-12): the release the module seat first ran against, its first rehearsal on the polygon
+**`v0.38.3`** (`a336c86`, 2026-12-14), read that day from its changelog with `v0.37.0`, `v0.38.0`, `v0.38.1` and `v0.38.2`; both instances serve registry 0.38.3, format 0.11.0, compiler 0.11.0 (`/api/v1/version`, read 2026-12-14 06:10 CET). Before it **`v0.36.2`** (`256dcfa`, 2026-12-07), read whole from its changelog that day with `v0.36.1` (`140968f`); which version the instances serve was not read again. Before it **`v0.36.0`** (`38f92f5`, 2026-12-06), read whole from its changelog on 2026-12-07; both instances serve it (registry 0.36.0, format and compiler 0.10.0, read from `/api/v1/version` and `registry_health` on 2026-12-07 at 09:05 UTC). Before it **`v0.35.0`** (`f8c6013`, 2026-11-27), read whole from its changelog on 2026-11-30 with `v0.34.1` to `v0.34.4` (below); both instances serve it (registry 0.35.0, format and compiler 0.9.0, read from `/api/v1/version` on 2026-11-30). Before it **`v0.34.0`** (tagged 2026-11-18, `8c53d21`), read whole (below); `v0.33.1` (2026-11-18, `c965700`), `v0.33.0` (2026-11-18, `da53225`), `v0.32.1` (2026-11-17), `v0.32.0` (2026-11-15), `v0.31.1` (2026-11-13), `v0.31.0` and `v0.30.1` before it. Before it, **`v0.30.0`** (2026-11-12): the release the module seat first ran against, its first rehearsal on the polygon
 (`test-longevity-loci/longevitymap@2.0.0`, our 0fa5e77; strict validate and compile green). Tags before it are
 fast-forwarded past, read only by their changelog headings as listed below; nothing here used them.
 
@@ -48,6 +48,19 @@ from our 2.0.0); the namespace and claim rules; the rules of a `curated` status;
 
 ## Inbound verdicts
 
+- **`v0.37.0`, `v0.38.0` to `v0.38.3`** (2026-12-10 to 2026-12-14; client surface unchanged in all, 0.37.0 adds the
+  client's three `seqrepo_*` methods; read 2026-12-14, the duty run could not run, no Codex CLI here).
+  - *Touches us, and answered by our move:* 0.38.0 adopts format 0.11 on both instances (since 2026-12-13), so a
+    0.10 client's guarded calls answered HTTP 409 until the plugin's `v0.48.33` and our floors moved on 2026-12-14
+    (docs/UPSTREAM_COMPILER.md). Its cap is `<0.12`: format 0.12 will be the same lockstep.
+  - *What its sweep did to ours:* `registry upgrade` now re-derives a stored `resolution.csv` when the derivation
+    record declares the table changed. The polygon made `test-longevity-loci/longevitymap@2.1.1` from our 2.1.0 on
+    2026-12-13 16:36 UTC: content signature f39fa349 and resolution signature e8a8cf7d unchanged, `artifact.digest`
+    d6d521c5 to 75dc6aac; both versions read `needs_upgrade: false`. So our next version there is the next patch
+    after 2.1.1 or a new minor, the module seat's to number. `literature.csv` is not re-derived by a sweep.
+  - *Nothing for us:* the sweep's locking and revert fixes (0.38.1 to 0.38.3) are the operator's; 0.37.0's
+    `registry upgrade --online` and the seqrepo service at `/api/v1/seqrepo` (the plugin's `sequence_uri` can name
+    it; our spec names none).
 - **`v0.36.1`, `v0.36.2`** (2026-12-07; client surface unchanged in both; the duty run could not run, kit #767).
   - *Nothing for us:* 0.36.1 corrects the first line `registry upgrade` prints about held indel modules, an
     operator's reading; 0.36.2 makes a lane lookup's gene compare upstream's `gene_key` casefold, which differs from

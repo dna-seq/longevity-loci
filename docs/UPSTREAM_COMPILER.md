@@ -17,7 +17,7 @@ compiler's `0.8` branch); reuse it at the cut, and tell that liaison where our u
 
 ## Read mark
 
-**`v0.10.0`** (`7221b38f`, cut again 2026-12-04; the trio 0.10.0 on PyPI 2026-12-06, read 2026-12-07 from its changelog, `git diff v0.9.0..v0.10.0`, and `docs/INTEGRATION_0_10.md` at the tag, whole). **In use: `0.10.0`**, the trio, since 2026-12-07, adopted with the plugin's `v0.48.27`. Before it **`v0.9.0`** (`93160691`, cut 2026-11-26; the trio 0.9.0 on PyPI, read 2026-11-30 from its changelog and `docs/INTEGRATION_0_9.md` at the tag, with `v0.8.10` (2026-11-19) on the way). **In use: `0.9.0`**, the trio, since 2026-11-30, adopted with the plugin's `v0.48.25`. Before it **`v0.8.9`** (tagged 2026-11-18, `13b3be36`; the trio, on PyPI the same day; read from their `main` changelog before the tag). Before it **`v0.8.8`** (tagged 2026-11-16, `655f1ebc`; the enricher alone, on PyPI 2026-11-17), patches on 0.8.0 read by their changelog headings and "After
+**`v0.11.0`** (`16c0734f`; the trio 0.11.0 on PyPI 2026-12-10 14:49 UTC, read 2026-12-14 from `docs/INTEGRATION_0_11.md` at the tag, whole; the seat stood from 2026-12-09 to 2026-12-14, the machine without a login and then on the quota hold). **In use: `0.11.0`**, the trio, since 2026-12-14, adopted with the plugin's `v0.48.33`. Before it **`v0.10.0`** (`7221b38f`, cut again 2026-12-04; the trio 0.10.0 on PyPI 2026-12-06, read 2026-12-07 from its changelog, `git diff v0.9.0..v0.10.0`, and `docs/INTEGRATION_0_10.md` at the tag, whole). **In use: `0.10.0`**, the trio, since 2026-12-07, adopted with the plugin's `v0.48.27`. Before it **`v0.9.0`** (`93160691`, cut 2026-11-26; the trio 0.9.0 on PyPI, read 2026-11-30 from its changelog and `docs/INTEGRATION_0_9.md` at the tag, with `v0.8.10` (2026-11-19) on the way). **In use: `0.9.0`**, the trio, since 2026-11-30, adopted with the plugin's `v0.48.25`. Before it **`v0.8.9`** (tagged 2026-11-18, `13b3be36`; the trio, on PyPI the same day; read from their `main` changelog before the tag). Before it **`v0.8.8`** (tagged 2026-11-16, `655f1ebc`; the enricher alone, on PyPI 2026-11-17), patches on 0.8.0 read by their changelog headings and "After
 upgrading" lines; read whole at our adoption. **In use: `v0.8.8`** (the enricher; format and compiler 0.8.6) since 2026-11-18, `v0.8.7` since 2026-11-16, `v0.8.6` since 2026-11-14 (0.8.5 from 2026-11-13, 0.8.4 from 2026-11-12), the trio in `uv.lock`,
 adopted with the plugin's `v0.48.7`; 0.7.3 (enricher), 0.7.2 and 0.7.1 before it. The first mark, `v0.7.3` (3dd8c2a),
 was fast-forwarded: no release before it was read.
@@ -99,6 +99,11 @@ read mark stays at `v0.7.3` until the cut; the cut is read again in full.
 
 ## Caps
 
+- **`just-dna-enricher`, `just-dna-compiler`, `just-dna-format` `>=0.11.0,<0.12`** (2026-12-14): the plugin's range
+  from its `v0.48.33`. Lifted that day: `<0.11`, which from 2026-12-13 (both instances on format 0.11.0) until this
+  move cost every guarded registry call an HTTP 409. The registry's 0.38.0 says format 0.12 was previewed and will
+  break an old reader again; the cap holds it off until the plugin takes it.
+- *Lifted 2026-12-14 (the cap `<0.11`):* the entry below.
 - **`just-dna-enricher`, `just-dna-compiler`, `just-dna-format` `>=0.10.0,<0.11`** (2026-12-07): the plugin's range
   from its `v0.48.27`. Lifted that day: `<0.10`, which from 2026-12-06 or 2026-12-07 (both instances on format
   0.10.0, first read here 2026-12-07 09:05 UTC) until the plugin's tag cost every guarded registry call an HTTP 409.
@@ -148,8 +153,8 @@ Kept current: the duty run upstream-read is handed this section, "Caps" and the 
 - **The authored shape `loci export` writes** into `module/`: `variants.csv`, `studies.csv`, `haplotypes.csv` and
   `diplotypes.csv` (APOE as diplotypes), beside `module_spec.yaml`. A change to a column, a vocabulary, a required
   field or a validation code of these tables, or of the spec file, touches it. The study row's `conclusion` carries
-  the effect's direction; format 0.10 has a field for it, `effect_direction` on `studies.csv` (RM435), which the
-  export does not write yet (the lead's, #8).
+  the effect's direction, and since 2026-12-07 the export also writes format 0.10's `effect_direction` on
+  `studies.csv` (RM435) where a study has a direction and no effect size.
 - **Enrich and strict compile of `module/`**, run by the module seat through the plugin: `resolution.csv`,
   `licensing.csv`, `verification.json`, `provenance.json`, and the artifact's content signature, which a rehearsal
   compares with the registry's. A change to what the enricher derives, to its Ensembl or ClinVar lanes and their
@@ -157,6 +162,34 @@ Kept current: the duty run upstream-read is handed this section, "Caps" and the 
 
 ## Inbound verdicts
 
+- **0.11.0, the trio (an odd minor: fixes and decided work; tag `v0.11.0`, PyPI 2026-12-10; both registry instances
+  on it since 2026-12-13).** Read first-hand on 2026-12-14: INTEGRATION_0_11 whole, at the tag. Adopted that day
+  with the plugin's `v0.48.33`: floors `>=0.11.0,<0.12`, the suite 206 passed with no warning on the old lock and
+  the new, and `loci export` writes `variants.csv`, `studies.csv` and `quote_sources.csv` byte for byte as
+  `module/` holds them. The four imported names and the two private compiler functions are where they were.
+  - *Breaks an old reader, not us once moved:* a 0.10 format reader refuses a manifest counting the new warning
+    code `rsid_ambiguous_one_variant`, and a `resolution.csv` or `literature.csv` row filling the new optional
+    fields `dbsnp_history_release` or `supplementary_files`. Both instances moved first, so from 2026-12-13 our 0.10
+    client was refused (HTTP 409) until this move.
+  - *The one behaviour change, read against our table:* an rsID dbSNP lists as unsupported is now placed offline
+    from the new `dbsnp_history` lane and marked `withdrawn`, which refuses in both modes. The lane is asked only
+    for an rsID the Ensembl snapshot lacks. Our `module/resolution.csv` (written by enricher 0.10.0) has 253 rows,
+    all `resolved`, `rsid_status=live`, `authority=ensembl`, from the snapshot; none was a miss, so the lane has
+    nothing to place for the module as it stands. Not run here: an enrich on 0.11 (the module seat's).
+  - *The two release questions, asked of the installed packages:* `needs_recompile("0.10.0", "0.11.0")` declares
+    `parquet_schema` and `parquet_bytes` moved (placement structs gain `dbsnp_history_release`,
+    `literature.parquet` gains `supplementary_files`) and `content_signature`, warnings and manifest fields not: a
+    recompile moves `artifact.digest` and keeps the signature. `needs_rederive("0.10.0", "0.11.0", table)` answers
+    True for `resolution.csv`, `sources.csv`, `literature.csv` and `licensing.csv`.
+  - *Seen on the polygon:* its 0.38 sweep made `test-longevity-loci/longevitymap@2.1.1` from our 2.1.0 on
+    2026-12-13: content signature f39fa349 and the resolution signature unchanged, `artifact.digest` d6d521c5 to
+    75dc6aac, as the record declares.
+  - *For the module seat:* nothing forces a rebuild. The next enrich and compile run on 0.11 and give another
+    digest for the same content; `literature.quotes_checked` counts a fulltext miss only where the article has no
+    supplementary files, so that number may fall after a literature pass. An ambiguous rsID is settled by two
+    `overrides.csv` rows the strict refusal names, not by editing `resolution.csv`.
+  - *Not ours:* the enricher's `LANE_STATES` gains `unreadable` and `DRIFT_CASES` `lost_placement` (we pin
+    neither); `MirroredSettlement` removed (not imported here); HLA, CPIC, FASTA and answer-store changes.
 - **0.10.0, the trio (a minor; tag `v0.10.0`, PyPI 2026-12-06; both registry instances on it by 2026-12-07).**
   Read first-hand: the changelog's headings from RM471 (2026-11-27) to the cut of 2026-12-04, and INTEGRATION_0_10
   whole.
