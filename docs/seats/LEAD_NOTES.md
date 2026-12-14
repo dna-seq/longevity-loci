@@ -212,3 +212,9 @@ All four read open and unanswered on 2026-11-30.
 - reflect after 2026-12-11: classes/base/BASE.md as of v0.1.330 (rewritten at length; new for this seat: a `done:` or `info:` post names its object first, a post whose answer is awaited opens `wait:`, an item named for a person is a link).
 - reflect after 2026-12-15: classes/base/BASE.md as of v0.1.347 (a real fork asked in chat opens with a red circle and "Decision needed:", options each with its drawback, and the default).
 - reflect after 2026-12-16: classes/base/BASE.md as of v0.1.353 (a decision the person makes is written into docs/DECISIONS.md by the seat they gave it to, one entry, their words quoted).
+
+- 2026-12-14, later: RM9 built and landed (86861ca, the watch's fifth check `epmc_authors`; live it lists PMID 43119958).
+  Issue 9: point 6 closed on just-dna-lite's side (its 97344a7, slugs worded by the report); point 8 waits on the
+  merge of its pull request 43, when its lead puts our tier legend into its `modules.yaml` description. A full suite
+  took 16 minutes on a loaded machine: run it in the background to a file, never under a 2-minute limit chained to
+  the commit.
