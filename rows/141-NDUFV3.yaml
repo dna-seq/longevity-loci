@@ -59,21 +59,21 @@ variants:
           do). It is the reference the other combinations are compared with. The position lies in NDUFV3, a part of
           the first enzyme of the energy chain in the cell's power stations, the mitochondria. The number of
           mitochondrial DNA copies in blood is a marker whose reading only means something against your calendar age,
-          which this report does not have, so this result carries no score.
+          which this report does not have, so this result is not read here as good or bad.
       - genotype: C/T
         state: neutral
         conclusion: >-
           You carry one copy of the T version of this DNA position (about 11 in 100 people of European ancestry do). T
           cuts the NDUFV3 protein short. Large studies link it with slightly fewer copies of mitochondrial DNA in blood
           cells, about a tenth of the usual spread between people. That is a tendency in a marker whose reading only
-          means something against your calendar age, which this report does not have, so it carries no score.
+          means something against your calendar age, which this report does not have, so it is not read here as good or bad.
       - genotype: T/T
         state: neutral
         conclusion: >-
           You carry two copies of the T version of this DNA position (about 1 in 300 people of European ancestry do).
           Each copy is linked in large studies with slightly fewer copies of mitochondrial DNA in blood cells. That is
           a tendency in a marker whose reading only means something against your calendar age, which this report does
-          not have, so it carries no score.
+          not have, so it is not read here as good or bad.
 studies:
   - rsid: rs4148974
     note: pmid-37587338

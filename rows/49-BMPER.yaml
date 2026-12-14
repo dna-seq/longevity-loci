@@ -148,7 +148,7 @@ studies:
     effect_unit: log odds of reaching the 99th percentile, per A allele
     effect_allele: A
     direction: protective
-    statistical_test: "Deelen 2019's summary statistics (GWAS Catalog GCST008599, q129), effective N 4,370: A +0.1198, SE 0.0563, P 0.033 two-sided, against the discovery (Liu quotes it so, pmid-33657282#q21); no p_one_sided, being on A's side. Same log-odds scale as Liu's, so no calibration: heterogeneity P about 6e-10 (at half Liu's β 7e-5 with Liu's SE kept, 4.6e-6 with it halved), power about 1.00 (derived), a red flag; the tier is D on D22.3 (D28.8). Liu's own account of the opposite directions: different LD between Europeans and Chinese, so different alleles may tag the causal variant (pmid-33657282#q28), untested. The proxy rs17169630 (r² 1.0) the same, P 0.022 (q130)"
+    statistical_test: "Deelen 2019's summary statistics (GWAS Catalog GCST008599, q129), effective N 4,370: A +0.1198, SE 0.0563, P 0.033 two-sided, against the discovery (Liu quotes it so, pmid-33657282#q21); no p_one_sided, being on A's side. Same log-odds scale as Liu's, so no calibration: heterogeneity P about 6e-10 (at half Liu's β 7e-5 with Liu's SE kept, 4.6e-6 with it halved), power about 1.00 (derived), a red flag, which sets the tier at D (D22.3, D28.8). Liu's own account of the opposite directions: different LD between Europeans and Chinese, so different alleles may tag the causal variant (pmid-33657282#q28), untested. The proxy rs17169630 (r² 1.0) the same, P 0.022 (q130)"
     curator: claude-opus-5-5
   - rsid: rs17169634
     note: pmid-30642433

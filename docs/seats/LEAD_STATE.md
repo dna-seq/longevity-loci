@@ -17,7 +17,8 @@
 - ❓ Keep the loosened rule that let APOE keep tier A despite one null study (the person, desk [#45](https://github.com/longevity-genie/desk/issues/45); default: it stays).
 - ❓ A flag in the app for a second signal near an existing locus (the person, desk [#46](https://github.com/longevity-genie/desk/issues/46); default: none).
 - ❓ Marking the field's consensus top loci: a flag, a tier, or nothing (the person, desk [#47](https://github.com/longevity-genie/desk/issues/47); default: nothing built).
-- 🔴 Our module spec is behind the published one: just-dna-lite edited two APOE texts in its copy for the publish. The curator and the module seat bring ours level, then take the reviewers' eight other points as the next version ([issue 9](https://github.com/dna-seq/longevity-loci/issues/9)).
+- 🟢 Our module spec is level with the published 2.1.0 again (2026-12-14, same content signature 344eb274).
+- 🔴 Version 2.2.0 carries the reviewers' other eight points ([issue 9](https://github.com/dna-seq/longevity-loci/issues/9)): three are in the rows, four are the curator's and the module seat's next, and the section headings wait on just-dna-lite's lead.
 - ❓ A trust register for this repository, yes or no (the person, `#longevity-loci > human decisions`; default: none).
 - 🟢 The registries and this repository are on format 0.10.0 (the liaison, 2026-12-07).
 - 🟢 The scout's literature sweep is a kept command (`loci sweep`, 2026-12-01) in place of scripts rewritten at every run; it repeats the 2026-11-30 sweep's record exactly. The next sweep, about 2026-12-14, is the scout's.

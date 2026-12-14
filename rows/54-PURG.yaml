@@ -36,6 +36,10 @@ verdict_reason: >-
   triglycerides, body mass index, insomnia and intelligence, with no direction for G in any record: shared signal,
   not a mediator, so the mechanism is general ageing with lipid, diabetes, adiposity and cognition pleiotropy. The
   protection is a presence, the derived G. Age of action is unknown. G is 0.68 in East Asians, untested there.
+  Genotypes: G and T are near even in Europeans (G/G about 27 in 100, T/T 23), so G/T, the commonest genotype
+  (about half), is the reference (§6.2): G/G protective, T/T risk. T/T had been the reference, with G/T protective
+  (corrected 2026-12-14, issue 9 point 4: the states now follow §6.2 as rows 24 and 78 apply it; no tier, effect
+  or study cell moves).
 axes:
   tier: {value: C, cites: [pmid-31484785#q100, db-gwascatalog-2026.10.29#q353, db-gwascatalog-2026.10.29#q354, pmid-31484785#q31, pmid-31484785#q32, pmid-31484785#q33, pmid-31484785#q101, pmid-31484785#q102, pmid-31484785#q103, pmid-31484785#q104, db-finngen-r11#q30, db-finngen-r11#q6, pmid-30642433#q250, pmid-30729179#q78, pmid-31413261#q139, pmid-31413261#q140]}
   mechanism: {value: general_ageing, cites: [db-opentargets-26.09#q722, db-opentargets-26.09#q723, db-opentargets-26.09#q724, db-opentargets-26.09#q725, db-opentargets-26.09#q726, db-opentargets-26.09#q730]}
@@ -61,20 +65,20 @@ variants:
     direction: protective
     genotypes:
       - genotype: T/T
+        state: risk
+        conclusion: >-
+          You carry two copies of the T version of this DNA region (about 23 in 100 people of European
+          ancestry do). In one large study of genealogy-site customers, this version was a little less common
+          among older people, and in a Finnish study it went with slightly more deaths. This is early
+          evidence: a much larger study of parents' lifespans did not clearly confirm it. The effect, if real,
+          is small: a tendency, not destiny.
+      - genotype: G/T
         state: neutral
         conclusion: >-
-          You carry two copies of one of the two common versions of this DNA region (about 23 in 100 people of
-          European ancestry do). It is the reference the other combinations are compared with. The region, on
-          chromosome 8, holds several genes; which one matters, if any, is not settled. The finding comes from
-          people of European ancestry; less is known elsewhere.
-      - genotype: G/T
-        state: protective
-        conclusion: >-
-          You carry one copy of each common version of this DNA region (about half of people of European ancestry
-          do). In one large study of genealogy-site customers, the G version was a little more common among older
-          people, and in a Finnish study it went with slightly fewer deaths. This is early evidence: a much larger
-          study of parents' lifespans did not clearly confirm it. The effect, if real, is small: a tendency, not
-          destiny.
+          You carry one copy of each common version of this DNA region, the most common combination (about
+          half of people of European ancestry have it). It is the reference the other combinations are
+          compared with. The region, on chromosome 8, holds several genes; which one matters, if any, is not
+          settled. The finding comes from people of European ancestry; less is known elsewhere.
       - genotype: G/G
         state: protective
         conclusion: >-

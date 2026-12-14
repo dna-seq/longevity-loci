@@ -36,6 +36,10 @@ verdict_reason: >-
   the BMI set (effector E4, no flag, `gene` empty); LINC01122 names the locus, not an effector. The protection is
   the absence of the risk allele: G shortens life and A is the common one. Age of action is unknown: no cached source
   gives this locus's own age bands.
+  Genotypes: G is the minor allele at 38 % in Europeans, so A/G, the commonest genotype (about 47 in 100; A/A 38,
+  G/G 15), is the reference (§6.2): A/A protective, G/G risk. A/A had been the reference, with A/G risk (corrected
+  2026-12-14, issue 9 point 4: the states now follow §6.2 as rows 24 and 78 apply it; no tier, effect or study
+  cell moves).
 axes:
   tier: {value: B, cites: [pmid-37550455#q10, pmid-37550455#q2, pmid-37550455#q3, pmid-37550455#q5, pmid-30642433#q51, pmid-30729179#q26, pmid-31413261#q29, pmid-31413261#q30, db-gwascatalog-2026.10.29#q107, db-gwascatalog-2026.10.29#q108, db-ensembl-116#q52]}
   mechanism: {value: metabolism, cites: [pmid-37550455#q10, db-opentargets-26.09#q116, db-opentargets-26.09#q122, db-opentargets-26.09#q123, db-opentargets-26.09#q124, db-gwascatalog-2026.10.29#q109, db-gwascatalog-2026.10.29#q111, db-gwascatalog-2026.10.29#q112, db-gwascatalog-2026.10.29#q114, db-gwascatalog-2026.10.29#q115, db-gwascatalog-2026.10.29#q117, db-opentargets-26.09#q125, db-opentargets-26.09#q127, db-opentargets-26.09#q129, db-ensembl-116#q54, db-ensembl-116#q55]}
@@ -60,22 +64,22 @@ variants:
     direction: protective
     genotypes:
       - genotype: A/A
+        state: protective
+        conclusion: >-
+          You carry two copies of the more common version of this DNA region (about 38 in 100 people of
+          European ancestry do). In very large European studies that combined healthspan, frailty, long life
+          and biological age into one measure, each copy went with slightly healthier ageing, and parents of
+          carriers lived a little longer. The same version goes with slightly lower blood sugar, a slightly
+          lower risk of type 2 diabetes and a slightly lower BMI. It is a likely finding, not a settled one:
+          it has not yet been confirmed in a separate group of people. The effect is small and it is a
+          tendency, not destiny.
+      - genotype: A/G
         state: neutral
         conclusion: >-
-          You carry two copies of the more common version of this DNA region (about 38 in 100 people of European
-          ancestry do). It is the reference the other combinations are compared with. The region, on chromosome 2,
-          is linked to blood sugar, type 2 diabetes and body weight. The finding comes from people of European
-          ancestry; less is known elsewhere.
-      - genotype: A/G
-        state: risk
-        conclusion: >-
-          You carry one copy of a less common version of this DNA region (about 47 in 100 people of European
-          ancestry do, the most common combination). In very large European studies that combined healthspan,
-          frailty, long life and biological age into one measure, this version went with slightly less healthy
-          ageing, and parents of carriers lived a little less long. The same version goes with slightly higher
-          blood sugar, a slightly higher risk of type 2 diabetes and a slightly higher BMI. It is a likely finding,
-          not a settled one: it has not yet been confirmed in a separate group of people. The effect is small and
-          it is a tendency, not destiny.
+          You carry one copy of each of the two common versions of this DNA region (about 47 in 100 people of
+          European ancestry do, the most common combination). It is the reference the other combinations are
+          compared with. The region, on chromosome 2, is linked to blood sugar, type 2 diabetes and body
+          weight. The finding comes from people of European ancestry; less is known elsewhere.
       - genotype: G/G
         state: risk
         conclusion: >-

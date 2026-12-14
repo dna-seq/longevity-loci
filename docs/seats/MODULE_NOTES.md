@@ -5,24 +5,27 @@ The module seat's whole working state, rewritten 2026-11-16 for the move to anot
 priming `docs/seats/MODULE.md`, `CLAUDE.md` and the base. The history of every build is in git (`git log --
 docs/seats/MODULE_NOTES.md module/`); the last section keeps only what is still worth reading.
 
-## Open now (2026-12-14): issue 9, our spec behind the published 2.1.0
+## Now (2026-12-14): `module/` is the published 2.1.0; the next version is open
 
-- **Longevity Map 2.1.0 is public since 2026-12-13** (HuggingFace, on the person's word to just-dna-lite's lead,
-  their desk #174), with `diplotypes.csv` edited in just-dna-lite's copy (its commit 334ae12, content signature
-  344eb274): no "separate APOE module" in the pair conclusions, the ε1/ε3 phase sentence on ε2/ε4. The lead's
-  order (649842101, https://github.com/dna-seq/longevity-loci/issues/9): the curator edits `rows/96-APOE.yaml`
-  first; this seat then exports, compares `module/diplotypes.csv` with theirs byte for byte, compiles, and tells
-  the lead the commit and the signature. **No rehearsal, no publish, no `published.json` change.**
-- **Checked before the curator's commit (2026-12-14)**: just-dna-lite's `data/modules/longevitymap_v2/` at 334ae12
-  equals `module/` at ddf5e55 in every file but `diplotypes.csv` (they carry no `published.json`). Our `module/`
-  with their file swapped in: `module_signature` and a strict compile (plugin server v0.48.29, just-dna 0.10.0)
-  both read 344eb274; 513 variant rows, 697 studies, 6 haplotypes, 12 diplotypes; warnings as usual plus
-  `verification_stale`, since their `verification.json` is ours, attested over the old bytes. So the published
-  artifact's attestation describes the 2.0-era bytes: say it to the lead, and re-enrich ours to attest after the
-  export (verification.json is outside the signature). The exact text differences went to the curator (649842518).
-- **The tree holds the liaison's uncommitted move to just-dna 0.11** (`pyproject.toml`, `uv.lock`: plugin v0.48.33
-  named). Before the export, read which trio `.venv` holds and whether the plugin's server moved; name both in the
-  report. A signature other than 344eb274 after a byte-equal `diplotypes.csv` is then the toolchain's.
+- **`module/` equals what is public** (issue 9, points 1 and 2, https://github.com/dna-seq/longevity-loci/issues/9).
+  Longevity Map 2.1.0 went public 2026-12-13 (HuggingFace, the person's word to just-dna-lite's lead, their desk
+  #174) with `diplotypes.csv` edited in just-dna-lite's copy (its commit 334ae12). The curator put the same text
+  into row 96 (332aee5); the export's `diplotypes.csv` is byte-equal to theirs, every other file of their module
+  directory equals ours (they carry no `published.json`), `module_signature` and a strict compile read 344eb274.
+  513 variant rows, 697 studies, 6 haplotypes, 12 diplotypes; warnings: 20 `vrs_id_unverifiable`,
+  `module_not_closed`, `verification_stale`. **Not re-enriched on purpose**: `verification.json` is as published
+  (attested over the pre-edit bytes), and an enrich on 0.11 rewrites `resolution.csv` and `licensing.csv`, which
+  would leave what is public. No rehearsal, no publish, `published.json` untouched.
+- **The export ran from a clean worktree** (`.worktrees/issue9-export`, removed): the first export in the shared
+  tree picked up the curator's uncommitted edit of row 49 (point 9), made between this seat's `git status` and
+  the export, and moved `studies.csv`. Restored, then exported at 332aee5. For every real export from now on:
+  a worktree at the trunk head, not the shared tree.
+- **Toolchain as of today**: the clone is on just-dna 0.11 (5e2c085, plugin pin v0.48.33); `loci export` ran on
+  0.11. This session's plugin server is still v0.48.29 on 0.10.0 (compile and signature above ran there, offline);
+  registry tools answer 409 from it, since both instances serve format 0.11. Only a new client process starts
+  the pinned server. The polygon minted `longevitymap@2.1.1` from our 2.1.0 by its own sweep (signature
+  f39fa349): our next version there is numbered after it. The next enrich is the first on 0.11 and rewrites
+  `resolution.csv` and `licensing.csv` (the liaison, 649843694): name that in its report, not as a row change.
 - **After it, for the next version** (issue 9, points 3 and 8, this seat's). Drafts, not in `module/` until the
   2.1.0 comparison is committed; each a hand edit of `module_spec.yaml`, so logged with `record_override`, and
   checked with `describe_spec_file` and a strict validation when applied:
@@ -36,6 +39,44 @@ docs/seats/MODULE_NOTES.md module/`); the last section keeps only what is still 
     in small studies, or a preprint); D, not supported (a candidate finding with no adequate replication, or
     contradicted)." Whether the app shows the description where a reader meets a tier is unchecked: ask
     just-dna-lite's lead through ours before calling point 8 met.
+  - tried on a scratch copy of `module/` at 8a1eba4 (2026-12-14, server v0.48.29): both drafts applied, strict
+    validation green with the same warnings, and `module_signature` still 344eb274. So `module.description`
+    and `weighting.note` do not enter the content signature, as the version field does not: a version that
+    moved only these two would be indistinguishable by signature from the public 2.1.0. Say it to the lead
+    with the build.
+  - reported to the lead (649844751); the next export into `module/` opens the next version and takes its
+    number from the lead first (after the polygon's 2.1.1). Before its enrich or any registry call: a new
+    client process, so the server is the pinned v0.48.33 on 0.11.
+  - **before the first enrich on 0.11** (the liaison, 649845239): run `provision_caches` for the new
+    `dbsnp_history` lane; whether this machine's cache holds it is unknown, and the enricher only logs its
+    absence. The registry tools answer again once the session's server is v0.48.33 (registry 0.38.3, format
+    0.11.0 on both instances).
+  - **the next version is 2.2.0** (the lead, 649846093: reworded conclusions across most rows are more than a
+    patch, and it steps clear of the polygon's 2.1.1). The batch is not closed by that message: the export's
+    point 9 change was "landing now", the curator holds the rest of points 4, 7 and 10, point 6 waits on
+    just-dna-lite's lead. No export into `module/` until the lead closes it.
+  - **the HuggingFace publish of 344eb274** (Longevity Map 2.1.0, 2026-12-13, by just-dna-lite) is recorded here,
+    not in `published.json`, which stays the registry's record (the lead, 649846093).
+  - rows `module/` lacks, since 332aee5: 49 (point 9, 8a84291), 71 (point 5, c0584b8), the 57 marker rows'
+    conclusions (point 3, a78c64d), 30, 55, 117, 154 (point 4, fb16468).
+  - **the session's server is v0.48.33 since the `/reload-plugins` of 2026-12-14** (`pstree`), so a reload
+    after a pin move restarts it where a `/clear` does not. `registry_health` on test: registry 0.38.3, format
+    0.11.0 both sides, compatible. `dbsnp_history` pulled into the data volume's cache (dbsnp_157). The prewarm
+    offer (a 6 GB index build) is not taken: not needed for this module.
+  - **0.11 baseline of the untouched `module/`**: `module_signature` 344eb274 and a strict validation green with
+    the same warnings (20 `vrs_id_unverifiable`, `verification_stale`, `module_not_closed`): the toolchain
+    moved nothing by itself.
+  - **trial of 2.2.0 at fb16468** (worktree `.worktrees/trial-220`, never published): the export moves
+    `variants.csv` `conclusion` on 64 rows and `studies.csv` `statistical_test` on 1, nothing else; counts as
+    before (513, 697, 6, 12); no `logs/trace` written. With the two spec drafts and the version applied,
+    `module_signature` 0f85f60c, and the same without them: on 0.11 too the description, the weighting note
+    and the version stay outside the content signature. Enrich (0.11, online): 253 resolved, none unresolved,
+    `ref_checked` 253, no ref or allele mismatch, no VRS minted, every answer from the store (dbSNP 245, seqrepo
+    stored, live 0). `resolution.csv` and `licensing.csv` came back byte for byte: the rewrite the liaison
+    foresaw did not happen with the sidecar left in place (it is merged, never clobbered; only moving it aside
+    asks again). Only `verification.json` moved. Strict compile green: 513, 697, 6, 12, 3 sources;
+    20 `vrs_id_unverifiable`, `module_not_closed`, one recorded finding (dataset_currency); nothing new on 0.11.
+    Worktree and build output removed. Reported to the lead under 649846093.
   - which version the next one is (a text-only pass) is read from the plugin's `module-revise` and said to the
     lead, not assumed.
 

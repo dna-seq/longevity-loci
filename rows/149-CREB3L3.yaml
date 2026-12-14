@@ -53,7 +53,7 @@ variants:
           about 65 in 100 people of African ancestry do. It is the reference the other combinations are compared with.
           The position lies just before the CREB3L3 gene on chromosome 19. Epigenetic clocks estimate age from chemical
           marks on DNA; a clock's reading only means something against your calendar age, which this report does not
-          have, so this result carries no score.
+          have, so this result is not read here as good or bad.
       - genotype: A/G
         state: neutral
         conclusion: >-
@@ -61,7 +61,7 @@ variants:
           almost no one of European ancestry). One study of African American adults linked it with a PhenoAge
           epigenetic clock reading about three years older, on average, than in people of the same age without G. That is a tendency in a
           marker whose reading only means something against your calendar age, which this report does not have, so it
-          carries no score.
+          is not read here as good or bad.
       - genotype: G/G
         state: neutral
         conclusion: >-
@@ -69,7 +69,7 @@ variants:
           ancestry and almost no one of European ancestry. One study of African American adults linked each copy of G
           with a PhenoAge epigenetic clock reading about three years older than in people of the same age without G. That is a tendency in a
           marker whose reading only means something against your calendar age, which this report does not have, so it
-          carries no score.
+          is not read here as good or bad.
 studies:
   - rsid: rs73538174
     note: pmid-34187551

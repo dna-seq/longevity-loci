@@ -71,8 +71,10 @@ variants:
           You carry one copy of each of the two common versions of this DNA region, the most common combination
           (about half of people of European ancestry have it). It is the reference the other combinations are
           compared with, so it neither raises nor lowers your expected lifespan here. The region, around the SH2B3
-          and ATXN2 genes, affects blood cells, blood pressure and the immune system. The finding comes from people of
-          European ancestry; outside Europe one of the versions is rare and this result says little.
+          and ATXN2 genes, affects blood cells, blood pressure and the immune system. The link with lifespan was found
+          in large British and European studies, and a large American study did not confirm it, so it is a likely
+          finding, not a settled one. The finding comes from people of European ancestry; outside Europe one of the
+          versions is rare and this result says little.
       - genotype: C/C
         state: protective
         conclusion: >-

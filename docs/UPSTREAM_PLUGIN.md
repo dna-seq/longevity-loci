@@ -12,7 +12,7 @@ file): `[seat.liaison.watch.plugin]` says each new tag.
 
 ## Read mark
 
-**`v0.48.29`**, the tag `.claude/settings.json` pins (2026-12-08). Before it `v0.48.28` (2026-12-07). Before it `v0.48.27` (2026-12-07). Before it `v0.48.26` (2026-12-01). Before it `v0.48.25` (2026-11-30); `v0.48.16` to `v0.48.25` read in one sitting, the seat having stood from 2026-11-20 to 2026-11-30 on the quota hold. Before it `v0.48.15` (2026-11-19). The first mark, `v0.48.0` (3dd8c2a), was
+**`v0.48.33`**, the tag `.claude/settings.json` pins (2026-12-14); `v0.48.30` to `v0.48.33` read in one sitting, the seat having stood from 2026-12-09 to 2026-12-14. Before it `v0.48.29` (2026-12-08). Before it `v0.48.28` (2026-12-07). Before it `v0.48.27` (2026-12-07). Before it `v0.48.26` (2026-12-01). Before it `v0.48.25` (2026-11-30); `v0.48.16` to `v0.48.25` read in one sitting, the seat having stood from 2026-11-20 to 2026-11-30 on the quota hold. Before it `v0.48.15` (2026-11-19). The first mark, `v0.48.0` (3dd8c2a), was
 fast-forwarded: no release before it was read.
 
 **The pin does not bind on this machine.** The person's user settings declare the marketplace `just-dna` with no
@@ -20,7 +20,7 @@ ref, and that entry outranks the project's: the client refused `marketplace add 
 --scope project` ("its source doesn't match its extraKnownMarketplaces entry in user or managed settings"), and
 `plugin update` installs `main`'s head. Seen 2026-11-06: the installed copy was 0.48.0 at `d0f710b` (not the tag)
 while the pin named v0.48.1; updated, it is 0.48.2 at `1b622ff`, the tag plus one notes commit, the same code.
-The person's answer (2026-11-06): drop the user-level entry, so the repository's pin binds; theirs to do,
+The person's answer (asked 2026-11-06, answered 2026-11-09; docs/DECISIONS.md D46): drop the user-level entry, so the repository's pin binds; theirs to do,
 since it is their settings file. Still present on 2026-11-09, so the copy is updated by hand to the pinned
 release: `claude plugin update just-module-creator@just-dna --scope project` installed 0.48.26 on 2026-12-01 at
 `40d41f9`, main's head: the tag `a313e4b` plus three commits of notes and docs, the same code (0.48.25 at `ae4bbb8`
@@ -76,6 +76,24 @@ registry 0.27.0, format 0.7.1, compiler 0.7.2. Our caps (`docs/UPSTREAM_COMPILER
 
 ## Inbound verdicts
 
+- **`v0.48.30` to `v0.48.33`** (2026-12-10 to 2026-12-13, read 2026-12-14 from its changelog, `git diff
+  v0.48.29..v0.48.33`; the duty run could not run, no Codex CLI here). Pinned and installed at 0.48.33 (the server
+  imports; it runs just-dna 0.11.0, registry client 0.38.0, polars 1.44.2, duckdb 1.5.6). The pin does not bind
+  ("Read mark"), so the install is main's head: the tag plus 17 commits, of which one touches what ships, a
+  wording fix in `skills/module-101/references/SYMPTOMS.md` (F221); the code is the tag's. Checked 2026-12-14 from
+  the install's own client: `assert_compatible()` passes against both instances (registry 0.38.3, format 0.11.0).
+  - **`v0.48.33` moves our lock**: just-dna 0.11 (`>=0.11.0,<0.12`) and registry client `>=0.38.0`, since both
+    instances serve format 0.11 from 2026-12-13 and answered a 0.10 plugin's `registry_check`, validate, publish and
+    download with HTTP 409. Our floors moved with it (docs/UPSTREAM_COMPILER.md, the 0.11.0 verdict). A session
+    whose server started before 2026-12-14 still runs 0.10 and is refused until its plugin reload.
+  - *Levers for the module seat:* `enrich_module` names an rsID dbSNP withdrew, with its placement and the remedy
+    (F190; none expected for our 253, all placed live from the snapshot), and counts the `clin_sig` values ClinVar
+    could not compare (`clin_sig_compared`, `clin_sig_no_record`, F198); `registry_upgrade_status` tallies by state
+    and says what each asks (F209: `would_upgrade` asks nothing yet); `audit_module` keeps an unrecorded enricher
+    release beside a known change (F208); `todo` finds records under a relative path or a trailing slash (F219).
+  - *Not on our paths:* the drafting tools' messages (ClinVar, MITOMAP, PubMind, ClinPGx, CIViC), `refresh_sidecar`
+    (we keep no sidecar table), `check_acmg`, `study_facts`, `reverse_module`, `lookup_old_assembly`, the registry
+    route of `lookup_variant`, `sequence_uri` taking a seqrepo service, the Codex README note.
 - **`v0.48.29`** (2026-12-08, read that day from its changelog and `git diff v0.48.28..v0.48.29`; the duty run
   upstream-read could not run, no Codex CLI here). Pinned and installed (0.48.29, the server imports). **Nothing
   moves here.** Its lock keeps just-dna 0.10.0 (format, compiler, enricher), polars 1.44.2 and duckdb 1.5.6, where

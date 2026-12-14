@@ -1641,3 +1641,103 @@ the test instance is meant for mistakes. The account is `longevity-loci`, with t
 claimed there. Rejected: option 1 (the person pastes an existing test-instance token to the seat in a direct
 message) and option 3 (no rehearsals; the seat builds and checks locally and the person rehearses before a real
 publish), which was the default on silence. Production stays the person's alone, on their word for a version.
+
+## D45 — the module waits for format 0.8 (2026-11-05)
+
+Recorded 2026-12-14 by the liaison seat's decisions backfill (the kit's D267). The person's words, typed into the
+liaison's first session on 2026-11-05 00:30 UTC, while it was reading the compiler's packages at 0.7, are all of the
+decision: "We're waiting on 0.8 release, it is tailored towards longevitymap v2 specs from -lite's draft". They
+stated no reason beyond that sentence and no alternative.
+
+*The liaison's reading, not the person's words:* the module's tables are written for just-dna-format 0.8, and
+nothing was to be built against 0.7 meanwhile. Acting on it, the liaison read 0.8 before its cut and held the
+dependency caps until the module-creator plugin took it (docs/UPSTREAM_COMPILER.md, "Waiting on 0.8"); `loci
+export` has projected onto 0.8's tables since. Source: the liaison's transcript `06c3f2c0`, the one prompt a person
+typed into any of this seat's sessions.
+
+## D46 — the repository's pin of the module-creator plugin is to bind: the user-level marketplace entry goes (2026-11-09)
+
+Recorded 2026-12-14 by the liaison seat's decisions backfill (the kit's D267). The liaison asked on 2026-11-06, in
+its session's question dialog: the person's user-level settings declare the marketplace `just-dna` with no ref, which
+outranks the tag this repository pins in `.claude/settings.json`, so the plugin installs its main's head whatever we
+pin: "How should the pin bind?" The person answered on 2026-11-09 20:54 UTC with the first option, "Drop user entry
+(Recommended)": they remove `just-dna` from `extraKnownMarketplaces` in their own user settings, the repository's pin
+then binds, and the liaison moves it at each release. Its stated cost: any other repository on the machine that
+relied on the user-level entry declares the marketplace itself. Rejected: keeping the entry and dropping our ref, so
+the ledger reads main's version at each update (an unreleased plugin commit could reach the module seat between
+releases); and a ref in the user-level entry moved per release (one pin for every repository on the machine, edited by
+the person, never by a seat). Not yet carried out: the removal is the person's, since it is their settings file, and
+the entry was still present on 2026-12-14; until then the liaison updates the installed copy by hand to the pinned
+release (docs/UPSTREAM_PLUGIN.md, "Read mark"). Source: the liaison's transcript `06c3f2c0`, the dialog's answer.
+
+## D47 — the curation starts as a measured five-row pilot, then pauses (2026-11-10)
+
+Recorded 2026-12-14 by the lead, from the curator's decisions backfill (the kit's D267); the words were typed into
+the lead's session and are checked there. The person: "So I'd want you to spin up the work, like do first 5 rows
+this way and see what breaks. You also measure quota climb for this job (intergral, ballpark) to understand how to
+pace this properly, how many rows per hour to do and how to throttle. Module seat sleps this time. Once done pause".
+Decided: five rows at normal depth, the quota's climb measured over them, the module seat idle so the measurement is
+clean, a stop after the fifth. Why: nobody knew what a row costs or what the formats break on. Rejected: none
+stated; before it the curator was to work through the queue unmeasured. The pause is amended by D52.
+
+## D48 — the curator compacts itself after each row (2026-11-11)
+
+Recorded 2026-12-14, as D47. The person: "Then curator should compress itself after each row. Test if it can do
+it". Why: the pilot showed a call's context growing from 159k to 379k tokens over five rows, so a late row cost
+about twice an early one. It is the curator's priming, step 5 (9135a65, b1bd0a3). Rejected: none stated; the
+alternative was one long session per sitting.
+
+## D49 — the curator reads as deep as a clear picture needs; open cells are settled with the advisor, not asked (2026-11-11)
+
+Recorded 2026-12-14, as D47. The person, answering the lead's numbered questions: "3. Yes, absolutely, all htat
+needed, supplementary, figures, code blobs, zenodo downloadas, as deep as neeed for clear picture", "4. Advisor
+pattern, enable fable advisor acc-wide", and on the lead reading re-tiers: "2 - shoulndn't've been a question if
+this is autonomous. Ofc read it, use subagent adversary patterns." Decided: supplements, figures, code and data
+deposits are read wherever they decide a tier; a judgement the requirements leave open and their §11 does not list
+is settled with the advisor and written into the row; the lead reads re-tiers adversarially. Later entries cite
+this as the person's standing word (D15, D16, D21, D24, D27, D36). Rejected: asking the person each such cell.
+
+## D50 — only the rules of pacing are committed, never its measurements (2026-11-11)
+
+Recorded 2026-12-14, as D47. The person: "5. Keep pacing/quota measures uncommited, only rules commited. drop
+swithc part". Decided: tokens per row and quota figures stay out of the repository; the stop rules go into the
+priming. Rejected: a committed pacing ledger. *The lead's reading, not the person's words:* "drop swithc part"
+dropped the part of the lead's proposal that switched the curator between models by quota.
+
+## D51 — the weekly quota cap for the curation: 80 % (2026-11-11)
+
+Recorded 2026-12-14, as D47. The person: "1. Up to 80% weekly quota letssay." The curator stops at 80 % of the
+7-day window and at 95 % of the 5-hour one (9135a65). Rejected: none stated. Amended by D53, D54 and D55.
+
+## D52 — batches of ten, re-measured, with no pause between (2026-11-11)
+
+Recorded 2026-12-14, as D47. The person: "After 10 adjust pacing and go next 10 and so on unless blocked or I
+steer". Decided: the curator runs on by `rows/PROGRESS.md`; every ten rows the lead re-measures and sends any
+change of pacing. Amends D47's "Once done pause". Rejected: a stop for the person's go after each batch.
+
+## D53 — the weekly cap raised to 90 % (2026-11-12)
+
+Recorded 2026-12-14, as D47. The person: "Increase spending expectation to 90% of weekly" (e9afd28). Amends D51.
+
+## D54 — the weekly cap raised to 95 % (2026-11-12)
+
+Recorded 2026-12-14, as D47. The person: "just spend all you can, 95% cap for next week" (126bdf6). Amends D53.
+The lead also woke the module seat on these words.
+
+## D55 — pacing off (2026-11-12)
+
+Recorded 2026-12-14, as D47. The person, three times the same sentence: "For now disable pacing entierly, full
+steam ahead, I plan to do a reset". Decided: neither window stops the curator; a window that really runs out stops
+the session by itself. Amends D54; the replaced rules are kept word for word in the curator's priming (1718be0) so
+they can be put back. In force on 2026-12-14: nothing has turned pacing back on.
+
+## D56 — production goes through a pull request into just-dna-lite; the v1 port stays frozen (2026-11-19)
+
+Recorded 2026-12-14 by the lead's decisions backfill. The person, in the lead's session, answering the desk's
+question 56 ("Publish the re-curated longevity module to production now, or after the new-papers sweep is in?"):
+"make a PR into -lite repo: the new module shall supreseed v1 port. Prod publication shall be solved this way. Keep
+v1 port version frozen and pr the ready module, supplementaries and publishing surface go into PR." Decided: this
+repository publishes nothing to production itself; the module, its supplements and the publishing steps go to
+just-dna-lite as a pull request (its number 37), whose maintainers publish; 1.2.0 is not rebuilt. Rejected: the
+question's two options, a publish from here now or after the sweep. What followed: merged 2026-12-11, published to
+the HuggingFace collection as 2.1.0 on 2026-12-13.

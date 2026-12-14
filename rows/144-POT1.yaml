@@ -62,21 +62,21 @@ variants:
           ancestry do). It is the reference the other combinations are compared with. The position lies inside POT1, a
           gene for a protein that caps and protects the telomere ends of chromosomes. Telomere length is a marker whose
           reading only means something against your calendar age, which this report does not have, so this result
-          carries no score.
+          is not read here as good or bad.
       - genotype: A/C
         state: neutral
         conclusion: >-
           You carry one copy of the A version of this DNA position (about 41 in 100 people of European ancestry do).
           Large studies link it with slightly shorter telomeres in white blood cells, under a twentieth of the usual
           spread between people. That is a tendency in a marker whose reading only means something against your
-          calendar age, which this report does not have, so it carries no score.
+          calendar age, which this report does not have, so it is not read here as good or bad.
       - genotype: A/A
         state: neutral
         conclusion: >-
           You carry two copies of the A version of this DNA position (about 9 in 100 people of European ancestry do).
           Each copy is linked in large studies with slightly shorter telomeres in white blood cells. That is a
           tendency in a marker whose reading only means something against your calendar age, which this report does
-          not have, so it carries no score.
+          not have, so it is not read here as good or bad.
 studies:
   - rsid: rs59294613
     note: pmid-32109421

@@ -52,6 +52,15 @@ All four read open and unanswered on 2026-11-30.
   2026-12-13 with two APOE edits in its copy (334ae12, 344eb274). Filed as issue 9; curator and module asked in
   `#longevity-loci>module` (649842101, a wait). Mine in it: point 6 (category words in the export, agreed with
   just-dna-lite's lead first), point 5's export half, point 9 if the export cut the note.
+- Issue 9, 2026-12-14: `module/` is level with the public 2.1.0 (8a1eba4, 344eb274; not re-enriched on purpose, so
+  its attestation is stale, relayed to just-dna-lite's lead). The next version is 2.2.0 (my call). In the rows
+  already: points 3 (a78c64d), 5 (c0584b8; no export change), 9 (8a84291, and the export's guard). The curator's
+  next: 4, 7, 10; the module seat's: 3's note and 8. Point 6 asked of just-dna-lite's lead (649846107, a wait; I
+  recommend their report turns slugs into words).
+- Decisions D47 to D56 landed (192f05c) from the curator's week-one drafts and desk 56. My own backfill still owes:
+  the runner seat (2026-11-10), the idle waker (2026-11-14), the org move (2026-11-16), the test namespace
+  (2026-11-12), and every later week.
+- Commits end `Seat: longevity-loci/lead` (unchanged for this seat; the liaison's note of the base at v0.1.378).
 - Sync to main (Anton, 2026-12-11): reported 2026-12-14, nothing to land; five `seat/<name>` remote branches of
   2026-11-05 left (no grant to delete); the other account's clone is its owner's.
 - `human decisions` (Anton, 2026-12-11): each question is a kept post (`keep lead hd-<short> ...`) opening with its

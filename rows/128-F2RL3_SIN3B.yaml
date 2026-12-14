@@ -55,15 +55,15 @@ variants:
           ancestry and almost no one of European ancestry. One study of African American adults linked each copy of
           A with a GrimAge epigenetic clock reading more than a year older than in people of the same age without A. That is a tendency in a
           marker whose reading only means something against your calendar age, which this report does not have, so it
-          carries no score.
+          is not read here as good or bad.
       - genotype: A/G
         state: neutral
         conclusion: >-
           You carry one copy of the A version of this DNA position (about 33 in 100 people of African ancestry do,
           almost no one of European ancestry). One study of African American adults linked it with a GrimAge
           epigenetic clock reading about one year older, on average, than in people of the same age without A. That is a tendency in a marker
-          whose reading only means something against your calendar age, which this report does not have, so it carries
-          no score.
+          whose reading only means something against your calendar age, which this report does not have, so it is not read here as
+          good or bad.
       - genotype: G/G
         state: neutral
         conclusion: >-
@@ -71,7 +71,7 @@ variants:
           about 62 in 100 people of African ancestry do. It is the reference the other combinations are compared with.
           The position lies just before the F2RL3 gene on chromosome 19. Epigenetic clocks estimate age from chemical
           marks on DNA; a clock's reading only means something against your calendar age, which this report does not
-          have, so this result carries no score.
+          have, so this result is not read here as good or bad.
 studies:
   - rsid: rs2227341
     note: pmid-34187551

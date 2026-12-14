@@ -9,41 +9,46 @@ moving"), so a fresh session can carry on from this file and the three ledgers a
 The seat stood from 2026-11-20 to 2026-11-30 on the quota hold; the backlog of those days is read and taken (6d5d834).
 Every upstream release up to today is read and, where it moves our use, taken:
 
-- **Plugin** `dna-seq/just-module-creator`: pinned and installed at **v0.48.29** (2026-12-08; v0.48.28 on 2026-12-07)
-  (`.claude/settings.json`), ledger `docs/UPSTREAM_PLUGIN.md`, read mark v0.48.29. It runs just-dna 0.10.0 and the
-  registry client 0.36.0.
-- **Compiler trio**: `uv.lock` holds the trio at **0.10.0** since 2026-12-07; floors `>=0.10.0`, caps `<0.11`; polars and
-  duckdb capped `<2`. Ledger `docs/UPSTREAM_COMPILER.md`, read mark v0.10.0. Suite 200 passed, 6 skipped (Europe PMC
+- **Plugin** `dna-seq/just-module-creator`: pinned and installed at **v0.48.33** (2026-12-14; v0.48.29 on 2026-12-08)
+  (`.claude/settings.json`), ledger `docs/UPSTREAM_PLUGIN.md`, read mark v0.48.33. It runs just-dna 0.11.0 and the
+  registry client 0.38.0.
+- **Compiler trio**: `uv.lock` holds the trio at **0.11.0** since 2026-12-14 (5e2c085; 0.10.0 from 2026-12-07); floors `>=0.11.0`, caps `<0.12`; polars and
+  duckdb capped `<2`. Ledger `docs/UPSTREAM_COMPILER.md`, read mark v0.11.0. At the move: suite 206 passed, `loci export` same bytes; **no enrich on 0.11 ran yet** (the module seat's; its report goes into the 0.11.0 verdict). Earlier: Suite 200 passed, 6 skipped (Europe PMC
   timed out) at the move; `module/` compiles strict to 997b3356 on 0.9.0 and on 0.10.0, same digest and warnings.
   **The first enrich and rehearsal on 0.10 ran 2026-12-07** (the module seat, bbd614c: version 2.1.0, signature f39fa349; in the compiler ledger's 0.10.0 verdict). Before that: The
   module seat's first enrich on 0.9 moved only `verification.json`, and its rehearsal on the polygon gave 997b3356.
-- **Registry** `dna-seq/just-dna-registry`: read mark **v0.36.2** (0.36.1 and 0.36.2 nothing for us), ledger `docs/UPSTREAM_REGISTRY.md`. Both instances serve registry 0.36.0 on format 0.10.0 (2026-12-07). Earlier:
+- **Registry** `dna-seq/just-dna-registry`: read mark **v0.38.3**, ledger `docs/UPSTREAM_REGISTRY.md`. Both instances serve registry 0.38.3 on format 0.11.0 (2026-12-14); the polygon's sweep made `longevitymap@2.1.1` from our 2.1.0 (same signature f39fa349). Earlier:
   Nothing here imports it; the plugin's server does. On 2026-11-30 both instances served registry 0.35.0, format and
   compiler 0.9.0 (`/api/v1/version`); an instance refuses a client on another 0.x format minor (HTTP 409).
-- **Kit**: this clone's pin (`.claude/settings.local.json`, untracked) moved to **v0.1.353** on 2026-12-09 (at the daily batch, v0.1.348 to v0.1.352 held until it; from v0.1.347 of 2026-12-08, at the daily batch, v0.1.345 and v0.1.346 held until it; from v0.1.344 of 2026-12-07, at the daily batch, after the account's 7-day quota stall of 2026-12-05 22:00 UTC to 2026-12-07 09:00 UTC; from v0.1.336 of 2026-12-05, at the daily batch; v0.1.331 on 2026-12-04, at once, a `Claude-seats: now` release; from v0.1.330 earlier that day, at the daily batch, v0.1.327 to v0.1.329 held until it; from v0.1.326 of 2026-12-03, at the daily batch; from v0.1.325 of 2026-12-02, v0.1.324 earlier that day; v0.1.319 to v0.1.323 were held for the daily Claude batch; from v0.1.318 and v0.1.317 earlier that day, v0.1.316 of 2026-12-01; v0.1.311 to v0.1.315 were held for the daily Claude batch and taken with it; from v0.1.310, v0.1.309, v0.1.307 and v0.1.306 earlier that day, itself from v0.1.253 of 2026-11-20, 53 releases in one move after the quota hold; the mover then named auto-mode allow rules 21, 23 and 34 as older or missing, `automode.py --apply` not run by this seat; v0.1.252 on 2026-11-19, v0.1.251, v0.1.250, v0.1.249 and v0.1.248 earlier that day, v0.1.247 on 2026-11-18, v0.1.244, v0.1.243, v0.1.242, v0.1.240, v0.1.236, v0.1.235 and v0.1.234 earlier that day; v0.1.232 and v0.1.231 on 2026-11-17, v0.1.227 on 2026-11-16) by
+- **Kit**: this clone's pin (`.claude/settings.local.json`, untracked) moved to **v0.1.378** on 2026-12-14 (25 releases in one move: the seat stood from 2026-12-09 to 2026-12-14, the machine without a login, then the quota hold); from v0.1.353 of 2026-12-09 (at the daily batch, v0.1.348 to v0.1.352 held until it; from v0.1.347 of 2026-12-08, at the daily batch, v0.1.345 and v0.1.346 held until it; from v0.1.344 of 2026-12-07, at the daily batch, after the account's 7-day quota stall of 2026-12-05 22:00 UTC to 2026-12-07 09:00 UTC; from v0.1.336 of 2026-12-05, at the daily batch; v0.1.331 on 2026-12-04, at once, a `Claude-seats: now` release; from v0.1.330 earlier that day, at the daily batch, v0.1.327 to v0.1.329 held until it; from v0.1.326 of 2026-12-03, at the daily batch; from v0.1.325 of 2026-12-02, v0.1.324 earlier that day; v0.1.319 to v0.1.323 were held for the daily Claude batch; from v0.1.318 and v0.1.317 earlier that day, v0.1.316 of 2026-12-01; v0.1.311 to v0.1.315 were held for the daily Claude batch and taken with it; from v0.1.310, v0.1.309, v0.1.307 and v0.1.306 earlier that day, itself from v0.1.253 of 2026-11-20, 53 releases in one move after the quota hold; the mover then named auto-mode allow rules 21, 23 and 34 as older or missing, `automode.py --apply` not run by this seat; v0.1.252 on 2026-11-19, v0.1.251, v0.1.250, v0.1.249 and v0.1.248 earlier that day, v0.1.247 on 2026-11-18, v0.1.244, v0.1.243, v0.1.242, v0.1.240, v0.1.236, v0.1.235 and v0.1.234 earlier that day; v0.1.232 and v0.1.231 on 2026-11-17, v0.1.227 on 2026-11-16) by
   `move-to-tag.py --take`, on the lead's ask for the org move (rule 24 needs v0.1.226 or later; the machine's
   marketplace record already named v0.1.227, so v0.1.226 would have taken it back). The other seats of this clone
   move their own seats. Since the move, this seat keeps the clone's kit pin at the newest release (the lead asked it
   through the move; no tooling seat here), by `move-to-tag.py --take`, then posts in `#longevity-loci>move`.
 
-## Next (written 2026-12-07)
+## Next (written 2026-12-07, amended 2026-12-14)
 
+- **Commits end `Seat: longevity-loci/liaison`** from kit v0.1.378 (the repository id before the seat's name).
+- **`human decisions` posts** (the person, 2026-12-11, the secretary's 649427281): post each question with
+  `watchdog.py keep liaison hd-<short> '#longevity-loci>human decisions' FILE`, opening with ❓ or ⛔; when settled,
+  run `keep` again with the same name so the same post opens with ✅ or ↩️ and the outcome. None of mine is open.
+- **Sync to main** (the person, 2026-12-11): this seat works only in the shared clone on `main`; list posted
+  2026-12-14 in `#longevity-loci>sync to main`. The lead closes the task.
 - **Done 2026-12-07 11:00 UTC**: after this session's reload onto plugin v0.48.27, `registry_health` is
   `contract_compatible: true` for test and prod. The lead built `effect_direction` into the export (3efb565, issue 8):
   the next export moves the signature from 997b3356 (13 study rows). The module seat runs its first enrich and rehearsal on 0.10;
   its report goes into the compiler ledger's 0.10.0 verdict ("Not tried: an enrich on 0.10").
 - **Issue 8 on our tracker** (the export and `effect_direction`, RM435) is the lead's; nothing of it is this seat's.
-- **The weekly deps bump ran 2026-12-07** (674106d; next due from Thursday 2026-12-10). `nightly.py --once deps` run by
+- **The weekly deps bump ran 2026-12-14** with the 0.11 move (5e2c085; before it 2026-12-07, 674106d; next due from Thursday 2026-12-17). `nightly.py --once deps` run by
   hand prints nothing even when due: its gate wants the seat idle, and a hand run is always in a turn. Its other
   conditions are the person away (`liaison.away` in the run folder), the window under 80 % and no load deferral;
   read those yourself, or wait for the watcher's line.
-- **Decisions ledger (base rule D267, on this seat since v0.1.353)**: each decision the person gives this seat goes
-  into `docs/DECISIONS.md` as one `## Dn` entry, their words quoted, in the commit that acts on it. **The backfill is
-  owed, not started** (`rules/DECISIONS_BACKFILL.md` in the kit): one week a night from this seat's first session
-  (2026-11-04), one Opus reader per week, each finding read against its source; the mark at
-  `$XDG_STATE_HOME/agent-seat-blueprints/longevity-loci/liaison/decisions-backfill-mark`. Night work: it waits for the
-  seat idle and room in the quota (2026-12-09: weekly window over its 85 % hold until Monday's reset). Transcripts
-  here are kept 365 days, so nothing is at risk meanwhile.
+- **Decisions ledger (base rule D267)**: each decision the person gives this seat goes into `docs/DECISIONS.md` as
+  one `## Dn` entry, their words quoted, in the commit that acts on it. **The backfill is done** (2026-12-14): D45
+  (the module waits for format 0.8) and D46 (drop the user-level marketplace entry), over 2026-11-05 to 2026-12-14.
+  Read: all six transcripts of this seat's sessions (one prompt typed by a person, one dialog answer) and every
+  line from a person or a forward of their words shown to it; this seat filed no desk question. The mark is on the
+  machine, `$XDG_STATE_HOME/agent-seat-blueprints/longevity-loci/liaison/decisions-backfill-mark`.
 - **`JMC_TRACE=0`** is in `.claude/settings.json` `env` since 2026-12-08 (0d84482, the lead's ask 647972355): the
   plugin's provenance trace is off for every seat. Not checked: that a running session takes it without a restart;
   the module seat was told to read `trace_module`'s `recording: off` and move the file out until then.
@@ -78,7 +83,7 @@ Kit copy: `K=~/.claude/plugins/cache/agent-seat-blueprints/seats/<pinned version
   (`sh $K/bin/wt.sh deps/DATE`), `uv lock --upgrade`, the suite with `-W default` on both locks, fast-forward `main`,
   `uv sync` in the clone, remove the worktree, `nightly.py done deps --seat longevity-loci/liaison`.
 - **Daily line**: `$W send liaison '#longevity-loci>daily' "..."`, at most 150 characters, only on a day with landed
-  work (last: 2026-12-09, the plugin pin v0.48.29 and the trace switch).
+  work (last: 2026-12-14, just-dna 0.11 and the plugin's v0.48.33).
 - **Commits**: `git commit -q -m "...\n\nSeat: liaison\n\nCo-Authored-By: ..." --only -- <paths>` (`-m` before
   `--only --`), then `git pull -q --ff-only; git push -q origin main`. Ledger edits by a short script asserting each
   replaced string occurs once.
