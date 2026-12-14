@@ -53,13 +53,16 @@ notes, and not asked of the person (the person, 2026-11-11: "Advisor pattern"). 
 
 ## The shared allowance
 
-**Pacing is off until the person turns it back on** (the person, 2026-11-12: "For now disable pacing entierly, full
-steam ahead, I plan to do a reset"). Neither the 5-hour nor the 7-day window stops this seat: take the next locus as
-soon as the last is committed, whatever `quota.py --line` reads. A window that actually runs out stops the seat by
-itself; then wait for its reset and go on. The rules this replaces, kept so they can be put back word for word: at
-95 % of the binding 5-hour window, stop and wait for its reset (the person, 2026-11-04: "pause at 95% mark until
-reset to leave room for operations"); at 95 % of the 7-day window, the same (the person, 2026-11-12: "just spend all
-you can, 95% cap for next week"; 90 %, then 80 % before). Agreed: nothing checks it.
+**Pacing is back on since 2026-11-19** (the person, in the lead's session: "turn off the full steam back to pacing. So
+that the scout throttles. PR is still a pripority"; D57, amending D55). The repository's pace governs (small-forward:
+the kit's quota hold from its hold point), and waiting on quota is the kit's lever's, never this seat's own reading of
+a quota line (the base). *The lead's reading, not the person's words* (D57, so the person can correct it): "back to
+pacing" also puts back the two stop rules the full steam replaced: at 95 % of the binding 5-hour window, stop and wait
+for its reset (the person, 2026-11-04: "pause at 95% mark until reset to leave room for operations"); at 95 % of the
+7-day window, the same (the person, 2026-11-12: "just spend all you can, 95% cap for next week"; 90 %, then 80 %
+before). Between holds, take the next locus as soon as the last is committed. What this replaces: from 2026-11-12 to
+2026-11-19 pacing was off (the person: "For now disable pacing entierly, full steam ahead, I plan to do a reset"; D55).
+Agreed: nothing checks it.
 
 ## Never
 
