@@ -53,6 +53,16 @@ docs/seats/MODULE_NOTES.md module/`); the last section keeps only what is still 
   the voice (`human decisions`, 649848084) and would be a next version. Unchecked as always: how the app shows
   the ε pairs and the 19 studies at rs429358/rs7412.
 
+- **Trial of 3.0.1 at bbbf202 (2026-12-14, never published; worktree removed)**: strict validation green, the
+  same warnings (20 `vrs_id_unverifiable`, `verification_stale`, `module_not_closed`), `module_signature`
+  56d7971e; no enrich or compile run. Against 3.0.0: `variants.csv` `state` and `direction` on 4 rows (row 18
+  rs1043943 and row 103 rs1049053: the heterozygote becomes the reference by 77e3724's "the larger panel
+  decides"; 159 stays), `conclusion` on 57, `effect_size` and `effect_measure` emptied on 93 rows of 31 tier D
+  loci (d963c46, the export's new summary line); `studies.csv` one line refilled (rs9536314, PMID 29890178) with
+  its `quote_sources.csv` line. Counts 513, 697, 6, 12. The two moved references contradict the curator's
+  649945075 and the lead's 649936964 (keep 2.1.0's where panels disagree): asked of both (649957328); build on
+  the curator's report and the lead's close, with what the rows say then.
+
 ## Before it (2026-12-14): `module/` level with the published 2.1.0, and the way to 3.0.0
 
 History of the morning, superseded by Now where the two differ (the holds on the export ended with the batch's close).
