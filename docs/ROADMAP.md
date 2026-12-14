@@ -33,6 +33,19 @@ field of the row at the printed precision. (b) A study line's allele, direction 
 entry for the same paper, reported and never written from it. Also to settle on the 3.0.0 export: 4 effect sizes with
 no `effect_allele`, and 56 `p_value` texts a quick script could not compare with `p_value_num`.
 
+## RM11 — a biology line per variant: what it is, what it changes
+
+**State:** unattended (the survey of expression effects), then waits on the format and the report. **Owner:** lead.
+Anton, 2026-12-14, on the rendered report: "it actually gives zero information what type of the mutation it is, is it
+missense, is it coding, do we have any prediction or estimatioion if it effects expresion or protein". Ensembl's
+predictor on the module's 171 variants (2026-12-14, one transcript per variant): intron 98, upstream or downstream of
+a gene 30, intergenic 20, missense 12, stop gained 1, untranslated ends 7, synonymous 3. For the 13 that change a
+protein, the amino-acid change and a damage score are a real statement; for the 158 others the consequence type alone
+misleads, and the line is the gene whose expression the signal moves, the tissue, and the row's effector call (held on
+about 165 rows, withheld at export today). All of it labelled as prediction, apart from the papers. Next: the expression
+effects per variant (the toolchain's enrichment), read on all transcripts; then a field in the format and a line in
+just-dna-lite's report, asked of their leads.
+
 ## RM3 — the field's consensus loci, marked or not
 
 **State:** blocked: desk #47. **Owner:** lead. Default: nothing built.
