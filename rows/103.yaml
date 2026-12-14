@@ -31,12 +31,15 @@ verdict_reason: >-
   together): C/T 96,904, T/T 69,122, C/C 59,893 (derived from the allele and homozygote counts, db-gnomad-4 q69
   and q70), apart: genomes C/T 16,555, T/T 9,813, C/C 2,052 of 28,420 called; exomes C/T 80,349, T/T 59,309, C/C
   57,841; 1000 Genomes phase 3 Europeans, 503 people: T/T 325, C/T 108, C/C 70 (db-ensembl-116 q1371 to q1373).
-  The panels differ: both parts of gnomAD name C/T, 1000 Genomes T/T. The larger panel decides, so the reference
-  moves from T/T to C/T, with T/T risk and C/C protective (2026-12-14; no tier, effect or study cell moves). What
-  is weak in it: T is at 75 % in 1000 Genomes, 64 % in gnomAD's genomes, 50 % in its exomes and 0.67 in Zenin's
-  British sample, whose Hardy-Weinberg shares put T/T and C/T level (45 and 44 in 100, the figures the conclusions
-  carried until now); gnomAD's genomes hold 16,555 heterozygotes where their own allele frequency expects about
-  13,150 (derived). In this HLA stretch no panel is safe, and the cause of the differences is not established.
+  The panels differ: both parts of gnomAD name C/T, 1000 Genomes T/T. gnomAD is the larger, but it is not
+  comparable at this site: its joint record carries its own filter `discrepant_frequencies` (db-gnomad-4 q84), and
+  it called 56,840 of the about 67,900 genome alleles and 394,998 of the about 1,104,000 exome alleles it calls
+  elsewhere. T is at 75 % in 1000 Genomes, 64 % in gnomAD's genomes, 50 % in its exomes and 0.67 in Zenin's
+  British sample, and gnomAD's genomes hold 16,555 heterozygotes where their own allele frequency expects about
+  13,150 (derived). So the reference stays T/T, the commonest genotype in 1000 Genomes and no rarer than C/T by
+  Zenin's own allele frequency (the curator's reading of the lead's rule, put to the lead; no state moves against
+  3.0.0). The conclusions give 1000 Genomes' shares and say the panels disagree. In this HLA stretch no panel is
+  safe, and the cause of the differences is not established.
 axes:
   tier: {value: C, cites: [pmid-30729179#q7, db-finngen-r11#q127, db-finngen-r11#q128, pmid-30729179#q10, pmid-30729179#q13, pmid-30642433#q23, pmid-30642433#q24, pmid-31484785#q23, db-ensembl-116#q1, db-ensembl-116#q3]}
   mechanism: {value: general_ageing, cites: [pmid-30729179#q11]}
@@ -45,7 +48,7 @@ axes:
   outcome: {healthspan: "+", lifespan: "0", exceptional_survival: untested,
             cites: [pmid-30729179#q7, pmid-30642433#q23, pmid-30642433#q24, pmid-31484785#q23, db-ensembl-116#q1, db-ensembl-116#q3]}
   actionability: {label: descriptive, cites: [pmid-30729179#q11]}
-  context: {values: [eur_only_evidence], cites: [pmid-30729179#q7, pmid-30642433#q23, db-gnomad-4#q69, db-gnomad-4#q70, db-ensembl-116#q1371, db-ensembl-116#q1372, db-ensembl-116#q1373]}
+  context: {values: [eur_only_evidence], cites: [pmid-30729179#q7, pmid-30642433#q23, db-gnomad-4#q69, db-gnomad-4#q70, db-gnomad-4#q84, db-ensembl-116#q1371, db-ensembl-116#q1372, db-ensembl-116#q1373]}
 flags:
   - {token: "PROTECT:PRESENCE", cites: [pmid-30729179#q10]}
   - {token: replication_failed, cites: [pmid-30729179#q7, pmid-30729179#q12, pmid-30729179#q13]}
@@ -63,35 +66,34 @@ variants:
     direction: protective
     genotypes:
       - genotype: T/T
-        state: risk
-        conclusion: >-
-          You carry two copies of the more common version of this DNA region (about 31 in 100 people of
-          European ancestry in the larger reference panel, gnomAD, and 65 in 100 in the smaller, 1000
-          Genomes). The region holds immune-system genes (the HLA genes). In a very large British study the
-          other version went with staying free of major diseases such as cancer, diabetes and dementia
-          slightly longer, so two copies of this one sit slightly on the other side. This is early evidence:
-          it was not confirmed in a second group, and whether it also shortens life is not known. The effect
-          is small and it is a tendency, not a guarantee.
-      - genotype: C/T
         state: neutral
         conclusion: >-
-          You carry one copy of each of the two common versions of this DNA region. It is the reference the
-          other combinations are compared with, chosen as the most common combination in the larger of two
-          reference panels of people of European ancestry (gnomAD: about 43 in 100). The panels disagree here:
-          in the smaller one, 1000 Genomes, two copies of the more common version are the most common
-          combination (65 in 100) and this one has 21 in 100. Being the reference is a choice of comparison,
-          not a finding of no effect. The region, on chromosome 6, holds immune-system genes (the HLA genes),
+          You carry two copies of the more common version of this DNA region. It is the reference the other
+          combinations are compared with, chosen as the most common combination in the 1000 Genomes panel of
+          people of European ancestry (about 65 in 100). A larger panel, gnomAD, puts one copy of each version
+          first (43 in 100, against 31 in 100 for this combination), but it marks its own counts at this
+          position as inconsistent, so it is not used here. Being the reference is a choice of comparison, not
+          a finding of no effect. The region, on chromosome 6, holds immune-system genes (the HLA genes),
           which are hard to read reliably, and it is not yet clear which gene matters. The finding comes from
           people of European ancestry; less is known elsewhere.
+      - genotype: C/T
+        state: protective
+        conclusion: >-
+          You carry one copy of a less common version of this DNA region (about 21 in 100 people of European
+          ancestry in the 1000 Genomes panel; reference panels disagree at this position). The region holds
+          immune-system genes (the HLA genes). In a very large British study this version went with staying
+          free of major diseases such as cancer, diabetes and dementia slightly longer. This is early
+          evidence: it was not confirmed in a second group, and whether it also lengthens life is not known.
+          The effect is small and it is a tendency, not a guarantee.
       - genotype: C/C
         state: protective
         conclusion: >-
-          You carry two copies of a less common version of this DNA region (about 27 in 100 people of European
-          ancestry in the larger reference panel, gnomAD, and 14 in 100 in the smaller, 1000 Genomes). The
-          region holds immune-system genes (the HLA genes). In a very large British study each copy went with
-          staying free of major diseases such as cancer, diabetes and dementia slightly longer. This is early
-          evidence: it was not confirmed in a second group, and whether it also lengthens life is not known.
-          The effect is small and it is a tendency, not a guarantee.
+          You carry two copies of a less common version of this DNA region (about 14 in 100 people of European
+          ancestry in the 1000 Genomes panel; reference panels disagree at this position). The region holds
+          immune-system genes (the HLA genes). In a very large British study each copy went with staying free
+          of major diseases such as cancer, diabetes and dementia slightly longer. This is early evidence: it
+          was not confirmed in a second group, and whether it also lengthens life is not known. The effect is
+          small and it is a tendency, not a guarantee.
 studies:
   - rsid: rs1049053
     note: pmid-30729179

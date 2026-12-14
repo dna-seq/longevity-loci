@@ -59,8 +59,10 @@ verdict_reason: >-
   Genomes phase 3 East Asians, 504 people: C/C 232, C/T 217, T/T 55 (db-ensembl-116 q1281 to q1283). The panels
   differ: gnomAD's East Asians name C/T, 1000 Genomes' East Asians C/C by 15 people. The larger panel decides, so
   the reference moves from C/C to C/T, with C/C risk and T/T protective (2026-12-14; no tier, effect or study cell
-  moves). What is weak in it: the discovery is Chinese, gnomAD's East Asians are not only Chinese, and the two
-  genotypes are close in both panels. In Europeans: gnomAD v4's non-Finnish Europeans, 353,279 people called
+  moves). What is weak in it: the discovery is Chinese, gnomAD's East Asians are not only Chinese, and the two genotypes are close in both panels. 1000 Genomes' three Chinese groups
+  together give C/C 141, C/T 124, T/T 36 of 301 people (derived, db-ensembl-116 q1404 to q1412), C/C first, and D31.13 took a
+  Chinese panel for a Chinese sample because gnomAD has no Chinese group: by that reading the reference would stay
+  C/C. The lead's word of 2026-12-14 names gnomAD's East Asians, so C/T is written; the conflict is put to the lead. In Europeans: gnomAD v4's non-Finnish Europeans, 353,279 people called
   (genomes and exomes together): C/T 166,479, C/C 130,528, T/T 56,272 (derived from the allele and homozygote
   counts, db-gnomad-4 q37 and q38); 1000 Genomes phase 3 Europeans, 503 people: C/T 237, C/C 183, T/T 83
   (db-ensembl-116 q1284 to q1286); both name C/T.
@@ -72,7 +74,7 @@ axes:
   outcome: {healthspan: "+", lifespan: "+", exceptional_survival: "+",
             cites: [pmid-30729179#q36, pmid-30642433#q56, pmid-33657282#q2, pmid-33657282#q10, pmid-31413261#q37, pmid-31413261#q38]}
   actionability: {label: descriptive, cites: [pmid-33657282#q7]}
-  context: {values: ["ancestry_specific:eas"], cites: [pmid-33657282#q3, pmid-33657282#q8, pmid-31413261#q37, db-ensembl-116#q76, db-ensembl-116#q77, db-gnomad-4#q35, db-gnomad-4#q36, db-ensembl-116#q1281, db-ensembl-116#q1282, db-ensembl-116#q1283, db-gnomad-4#q37, db-gnomad-4#q38, db-ensembl-116#q1284, db-ensembl-116#q1285, db-ensembl-116#q1286]}
+  context: {values: ["ancestry_specific:eas"], cites: [pmid-33657282#q3, pmid-33657282#q8, pmid-31413261#q37, db-ensembl-116#q76, db-ensembl-116#q77, db-gnomad-4#q35, db-gnomad-4#q36, db-ensembl-116#q1281, db-ensembl-116#q1282, db-ensembl-116#q1283, db-gnomad-4#q37, db-gnomad-4#q38, db-ensembl-116#q1284, db-ensembl-116#q1285, db-ensembl-116#q1286, db-ensembl-116#q1404, db-ensembl-116#q1405, db-ensembl-116#q1406, db-ensembl-116#q1407, db-ensembl-116#q1408, db-ensembl-116#q1409, db-ensembl-116#q1410, db-ensembl-116#q1411, db-ensembl-116#q1412]}
 flags:
   - {token: "PROTECT:PRESENCE", cites: [pmid-33657282#q2, db-ensembl-116#q76, db-ensembl-116#q77]}
   - {token: replication_failed, cites: [pmid-31413261#q37, pmid-31413261#q38, pmid-33657282#q2]}

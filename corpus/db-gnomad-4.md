@@ -279,3 +279,11 @@ rs15285 (row 166, `genotypes-8-19967156-C-T.json`, alternate allele T), non-Finn
 rs4426183 (row 171, `genotypes-12-110935600-T-C.json`, alternate allele C), non-Finnish Europeans (q81): genomes C/T 16,553, C/C 10,987, T/T 6,422; 33,962 people.
 rs10198124 (row 174, `genotypes-2-35216373-G-T.json`, alternate allele T), African and African American people (q82): genomes G/T 9,751, T/T 7,930, G/G 3,027; 20,708 people.
 rs10198124 (row 174, `genotypes-2-35216373-G-T.json`, alternate allele T), non-Finnish Europeans (q83): genomes G/T 16,683, T/T 10,728, G/G 6,532; 33,943 people.
+
+> [q84] data.variant.joint.filters[0] discrepant_frequencies
+
+rs1049053 (row 103), gnomAD's own quality record of the site (`quality-6-32666628-C-T.json`): the joint record carries
+the filter `discrepant_frequencies` (q84), gnomAD's mark that its genomes and exomes give different frequencies. The
+call rate is low too: 56,840 non-Finnish European genome alleles called (q69) against 67,866 at row 159's site (q75),
+and 394,998 exome alleles (q70) against 1,104,308 at row 8's (q32). So gnomAD's genotype order at this site (C/T
+first) is not used for row 103's reference.

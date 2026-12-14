@@ -4738,3 +4738,23 @@ rs15285 (row 166, `popgeno-rs15285.json`), Europeans, 503 people: C/C 238 (q1392
 rs4426183 (row 171, `popgeno-rs4426183.json`), Europeans, 503 people: C/T 248 (q1395), C/C 164 (q1396), T/T 91 (q1397).
 rs10198124 (row 174, `popgeno-rs10198124.json`), Africans, 661 people: G/T 309 (q1398), T/T 245 (q1399), G/G 107 (q1400).
 rs10198124 (row 174, `popgeno-rs10198124.json`), Europeans, 503 people: G/T 245 (q1401), T/T 157 (q1402), G/G 101 (q1403).
+
+> [q1404] population_genotypes[24] frequency 0.145631067961165 population 1000GENOMES:phase_3:CHB count 15 genotype T|T
+
+> [q1405] population_genotypes[25] count 46 genotype C|T population 1000GENOMES:phase_3:CHB frequency 0.446601941747573
+
+> [q1406] population_genotypes[26] frequency 0.407766990291262 population 1000GENOMES:phase_3:CHB count 42 genotype C|C
+
+> [q1407] population_genotypes[27] genotype C|C count 52 population 1000GENOMES:phase_3:CHS frequency 0.495238095238095
+
+> [q1408] population_genotypes[28] genotype T|T count 13 population 1000GENOMES:phase_3:CHS frequency 0.123809523809524
+
+> [q1409] population_genotypes[29] population 1000GENOMES:phase_3:CHS frequency 0.380952380952381 count 40 genotype C|T
+
+> [q1410] population_genotypes[18] population 1000GENOMES:phase_3:CDX frequency 0.0860215053763441 count 8 genotype T|T
+
+> [q1411] population_genotypes[19] population 1000GENOMES:phase_3:CDX frequency 0.408602150537634 genotype C|T count 38
+
+> [q1412] population_genotypes[20] population 1000GENOMES:phase_3:CDX frequency 0.505376344086022 count 47 genotype C|C
+
+rs1043943 (row 18), 1000 Genomes' three Chinese groups from the same record (q1404 to q1412): CHB C/T 46, C/C 42, T/T 15; CHS C/C 52, C/T 40, T/T 13; CDX C/C 47, C/T 38, T/T 8; together C/C 141, C/T 124, T/T 36 of 301 people (derived). For the question whether a Chinese discovery takes a Chinese panel (D31.13) or gnomAD's East Asians.
