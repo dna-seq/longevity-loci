@@ -51,8 +51,11 @@ docs/seats/MODULE_NOTES.md module/`); the last section keeps only what is still 
     `dbsnp_history` lane; whether this machine's cache holds it is unknown, and the enricher only logs its
     absence. The registry tools answer again once the session's server is v0.48.33 (registry 0.38.3, format
     0.11.0 on both instances).
-  - rows for the next version landing since 8a1eba4: 49 (point 9, 8a84291), 71 (point 5, c0584b8); `module/`
-    stays at rows 332aee5 until the lead names the number and closes the batch.
+  - rows for the next version landing since 8a1eba4: 49 (point 9, 8a84291), 71 (point 5, c0584b8), the 57
+    marker rows' conclusions (point 3, a78c64d); `module/` stays at rows 332aee5 until the lead names the
+    number and closes the batch (the curator still holds points 4, 7 and 10).
+  - the session after the `/clear` of 2026-12-14 still runs the server v0.48.29 (`pstree`): a clear starts no
+    new client process. `watchdog.sh reload` asked for then; read `pstree` again before any registry call.
   - which version the next one is (a text-only pass) is read from the plugin's `module-revise` and said to the
     lead, not assumed.
 
