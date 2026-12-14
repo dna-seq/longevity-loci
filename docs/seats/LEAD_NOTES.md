@@ -263,3 +263,9 @@ All four read open and unanswered on 2026-11-30.
   betas and odds ratios printed in texts against `effect_size`; part (b), the GWAS Catalog comparison; 4 effect sizes
   with no `effect_allele`; the 6 GTEx disagreements to the curator. Context is long: reset with a handoff before
   starting part (b).
+- 2026-12-14, night: the reviewer cleared 3.0.1 and its renders (650033383). The cleared pair is in `#longevity-loci >
+  reports` (650103138). **Merge and publish of 3.0.1 is asked of Anton: desk 206**, kept post hd-pr43 ❓ again. On his
+  yes: just-dna-lite's lead merges with the tier legend in its `modules.yaml`; publishing is his by hand; then record
+  the decision in docs/DECISIONS.md, mark hd-pr43 ✅, level `module/` with what was published. Desk 204 (inferred
+  rows) and desk 195 (voice) stay open. The Fable weekly window passed its 85 % hold at 16:45: RM10's remainder waits
+  for room (`watchdog.sh wait-quota lead`), nothing else is pending on me.
