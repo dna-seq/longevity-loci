@@ -23,10 +23,21 @@ docs/seats/MODULE_NOTES.md module/`); the last section keeps only what is still 
 - **The tree holds the liaison's uncommitted move to just-dna 0.11** (`pyproject.toml`, `uv.lock`: plugin v0.48.33
   named). Before the export, read which trio `.venv` holds and whether the plugin's server moved; name both in the
   report. A signature other than 344eb274 after a byte-equal `diplotypes.csv` is then the toolchain's.
-- **After it, for the next version** (issue 9, points 3 and 8, this seat's): `module_spec.yaml`'s weighting note
-  ("read direction, tier (flags) and the polygenic score": the report has no score), and one sentence where the
-  module describes itself saying what tiers A to D mean. Not drafted in `module/` before the 2.1.0 comparison is
-  committed.
+- **After it, for the next version** (issue 9, points 3 and 8, this seat's). Drafts, not in `module/` until the
+  2.1.0 comparison is committed; each a hand edit of `module_spec.yaml`, so logged with `record_override`, and
+  checked with `describe_spec_file` and a strict validation when applied:
+  - point 3, `weighting.note` (now "read direction, tier (flags) and the polygenic score": the report has no
+    score): "this module authors no weights and gives no score; read each result's direction and its evidence
+    tier (the tier flag); weights are deliberately absent so no per-variant sum is formed."
+  - point 8, `module.description` (now "Variants linked to lifespan and healthy ageing, graded by evidence
+    tier."), the labels being the requirements' §4.1: "Variants linked to lifespan and healthy ageing, each graded
+    by evidence tier: A, well established (genome-wide significant and independently replicated); B, likely
+    (genome-wide significant, replication missing or partial); C, early evidence (suggestive, or replicated only
+    in small studies, or a preprint); D, not supported (a candidate finding with no adequate replication, or
+    contradicted)." Whether the app shows the description where a reader meets a tier is unchecked: ask
+    just-dna-lite's lead through ours before calling point 8 met.
+  - which version the next one is (a text-only pass) is read from the plugin's `module-revise` and said to the
+    lead, not assumed.
 
 ## Before it (2026-12-08)
 
