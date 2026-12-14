@@ -61,8 +61,8 @@ variants:
         state: neutral
         conclusion: >-
           You carry two copies of the common version of this DNA region, the one most people of European ancestry
-          have (about 93 in 100). It is the reference the other versions are compared with, so it neither raises
-          nor lowers your expected lifespan here. The region lies inside the TOX gene on chromosome 8, but nothing
+          have (about 93 in 100). It is the reference the other versions are compared with. Being the reference is a choice of comparison, not a
+          finding of no effect. The region lies inside the TOX gene on chromosome 8, but nothing
           shows which gene, if any, matters. The finding comes from people of European ancestry; less is known
           elsewhere.
       - genotype: A/G

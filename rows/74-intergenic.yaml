@@ -72,8 +72,8 @@ variants:
         state: neutral
         conclusion: >-
           You carry two copies of the common version of this DNA region, the one most people of European ancestry
-          have (about 88 in 100). It is the reference the other combinations are compared with, so it neither raises
-          nor lowers your expected lifespan here. The region, on chromosome 13, lies far from any known gene, and
+          have (about 88 in 100). It is the reference the other combinations are compared with. Being the reference is a choice of comparison, not a
+          finding of no effect. The region, on chromosome 13, lies far from any known gene, and
           what it does is not known. The finding comes from people of European ancestry, and from mothers; less is
           known elsewhere.
       - genotype: C/T

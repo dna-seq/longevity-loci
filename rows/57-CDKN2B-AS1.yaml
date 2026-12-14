@@ -65,7 +65,8 @@ variants:
         conclusion: >-
           You carry one copy of each of the two common versions of this DNA region, the most common combination
           (about half of people of European ancestry have it). It is the reference the other combinations are
-          compared with, so it neither raises nor lowers your expected lifespan here. The region, on chromosome 9,
+          compared with. Being the reference is a choice of comparison, not a
+          finding of no effect. The region, on chromosome 9,
           is the best-known genetic signal for coronary heart disease. The finding comes from people of European
           ancestry; less is known elsewhere.
       - genotype: G/G

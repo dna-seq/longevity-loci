@@ -72,8 +72,8 @@ variants:
         state: neutral
         conclusion: >-
           You carry two copies of the common version of this DNA position, the one about half of people of European
-          ancestry carry twice (about 49 in 100). It is the reference the other combinations are compared with, so it
-          neither raises nor lowers your expected lifespan here. The position, on chromosome 14, lies at the end of
+          ancestry carry twice (about 49 in 100). It is the reference the other combinations are compared with. Being the reference is a choice of comparison, not a
+          finding of no effect. The position, on chromosome 14, lies at the end of
           the PROX2 gene; which gene matters is not known. The finding comes from people of European ancestry.
       - genotype: C/T
         state: protective

@@ -79,8 +79,8 @@ variants:
         state: neutral
         conclusion: >-
           You carry two copies of the common version of this DNA region on chromosome 8, the one most people of
-          European ancestry have (about 59 in 100). It is the reference the other versions are compared with, so it
-          neither raises nor lowers your expected lifespan here. What the region does is not known: it lies between
+          European ancestry have (about 59 in 100). It is the reference the other versions are compared with. Being the reference is a choice of comparison, not a
+          finding of no effect. What the region does is not known: it lies between
           genes, and no route to health has been shown. The finding comes from people of European ancestry; less is
           known elsewhere.
       - genotype: A/G

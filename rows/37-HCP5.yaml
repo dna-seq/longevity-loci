@@ -75,8 +75,8 @@ variants:
         state: neutral
         conclusion: >-
           You carry two copies of the common version of this DNA region, the one most people of European ancestry
-          have (about 52 in 100). It is the reference the other versions are compared with, so it neither raises
-          nor lowers your expected lifespan here. The region, on chromosome 6, lies among immune-system genes (the
+          have (about 52 in 100). It is the reference the other versions are compared with. Being the reference is a choice of comparison, not a
+          finding of no effect. The region, on chromosome 6, lies among immune-system genes (the
           HLA region), and it is not yet clear which gene matters. The finding
           comes from people of European ancestry, and from mothers; less is known elsewhere.
       - genotype: A/G
