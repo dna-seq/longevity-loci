@@ -51,11 +51,25 @@ docs/seats/MODULE_NOTES.md module/`); the last section keeps only what is still 
     `dbsnp_history` lane; whether this machine's cache holds it is unknown, and the enricher only logs its
     absence. The registry tools answer again once the session's server is v0.48.33 (registry 0.38.3, format
     0.11.0 on both instances).
-  - rows for the next version landing since 8a1eba4: 49 (point 9, 8a84291), 71 (point 5, c0584b8), the 57
-    marker rows' conclusions (point 3, a78c64d); `module/` stays at rows 332aee5 until the lead names the
-    number and closes the batch (the curator still holds points 4, 7 and 10).
-  - the session after the `/clear` of 2026-12-14 still runs the server v0.48.29 (`pstree`): a clear starts no
-    new client process. `watchdog.sh reload` asked for then; read `pstree` again before any registry call.
+  - **the next version is 2.2.0** (the lead, 649846093: reworded conclusions across most rows are more than a
+    patch, and it steps clear of the polygon's 2.1.1). The batch is not closed by that message: the export's
+    point 9 change was "landing now", the curator holds the rest of points 4, 7 and 10, point 6 waits on
+    just-dna-lite's lead. No export into `module/` until the lead closes it.
+  - **the HuggingFace publish of 344eb274** (Longevity Map 2.1.0, 2026-12-13, by just-dna-lite) is recorded here,
+    not in `published.json`, which stays the registry's record (the lead, 649846093).
+  - rows `module/` lacks, since 332aee5: 49 (point 9, 8a84291), 71 (point 5, c0584b8), the 57 marker rows'
+    conclusions (point 3, a78c64d), 30, 55, 117, 154 (point 4, fb16468).
+  - **the session's server is v0.48.33 since the `/reload-plugins` of 2026-12-14** (`pstree`), so a reload
+    after a pin move restarts it where a `/clear` does not. `registry_health` on test: registry 0.38.3, format
+    0.11.0 both sides, compatible. `dbsnp_history` pulled into the data volume's cache (dbsnp_157). The prewarm
+    offer (a 6 GB index build) is not taken: not needed for this module.
+  - **0.11 baseline of the untouched `module/`**: `module_signature` 344eb274 and a strict validation green with
+    the same warnings (20 `vrs_id_unverifiable`, `verification_stale`, `module_not_closed`): the toolchain
+    moved nothing by itself.
+  - **trial of 2.2.0 at fb16468** (worktree `.worktrees/trial-220`, never published): the export moves
+    `variants.csv` `conclusion` on 64 rows and `studies.csv` `statistical_test` on 1, nothing else; counts as
+    before (513, 697, 6, 12); no `logs/trace` written. With the two spec drafts and the version applied,
+    `module_signature` 0f85f60c.
   - which version the next one is (a text-only pass) is read from the plugin's `module-revise` and said to the
     lead, not assumed.
 
