@@ -45,6 +45,19 @@ All four read open and unanswered on 2026-11-30.
 
 - Owed now, this seat running v0.1.353 since 2026-12-09 (the seat-builder, 2026-12-08, D267; not started, the weekly window at 95 %): each decision the person makes goes into docs/DECISIONS.md as one entry, and `rules/DECISIONS_BACKFILL.md` is run over my past sessions, one week a night, oldest first; night work, when idle and the quota has room (weekly window at 86 % on 2026-12-09).
 
+## Since the usage limit (2026-12-10 to 2026-12-14)
+
+- This session was stopped at the account's limit for four days. Meanwhile: #37 merged (2026-12-11); just-dna-lite's
+  lead sent ten review points (649453017) and, unanswered, published 2.1.0 to HuggingFace on Anton's word on
+  2026-12-13 with two APOE edits in its copy (334ae12, 344eb274). Filed as issue 9; curator and module asked in
+  `#longevity-loci>module` (649842101, a wait). Mine in it: point 6 (category words in the export, agreed with
+  just-dna-lite's lead first), point 5's export half, point 9 if the export cut the note.
+- Sync to main (Anton, 2026-12-11): reported 2026-12-14, nothing to land; five `seat/<name>` remote branches of
+  2026-11-05 left (no grant to delete); the other account's clone is its owner's.
+- `human decisions` (Anton, 2026-12-11): each question is a kept post (`keep lead hd-<short> ...`) opening with its
+  icon, edited to ✅ or ↩️ when settled. Mine: hd-pr37 (✅), hd-trust (❓, RM5).
+- Not started: the decisions backfill (D267); just-dna 0.11.0 is on PyPI (the liaison's).
+
 ## Waiting on upstream
 
 - Format 0.10 is taken (2026-12-07: plugin v0.48.27, lock on 0.10.0); `module/` compiles to the same signature

@@ -4,24 +4,15 @@ Open work only, in order. Each item is a section `## RMn — name` with a line s
 owner. A done item leaves this file; `docs/CHANGELOG.md` says what landed.
 
 
-## RM2 — the module into just-dna-lite, superseding the v1 port
+## RM2 — our module spec level with the published Longevity Map 2.1.0, then its reviewers' points
 
-**State:** building. **Owner:** lead. Opened as dna-seq/just-dna-lite#37 (2026-11-19, on the
-person's word in desk #56): the rehearsed 2.0.0 spec, the report's routing fix, the release runbook and the
-supplements. Review is just-dna-lite's lead's, merge and publication Anton's. Its "before publishing" list names
-what is open (HF folder for 1.2.0, licence, closing, the study-note shorthand, the report-voice review).
-Read by just-dna-lite's lead at e023a0f (2026-11-26, and again on 2026-11-30 against its main: merges clean, its
-report suite passes, nothing to fix here); its roadmap looks again on 2026-12-03. The registries serve just-dna-format 0.9.0 and
-refuse a 0.8.6 client; this repository is on the 0.9 trio since 6d5d834 (the liaison, 2026-11-30), and `module/` as
-tracked compiles strict to the same content signature, 997b3356, on 0.8.6 and 0.9.0 alike, so #37's spec stands.
-The first enrich on 0.9 (the module seat, 2026-11-30) moved only `verification.json`: the same signature locally and
-on the test registry, the export byte-equal, also after the curator's re-read of rows 135 and 38 (d913fd1, prose
-only). Nothing to carry into #37 then.
-**2.1.0 carried, 2026-12-08:** the export's two changes on format 0.10 (`unknown` in 54 variant rows, `effect_direction`
-on 13 studies) made the module seat's 2.1.0 (bbd614c, signature f39fa349, rehearsed on the test registry). #37 holds
-it since its commit f76aec9, after a merge of just-dna-lite's main for the 0.10 floors: strict validation there gives
-f39fa349, its routing and report tests pass, title, description and runbook say 2.1.0. Not repeated on this build: the
-annotate run on the demo genome. Its lead's reading was of e023a0f and is asked again.
+**State:** building. **Owner:** lead; the rows are the curator's, the build the module seat's. Issue 9.
+just-dna-lite's pull request 37 is merged (2026-12-11) and 2.1.0 is on the HuggingFace collection since 2026-12-13,
+on the person's word (desk #174), with two APOE text edits made in just-dna-lite's copy (its 334ae12, content
+signature 344eb274) while this seat sat at a usage limit. First: `rows/96-APOE.yaml` takes the same two edits and the
+export's `diplotypes.csv` is byte-equal to theirs. Then the reviewers' eight other points as the next version (owners
+in the issue); the category names (point 6) are an export change agreed with just-dna-lite's lead before it lands.
+Not known here: whether 2.1.0 is also on the production registry.
 
 ## RM3 — the field's consensus loci, marked or not
 
@@ -33,4 +24,6 @@ annotate run on the demo genome. Its lead's reading was of e023a0f and is asked 
 
 ## RM5 — the trust register, asked again
 
-**State:** waits until 2026-12-10. **Owner:** lead. The person: "trust register reask in a month" (desk #200, old desk).
+**State:** blocked: asked in `#longevity-loci>human decisions` on 2026-12-14 (kept post hd-trust). **Owner:** lead.
+Default: no register, not asked again unless the repository starts to hold a credential. The person: "trust register
+reask in a month" (desk #200, old desk).
