@@ -79,6 +79,11 @@ preprints with no PMID; the queue's preprints go in by `--doi`). Each writes JSO
 edit of the ledger's section (it also holds the `catalog:` and `listing-…` lines). Screening, the ledger lines and the
 queue stay by hand. The steps below are what the commands do, kept for reading their output.
 
+- **`sweep watch` has a fifth check since 2026-12-14** (the lead, 86861ca, RM9): `epmc_authors`, later papers by the
+  preprint's last author sharing a term of its title. Each is a candidate to match by hand, never a version; its
+  fourth value says whether the first author shares a surname. It lists PMID 43119958 for the HLA preprint. A title
+  with no gene name is searched by its long words and is noisy (Sasaki: 25 of 94 shown, exit 4), so an exit 4 from
+  the watch can be this and not a count cut short: read which part says so.
 - **PubMed**: E-utilities `esearch` by entry date (`datetype=edat`, `mindate`, `maxdate`, `retmax=500`), sent by
   **POST**: S-seedgene and other long queries get 414 on GET. Then `esummary` for titles. Python via `uv run python`,
   `-I` for anything reading fetched files; every request through the proxy (env vars set in `~/.bashrc`).
