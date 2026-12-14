@@ -61,6 +61,13 @@ All four read open and unanswered on 2026-11-30.
   the runner seat (2026-11-10), the idle waker (2026-11-14), the org move (2026-11-16), the test namespace
   (2026-11-12), and every later week.
 - Commits end `Seat: longevity-loci/lead` (unchanged for this seat; the liaison's note of the base at v0.1.378).
+- Point 4's eight flips (14, 20, 33, 54, 65, 80, 159, 162; eaee666 to f73aac4) read against §6.2 and accepted,
+  tokens untouched. 2.2.0's batch closes when the curator reports points 7 and 10; then the module seat exports,
+  enriches and rehearses on the test registry, and I carry it to just-dna-lite as a pull request (D56).
+- `land.sh` of kit v0.1.353 hung on 2026-12-14: tests done, then its hold helper sat 15 minutes with no child while
+  other seats pushed to main directly; TERM was ignored. I killed both, released the hold with the push its own
+  text names, and landed by hand (merge main, full suite, push). To file on the kit only if it recurs on v0.1.378,
+  which this session has not reloaded to yet (several landing fixes went out in between).
 - Sync to main (Anton, 2026-12-11): reported 2026-12-14, nothing to land; five `seat/<name>` remote branches of
   2026-11-05 left (no grant to delete); the other account's clone is its owner's.
 - `human decisions` (Anton, 2026-12-11): each question is a kept post (`keep lead hd-<short> ...`) opening with its
