@@ -18,6 +18,13 @@ it is just-dna-lite's pull request 43, validated strict there with the same sign
 green. Not repeated on it: the annotate run on a demo genome and the two-reader voice review. Merge and publish are
 the person's (kept post hd-pr43). Open with just-dna-lite's lead: the category slugs (point 6), where the tier
 legend shows (point 8), the APOE pairs' empty `phenotype`.
+**3.0.1 carried, 2026-12-14:** an independent review (just-dna-curation's model-reviewer, on the person's ask) put
+3.0.0 on hold: its reference genotypes were derived from allele frequencies, not observed (issue 10). The curator
+re-read them from observed counts in two panels, no state moving; 3.0.1 (eb3573b, signature 23ac8e92) is on pull
+request 43, validated strict there, report tests green. Waits on: the reviewer's second reading and a render, then the
+person is asked again (hd-pr43 is withdrawn until then); the inferred rows' reading (hd-inferred). Point 6 is closed
+(just-dna-lite's 97344a7); point 8 lands with the merge. Small and open: 6 tier D rows keep an `effect_unit` with no
+`effect_size`; independent replication is not re-read per tier A and B locus.
 
 ## RM8 — a one-line result per genotype
 
