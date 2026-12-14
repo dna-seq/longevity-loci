@@ -262,6 +262,22 @@ def test_variant_significance_is_never_left_empty(real) -> None:
     assert not [p.rsid for p in parsed if p.needs_upgrade]
 
 
+def test_a_tier_d_variant_carries_no_effect_number(real) -> None:
+    """Tier D is "not supported": the variant row, which the report's closed finding reads, shows no effect size
+    or measure, each one withheld counted as a gap; the estimate stays on the study lines, and every other tier's
+    variant keeps what its row states (the 2026-12-14 review: 61 of 72 tier D appearances showed a number)."""
+    rows, result = real
+    tier_d = {v.rsid: v for r in rows if r.axes.tier.value is Tier.D for v in r.variants if v.genotypes}
+    sized = {rs for rs, v in tier_d.items() if v.effect_size is not None}
+    if not sized:
+        pytest.skip("no tier D variant states an effect size today")
+    assert {x["rsid"] for x in result.variants if x["rsid"] in tier_d and (x["effect_size"] or x["effect_measure"])} == set()
+    assert gap_total(result, Gap.TIER_D_EFFECT) == len(sized)
+    others = {v.rsid: cell(v.effect_size) for r in rows if r.axes.tier.value is not Tier.D for v in r.variants if v.genotypes and v.rsid not in tier_d}
+    assert {x["rsid"]: x["effect_size"] for x in result.variants if x["rsid"] in others} == others
+    assert {x["rsid"] for x in result.studies if x["effect_size"]} & sized, "the estimates are still on the study lines"
+
+
 def test_authored_locus_is_written_only_where_a_row_states_one(real) -> None:
     """D29.8: chrom/start/ref are written for an rsID whose row authors its locus, on its variant rows and its
     studies, and are empty everywhere else (the enricher resolves those)."""

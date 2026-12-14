@@ -210,6 +210,10 @@ just-dna-compiler's triage by the liaison, not losses hidden here:
   (docs/UPSTREAM_REGISTRY.md). An empty cell kept nothing a reader of the module could see, so the export states the
   word itself, for a variant with no significance stated too (one today); `needs_upgrade` is then false on every
   variant row.
+- **A tier D variant's effect size is withheld.** Tier D is "not supported": the variant row's `effect_size` and
+  `effect_measure` are left empty (31 variants today), counted in the export's report, and the estimate stays on
+  its study lines. The report's closed finding reads the variant row, and it showed a number the text beside it
+  disclaimed (the independent review of 3.0.0, issue 10, point 3).
 - **A study's direction (S148; the compiler's RM435, `effect_direction`, in format 0.10).** The column says whether
   the study's effect allele increases or decreases the study's own measured trait, never whether that is good. Where a
   study has allele, direction and P but no effect size (D13, D15, D20) and its `trait_efo_id` is one whose increase is
