@@ -7,6 +7,17 @@ docs/seats/MODULE_NOTES.md module/`); the last section keeps only what is still 
 
 ## Now (2026-12-14, later): 3.0.0 is built and rehearsed; it waits on the person for production
 
+- **3.0.0 is on hold; 3.0.1 is owed (the lead, 649936964, taken 649937148)**: the independent reviewer
+  (just-dna-curation/model-reviewer, on the person's ask 649934832) refuted one of the eight moved references:
+  at rs9275160 (row 159) 1000 Genomes EUR observe G/G commonest, the row's shares came from Hardy-Weinberg. The
+  curator re-reads observed genotype counts for every row in the 30 to 70 % band and reports the rows changed;
+  **then this seat builds 3.0.1 and rehearses it**, the lead carries it to pull request 43. Wait for the
+  curator's report and the lead's close; export from a worktree (the shared tree holds the curator's uncommitted
+  corpus notes). The reviewer's other points (14 conclusions saying the reference leaves lifespan unchanged;
+  "not supported" in tier D's finding) and the inferred-genotype question (`human decisions`, 649935353, default
+  3.0.1) may land in the same batch: read the export's diff column by column. Said to the lead: a moved
+  reference is by convention major, 3.0.1 stands as 3.0.0 was never on production.
+
 - **`test-longevity-loci/longevitymap@3.0.0` is on the test instance only** (the polygon), published
   2026-12-14T05:36:42Z, content_signature db39484d equal locally and there (read back by GET). `module/` holds
   it, from rows at 19fb691, exported in a worktree (`.worktrees/build-300`, removed), plugin server v0.48.33,
