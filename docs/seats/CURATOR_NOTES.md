@@ -2,41 +2,51 @@
 
 The curator seat's working state, rewritten to the present before a reset (`docs/seats/CURATOR.md`).
 
-## State (2026-12-14, 06Z, before a reset)
+## State (2026-12-14, 05:40Z, before a reset)
 
 **In hand: issue 9** (https://github.com/dna-seq/longevity-loci/issues/9), the reviewers' ten points on Longevity Map
-2.1.0's text, the lead's `wait:` of 2026-12-14. Done and pushed: points 1 and 2 (row 96, 332aee5; the export gives
-just-dna-lite's `diplotypes.csv` at 334ae12 byte for byte), point 9 (row 49, 8a84291), point 5's conclusion (row 71's
-C/T, c0584b8; the export side of 5 is the lead's). The lead has the commits for 1 and 2; **9 and 5 are not yet
-reported to it.** Left, all for the next version, each a batch with the advisor asked first (wording judgement):
-- **3**: done, a78c64d: all 57 endings (19 rows) now "so it is not read here as good or bad"; reported to the lead
-  (649845391). D38.7's "says it is not scored" is reworded in reader terms, said so there.
-- **4**: surveyed 2026-12-14 over all 171 variants, from each conclusion's own stated genotype frequency (export to a
-  scratch folder, first "N in M" of each conclusion). 151 are in order. Two jobs:
-  - **A, sentence only (every genotype neutral, the sentence off the commonest genotype):** 117 rs1416280 (on G/G,
-    6 in 100, "less common version"; C/C is 56), 154 rs7754015 (G/G 23; G/T 50), 55 rs35262860 (G/G 38; G/GCT 47),
-    30 rs2736100 (C/C 25; A/C 50, while its siblings 132, 133, 114, 115 put it on the heterozygote).
-  - **B, the state (scored, the neutral genotype is not the commonest, against §6.2 as rows 21, 24, 25, 29, 50, 78, 82
-    apply it: minor allele above one third makes the heterozygote the reference):** 14 rs980183 (A/A n 38, A/G r 47),
-    20 rs2643826 (C/C n 31, C/T r 49), 33 rs2149954 (C/C n 40, C/T p 50), 54 rs11783562 (T/T n 23, G/T p 50,
-    G/G p 27), 65 rs4755737 (G/G n 29, A/G p 50), 80 rs8042849 (T/T n 41, C/T r 46), 159 rs9275160 (A/A n 13,
-    A/G p 46, G/G p 41: the reviewers' example), 162 rs13141210 (T/T n 26, C/T r 50). Each flip moves state and
-    direction on three genotypes and rewrites three conclusions. Before any: read rows 40 and 78's headers whole
-    (78 says "no PROTECT token" with a heterozygote reference; 14, 20, 80 carry `PROTECT:ABSENCE_OF_RISK`), and grep
-    DECISIONS for each row and rsID for a homozygote reference settled on purpose. Commit per row; before and after
-    list to the lead and the module seat.
-  - 77 rs77184423 and 92 rs77546126: rare alleles, "the common version" with no figure; in order.
-  - No reference sentence at all on the neutral genotype of 3, 8, 51, 52, 59, 87: not a fault, noted.
+2.1.0's text. The next version is 2.2.0 (the lead's call); the module seat builds it from the rows once the lead has
+read point 4's flips adversarially. Done and pushed, each reported to the lead:
+- 1 and 2 (row 96, 332aee5), 9 (row 49, 8a84291), 5's conclusion (row 71, c0584b8).
+- **3**, a78c64d: all 57 marker endings (19 rows) now "so it is not read here as good or bad", D38.7's "says it is not
+  scored" in reader terms, the calendar-age reason kept.
+- **4**, sentence only, fb16468: rows 30, 55, 117, 154 (every genotype neutral) carry the reference sentence on the
+  commonest genotype.
+- **4**, the state, eaee666 to f73aac4, one commit per row: 159, 14, 20, 33, 54, 65, 80, 162 have the heterozygote, the
+  commonest genotype, as the reference (§6.2, D40.1), the longer-life homozygote protective, the other risk. Before
+  and after list sent (649846854). **Awaited: the lead's adversarial read of these eight**; a correction from it comes
+  first.
+- **The PROTECT token on a heterozygote-reference row: two practices, and neither is a rule** (the lead, 649846470,
+  option 1). Rows 21, 24, 29, 50, 78, 82 say "no PROTECT token, the split too even"; rows 14, 20, 80
+  (`ABSENCE_OF_RISK`) and 33, 54, 65 (`PRESENCE`) keep theirs after the flip, because the token is the allele's
+  property (§4.2) and the flip changes which genotype is the reference, not what the allele does. Do not take row 24's
+  "no token" for a rule.
+- The survey's method, for a re-run: export to a scratch folder, take each conclusion's first "N in M" as the
+  genotype's frequency, and flag a scored variant whose neutral genotype is not the largest, or an all-neutral one
+  whose reference sentence is off the largest. 151 of 171 were in order before the edits; rows 77 and 92 (rare
+  alleles, no figure) and the neutral genotypes with no reference sentence (3, 8, 51, 52, 59, 87) are in order.
+
+Left, each a batch with the advisor asked before the first edit:
 - **7**: the per-genotype `phenotype` is lab language: 168 distinct texts over 513 genotype rows, to be reworded
-  result first, in reader words, against just-dna-lite's docs/REPORT_VOICE.md (read it first-hand).
+  result first, in reader words. just-dna-lite's docs/REPORT_VOICE.md was read first-hand on 2026-12-14 (fetch it
+  again with `gh api -H 'Accept: application/vnd.github.raw' repos/dna-seq/just-dna-lite/contents/docs/REPORT_VOICE.md`):
+  a label is "a sentence fragment a person would say", up to about six words, no codes, rsIDs or gene jargon, a
+  plain anchor before any notation. In a row the cell is the variant's `phenotype:` (one per variant, exported onto
+  each genotype row). Decide with the advisor whether one label per variant can be result-first when the three
+  genotypes differ, or whether the format needs it per genotype (then it is the lead's, an export change).
 - **10**: ε2/ε4 "about 7 months" or "7 to 8": from row 96's derivation.
 - Seen on the way, not asked: 46 rows carry `replication_failed`; whether each reference genotype's conclusion says
-  so, as 71's now does, is unchecked.
-Each step: edit, `uv run loci check rows`, export to a scratch folder and diff against `module/` to see only the
-meant lines move, commit ending `Seat: longevity-loci/curator`, push, `done: <commit>` to the lead.
+  so, as 71's now does, is unchecked. `studies.csv` notes say "scoring beside" and "an unscored look-up" (professional
+  layer; told to the lead with point 3, no answer asked).
+Each step: edit, `uv run loci check rows`, export HEAD's rows (`git archive HEAD rows corpus | tar -x` into a scratch
+folder, `uv run --project <repo> loci export OUT` from there) and the edited tree, compare the two (not against
+`module/`, which lags the rows), commit ending `Seat: longevity-loci/curator`, push, `done: <commit>` to the lead.
+A helper that rewrites a genotype's state and conclusion and appends to `verdict_reason` lived in the scratchpad
+(`tools/flip.py`: split the row at `genotypes:` and `studies:`, replace per genotype, wrap at 110).
 
-**Awaited:** the lead's answer on the decisions backfill's week-one drafts (handed 2026-12-14T04:57Z, no reply-by
-was set; look at its card and pane if nothing came by the next sitting), see the backfill block below.
+**The decisions backfill:** week one landed as D47 to D55 (the lead, 192f05c); the mark is written
+(`~/.local/state/agent-seat-blueprints/longevity-loci/curator/decisions-backfill-mark`, covered to 2026-11-16).
+Week two (2026-11-17 to 2026-11-23) is next, one week a night; the method is in the backfill block below.
 
 ## State (2026-11-30, 23Z), superseded by the block above for what is in hand
 
@@ -47,18 +57,16 @@ just-dna-lite #37). `scripts/dashboard.py --left` prints 0. v1's remaining rsIDs
 paywalled paper waits on a person to fetch it. Next work comes from the lead (a correction batch) or the scout's
 queue. The block below is the state as of 2026-11-16, kept for its rules and waits; its row counts are superseded.
 
-**The decisions backfill (kit D267, `rules/DECISIONS_BACKFILL.md`), state on 2026-12-14.** Week one (2026-11-10 to
-2026-11-16) is read; no entry is written and the mark is not moved (it would live under
-`~/.local/state/agent-seat-blueprints/longevity-loci/curator/decisions-backfill-mark`, no file yet).
+**The decisions backfill (kit D267, `rules/DECISIONS_BACKFILL.md`).** Week one (2026-11-10 to 2026-11-16) is read
+and recorded (D47 to D55, the lead's 192f05c); the mark stands past it. Week one's findings and the method:
 - Found: the person gave the curator nothing directly that week (two typed prompts, `/seats:seat curator` and
   `resume`; no message from a person in the ledger; no desk question of mine). Every decision on my work was said
   in the lead's session and forwarded: the five-row pilot, compacting after each row, reading as deep as needed, the
   advisor pattern, pacing measures uncommitted, the weekly cap at 80, 90, 95 % and then pacing off, batches of ten.
   None is in `docs/DECISIONS.md`; the priming quotes most of them.
-- Done: nine draft entries handed to the lead (the handoff `backfill-week1-draft.md`, 2026-12-14T04:57Z), since by
-  D267 the record is the seat's the person gave it to, my grant does not name the ledger, and the lead owes the same
-  backfill over the same days. **Await the lead's answer**: it lands them, or says which it holds or rejects. Then
-  the mark moves past 2026-11-16 and week two (2026-11-17 to 2026-11-23) is next.
+- Done: nine draft entries handed to the lead (2026-12-14T04:57Z), since by D267 the record is the seat's the person
+  gave it to, my grant does not name the ledger, and the lead owes the same backfill over the same days; it landed
+  them at 05:10Z. The same route for week two: drafts to the lead, with a reply-by.
 - Method, since the helpers sit in a scratchpad that a reboot clears: the person's prompts are the transcript's
   `user` records that are no tool result, command, compaction summary or `[seat wake]` line; the received messages
   are `messages-<day>.jsonl` in the machine's agent ledger (`event` received, `seat` curator), cut at about 200
@@ -129,6 +137,7 @@ record, never left empty; multi-line text edits want whitespace-tolerant matches
 70 min and belongs to the runner; this repo has no tooling seat, so tooling wishes go to the lead.
 
 ## Log (from 2026-11-10)
+- 2026-12-14, issue 9 points 3 and 4: a count taken with `grep -c` is a count of lines, and two of 57 endings folded across a line; count matches of a whitespace-tolerant pattern. A reviewer's wording complaint can be a state error underneath: "two copies of the less common version ... It is the reference" was §6.2 broken in eight scored rows, found only by listing every variant's neutral genotype against its own frequencies. `module/` lags the rows, so an export is compared with an export of HEAD, never with `module/`. A live gnomAD read (the plugin's `lookup_variant`, `frequencies=true`) may confirm a row's own figures but moves nothing uncached (D39.9).
 - 2026-12-14, row 96's text brought level with the published Longevity Map 2.1.0 (issue 9, points 1 and 2): a target given as a file is met by exporting to a scratch folder and `cmp`, before the commit, and the other exported tables are compared with `module/` to show nothing else moved. A phrase that straddles a folded line wants a whitespace-tolerant pattern with its count asserted (5, 6, 1 here). Read the registry before repeating an issue's premise: the issue says no APOE module is published for a reader to open, and the prod catalog holds antonkulaga/apoe_epsilon 1.1.3; the edit stands either way (it is what users have), and the difference went to the lead. Commits end `Seat: longevity-loci/curator` since kit v0.1.378. Points 3, 4, 5, 7, 9 and 10 of the issue are mine for the next version.
 - 2026-12-01, Alvarez Sirvent 2026 re-read at full text and supplement (rows 135 and 38, prose only, no cell moves): medRxiv answers 403 to urllib's default client name and 200 to a named one (the lead's c8f40ad; retry the hosts that refused before, Research Square at row 151, when they matter). A journal page fuses reference numbers onto rsIDs and words (rs927515214 is rs9275152 and reference 14): take identifiers and numbers from the workbook. Read the paper's sentence on which group an odds ratio is for before turning it, and write the turned one as derived. A lead SNP's line can disagree with its own frequencies (Hap-Y's rs4335021): compare on the imputed allele's line. Before calling a cohort a sample outside a meta-analysis, read that meta-analysis's cohort list (the 100-plus Study is in Deelen 2019, q377). The scout's queue line is the scout's to close.
 - **Batch eighteen's corrections, D43.1 to D43.11** (2026-11-20; 868ec1e to 2433a4e), no tier moves. Lessons: a conditioned read applies to a flag as to a pass (D39.18): 171's flag came off once Wright's fathers were conditioned on 71's line. A flag scaled from an effect the row calls overfit tests the artefact (D31.11 over 41's practice). Say what "overfit" rests on (the reference misfit, a within-cohort sex difference in frequency), and quote the authors' own checks when they passed. Two odds ratios of different contrasts need a printed conversion before D21 runs (73). A mechanism follows the signal's own sets, not its seed's (D30.9). In a scripted edit, strip cites after the targeted replacements, or assert each replacement (171's study tests kept the HG00096 cites). Take a discovery SE from the printed SE, never back it out of a P of another method. Compute heterogeneity with the sign checked against a known value (46's first run flipped it). Every withdrawn claim in a note gets a dated superseding reading, not only the row. A heading's depth must be one of the note format's words ("superseding" is refused).
