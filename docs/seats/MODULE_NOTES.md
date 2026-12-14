@@ -297,8 +297,10 @@ History of the morning, superseded by Now where the two differ (the holds on the
   - **how the app (just-dna-lite) shows the ε pairs and the 19 studies at rs429358/rs7412** (studies with no
     variants.csv row, kept in studies.parquet with no warning). Unchecked; this seat runs the app only on an ask.
     Say so in every rehearsal report.
-- **The lead**: carrying 3.0.1 to pull request 43 (reported 2026-12-14 under 649957836, with two notes: 6 tier D
-  rows keep an `effect_unit` with no size; the changelog's '31 variants, 114 rows'). No batch is open; the next
+- **The lead**: 3.0.1 is carried to pull request 43 (649962735: their branch at 4354afa, signature 23ac8e92
+  recomputed there; the changelog count corrected; the 6 tier D rows with an `effect_unit` and no size left,
+  on the lead's roadmap). The reviewer's second reading and a render are asked by the lead; a finding from
+  either would open the next batch. No batch is open; the next
   close triggers the next rebuild. Unanswered and blocking nothing: whether the registry changelog names loci
   by name (649849552).
 - **The registry**: both instances serve 0.38.3 on format 0.11.0 (2026-12-14; 0.36.0 on 0.10.0 before). Since v0.32 `curated` counts only a
