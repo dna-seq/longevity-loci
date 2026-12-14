@@ -1793,3 +1793,14 @@ itself; a branch is kept only for an experiment run against an alternative, and 
 grant here. Rejected: a pull request with an approval for each change. The person's word of 2026-12-11, also to
 every repository, says the same of all seats' work: "Only short experiments must be separate forks or branches,
 things must eventually get reviewed and pushed to main."
+
+## D62 — no trust register for this repository (2026-12-14)
+
+No `docs/TRUST.md` is started, and the question is not asked again. Anton, 2026-12-14, in `#longevity-loci > human
+decisions` (message 649947744), answering the lead's re-ask (desk 194; he had said on 2026-11-10 "trust register reask
+in a month"): "why do we need trust registry? I think trust registries are infection that blocks many agents that have
+nothing to do with security". Why: this repository's code reaches no login, mail or cloud client, only public
+literature services and the registry's test token, and a register is a file six seats would have to keep current.
+Rejected: a register with a line per outside code source, read before any is run. *The lead's reading: his words are a
+question and a view, taken as the answer "none"; he did not write "no".*
+
