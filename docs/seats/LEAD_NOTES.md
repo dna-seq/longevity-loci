@@ -259,3 +259,7 @@ All four read open and unanswered on 2026-11-30.
   public 2.1.0, not "four loci, new in 3". The chat default (`requires_callable`) is withdrawn and NOT built; the
   question is desk 204 (three options, recommendation: the report shows inferred rows unsigned; on silence nothing
   changes). 3.0.1's publish is not held by it. Count the scope before naming a default.
+- 2026-12-14, RM10 part (a) begun: `loci check rows` compares p_value with p_value_num (2af0f36; 675 lines agree). Left:
+  betas and odds ratios printed in texts against `effect_size`; part (b), the GWAS Catalog comparison; 4 effect sizes
+  with no `effect_allele`; the 6 GTEx disagreements to the curator. Context is long: reset with a handoff before
+  starting part (b).
