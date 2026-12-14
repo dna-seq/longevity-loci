@@ -435,6 +435,7 @@ def test_reader_text_on_the_curators_examples() -> None:
     assert reader_text("1,595 cases and 880 controls (q8); fit (db-ensembl-116#q929, 71 against 56.8, D37.1, derived)") == (
         "1,595 cases and 880 controls; fit (71 against 56.8, derived)"
     )
+    assert reader_text("a red flag; the tier is D on D22.3 (D28.8). Liu's own account") == "a red flag; the tier is D. Liu's own account"
     assert reader_text(None) is None
 
 
