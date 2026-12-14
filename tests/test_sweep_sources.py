@@ -19,7 +19,7 @@ from longevity_loci import sweep_run, sweep_sources
 from longevity_loci.fetch import Outcome
 from longevity_loci.sweep import read_ledger
 from longevity_loci.sweep_run import known_set
-from longevity_loci.sweep_sources import catalog, catalog_known, listing, track_preprints, watch_one
+from longevity_loci.sweep_sources import by_authors, catalog, catalog_known, listing, title_terms, track_preprints, watch_one
 
 ROOT = Path(__file__).resolve().parents[1]
 QUERIES = read_ledger(ROOT / "assets" / "sweep" / "SEARCHES.md")  # the ledger as it stood on 2026-12-01
@@ -145,24 +145,83 @@ def services(crossref: object, medrxiv: object, biorxiv: object, epmc: object):
     return answer
 
 
-def test_a_preprint_is_asked_four_ways_and_a_check_that_did_not_run_is_unknown(monkeypatch: pytest.MonkeyPatch) -> None:
+def test_a_preprint_is_asked_each_way_and_a_check_that_did_not_run_is_unknown(monkeypatch: pytest.MonkeyPatch) -> None:
     doi = track_preprints(ROOT)[0][1].replace(track_preprints(ROOT)[0][1].split("/")[0], "10.64898")
     versions = {"collection": [{"version": "1", "date": "2026-01-01", "published": "NA"}, {"version": "2", "date": "2026-02-01", "published": "10.1/pub"}]}
     hits = {"resultList": {"result": [{"id": "1", "source": "MED", "title": "T", "journalTitle": "J"}]}}
     urls = serve(monkeypatch, services({"message": {"relation": {"is-preprint-of": [{"id": "10.1/pub"}]}, "title": ["A title, with: marks"]}}, {"collection": []}, versions, hits))
     got = watch_one("who", doi, "")
     assert got.crossref == {"is-preprint-of": ["10.1/pub"]} and got.rxiv == {"server": "biorxiv", "versions": 2, "last_version": "2", "date": "2026-02-01", "published": "10.1/pub"}
-    assert got.epmc_title == [["1", "MED", "T", "J"]] and not got.unknown
+    assert got.epmc_title == [["1", "MED", "T", "J"]]
+    assert [u.split(":")[0] for u in got.unknown] == [f"{doi} Europe PMC by author"], "the DOI's answer holds no preprint record to read authors from"
     assert any("A+title+with+marks" in u.replace("++", "+") for u in urls), "the title Crossref gave is the one searched"
 
     serve(monkeypatch, services(http(404), {"collection": []}, {"collection": []}, {"resultList": {"result": []}}))
     absent = watch_one("who", doi, "A title")
-    assert (absent.crossref, absent.rxiv, absent.epmc_title, absent.epmc_doi) == ("not held by Crossref", "no record", "none", []) and not absent.unknown
+    assert (absent.crossref, absent.rxiv, absent.epmc_title, absent.epmc_doi) == ("not held by Crossref", "no record", "none", []) and len(absent.unknown) == 1
 
     serve(monkeypatch, services(http(503), http(503), {"collection": []}, http(500)))
     lost = watch_one("who", doi, "A title")
-    assert len(lost.unknown) == 4 and all(str(v).startswith("unknown:") for v in (lost.crossref, lost.rxiv, lost.epmc_title, lost.epmc_doi))
+    assert len(lost.unknown) == 5 and all(str(v).startswith("unknown:") for v in (lost.crossref, lost.rxiv, lost.epmc_title, lost.epmc_doi, lost.epmc_authors))
 
     serve(monkeypatch, services({"message": {}}, {"collection": []}, {"collection": []}, {"resultList": {"result": []}}))
     untitled = watch_one("who", "10.21203/rs.3.rs-1/v1", "")
-    assert untitled.crossref == "no relation" and untitled.rxiv == "not covered (not bioRxiv or medRxiv)" and len(untitled.unknown) == 1
+    assert untitled.crossref == "no relation" and untitled.rxiv == "not covered (not bioRxiv or medRxiv)"
+    assert [u.split(":")[0] for u in untitled.unknown] == [f"{untitled.doi} Europe PMC by title", f"{untitled.doi} Europe PMC by author"], "no preprint record, no authors: unknown, not none"
+
+
+# The preprint the four checks called unpublished, and the two papers Europe PMC gave on 2026-12-14 for its last
+# author with HLA in title or abstract: the first is its published version, under another title and with the first
+# author named another way; no relation is registered on either DOI.
+PREPRINT = {"id": "PPR997375", "source": "PPR", "firstPublicationDate": "2025-03-31",
+            "title": "Cognitively healthy centenarians are characterized by lower frequencies of six disease-associated  <i>HLA</i>  alleles",
+            "authorList": {"author": [{"fullName": "Sirvent DÁ"}, {"fullName": "Tesi N"}, {"fullName": "Holstege H"}]}}
+LATER = [{"id": "43119958", "source": "MED", "firstPublicationDate": "2026-08-20", "authorString": "Álvarez Sirvent D, Tesi N, Hulsman M, Holstege H.",
+          "title": "Carrying specific HLA alleles decreases the chance of reaching healthy old age."},
+         {"id": "42761049", "source": "MED", "firstPublicationDate": "2026-09-17", "authorString": "Reus LM, Jiang C, Vilor-Tejedor N, Holstege H.",
+          "title": "CSF proteomic quantitative trait loci mapping reveals genetic insights into Alzheimer's disease."}]
+
+
+def europe_pmc(hits: list[dict], count: int | None = None):
+    """Europe PMC as it answered: nothing for the preprint's own spelling of its first author, the DOI's record,
+    else the later papers."""
+
+    def answer(url: str) -> object:
+        query = urllib.parse.parse_qs(urllib.parse.urlparse(url).query).get("query", [""])[0]
+        if "crossref" in url or "biorxiv.org" in url:
+            return {"collection": [], "message": {}}
+        if query.startswith("DOI:"):
+            return {"hitCount": 1, "resultList": {"result": [PREPRINT]}}
+        if "Sirvent" in query or not query.startswith("AUTH:"):
+            return {"hitCount": 0, "resultList": {"result": []}}
+        return {"hitCount": len(hits) if count is None else count, "resultList": {"result": hits}}
+
+    return answer
+
+
+def test_a_paper_under_a_new_title_is_a_candidate_by_its_last_author_and_a_term(monkeypatch: pytest.MonkeyPatch) -> None:
+    assert title_terms(PREPRINT["title"]) == ["HLA"]
+    assert title_terms("Rare genetic associations with human lifespan, by GWAS") == ["associations", "lifespan"], "no symbol: the long words"
+    urls = serve(monkeypatch, europe_pmc(LATER))
+    got = watch_one("Alvarez Sirvent", "10.1101/2025.03.30.25324899", PREPRINT["title"])
+    assert got.epmc_title == "none", "the title search finds nothing: the paper has another title"
+    asked = urllib.parse.parse_qs(urllib.parse.urlparse(urls[-1]).query)["query"][0]
+    assert asked == got.epmc_authors["query"] and 'AUTH:"Holstege H"' in asked and "NOT SRC:PPR" in asked and "FIRST_PDATE:[2025-03-31 TO" in asked
+    assert got.epmc_authors["count"] == len(LATER) and not got.cut and not [u for u in got.unknown if "author" in u]
+    shared = {c[0]: c[3] for c in got.epmc_authors["candidates"]}
+    assert shared == {"43119958": True, "42761049": False}, "the first author is compared by surname, across the two spellings"
+
+    serve(monkeypatch, europe_pmc(LATER, count=40))
+    assert watch_one("", "10.1101/2025.03.30.25324899", "").cut == ["10.1101/2025.03.30.25324899 Europe PMC by author: 2 of 40"]
+    serve(monkeypatch, europe_pmc([]))
+    assert watch_one("", "10.1101/2025.03.30.25324899", "").epmc_authors == "none"
+
+
+def test_the_author_check_says_unknown_when_it_has_nothing_to_search_by(monkeypatch: pytest.MonkeyPatch) -> None:
+    urls = serve(monkeypatch, europe_pmc(LATER))
+    assert str(by_authors(None, "A title on HLA")).startswith("unknown:") and str(by_authors(PREPRINT | {"authorList": {}}, "")).startswith("unknown:")
+    assert str(by_authors(PREPRINT, "A to Z of it")).startswith("unknown:") and not urls, "nothing is asked without authors or a term"
+    serve(monkeypatch, lambda url: http(503))
+    assert str(by_authors(PREPRINT, "")).startswith("unknown: unreachable")
+    serve(monkeypatch, lambda url: {"resultList": {"result": LATER}})
+    assert str(by_authors(PREPRINT, "")).startswith("unknown: malformed")

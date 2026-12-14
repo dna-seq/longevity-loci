@@ -23,6 +23,11 @@ SERVERS = ("medrxiv", "biorxiv")
 RXIV_DOI = ("10.1101/", "10.64898/")
 CATALOG_PAGE = 200
 NUMBER = r"(?<!\d)(\d{7,8})(?!\d)"
+SYMBOL = r"\b[A-Z][A-Z0-9]{2,}\b"  # a gene or allele name as a title writes it
+NO_SYMBOL = frozenset({"DNA", "RNA", "GWAS", "SNP", "SNPS", "WES", "WGS"})
+LONG_WORD = 8  # with no symbol, the title's words of this length or more are the terms
+TERMS = 6
+CANDIDATES = 25
 
 
 @dataclass(frozen=True)
@@ -138,8 +143,9 @@ def listing(queries: Queries, root: Path, server: str, lo: date, hi: date) -> Li
 
 @dataclass(frozen=True)
 class Watched:
-    """One preprint, asked four ways for a published version. A value opening `unknown:` is a check that did not
-    run: neither a version found nor none."""
+    """One preprint, asked four ways for a published version, and a fifth for candidates: later papers by its last
+    author that share a term of its title, for a person to match, never a version found. A value opening `unknown:`
+    is a check that did not run: neither a version found nor none."""
 
     who: str
     doi: str
@@ -147,10 +153,17 @@ class Watched:
     rxiv: object
     epmc_title: object
     epmc_doi: object
+    epmc_authors: object = "unknown: not asked"
 
     @property
     def unknown(self) -> list[str]:
-        return [f"{self.doi} {name}: {v}" for name, v in (("Crossref", self.crossref), ("the bioRxiv API", self.rxiv), ("Europe PMC by title", self.epmc_title), ("Europe PMC by DOI", self.epmc_doi)) if isinstance(v, str) and v.startswith("unknown:")]
+        return [f"{self.doi} {name}: {v}" for name, v in (("Crossref", self.crossref), ("the bioRxiv API", self.rxiv), ("Europe PMC by title", self.epmc_title), ("Europe PMC by DOI", self.epmc_doi), ("Europe PMC by author", self.epmc_authors)) if isinstance(v, str) and v.startswith("unknown:")]
+
+    @property
+    def cut(self) -> list[str]:
+        """The author check's candidates not all shown: Europe PMC counts more than one page holds."""
+        a = self.epmc_authors
+        return [f"{self.doi} Europe PMC by author: {len(a['candidates'])} of {a['count']}"] if isinstance(a, dict) and a["count"] > len(a["candidates"]) else []
 
 
 def _unknown(answer: Answer) -> str:
@@ -162,6 +175,42 @@ def track_preprints(root: Path) -> list[tuple[str, str, str]]:
     path = root / EVIDENCE / "E_preprints_2025_2026_evidence.csv"
     with path.open(newline="", encoding="utf-8") as f:
         return [(r["first_author"], r["doi"].strip(), r["title"]) for r in csv.DictReader(f) if not (r.get("pmid") or "").strip()]
+
+
+def title_terms(title: str) -> list[str]:
+    """What a title is searched by: its gene or allele names, else its long words; sorted, at most TERMS."""
+    plain = re.sub(r"<[^>]+>", " ", title)
+    terms = set(re.findall(SYMBOL, plain)) - NO_SYMBOL or {w.lower() for w in re.findall(r"[^\W\d_]+", plain) if len(w) >= LONG_WORD}
+    return sorted(terms)[:TERMS]
+
+
+def _surnames(name: str) -> set[str]:
+    return {w.casefold() for w in re.findall(r"[^\W\d_]+", name) if len(w) > 2 and not w.isupper()}
+
+
+def by_authors(preprint: dict | None, title: str) -> object:
+    """Papers outside preprints by the preprint's last author, first published on or after it, with a term of its
+    title in their title or abstract. Each is a candidate: its id, source, date, whether its first author shares a
+    surname with the preprint's, its authors and title. The first author is compared and never searched by: the
+    one preprint this was built for names its first author one way and its published paper another."""
+    authors = ((preprint or {}).get("authorList") or {}).get("author") or []
+    names = [a.get("fullName") or "" for a in authors]
+    if not names or not names[-1]:
+        return "unknown: Europe PMC holds no preprint record with authors to search by"
+    terms = title_terms(title or (preprint or {}).get("title") or "")
+    if not terms:
+        return "unknown: the title gives no term to search by"
+    query = f'AUTH:"{names[-1]}" AND (' + " OR ".join(f'TITLE:"{w}" OR ABSTRACT:"{w}"' for w in terms) + ") NOT SRC:PPR"
+    since = (preprint or {}).get("firstPublicationDate")
+    if since:
+        query += f" AND FIRST_PDATE:[{since} TO 3000-12-31]"
+    e = ask(EPMC + urllib.parse.urlencode({"query": query, "format": "json", "resultType": "lite", "pageSize": str(CANDIDATES)}))
+    hits = ((e.data or {}).get("resultList") or {}).get("result")
+    if e.data is None or hits is None or "hitCount" not in e.data:
+        return _unknown(e) if e.data is None else "unknown: malformed Europe PMC's answer has no count or no list"
+    first = _surnames(names[0])
+    candidates = [[x.get("id"), x.get("source"), x.get("firstPublicationDate"), bool(first & _surnames((x.get("authorString") or "").split(",")[0])), (x.get("authorString") or "")[:60], (x.get("title") or "")[:80]] for x in hits]
+    return {"query": query, "count": int(e.data["hitCount"]), "candidates": candidates} if candidates else "none"
 
 
 def watch_one(who: str, doi: str, title: str) -> Watched:
@@ -200,4 +249,5 @@ def watch_one(who: str, doi: str, title: str) -> Watched:
     hits2 = ((e2.data or {}).get("resultList") or {}).get("result")
     epmc_doi: object = _unknown(e2) if e2.data is None or hits2 is None else [[x.get("id"), x.get("source"), x.get("isOpenAccess"), x.get("inEPMC"), (x.get("commentCorrectionList") or {}).get("commentCorrection")] for x in hits2]
     time.sleep(0.5)
-    return Watched(who, doi, crossref, rxiv, epmc_title, epmc_doi)
+    epmc_authors: object = _unknown(e2) if e2.data is None or hits2 is None else by_authors(next((x for x in hits2 if x.get("source") == "PPR"), None), title)
+    return Watched(who, doi, crossref, rxiv, epmc_title, epmc_doi, epmc_authors)

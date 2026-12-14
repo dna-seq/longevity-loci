@@ -379,16 +379,20 @@ def sweep_watch_cmd(
 ) -> None:
     """Track E's preprints (its evidence rows with no PMID) and any DOI named, each asked four ways for a published
     or newer version: Crossref's relations, the bioRxiv and medRxiv API, a Europe PMC title search outside
-    preprints, Europe PMC's record of the DOI. A JSON line per preprint. Exit 0 all asked, 2 no track E file, 3 a
-    check did not run (it reads `unknown: …`, neither a version nor none)."""
+    preprints, Europe PMC's record of the DOI. A fifth check lists candidates, never a version: later papers by the
+    preprint's last author sharing a term of its title, for a person to match (a paper published under a new title
+    with no relation registered). A JSON line per preprint. Exit 0 all asked, 2 no track E file, 3 a check did not
+    run (it reads `unknown: …`, neither a version nor none), 4 a candidate list not shown whole."""
     try:
         watched = track_preprints(root) + [("", d, "") for d in doi]
     except FileNotFoundError as e:
         typer.echo(str(e), err=True)
         raise typer.Exit(2) from e
     unknown: list[str] = []
+    cut: list[str] = []
     for who, d, title in watched:
         got = watch_one(who, d, title)
         typer.echo(json.dumps(asdict(got), ensure_ascii=False))
         unknown += got.unknown
-    _closing(unknown, [])
+        cut += got.cut
+    _closing(unknown, cut)

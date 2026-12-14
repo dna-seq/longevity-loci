@@ -25,13 +25,6 @@ legend shows (point 8), the APOE pairs' empty `phenotype`.
 **Owner:** lead (row format, export, docs/FORMATS.md), then the curator (513 texts). Default: none built; a plain
 trait phrase per variant ships meanwhile (issue 9, point 7).
 
-## RM9 — `loci sweep watch`: a published version under a new title
-
-**State:** unattended. **Owner:** lead. The watch's four checks reported a track E preprint as unpublished when the
-paper had been out four months under another title, with no relation registered on either DOI (the scout,
-2026-12-14, dff3491). A fifth check: first and last author with a cohort or allele term in Europe PMC outside
-preprints, reported as a candidate for a person to match, never as a version. Until then the scout matches by hand.
-
 ## RM3 — the field's consensus loci, marked or not
 
 **State:** blocked: desk #47. **Owner:** lead. Default: nothing built.
