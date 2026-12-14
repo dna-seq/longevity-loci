@@ -2,7 +2,17 @@
 
 The curator seat's working state, rewritten to the present before a reset (`docs/seats/CURATOR.md`).
 
-## State (2026-12-14, 07:30Z)
+## State (2026-12-14, 13:40Z)
+
+**13:40Z, IN HAND, URGENT: issue 10 (https://github.com/dna-seq/longevity-loci/issues/10), the independent review of
+Longevity Map 3.0.0, which is on hold for it.** Mine: point 1, every reference genotype called from an allele frequency
+of 30 to 70 % re-derived from observed counts in two panels (the lead's 649936964); point 2, 14 reference conclusions
+that say lifespan is unchanged; point 4, six tier A biomarker loci to say what the grade applies to (649937985). The
+survey of all 111 scored variants is done and kept outside git in `.git/seats/comparator/` (band.txt, survey.json);
+no row is edited yet. Found: seven of the eight flips stand in both panels; row 159 splits (1000 Genomes G/G, gnomAD
+A/G) and goes back to 2.1.0's reference by the lead's rule; rows 9 and 103 split and keep theirs; rows 18 and 116
+differ from both European panels but match the East Asian one their evidence is from. The handoff of 13:40Z has the
+counts and the order of work.
 
 **12Z, the lead's ask 649935413 (three study lines exported with no ancestry code), done.** Row 73's Revelas 2018
 line is read from the authors' accepted manuscript (figshare, cached as a supplement file) and coded EUR on three
