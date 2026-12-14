@@ -2,7 +2,31 @@
 
 The curator seat's working state, rewritten to the present before a reset (`docs/seats/CURATOR.md`).
 
-## State (2026-11-30, 23Z, at a fresh sitting on this machine)
+## State (2026-12-14, 06Z, before a reset)
+
+**In hand: issue 9** (https://github.com/dna-seq/longevity-loci/issues/9), the reviewers' ten points on Longevity Map
+2.1.0's text, the lead's `wait:` of 2026-12-14. Done and pushed: points 1 and 2 (row 96, 332aee5; the export gives
+just-dna-lite's `diplotypes.csv` at 334ae12 byte for byte), point 9 (row 49, 8a84291), point 5's conclusion (row 71's
+C/T, c0584b8; the export side of 5 is the lead's). The lead has the commits for 1 and 2; **9 and 5 are not yet
+reported to it.** Left, all for the next version, each a batch with the advisor asked first (wording judgement):
+- **3**: "carries no score" ends 55 lines in 19 rows (six phrasings; `grep -c 'carries no score' rows/*.yaml`). The
+  report has no score, so the clause goes or says what is true (the result is shown apart, not counted).
+- **4**: "It is the reference the other combinations are compared with" on a genotype that is not the common one:
+  9 candidates in `module/variants.csv` (rs1416280 G/G, rs2736100 C/C, rs4755737 G/G, rs7754015 G/G, rs9275160 A/A,
+  rs11783562 T/T, rs13141210 T/T; rs12830425 and rs139137459 are the common one and fine). Check each against §6.2
+  (the neutral genotype is the most common): either the state is wrong or the sentence is.
+- **7**: the per-genotype `phenotype` is lab language: 168 distinct texts over 513 genotype rows, to be reworded
+  result first, in reader words, against just-dna-lite's docs/REPORT_VOICE.md (read it first-hand).
+- **10**: ε2/ε4 "about 7 months" or "7 to 8": from row 96's derivation.
+- Seen on the way, not asked: 46 rows carry `replication_failed`; whether each reference genotype's conclusion says
+  so, as 71's now does, is unchecked.
+Each step: edit, `uv run loci check rows`, export to a scratch folder and diff against `module/` to see only the
+meant lines move, commit ending `Seat: longevity-loci/curator`, push, `done: <commit>` to the lead.
+
+**Awaited:** the lead's answer on the decisions backfill's week-one drafts (handed 2026-12-14T04:57Z, no reply-by
+was set; look at its card and pane if nothing came by the next sitting), see the backfill block below.
+
+## State (2026-11-30, 23Z), superseded by the block above for what is in hand
 
 **In hand: nothing.** 172 rows (A 15, B 75, C 44, D 38): the 161 seed loci, the second signals (162 to 169) and the
 2015 to 2026 backfill's rows (170 to 177). The scout's queue has no open entry, batch eighteen's corrections (D43)
