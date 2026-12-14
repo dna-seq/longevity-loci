@@ -42,7 +42,7 @@ no `effect_allele`, and 56 `p_value` texts a quick script could not compare with
 
 ## RM11 — a biology line per variant: what it is, what it changes
 
-**State:** unattended (the survey of expression effects), then waits on the format and the report. **Owner:** lead.
+**State:** waits until just-dna-lite builds the expression half (its RM19, on the GTEx lane it filed upstream as S199); nothing to build here. **Owner:** lead.
 Anton, 2026-12-14, on the rendered report: "it actually gives zero information what type of the mutation it is, is it
 missense, is it coding, do we have any prediction or estimatioion if it effects expresion or protein". Ensembl's
 predictor on the module's 171 variants (2026-12-14, one transcript per variant): intron 98, upstream or downstream of
