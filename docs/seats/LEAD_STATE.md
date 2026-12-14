@@ -1,7 +1,7 @@
 **1. Results page:** https://claude.ai/artifact/9Ga73vyTsg4ZjwJSg4M7Q4 (tabs: tiers, all loci, by mechanism; from the rows at 96fe362, before the literature sweep's rows).
 
 **2. Where it stands** (2026-12-14)
-- 📄 **How the reports look:** Longevity Map 3.0.0 on Anton's and Livia's demo genomes, the two HTML files to download: [the reports post](https://longevity-genie.zulipchat.com/#narrow/channel/655732/topic/reports/near/649936448) (rendered by just-dna-lite's lead, report code 97344a7, 2026-12-14). The public 2.1.0 pair follows there for comparison.
+- 📄 **How the reports look:** Longevity Map 3.0.0 on Anton's and Livia's demo genomes, the two HTML files to download: [the reports post](https://longevity-genie.zulipchat.com/#narrow/channel/655732/topic/reports/near/649936448) (rendered by just-dna-lite's lead, report code 97344a7, 2026-12-14). The **public 2.1.0** pair, what users see today: [the second reports post](https://longevity-genie.zulipchat.com/#narrow/channel/655732/topic/reports/near/649941619) (report code 7d5323b, newer; a 3.0.0 pair on the same code follows).
 - 🟡 An independent review of 3.0.0 by just-dna-curation's model-reviewer is running since 2026-12-14 (Anton's ask). Its first finding put 3.0.0 on hold (below); the reports above show 3.0.0 with that fault in it.
 - 🔴 Open with Anton: in 3.0.0 a variant-only file shows risk or protective on a genotype it never listed, at up to four loci per genome. Default on silence: those rows need a real call, built as 3.0.1.
 - 🟢 Curation done: all 161 seed loci, the scout's second signals and the literature sweep's new loci, in 172 rows, each claim citing a quote checked verbatim against its article.
