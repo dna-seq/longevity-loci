@@ -43,6 +43,10 @@ verdict_reason: >-
   risk (D30.6), `mech:autoimmune`. Not row 103's signal (r² 0.50; 103 is a healthspan row); its LD to row 38's lead is
   unknown (no CEU line in Ensembl's pair record). Causal C4 and effector E4: no Open Targets record either way.
   Descriptive. Age of action unknown. The evidence is European.
+  The scout's sweep of 2026-12-14: Álvarez Sirvent 2026's published candidate-allele paper (pmid-43119958, workbook
+  read) has HLA-DRB1*15:01 itself flat between 353 cognitively healthy centenarians and 3,279 Dutch controls (13.8 %
+  against 15.1 %, OR 0.90, 0.63 to 1.28, P 0.56), the cohort of the same group's preprint cut differently and as wide:
+  tested, flat, too wide to contradict. No cell moves.
 axes:
   tier: {value: C, cites: [pmid-41116190#q1, pmid-41116190#q2, pmid-41116190#q3, pmid-41116190#q4, pmid-41116190#q5, pmid-41116190#q6, pmid-41116190#q7, pmid-41116190#q8, pmid-41116190#q9, pmid-30642433#q377, pmid-29227965#q125, pmid-29227965#q126, pmid-29227965#q127, pmid-29227965#q128, pmid-31413261#q253, pmid-31413261#q254, pmid-31413261#q89, db-finngen-r11#q81, pmid-40021682#q108, pmid-31484785#q157, pmid-31484785#q158, pmid-31484785#q159, pmid-31484785#q160, db-ensembl-116#q749, pmid-41116190#q10, pmid-41116190#q11, pmid-40759756#q67, db-ensembl-116#q748, db-opentargets-26.09#q1168]}
   mechanism: {value: general_ageing, cites: [pmid-41116190#q4, db-gwascatalog-2026.10.29#q556, db-gwascatalog-2026.10.29#q557]}

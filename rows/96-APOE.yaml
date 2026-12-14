@@ -98,6 +98,10 @@ verdict_reason: >-
   their part unchecked) found Belloy, Kuo and Sebastiani, read here, and Gurinovich 2019's European-ancestry clusters
   (weaker ε4 and ε2 effects in a Southern Italian cluster), not read. The seed's GenAge mouse note is not carried (no
   corpus note; R-ANIMAL-3).
+  The scout's sweep of 2026-12-14: a conference abstract on the Long Life Family Study's whole genomes (Lee 2026;
+  pmid-43137207 q3, q4), 463 people aged 90 and over against 438 unrelated spouse controls: ε4's rs429358 OR 0.34 (P
+  1.9e-8), ε2's rs7412 OR 1.70 (P 0.0037), both on this row's side. A cohort Bae 2022 and Sebastiani 2019 already
+  hold, and an abstract with no paper behind it, never a replication. No cell moves.
 axes:
   tier: {value: A, cites: [pmid-31413261#q82, pmid-31413261#q291, pmid-31413261#q292, pmid-31413261#q293, pmid-31413261#q294, pmid-31413261#q295, pmid-31413261#q296, pmid-30642433#q393, pmid-30642433#q394, pmid-30642433#q397, pmid-40021682#q3, pmid-40021682#q32, pmid-40021682#q121, db-finngen-r11#q4, db-finngen-r11#q93, db-finngen-r11#q94, db-finngen-r11#q96, pmid-40232348#q26, pmid-40232348#q27, pmid-36613555#q2, pmid-33948810#q8, pmid-37550455#q81, pmid-30060062#q1, pmid-30060062#q2, pmid-41949656#q16, pmid-41949656#q17, pmid-41949656#q25, pmid-41949656#q27, pmid-33657282#q26, pmid-33657282#q5, pmid-33657282#q3, db-ensembl-116#q848, db-ensembl-116#q892, db-ensembl-116#q893, pmid-41949656#q33, db-ensembl-116#q839, db-ensembl-116#q840, pmid-42176242#q4, pmid-42176242#q13, pmid-29227965#q16, pmid-31484785#q32, pmid-32678081#q11]}
   mechanism: {value: brain_memory, cites: [pmid-37930705#q2, pmid-37930705#q3, pmid-37930705#q4, pmid-37930705#q5, pmid-37930705#q6, pmid-30642433#q393]}

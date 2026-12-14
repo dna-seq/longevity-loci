@@ -44,6 +44,13 @@ verdict_reason: >-
   centenarians and 3,219 controls (P 0.82), its DR1 haplotype is nominally rarer in the centenarians (P 0.021,
   uncorrected), and it states no LD with Joshi's signal; whether either haplotype is this row's signal is unknown
   (Ensembl holds no pair record for rs34967069 with their leads). No cell moves.
+  The scout's sweep of 2026-12-14: the same group's published candidate-allele paper (Álvarez Sirvent 2026,
+  pmid-43119958, full text and workbook read) finds HLA-DQA1*01:01, with DRB1*01:01 and DQB1*05:01 the DR1 haplotype
+  above, rarer in 353 of those centenarians than in 3,279 controls (8.1 % against 11.6 %, OR 0.64, 0.46 to 0.89, P
+  0.0076, FDR 0.089 over 59 candidate alleles); the haplotype's alleles lower the risk of asthma, thyroid autoimmunity
+  and coeliac disease while being rarer in centenarians, on alleles and by a ratio of odds ratios, so the seed's
+  trade-off stays untested at this row's SNP. The same cohort as the preprint, already in Deelen 2019, and the
+  haplotype's link to rs34967069 still unknown. No cell moves.
 axes:
   tier: {value: B, cites: [pmid-30642433#q16, pmid-31484785#q23, pmid-31484785#q24, pmid-31413261#q13, pmid-29030599#q12, pmid-30642433#q17]}
   mechanism: {value: immune_inflammation, cites: [pmid-30642433#q16, pmid-29030599#q14, pmid-29030599#q15]}

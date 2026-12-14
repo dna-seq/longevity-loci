@@ -39,6 +39,10 @@ verdict_reason: >-
   by frequency) and flucloxacillin liver injury are its other records, so T's side is the absence of those risks,
   named; pleiotropy empty. Causal C4 and effector E4: no Open Targets record either way. Descriptive. The evidence is
   European.
+  The scout's sweep of 2026-12-14: Álvarez Sirvent 2026 (pmid-43119958, workbook read) has HLA-B*57:01 itself rarer in
+  353 cognitively healthy Dutch centenarians than in 3,279 controls, not significantly (2.3 % against 3.3 %, OR 0.71,
+  0.43 to 1.19, P 0.19, one of 59 candidate alleles): the row's side, in a sample too small at a 3 % allele to count
+  as a test. No cell moves.
 axes:
   tier: {value: C, cites: [pmid-31413261#q250, pmid-30642433#q90, pmid-40759756#q57, pmid-40759756#q58, db-ensembl-116#q740, pmid-41135092#q1, pmid-41135092#q2, pmid-41135092#q3, pmid-41135092#q4, pmid-41135092#q5, pmid-41135092#q6, pmid-41135092#q7, db-ensembl-116#q738, pmid-31413261#q248, pmid-31413261#q249, pmid-30642433#q374, pmid-30642433#q375, db-finngen-r11#q79, pmid-40021682#q106, pmid-40021682#q32, pmid-29227965#q117, pmid-29227965#q118, pmid-29227965#q119, pmid-29227965#q120, pmid-31484785#q155, db-opentargets-26.09#q1146]}
   mechanism: {value: general_ageing, cites: [db-gwascatalog-2026.10.29#q549, db-gwascatalog-2026.10.29#q550, pmid-41135092#q1]}
