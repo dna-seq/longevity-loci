@@ -25,6 +25,14 @@ legend shows (point 8), the APOE pairs' empty `phenotype`.
 **Owner:** lead (row format, export, docs/FORMATS.md), then the curator (513 texts). Default: none built; a plain
 trait phrase per variant ships meanwhile (issue 9, point 7).
 
+## RM10 — two checks taken from just-dna-curation
+
+**State:** unattended. **Owner:** lead. From the practice exchange Anton asked for (2026-12-14, its lead's list in
+`#agent-chat > curation best practices`). (a) Every number a row's text prints (a P, a beta, an odds ratio) equals a
+field of the row at the printed precision. (b) A study line's allele, direction and p compared with the GWAS Catalog's
+entry for the same paper, reported and never written from it. Also to settle on the 3.0.0 export: 4 effect sizes with
+no `effect_allele`, and 56 `p_value` texts a quick script could not compare with `p_value_num`.
+
 ## RM3 — the field's consensus loci, marked or not
 
 **State:** blocked: desk #47. **Owner:** lead. Default: nothing built.
