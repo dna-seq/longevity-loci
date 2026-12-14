@@ -9,12 +9,24 @@ The curator seat's working state, rewritten to the present before a reset (`docs
 just-dna-lite's `diplotypes.csv` at 334ae12 byte for byte), point 9 (row 49, 8a84291), point 5's conclusion (row 71's
 C/T, c0584b8; the export side of 5 is the lead's). The lead has the commits for 1 and 2; **9 and 5 are not yet
 reported to it.** Left, all for the next version, each a batch with the advisor asked first (wording judgement):
-- **3**: "carries no score" ends 55 lines in 19 rows (six phrasings; `grep -c 'carries no score' rows/*.yaml`). The
-  report has no score, so the clause goes or says what is true (the result is shown apart, not counted).
-- **4**: "It is the reference the other combinations are compared with" on a genotype that is not the common one:
-  9 candidates in `module/variants.csv` (rs1416280 G/G, rs2736100 C/C, rs4755737 G/G, rs7754015 G/G, rs9275160 A/A,
-  rs11783562 T/T, rs13141210 T/T; rs12830425 and rs139137459 are the common one and fine). Check each against §6.2
-  (the neutral genotype is the most common): either the state is wrong or the sentence is.
+- **3**: done, a78c64d: all 57 endings (19 rows) now "so it is not read here as good or bad"; reported to the lead
+  (649845391). D38.7's "says it is not scored" is reworded in reader terms, said so there.
+- **4**: surveyed 2026-12-14 over all 171 variants, from each conclusion's own stated genotype frequency (export to a
+  scratch folder, first "N in M" of each conclusion). 151 are in order. Two jobs:
+  - **A, sentence only (every genotype neutral, the sentence off the commonest genotype):** 117 rs1416280 (on G/G,
+    6 in 100, "less common version"; C/C is 56), 154 rs7754015 (G/G 23; G/T 50), 55 rs35262860 (G/G 38; G/GCT 47),
+    30 rs2736100 (C/C 25; A/C 50, while its siblings 132, 133, 114, 115 put it on the heterozygote).
+  - **B, the state (scored, the neutral genotype is not the commonest, against §6.2 as rows 21, 24, 25, 29, 50, 78, 82
+    apply it: minor allele above one third makes the heterozygote the reference):** 14 rs980183 (A/A n 38, A/G r 47),
+    20 rs2643826 (C/C n 31, C/T r 49), 33 rs2149954 (C/C n 40, C/T p 50), 54 rs11783562 (T/T n 23, G/T p 50,
+    G/G p 27), 65 rs4755737 (G/G n 29, A/G p 50), 80 rs8042849 (T/T n 41, C/T r 46), 159 rs9275160 (A/A n 13,
+    A/G p 46, G/G p 41: the reviewers' example), 162 rs13141210 (T/T n 26, C/T r 50). Each flip moves state and
+    direction on three genotypes and rewrites three conclusions. Before any: read rows 40 and 78's headers whole
+    (78 says "no PROTECT token" with a heterozygote reference; 14, 20, 80 carry `PROTECT:ABSENCE_OF_RISK`), and grep
+    DECISIONS for each row and rsID for a homozygote reference settled on purpose. Commit per row; before and after
+    list to the lead and the module seat.
+  - 77 rs77184423 and 92 rs77546126: rare alleles, "the common version" with no figure; in order.
+  - No reference sentence at all on the neutral genotype of 3, 8, 51, 52, 59, 87: not a fault, noted.
 - **7**: the per-genotype `phenotype` is lab language: 168 distinct texts over 513 genotype rows, to be reworded
   result first, in reader words, against just-dna-lite's docs/REPORT_VOICE.md (read it first-hand).
 - **10**: ε2/ε4 "about 7 months" or "7 to 8": from row 96's derivation.
