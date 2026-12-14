@@ -1641,3 +1641,29 @@ the test instance is meant for mistakes. The account is `longevity-loci`, with t
 claimed there. Rejected: option 1 (the person pastes an existing test-instance token to the seat in a direct
 message) and option 3 (no rehearsals; the seat builds and checks locally and the person rehearses before a real
 publish), which was the default on silence. Production stays the person's alone, on their word for a version.
+
+## D45 — the module is built for format 0.8, and waits for its release (2026-11-05)
+
+Recorded 2026-12-14 by the liaison seat's decisions backfill (the kit's D267). The person, typed into the liaison's
+first session on 2026-11-05 00:30 UTC, while it was reading the compiler's packages at 0.7: "We're waiting on 0.8
+release, it is tailored towards longevitymap v2 specs from -lite's draft". What it settled: the module's tables are
+written for just-dna-format 0.8, the release shaped by just-dna-lite's draft of the longevity map's second version,
+and nothing is built against 0.7 meanwhile. The liaison read 0.8 before its cut and held the dependency caps until
+the module-creator plugin took it (docs/UPSTREAM_COMPILER.md, "Waiting on 0.8"); `loci export` has projected onto
+0.8's tables since. No alternative was stated; the one it rules out is a module authored on 0.7 and migrated later.
+Source: the liaison's transcript `06c3f2c0`, the one prompt a person typed into any of this seat's sessions.
+
+## D46 — the repository's pin of the module-creator plugin is to bind: the user-level marketplace entry goes (2026-11-09)
+
+Recorded 2026-12-14 by the liaison seat's decisions backfill (the kit's D267). The liaison asked on 2026-11-06, in
+its session's question dialog: the person's user-level settings declare the marketplace `just-dna` with no ref, which
+outranks the tag this repository pins in `.claude/settings.json`, so the plugin installs its main's head whatever we
+pin: "How should the pin bind?" The person answered on 2026-11-09 20:54 UTC with the first option, "Drop user entry
+(Recommended)": they remove `just-dna` from `extraKnownMarketplaces` in their own user settings, the repository's pin
+then binds, and the liaison moves it at each release. Its stated cost: any other repository on the machine that
+relied on the user-level entry declares the marketplace itself. Rejected: keeping the entry and dropping our ref, so
+the ledger reads main's version at each update (an unreleased plugin commit could reach the module seat between
+releases); and a ref in the user-level entry moved per release (one pin for every repository on the machine, edited by
+the person, never by a seat). Not yet carried out: the removal is the person's, since it is their settings file, and
+the entry was still present on 2026-12-14; until then the liaison updates the installed copy by hand to the pinned
+release (docs/UPSTREAM_PLUGIN.md, "Read mark"). Source: the liaison's transcript `06c3f2c0`, the dialog's answer.

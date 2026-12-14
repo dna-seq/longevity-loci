@@ -43,13 +43,12 @@ Every upstream release up to today is read and, where it moves our use, taken:
   hand prints nothing even when due: its gate wants the seat idle, and a hand run is always in a turn. Its other
   conditions are the person away (`liaison.away` in the run folder), the window under 80 % and no load deferral;
   read those yourself, or wait for the watcher's line.
-- **Decisions ledger (base rule D267, on this seat since v0.1.353)**: each decision the person gives this seat goes
-  into `docs/DECISIONS.md` as one `## Dn` entry, their words quoted, in the commit that acts on it. **The backfill is
-  owed, not started** (`rules/DECISIONS_BACKFILL.md` in the kit): one week a night from this seat's first session
-  (2026-11-04), one Opus reader per week, each finding read against its source; the mark at
-  `$XDG_STATE_HOME/agent-seat-blueprints/longevity-loci/liaison/decisions-backfill-mark`. Night work: it waits for the
-  seat idle and room in the quota (2026-12-09: weekly window over its 85 % hold until Monday's reset). Transcripts
-  here are kept 365 days, so nothing is at risk meanwhile.
+- **Decisions ledger (base rule D267)**: each decision the person gives this seat goes into `docs/DECISIONS.md` as
+  one `## Dn` entry, their words quoted, in the commit that acts on it. **The backfill is done** (2026-12-14): D45
+  (the module waits for format 0.8) and D46 (drop the user-level marketplace entry), over 2026-11-05 to 2026-12-14.
+  Read: all six transcripts of this seat's sessions (one prompt typed by a person, one dialog answer) and every
+  line from a person or a forward of their words shown to it; this seat filed no desk question. The mark is on the
+  machine, `$XDG_STATE_HOME/agent-seat-blueprints/longevity-loci/liaison/decisions-backfill-mark`.
 - **`JMC_TRACE=0`** is in `.claude/settings.json` `env` since 2026-12-08 (0d84482, the lead's ask 647972355): the
   plugin's provenance trace is off for every seat. Not checked: that a running session takes it without a restart;
   the module seat was told to read `trace_module`'s `recording: off` and move the file out until then.
