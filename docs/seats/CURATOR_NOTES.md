@@ -4,6 +4,14 @@ The curator seat's working state, rewritten to the present before a reset (`docs
 
 ## State (2026-12-14, 07:30Z)
 
+**12Z, the lead's ask 649935413 (three study lines exported with no ancestry code), done.** Row 73's Revelas 2018
+line is read from the authors' accepted manuscript (figshare, cached as a supplement file) and coded EUR on three
+articles' quotes, with its pooled OR 1.18, counts and direction filled; corpus/pmid-18034366.md (Novelli 2008) is new,
+for its ancestry only. Row 8's WHI line (pmid-40674461) and row 73's Zhu 2019 line (pmid-30633899) stay uncoded:
+closed access, abstract only, and neither abstract names an ancestry: unknown, not "the paper does not say". Re-read
+if a full text opens. Not done, said to the lead: Novelli 2008 as its own study line on row 73 (a null in American
+Caucasians; the abstract has no figure for KL-VS alone).
+
 **Since the reset (07:30Z): the scout's sweep of 2026-12-14 is read**, both queue entries, c8cbfbb and the commit after
 it: Álvarez Sirvent 2026's published HLA allele paper (corpus/pmid-43119958.md, full text and workbook; rows 159, 38,
 135, 130 name it) and Lee 2026's APOE conference abstract (corpus/pmid-43137207.md; row 96 names it). No cell moved and

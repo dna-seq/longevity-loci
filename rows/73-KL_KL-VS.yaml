@@ -16,9 +16,11 @@ verdict_reason: >-
   samples: Invidia 2010 (1,089 Italians aged 19 to 109) found heterozygotes enriched among the elderly but not among
   centenarians; de Vries 2017 (Aberdeen Birth Cohort 1936) found heterozygotes with shorter survival, which its
   authors call unexpected. Three meta-analyses call KL-VS significant (Di Bona 2014 for healthy ageing, Revelas 2018
-  for survival to 85, Zhu 2019 for longevity), but none of their abstracts gives a pooled effect or a genetic model
-  (only the abstracts were read), and Zhu's "the F allele played a protective role" is a per-allele claim, not a
-  heterozygote advantage, so they are not counted as one agreeing result. Every large look is per-allele and flat:
+  for survival to 85, Zhu 2019 for longevity). Di Bona's and Zhu's abstracts give no pooled effect or genetic model
+  (only their abstracts were read), and Zhu's "the F allele played a protective role" is a per-allele claim.
+  Revelas's text, read 2026-12-14 from the accepted manuscript, pools three European-ancestry studies per allele (OR
+  1.18, 1.01 to 1.37, P 0.035), "driven by the present study" in its authors' words. None tests a heterozygote
+  advantage, so they are not counted as one agreeing result. Every large look is per-allele and flat:
   LifeGen G −0.0061 (P 0.24, n 638,891), Deelen's 90th percentile G +0.024 (P 0.37) and 99th +0.026 (P 0.53), FinnGen
   R11 death G with more deaths (P 0.53, a database line), Park 2025 G with more deaths (P 0.49, columns swapped), Zenin's
   healthspan G earlier (P 0.081 raw, 0.089 after genomic control). An additive test reads a heterozygote contrast only
@@ -55,8 +57,8 @@ verdict_reason: >-
   an age window are hypotheses). The outcome cells read the genotype claim, which the per-allele lines do not test:
   healthspan untested (Zenin is per-allele; read so, G's one-sided 0.045 after genomic control would be `−` by
   D28.3); lifespan 0, mixed, as 43's healthspan (D26.6): Arking 2005's Cox in 216 probands favours heterozygotes,
-  de Vries reports them shorter-lived; exceptional survival `+` on Arking 2002 alone (D29.19): Revelas gives no
-  direction, and Invidia's centenarians are null (its heterozygote enrichment is among the elderly, not the
+  de Vries reports them shorter-lived; exceptional survival `+` on Arking 2002 alone (D29.19): Revelas's pooled
+  odds ratio is per-allele and nominal, not the genotype claim, and Invidia's centenarians are null (its heterozygote enrichment is among the elderly, not the
   centenarians). PROTECT:BUFFERING, §4.2's own example: Belloy 2020 ties KL-VS heterozygosity to lower Alzheimer
   risk in APOE4 carriers (OR 0.75, P 7.4e-7), a protection conditional on another genotype; Shibata's UK Biobank
   null on cognition is named beside it.
@@ -167,13 +169,21 @@ studies:
     curator: claude-opus-5-5
   - rsid: rs9536314
     note: pmid-29890178
-    quote: q2
+    quote: q4
     phenotype_class: EXTREME_SURVIVAL_CC
     study_design: meta_analysis
-    population: published and two unpublished samples, survival to 85 or more (q1)
+    population: three pooled case-control studies of survival to 85 or more, all of European ancestry (Sydney centenarians against Hunter Community Study controls, Italians, American Caucasians; q3, q7)
+    ancestry: [EUR]
+    sample_size: 3087
+    sample_unit: individuals
+    n_cases: 1290
     stat_significance: nominal
-    direction: unknown
-    statistical_test: "Revelas 2018: KL-VS among five variants significant in meta-analyses of at least three studies of exceptional longevity (q1, q2). The abstract gives neither KL-VS's pooled OR, allele, direction nor genetic model; nominal is the least its 'significant' can mean"
+    effect_size: 1.18
+    effect_measure: OR
+    effect_unit: odds of survival to 85 or more, the KL-VS haplotype against the wild type, per allele
+    effect_allele: G
+    direction: protective
+    statistical_test: "Revelas 2018, read from the authors' accepted manuscript: KL-VS against the wild-type haplotype in three studies (Invidia 2010, Novelli 2008 and the authors' own Sydney centenarians; q3), allelic odds ratio, fixed effects (q5), 95 % CI 1.01-1.37, P 0.035 (q4): nominal, and by the authors' own words driven by their own sample (q6). A per-allele contrast, which cannot show the heterozygote advantage the discovery reports; G is the KL-VS allele at rs9536314. Ancestry EUR from three articles: the authors' cases European (q7), Invidia's Italians (pmid-19421891#q1), Novelli's American Caucasians (pmid-18034366#q1); the per-study table (Table S8) is unread."
     curator: claude-opus-5-5
   - rsid: rs9536314
     note: pmid-30633899
