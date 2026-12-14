@@ -72,17 +72,17 @@ variants:
         state: neutral
         conclusion: >-
           You carry two copies of the C version of this DNA position (about 25 in 100 people of European ancestry do).
-          It is the reference the other combinations are compared with. The position lies inside TERT, the gene for
-          the enzyme that rebuilds telomeres, the protective caps at the ends of chromosomes. Telomere length is a
-          marker whose reading only means something against your calendar age, which this report does not have, so
-          this result is not read here as good or bad.
+          Large studies link each copy of C with slightly longer telomeres in white blood cells. That is a tendency in
+          a marker whose reading only means something against your calendar age, which this report does not have, so
+          it is not read here as good or bad.
       - genotype: A/C
         state: neutral
         conclusion: >-
-          You carry one copy of the A version of this DNA position (about 50 in 100 people of European ancestry do).
-          Large studies link each copy of A with slightly shorter telomeres in white blood cells, a little under a
-          tenth of the usual spread between people. That is a tendency in a marker whose reading only means something
-          against your calendar age, which this report does not have, so it is not read here as good or bad.
+          You carry one copy each of the two versions of this DNA position, the most common combination (about 50 in
+          100 people of European ancestry). It is the reference the other combinations are compared with. The position
+          lies inside TERT, the gene for the enzyme that rebuilds telomeres, the protective caps at the ends of
+          chromosomes. Telomere length is a marker whose reading only means something against your calendar age, which
+          this report does not have, so this result is not read here as good or bad.
       - genotype: A/A
         state: neutral
         conclusion: >-
