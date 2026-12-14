@@ -36,6 +36,10 @@ verdict_reason: >-
   liver expression (NEK10's L2G 0.059), so the gene is the model's call, not settled. The protection is the absence
   of the risk allele: T shortens life and C is the common one. Age of action is unknown: Timmers 2020 excepts SLC4A7
   from the other loci's fading with parental age and gives no band of its own.
+  Genotypes: T is the minor allele at 44.5 % in Europeans, so C/T, the commonest genotype (about 49 in 100; C/C
+  31, T/T 20), is the reference (§6.2): C/C protective, T/T risk. C/C had been the reference, with C/T risk
+  (corrected 2026-12-14, issue 9 point 4: the states now follow §6.2 as rows 24 and 78 apply it; no tier, effect
+  or study cell moves).
 axes:
   tier: {value: B, cites: [pmid-32678081#q8, pmid-32678081#q6, pmid-32678081#q9, pmid-32678081#q10, pmid-37550455#q13, pmid-37550455#q2, pmid-37550455#q3, pmid-37550455#q5, pmid-30642433#q58, pmid-30729179#q38, pmid-31413261#q39, pmid-31413261#q40, db-ensembl-116#q92]}
   mechanism: {value: heart_vessels, cites: [pmid-32678081#q12, db-gwascatalog-2026.10.29#q143, db-gwascatalog-2026.10.29#q144, db-gwascatalog-2026.10.29#q145, db-gwascatalog-2026.10.29#q146, db-gwascatalog-2026.10.29#q147, db-gwascatalog-2026.10.29#q148, db-gwascatalog-2026.10.29#q149, db-gwascatalog-2026.10.29#q150, db-opentargets-26.09#q207, db-opentargets-26.09#q217, db-opentargets-26.09#q218, db-opentargets-26.09#q219, pmid-37550455#q13]}
@@ -61,22 +65,24 @@ variants:
     direction: protective
     genotypes:
       - genotype: C/C
+        state: protective
+        conclusion: >-
+          You carry two copies of the more common version of this DNA region (about 31 in 100 people of
+          European ancestry do). In very large European studies that combined healthspan, long life and other
+          measures of ageing, each copy went with slightly healthier ageing, and parents of carriers lived a
+          little longer. The same version goes with slightly lower blood pressure. It is a likely finding, not
+          a settled one: it has not yet been confirmed in a separate group of people. The effect is small and
+          it is a tendency, not destiny. A blood pressure reading your doctor can take shows your actual
+          level, which matters far more than this DNA result.
+      - genotype: C/T
         state: neutral
         conclusion: >-
-          You carry two copies of the more common version of this DNA region (about 31 in 100 people of European
-          ancestry do). It is the reference the other combinations are compared with. The region, on chromosome 3,
-          lies near the SLC4A7 gene and is linked to blood pressure. A blood pressure reading your doctor can take shows your actual level, which matters far more
-          than this DNA result. The finding comes from people of European ancestry; less is known elsewhere.
-      - genotype: C/T
-        state: risk
-        conclusion: >-
-          You carry one copy of a less common version of this DNA region (about 49 in 100 people of European
-          ancestry do, the most common combination). In very large European studies that combined healthspan,
-          long life and other measures of ageing, this version went with slightly less healthy ageing, and parents
-          of carriers lived a little less long. The same version goes with slightly higher blood pressure. It is a
-          likely finding, not a settled one: it has not yet been confirmed in a separate group of people. The
-          effect is small and it is a tendency, not destiny. A blood pressure reading your doctor can take shows
-          your actual level, which matters far more than this DNA result.
+          You carry one copy of each of the two common versions of this DNA region (about 49 in 100 people of
+          European ancestry do, the most common combination). It is the reference the other combinations are
+          compared with. The region, on chromosome 3, lies near the SLC4A7 gene and is linked to blood
+          pressure. A blood pressure reading your doctor can take shows your actual level, which matters far
+          more than this DNA result. The finding comes from people of European ancestry; less is known
+          elsewhere.
       - genotype: T/T
         state: risk
         conclusion: >-
