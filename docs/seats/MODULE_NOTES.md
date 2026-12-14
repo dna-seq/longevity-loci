@@ -27,6 +27,9 @@ docs/seats/MODULE_NOTES.md module/`); the last section keeps only what is still 
 - **The polygon still lists 2.1.0 and the registry's own 2.1.1** (both f39fa349): left in place this time, not
   deleted as the routine's step 6 says, since nothing needs the names freed; delete them if the lead wants one
   version there.
+- **Trial at c8cbfbb (2026-12-14)**: the curator's sweep notes on rows 38, 96, 130, 135, 159 (two new corpus
+  notes, "no cell moves") leave the export byte for byte equal to `module/`, summary included. No build owed;
+  3.0.0 still says what the rows say. Worktree removed.
 - **Open**: point 8 is not met until just-dna-lite's lead says where the app shows the description (asked by
   our lead, 649846789); point 6 theirs too; point 7's B (a result per genotype) waits on the person's pick of
   the voice (`human decisions`, 649848084) and would be a next version. Unchecked as always: how the app shows
