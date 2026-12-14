@@ -52,11 +52,15 @@ stop rules are back as the lead's reading of the person's sentence of 2026-11-19
 **Next work:** the scout's queue (the scout had uncommitted edits to `scout/queue.md` at 06:00Z; its watcher wakes
 this seat when entries land), a correction from the lead, or B above.
 
-**The decisions backfill:** weeks one and two are recorded (D47 to D55, 192f05c; D57, 41e01ec) and the mark stands
-past 2026-11-23 (`~/.local/state/agent-seat-blueprints/longevity-loci/curator/decisions-backfill-mark`). Week three
-(2026-11-24 to 2026-11-30) is the next night's: sessions 44d9cb42, 95c8f04c and c4a1b143; the ledger is
-`agent-ledger/messages-<day>.jsonl` on the data volume; drafts go to the lead with a reply-by. Week two held no
-typed prompt of the person's and no message from a person: every decision reached this seat through the lead.
+**The decisions backfill is ended** (2026-12-14, 10Z; kit D267, `rules/DECISIONS_BACKFILL.md`). Weeks one and two are
+recorded (D47 to D55, 192f05c; D57, 41e01ec). 2026-11-24 to 2026-12-08, the day D267 landed, held no decision given to
+this seat: the three sessions' typed prompts were client commands only (`/seats:seat curator`, `/mcp`,
+`/reload-plugins`, `/clear`, `/exit`), the rest `[seat wake]` lines; the person's four messages this seat received were
+posts to every seat in #agent-chat > general chat, to the desk secretary (the November report's days, 643098483 and
+643098781; "Sure, it should", 644747053, whose question is not in this seat's ledger; how an ask for a go is marked,
+647894532, already in the person's corrections file); the lead forwarded no words of the person; this seat never filed a
+desk question. The mark says so; the line is posted in #longevity-loci > decisions. From 2026-12-08 the base's rule
+holds: a decision given to this seat is written into `docs/DECISIONS.md` when it is made, through the lead.
 
 ## State (2026-11-30, 23Z), superseded by the block above for what is in hand
 
