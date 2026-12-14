@@ -285,8 +285,10 @@ History of the morning, superseded by Now where the two differ (the holds on the
 ## Waits on whom
 
 - **The person**:
-  - production publish: 2.1.0 is public since 2026-12-13 (HuggingFace, by just-dna-lite, 344eb274); 3.0.0 is
-    rehearsed only and waits on his word, through the lead;
+  - production publish: 2.1.0 is public since 2026-12-13 (HuggingFace, by just-dna-lite, 344eb274); 3.0.1 is
+    rehearsed only (3.0.0 superseded) and waits on his word, through the lead and pull request 43;
+  - whether an inferred reference-homozygous genotype gets a signed reading (`human decisions`, 649935353; the
+    lead's default is a later build);
   - closing the module (`close_module`);
   - a licence for `module_spec.yaml` (left out until they name one);
   - **APOE (desk #90)**: drop the ε-pair tables (haplotypes.csv, diplotypes.csv) and point to the published APOE
@@ -295,8 +297,10 @@ History of the morning, superseded by Now where the two differ (the holds on the
   - **how the app (just-dna-lite) shows the ε pairs and the 19 studies at rs429358/rs7412** (studies with no
     variants.csv row, kept in studies.parquet with no warning). Unchecked; this seat runs the app only on an ask.
     Say so in every rehearsal report.
-- **The lead**: the next batch's close, which triggers the next rebuild. No batch is open now (issue 9's closed
-  into 3.0.0); whether the registry changelog names the eight loci by name (649849552, unanswered; an amend, no version).
+- **The lead**: carrying 3.0.1 to pull request 43 (reported 2026-12-14 under 649957836, with two notes: 6 tier D
+  rows keep an `effect_unit` with no size; the changelog's '31 variants, 114 rows'). No batch is open; the next
+  close triggers the next rebuild. Unanswered and blocking nothing: whether the registry changelog names loci
+  by name (649849552).
 - **The registry**: both instances serve 0.38.3 on format 0.11.0 (2026-12-14; 0.36.0 on 0.10.0 before). Since v0.32 `curated` counts only a
   verified review by someone with no role on the namespace, so we cannot mark our own module curated. The polygon
   runs an automated upgrade that mints a patch version (Now, above).
