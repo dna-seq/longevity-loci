@@ -4425,3 +4425,316 @@ its Hap-Y lead rs4335021 to row 135's rs3135388, r² 0.20 (q1269); its Hap-B lea
 r² 0.07 (q1270), and to Timmers 2019's rs9275152 as the paper lists it, r² 0.49 (q1271). The pair calls for row 38's
 rs34967069 against rs35472547, rs9469112 and rs9275152, and for rs9469112 against rs1049053, came back with no record
 (`fetch-supp`: no_text), so those are unknown, not zero. For rows 135 and 38.
+
+## Reading 2026-12-14, record
+
+> [q1272] population_genotypes[46] frequency 0.453280318091451 population 1000GENOMES:phase_3:EUR genotype A|C count 228
+
+> [q1273] population_genotypes[44] frequency 0.41351888667992 count 208 genotype A|A population 1000GENOMES:phase_3:EUR
+
+> [q1274] population_genotypes[45] frequency 0.133200795228628 genotype C|C population 1000GENOMES:phase_3:EUR count 67
+
+> [q1275] population_genotypes[41] genotype T|T frequency 0.439363817097416 count 221 population 1000GENOMES:phase_3:EUR
+
+> [q1276] population_genotypes[40] population 1000GENOMES:phase_3:EUR count 210 frequency 0.417495029821074 genotype C|T
+
+> [q1277] population_genotypes[39] frequency 0.143141153081511 population 1000GENOMES:phase_3:EUR count 72 genotype C|C
+
+> [q1278] population_genotypes[39] count 243 genotype A|G population 1000GENOMES:phase_3:EUR frequency 0.483101391650099
+
+> [q1279] population_genotypes[40] count 188 genotype A|A population 1000GENOMES:phase_3:EUR frequency 0.37375745526839
+
+> [q1280] population_genotypes[38] frequency 0.143141153081511 population 1000GENOMES:phase_3:EUR genotype G|G count 72
+
+> [q1281] population_genotypes[33] genotype C|C count 232 frequency 0.46031746031746 population 1000GENOMES:phase_3:EAS
+
+> [q1282] population_genotypes[35] frequency 0.430555555555556 population 1000GENOMES:phase_3:EAS genotype C|T count 217
+
+> [q1283] population_genotypes[34] genotype T|T count 55 population 1000GENOMES:phase_3:EAS frequency 0.109126984126984
+
+> [q1284] population_genotypes[39] frequency 0.47117296222664 population 1000GENOMES:phase_3:EUR count 237 genotype C|T
+
+> [q1285] population_genotypes[41] frequency 0.363817097415507 population 1000GENOMES:phase_3:EUR genotype C|C count 183
+
+> [q1286] population_genotypes[40] count 83 genotype T|T population 1000GENOMES:phase_3:EUR frequency 0.165009940357853
+
+> [q1287] population_genotypes[36] count 257 genotype C|T frequency 0.510934393638171 population 1000GENOMES:phase_3:EUR
+
+> [q1288] population_genotypes[38] count 147 frequency 0.292246520874752 genotype C|C population 1000GENOMES:phase_3:EUR
+
+> [q1289] population_genotypes[37] population 1000GENOMES:phase_3:EUR count 99 frequency 0.196819085487078 genotype T|T
+
+> [q1290] population_genotypes[41] frequency 0.518886679920477 population 1000GENOMES:phase_3:EUR genotype A|G count 261
+
+> [q1291] population_genotypes[40] frequency 0.266401590457256 population 1000GENOMES:phase_3:EUR count 134 genotype G|G
+
+> [q1292] population_genotypes[39] count 108 genotype A|A population 1000GENOMES:phase_3:EUR frequency 0.214711729622266
+
+> [q1293] population_genotypes[39] population 1000GENOMES:phase_3:EUR count 230 genotype A|C frequency 0.457256461232604
+
+> [q1294] population_genotypes[40] frequency 0.306163021868787 genotype C|C count 154 population 1000GENOMES:phase_3:EUR
+
+> [q1295] population_genotypes[41] genotype A|A frequency 0.236580516898608 population 1000GENOMES:phase_3:EUR count 119
+
+> [q1296] population_genotypes[40] count 219 frequency 0.435387673956262 population 1000GENOMES:phase_3:EUR genotype C|T
+
+> [q1297] population_genotypes[41] population 1000GENOMES:phase_3:EUR frequency 0.393638170974155 count 198 genotype C|C
+
+> [q1298] population_genotypes[39] genotype T|T population 1000GENOMES:phase_3:EUR count 86 frequency 0.170974155069582
+
+> [q1299] population_genotypes[39] genotype A|G frequency 0.497017892644135 count 250 population 1000GENOMES:phase_3:EUR
+
+> [q1300] population_genotypes[41] genotype A|A count 149 frequency 0.296222664015905 population 1000GENOMES:phase_3:EUR
+
+> [q1301] population_genotypes[40] genotype G|G frequency 0.20675944333996 count 104 population 1000GENOMES:phase_3:EUR
+
+> [q1302] population_genotypes[35] count 252 frequency 0.500994035785288 population 1000GENOMES:phase_3:EUR genotype A|T
+
+> [q1303] population_genotypes[37] genotype T|T population 1000GENOMES:phase_3:EUR count 193 frequency 0.383697813121272
+
+> [q1304] population_genotypes[36] genotype A|A frequency 0.115308151093439 count 58 population 1000GENOMES:phase_3:EUR
+
+> [q1305] population_genotypes[39] genotype C|C count 254 frequency 0.504970178926441 population 1000GENOMES:phase_3:EUR
+
+> [q1306] population_genotypes[38] frequency 0.409542743538767 count 206 genotype A|C population 1000GENOMES:phase_3:EUR
+
+> [q1307] population_genotypes[40] genotype A|A count 43 frequency 0.0854870775347912 population 1000GENOMES:phase_3:EUR
+
+> [q1308] population_genotypes[39] genotype C|T count 223 population 1000GENOMES:phase_3:EUR frequency 0.443339960238569
+
+> [q1309] population_genotypes[40] genotype C|C count 215 population 1000GENOMES:phase_3:EUR frequency 0.427435387673956
+
+> [q1310] population_genotypes[41] genotype T|T count 65 population 1000GENOMES:phase_3:EUR frequency 0.129224652087475
+
+> [q1311] population_genotypes[44] genotype T|T frequency 0.495029821073559 count 249 population 1000GENOMES:phase_3:EUR
+
+> [q1312] population_genotypes[45] population 1000GENOMES:phase_3:EUR genotype C|T frequency 0.399602385685885 count 201
+
+> [q1313] population_genotypes[43] count 53 frequency 0.105367793240557 genotype C|C population 1000GENOMES:phase_3:EUR
+
+> [q1314] population_genotypes[40] count 221 genotype C|C population 1000GENOMES:phase_3:EUR frequency 0.439363817097416
+
+> [q1315] population_genotypes[41] frequency 0.42544731610338 population 1000GENOMES:phase_3:EUR genotype C|T count 214
+
+> [q1316] population_genotypes[39] population 1000GENOMES:phase_3:EUR frequency 0.135188866799205 count 68 genotype T|T
+
+> [q1317] population_genotypes[39] frequency 0.481113320079523 population 1000GENOMES:phase_3:EUR genotype C|C count 242
+
+> [q1318] population_genotypes[40] genotype A|C count 206 frequency 0.409542743538767 population 1000GENOMES:phase_3:EUR
+
+> [q1319] population_genotypes[41] population 1000GENOMES:phase_3:EUR frequency 0.10934393638171 count 55 genotype A|A
+
+> [q1320] population_genotypes[41] frequency 0.469184890656064 genotype G|T population 1000GENOMES:phase_3:EUR count 236
+
+> [q1321] population_genotypes[40] count 167 genotype T|T population 1000GENOMES:phase_3:EUR frequency 0.332007952286282
+
+> [q1322] population_genotypes[39] count 100 population 1000GENOMES:phase_3:EUR genotype G|G frequency 0.198807157057654
+
+> [q1323] population_genotypes[32] population 1000GENOMES:phase_3:EUR frequency 0.453280318091451 genotype A|G count 228
+
+> [q1324] population_genotypes[31] count 202 genotype A|A frequency 0.401590457256461 population 1000GENOMES:phase_3:EUR
+
+> [q1325] population_genotypes[33] genotype G|G count 73 population 1000GENOMES:phase_3:EUR frequency 0.145129224652087
+
+> [q1326] population_genotypes[36] count 248 genotype A|G population 1000GENOMES:phase_3:EUR frequency 0.493041749502982
+
+> [q1327] population_genotypes[35] population 1000GENOMES:phase_3:EUR frequency 0.36779324055666 count 185 genotype G|G
+
+> [q1328] population_genotypes[37] frequency 0.139165009940358 population 1000GENOMES:phase_3:EUR genotype A|A count 70
+
+> [q1329] population_genotypes[36] genotype G|T frequency 0.518886679920477 count 261 population 1000GENOMES:phase_3:EUR
+
+> [q1330] population_genotypes[35] count 132 frequency 0.262425447316103 population 1000GENOMES:phase_3:EUR genotype G|G
+
+> [q1331] population_genotypes[37] count 110 frequency 0.218687872763419 population 1000GENOMES:phase_3:EUR genotype T|T
+
+> [q1332] population_genotypes[38] frequency 0.485089463220676 count 244 population 1000GENOMES:phase_3:EUR genotype C|G
+
+> [q1333] population_genotypes[37] genotype G|G population 1000GENOMES:phase_3:EUR count 131 frequency 0.260437375745527
+
+> [q1334] population_genotypes[39] count 128 population 1000GENOMES:phase_3:EUR genotype C|C frequency 0.254473161033797
+
+> [q1335] population_genotypes[38] frequency 0.481113320079523 count 242 genotype T|T population 1000GENOMES:phase_3:EUR
+
+> [q1336] population_genotypes[36] count 203 genotype C|T population 1000GENOMES:phase_3:EUR frequency 0.403578528827038
+
+> [q1337] population_genotypes[37] frequency 0.115308151093439 count 58 population 1000GENOMES:phase_3:EUR genotype C|C
+
+> [q1338] population_genotypes[40] population 1000GENOMES:phase_3:EUR genotype A|G frequency 0.487077534791252 count 245
+
+> [q1339] population_genotypes[38] population 1000GENOMES:phase_3:EUR genotype G|G frequency 0.3220675944334 count 162
+
+> [q1340] population_genotypes[39] genotype A|A population 1000GENOMES:phase_3:EUR frequency 0.190854870775348 count 96
+
+> [q1341] population_genotypes[31] population 1000GENOMES:phase_3:EUR frequency 0.497017892644135 count 250 genotype C|T
+
+> [q1342] population_genotypes[30] population 1000GENOMES:phase_3:EUR frequency 0.312127236580517 genotype C|C count 157
+
+> [q1343] population_genotypes[32] frequency 0.190854870775348 population 1000GENOMES:phase_3:EUR count 96 genotype T|T
+
+> [q1344] population_genotypes[41] count 243 genotype T|T population 1000GENOMES:phase_3:EUR frequency 0.483101391650099
+
+> [q1345] population_genotypes[39] frequency 0.439363817097416 population 1000GENOMES:phase_3:EUR genotype C|T count 221
+
+> [q1346] population_genotypes[40] count 39 population 1000GENOMES:phase_3:EUR frequency 0.0775347912524851 genotype C|C
+
+> [q1347] population_genotypes[40] count 247 genotype A|T population 1000GENOMES:phase_3:EUR frequency 0.491053677932406
+
+> [q1348] population_genotypes[41] frequency 0.25844930417495 population 1000GENOMES:phase_3:EUR genotype T|T count 130
+
+> [q1349] population_genotypes[39] genotype A|A count 126 frequency 0.250497017892644 population 1000GENOMES:phase_3:EUR
+
+> [q1350] population_genotypes[40] genotype C|T population 1000GENOMES:phase_3:EUR count 241 frequency 0.479125248508946
+
+> [q1351] population_genotypes[39] genotype T|T population 1000GENOMES:phase_3:EUR frequency 0.369781312127237 count 186
+
+> [q1352] population_genotypes[41] count 76 frequency 0.151093439363817 population 1000GENOMES:phase_3:EUR genotype C|C
+
+> [q1353] population_genotypes[46] population 1000GENOMES:phase_3:EUR genotype G|T count 234 frequency 0.465208747514911
+
+> [q1354] population_genotypes[44] population 1000GENOMES:phase_3:EUR frequency 0.296222664015905 count 149 genotype G|G
+
+> [q1355] population_genotypes[45] genotype T|T count 120 frequency 0.238568588469185 population 1000GENOMES:phase_3:EUR
+
+> [q1356] population_genotypes[41] genotype A|C count 258 population 1000GENOMES:phase_3:EUR frequency 0.512922465208748
+
+> [q1357] population_genotypes[39] genotype A|A count 130 population 1000GENOMES:phase_3:EUR frequency 0.25844930417495
+
+> [q1358] population_genotypes[40] genotype C|C count 115 population 1000GENOMES:phase_3:EUR frequency 0.228628230616302
+
+> [q1359] population_genotypes[36] count 209 population 1000GENOMES:phase_3:EUR genotype C|T frequency 0.415506958250497
+
+> [q1360] population_genotypes[35] population 1000GENOMES:phase_3:EUR genotype T|T frequency 0.359840954274354 count 181
+
+> [q1361] population_genotypes[37] count 113 population 1000GENOMES:phase_3:EUR genotype C|C frequency 0.224652087475149
+
+> [q1362] population_genotypes[41] population 1000GENOMES:phase_3:EUR frequency 0.500994035785288 count 252 genotype C|C
+
+> [q1363] population_genotypes[40] population 1000GENOMES:phase_3:EUR frequency 0.41351888667992 count 208 genotype A|C
+
+> [q1364] population_genotypes[39] genotype A|A count 43 frequency 0.0854870775347912 population 1000GENOMES:phase_3:EUR
+
+> [q1365] population_genotypes[37] genotype T|T count 254 frequency 0.504970178926441 population 1000GENOMES:phase_3:EUR
+
+> [q1366] population_genotypes[36] genotype C|T frequency 0.417495029821074 count 210 population 1000GENOMES:phase_3:EUR
+
+> [q1367] population_genotypes[35] population 1000GENOMES:phase_3:EUR count 39 frequency 0.0775347912524851 genotype C|C
+
+> [q1368] population_genotypes[40] frequency 0.524850894632207 population 1000GENOMES:phase_3:EUR genotype A|G count 264
+
+> [q1369] population_genotypes[39] genotype G|G count 120 frequency 0.238568588469185 population 1000GENOMES:phase_3:EUR
+
+> [q1370] population_genotypes[41] genotype A|A count 119 frequency 0.236580516898608 population 1000GENOMES:phase_3:EUR
+
+> [q1371] population_genotypes[37] population 1000GENOMES:phase_3:EUR genotype T|T frequency 0.646123260437376 count 325
+
+> [q1372] population_genotypes[39] genotype C|T frequency 0.214711729622266 count 108 population 1000GENOMES:phase_3:EUR
+
+> [q1373] population_genotypes[38] genotype C|C count 70 frequency 0.139165009940358 population 1000GENOMES:phase_3:EUR
+
+> [q1374] population_genotypes[38] population 1000GENOMES:phase_3:EAS genotype A|A frequency 0.738095238095238 count 372
+
+> [q1375] population_genotypes[39] count 122 frequency 0.242063492063492 genotype A|G population 1000GENOMES:phase_3:EAS
+
+> [q1376] population_genotypes[37] population 1000GENOMES:phase_3:EAS genotype G|G count 10 frequency 0.0198412698412698
+
+> [q1377] population_genotypes[45] population 1000GENOMES:phase_3:EUR genotype A|G frequency 0.481113320079523 count 242
+
+> [q1378] population_genotypes[43] count 190 frequency 0.377733598409543 genotype G|G population 1000GENOMES:phase_3:EUR
+
+> [q1379] population_genotypes[44] population 1000GENOMES:phase_3:EUR count 71 frequency 0.141153081510934 genotype A|A
+
+> [q1380] population_genotypes[39] frequency 0.510934393638171 count 257 population 1000GENOMES:phase_3:EUR genotype G|G
+
+> [q1381] population_genotypes[40] frequency 0.345924453280318 count 174 population 1000GENOMES:phase_3:EUR genotype A|G
+
+> [q1382] population_genotypes[41] population 1000GENOMES:phase_3:EUR genotype A|A count 72 frequency 0.143141153081511
+
+> [q1383] population_genotypes[39] genotype C|T count 243 population 1000GENOMES:phase_3:EUR frequency 0.483101391650099
+
+> [q1384] population_genotypes[38] genotype T|T frequency 0.260437375745527 population 1000GENOMES:phase_3:EUR count 131
+
+> [q1385] population_genotypes[40] genotype C|C frequency 0.256461232604374 count 129 population 1000GENOMES:phase_3:EUR
+
+> [q1386] population_genotypes[37] count 244 genotype T|T population 1000GENOMES:phase_3:EUR frequency 0.485089463220676
+
+> [q1387] population_genotypes[38] genotype C|T count 211 frequency 0.41948310139165 population 1000GENOMES:phase_3:EUR
+
+> [q1388] population_genotypes[36] count 48 genotype C|C frequency 0.095427435387674 population 1000GENOMES:phase_3:EUR
+
+> [q1389] population_genotypes[36] frequency 0.52882703777336 genotype A|A count 266 population 1000GENOMES:phase_3:EUR
+
+> [q1390] population_genotypes[38] population 1000GENOMES:phase_3:EUR genotype A|G frequency 0.379721669980119 count 191
+
+> [q1391] population_genotypes[37] count 46 frequency 0.0914512922465209 genotype G|G population 1000GENOMES:phase_3:EUR
+
+> [q1392] population_genotypes[40] population 1000GENOMES:phase_3:EUR frequency 0.473161033797217 genotype C|C count 238
+
+> [q1393] population_genotypes[39] population 1000GENOMES:phase_3:EUR frequency 0.41948310139165 genotype C|T count 211
+
+> [q1394] population_genotypes[41] frequency 0.107355864811133 population 1000GENOMES:phase_3:EUR count 54 genotype T|T
+
+> [q1395] population_genotypes[40] frequency 0.493041749502982 count 248 population 1000GENOMES:phase_3:EUR genotype C|T
+
+> [q1396] population_genotypes[39] frequency 0.326043737574553 genotype C|C population 1000GENOMES:phase_3:EUR count 164
+
+> [q1397] population_genotypes[41] frequency 0.180914512922465 count 91 genotype T|T population 1000GENOMES:phase_3:EUR
+
+> [q1398] population_genotypes[5] count 309 frequency 0.467473524962179 genotype G|T population 1000GENOMES:phase_3:AFR
+
+> [q1399] population_genotypes[4] count 245 frequency 0.370650529500756 genotype T|T population 1000GENOMES:phase_3:AFR
+
+> [q1400] population_genotypes[3] count 107 frequency 0.161875945537065 genotype G|G population 1000GENOMES:phase_3:AFR
+
+> [q1401] population_genotypes[37] count 245 genotype G|T frequency 0.487077534791252 population 1000GENOMES:phase_3:EUR
+
+> [q1402] population_genotypes[39] population 1000GENOMES:phase_3:EUR frequency 0.312127236580517 genotype T|T count 157
+
+> [q1403] population_genotypes[38] count 101 genotype G|G frequency 0.200795228628231 population 1000GENOMES:phase_3:EUR
+
+Observed genotype counts in 1000 Genomes phase 3, from each variant's record with `population_genotypes=1` (issue 10, point 1: the reference genotype is read from observed counts, not from Hardy-Weinberg shares of an allele frequency). A phased genotype `A|G` is written A/G.
+
+rs2228145 (row 8, `popgeno-rs2228145.json`), Europeans, 503 people: A/C 228 (q1272), A/A 208 (q1273), C/C 67 (q1274).
+rs2758603 (row 9, `popgeno-rs2758603.json`), Europeans, 503 people: T/T 221 (q1275), C/T 210 (q1276), C/C 72 (q1277).
+rs980183 (row 14, `popgeno-rs980183.json`), Europeans, 503 people: A/G 243 (q1278), A/A 188 (q1279), G/G 72 (q1280).
+rs1043943 (row 18, `popgeno-rs1043943.json`), East Asians, 504 people: C/C 232 (q1281), C/T 217 (q1282), T/T 55 (q1283).
+rs1043943 (row 18, `popgeno-rs1043943.json`), Europeans, 503 people: C/T 237 (q1284), C/C 183 (q1285), T/T 83 (q1286).
+rs2643826 (row 20, `popgeno-rs2643826.json`), Europeans, 503 people: C/T 257 (q1287), C/C 147 (q1288), T/T 99 (q1289).
+rs9872864 (row 21, `popgeno-rs9872864.json`), Europeans, 503 people: A/G 261 (q1290), G/G 134 (q1291), A/A 108 (q1292).
+rs472103 (row 24, `popgeno-rs472103.json`), Europeans, 503 people: A/C 230 (q1293), C/C 154 (q1294), A/A 119 (q1295).
+rs61348208 (row 25, `popgeno-rs61348208.json`), Europeans, 503 people: C/T 219 (q1296), C/C 198 (q1297), T/T 86 (q1298).
+rs17499404 (row 27, `popgeno-rs17499404.json`), Europeans, 503 people: A/G 250 (q1299), A/A 149 (q1300), G/G 104 (q1301).
+rs36072649 (row 29, `popgeno-rs36072649.json`), Europeans, 503 people: A/T 252 (q1302), T/T 193 (q1303), A/A 58 (q1304).
+rs649357 (row 31, `popgeno-rs649357.json`), Europeans, 503 people: C/C 254 (q1305), A/C 206 (q1306), A/A 43 (q1307).
+rs2149954 (row 33, `popgeno-rs2149954.json`), Europeans, 503 people: C/T 223 (q1308), C/C 215 (q1309), T/T 65 (q1310).
+rs6902687 (row 36, `popgeno-rs6902687.json`), Europeans, 503 people: T/T 249 (q1311), C/T 201 (q1312), C/C 53 (q1313).
+rs7742789 (row 40, `popgeno-rs7742789.json`), Europeans, 503 people: C/C 221 (q1314), C/T 214 (q1315), T/T 68 (q1316).
+rs1627804 (row 42, `popgeno-rs1627804.json`), Europeans, 503 people: C/C 242 (q1317), A/C 206 (q1318), A/A 55 (q1319).
+rs2802292 (row 43, `popgeno-rs2802292.json`), Europeans, 503 people: G/T 236 (q1320), T/T 167 (q1321), G/G 100 (q1322).
+rs12705966 (row 50, `popgeno-rs12705966.json`), Europeans, 503 people: A/G 228 (q1323), A/A 202 (q1324), G/G 73 (q1325).
+rs56179563 (row 51, `popgeno-rs56179563.json`), Europeans, 503 people: A/G 248 (q1326), G/G 185 (q1327), A/A 70 (q1328).
+rs11783562 (row 54, `popgeno-rs11783562.json`), Europeans, 503 people: G/T 261 (q1329), G/G 132 (q1330), T/T 110 (q1331).
+rs1556516 (row 57, `popgeno-rs1556516.json`), Europeans, 503 people: C/G 244 (q1332), G/G 131 (q1333), C/C 128 (q1334).
+rs35198068 (row 63, `popgeno-rs35198068.json`), Europeans, 503 people: T/T 242 (q1335), C/T 203 (q1336), C/C 58 (q1337).
+rs4755737 (row 65, `popgeno-rs4755737.json`), Europeans, 503 people: A/G 245 (q1338), G/G 162 (q1339), A/A 96 (q1340).
+rs11065979 (row 71, `popgeno-rs11065979.json`), Europeans, 503 people: C/T 250 (q1341), C/C 157 (q1342), T/T 96 (q1343).
+rs61978928 (row 76, `popgeno-rs61978928.json`), Europeans, 503 people: T/T 243 (q1344), C/T 221 (q1345), C/C 39 (q1346).
+rs28455998 (row 78, `popgeno-rs28455998.json`), Europeans, 503 people: A/T 247 (q1347), T/T 130 (q1348), A/A 126 (q1349).
+rs8042849 (row 80, `popgeno-rs8042849.json`), Europeans, 503 people: C/T 241 (q1350), T/T 186 (q1351), C/C 76 (q1352).
+rs6224 (row 81, `popgeno-rs6224.json`), Europeans, 503 people: G/T 234 (q1353), G/G 149 (q1354), T/T 120 (q1355).
+rs4783780 (row 82, `popgeno-rs4783780.json`), Europeans, 503 people: A/C 258 (q1356), A/A 130 (q1357), C/C 115 (q1358).
+rs1421085 (row 83, `popgeno-rs1421085.json`), Europeans, 503 people: C/T 209 (q1359), T/T 181 (q1360), C/C 113 (q1361).
+rs3764261 (row 84, `popgeno-rs3764261.json`), Europeans, 503 people: C/C 252 (q1362), A/C 208 (q1363), A/A 43 (q1364).
+rs940088 (row 88, `popgeno-rs940088.json`), Europeans, 503 people: T/T 254 (q1365), C/T 210 (q1366), C/C 39 (q1367).
+rs12461964 (row 95, `popgeno-rs12461964.json`), Europeans, 503 people: A/G 264 (q1368), G/G 120 (q1369), A/A 119 (q1370).
+rs1049053 (row 103, `popgeno-rs1049053.json`), Europeans, 503 people: T/T 325 (q1371), C/T 108 (q1372), C/C 70 (q1373).
+rs13963 (row 116, `popgeno-rs13963.json`), East Asians, 504 people: A/A 372 (q1374), A/G 122 (q1375), G/G 10 (q1376).
+rs13963 (row 116, `popgeno-rs13963.json`), Europeans, 503 people: A/G 242 (q1377), G/G 190 (q1378), A/A 71 (q1379).
+rs9275160 (row 159, `popgeno-rs9275160.json`), Europeans, 503 people: G/G 257 (q1380), A/G 174 (q1381), A/A 72 (q1382).
+rs13141210 (row 162, `popgeno-rs13141210.json`), Europeans, 503 people: C/T 243 (q1383), T/T 131 (q1384), C/C 129 (q1385).
+rs16843603 (row 163, `popgeno-rs16843603.json`), Europeans, 503 people: T/T 244 (q1386), C/T 211 (q1387), C/C 48 (q1388).
+rs3131621 (row 165, `popgeno-rs3131621.json`), Europeans, 503 people: A/A 266 (q1389), A/G 191 (q1390), G/G 46 (q1391).
+rs15285 (row 166, `popgeno-rs15285.json`), Europeans, 503 people: C/C 238 (q1392), C/T 211 (q1393), T/T 54 (q1394).
+rs4426183 (row 171, `popgeno-rs4426183.json`), Europeans, 503 people: C/T 248 (q1395), C/C 164 (q1396), T/T 91 (q1397).
+rs10198124 (row 174, `popgeno-rs10198124.json`), Africans, 661 people: G/T 309 (q1398), T/T 245 (q1399), G/G 107 (q1400).
+rs10198124 (row 174, `popgeno-rs10198124.json`), Europeans, 503 people: G/T 245 (q1401), T/T 157 (q1402), G/G 101 (q1403).

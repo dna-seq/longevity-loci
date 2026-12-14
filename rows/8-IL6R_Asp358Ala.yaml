@@ -46,6 +46,12 @@ verdict_reason: >-
   Biobank meta P is below 2.5e-3 (pmid-31484785#q6); its UK Biobank arm alone is P 0.019 and 0.044, above that cut,
   so the pass was close to guaranteed by the filter: named, not counted. Table 8's fathers' line (born 1886-1918,
   genomic-control P 0.0017), filtered on the AncestryDNA arm's own P, still counts, so nothing moves.
+  Reference genotype (issue 10, 2026-12-14; the lead's rule, its reading of §6.2, not the maintainer's words: the
+  commonest observed genotype in the panel that matches the study's population, among comparable panels the one
+  with more people called): gnomAD v4's non-Finnish Europeans, 586,092 people called (genomes and exomes
+  together): A/C 280,350, A/A 210,116, C/C 95,626 (derived from the allele and homozygote counts, db-gnomad-4 q31
+  and q32); 1000 Genomes phase 3 Europeans, 503 people: A/C 228, A/A 208, C/C 67 (db-ensembl-116 q1272 to q1274).
+  Both name A/C, the row's reference.
 axes:
   tier: {value: C, cites: [pmid-31484785#q6, pmid-30642433#q35, pmid-30642433#q43, db-ensembl-116#q37, pmid-31552141#q2, pmid-31552141#q6, pmid-31552141#q7, pmid-31484785#q25, pmid-31484785#q26, pmid-30729179#q19, pmid-29227965#q20, pmid-31552141#q1, pmid-31552141#q3, pmid-31552141#q4, pmid-31552141#q5, pmid-40674461#q2]}
   mechanism: {value: immune_inflammation, cites: [pmid-39579785#q1, pmid-22421340#q3, pmid-31552141#q1, db-gwascatalog-2026.10.29#q35, db-gwascatalog-2026.10.29#q38, db-gwascatalog-2026.10.29#q40]}
@@ -55,7 +61,7 @@ axes:
   outcome: {healthspan: "+", lifespan: "+", exceptional_survival: untested,
             cites: [pmid-30729179#q19, pmid-30642433#q35, pmid-31484785#q25, pmid-31484785#q26, pmid-40674461#q2]}
   actionability: {label: descriptive, cites: [pmid-22421340#q3]}
-  context: {values: [eur_only_evidence], cites: [pmid-30642433#q35, pmid-31484785#q25, pmid-30729179#q19]}
+  context: {values: [eur_only_evidence], cites: [pmid-30642433#q35, pmid-31484785#q25, pmid-30729179#q19, db-gnomad-4#q31, db-gnomad-4#q32, db-ensembl-116#q1272, db-ensembl-116#q1273, db-ensembl-116#q1274]}
 flags:
   - {token: "PROTECT:PRESENCE", cites: [pmid-30642433#q35, db-ensembl-116#q16, db-opentargets-26.09#q68]}
   - {token: "causal:C4", cites: [db-opentargets-26.09#q69, db-opentargets-26.09#q70, db-opentargets-26.09#q72]}
@@ -77,7 +83,7 @@ variants:
       - genotype: A/A
         state: risk
         conclusion: >-
-          You carry two copies of the more common version of this DNA change, in the IL6R gene (about 41 in 100
+          You carry two copies of the more common version of this DNA change, in the IL6R gene (about 36 in 100
           people of European ancestry do). IL6R makes the receptor for interleukin-6, a signal that drives
           inflammation, and this version keeps that signal at its usual strength. Compared with people who carry
           one copy of the other version, it went in large studies with slightly higher rates of rheumatoid
@@ -88,13 +94,13 @@ variants:
         state: neutral
         conclusion: >-
           You carry one copy of each version of this DNA change, in the IL6R gene, the most common combination
-          (about 46 in 100 people of European ancestry). IL6R makes the receptor for interleukin-6, a signal that
+          (about 48 in 100 people of European ancestry). IL6R makes the receptor for interleukin-6, a signal that
           drives inflammation. This is the reference the other combinations are compared with. The finding comes
           mostly from people of European ancestry; less is known elsewhere.
       - genotype: C/C
         state: protective
         conclusion: >-
-          You carry two copies of a version of the IL6R gene (about 13 in 100 people of European ancestry do) that
+          You carry two copies of a version of the IL6R gene (about 16 in 100 people of European ancestry do) that
           dampens interleukin-6, an inflammation signal. In large studies each copy went with slightly lower rates
           of rheumatoid arthritis and heart disease, and, weakly, with parents who lived a little longer. The same
           version goes with somewhat more eczema, hay fever and asthma. This is early evidence, not a settled

@@ -40,6 +40,12 @@ verdict_reason: >-
   colocalise with the set (H4 ≥ 0.8); the set has no locus-to-gene rows, so not E1; no rival gene colocalises (D24).
   A/G, about half of Europeans, is the reference (§6.2); A/A protective, G/G risk. No PROTECT token: A is at 0.51,
   neither the common non-risk allele nor a rare protective one. Age of action unknown. The evidence is European.
+  Reference genotype (issue 10, 2026-12-14; the lead's rule, its reading of §6.2, not the maintainer's words: the
+  commonest observed genotype in the panel that matches the study's population, among comparable panels the one
+  with more people called): gnomAD v4's non-Finnish Europeans, 33,934 people called (genomes): A/G 16,962, A/A
+  8,710, G/G 8,262 (derived from the allele and homozygote counts, db-gnomad-4 q68); 1000 Genomes phase 3
+  Europeans, 503 people: A/G 264, G/G 120, A/A 119 (db-ensembl-116 q1368 to q1370). Both name A/G, the row's
+  reference.
 axes:
   tier: {value: B, cites: [pmid-29227965#q83, pmid-29227965#q84, pmid-29227965#q85, pmid-29227965#q86, pmid-29227965#q87, pmid-29227965#q45, db-gwascatalog-2026.10.29#q494, pmid-30642433#q350, pmid-31413261#q234, pmid-31413261#q235, pmid-31413261#q82, pmid-30642433#q90, pmid-30642433#q92, db-finngen-r11#q70, pmid-30642433#q350, pmid-31484785#q142, pmid-31484785#q143, db-ensembl-116#q699, pmid-30642433#q349, pmid-40021682#q98, pmid-40021682#q32]}
   mechanism: {value: general_ageing, cites: [db-opentargets-26.09#q1077, db-opentargets-26.09#q1081, db-opentargets-26.09#q1082, db-opentargets-26.09#q1083, db-opentargets-26.09#q1084, db-opentargets-26.09#q1085, db-opentargets-26.09#q1086, db-opentargets-26.09#q1087, db-opentargets-26.09#q1088, db-opentargets-26.09#q1089, db-opentargets-26.09#q1090, db-gwascatalog-2026.10.29#q519, db-gwascatalog-2026.10.29#q520, db-gwascatalog-2026.10.29#q521, db-gwascatalog-2026.10.29#q532, db-gwascatalog-2026.10.29#q533]}
@@ -48,7 +54,7 @@ axes:
   outcome: {healthspan: "0", lifespan: "+", exceptional_survival: "0",
             cites: [pmid-29227965#q83, pmid-29227965#q84, pmid-30642433#q349, pmid-29227965#q87, pmid-31413261#q234, pmid-31413261#q235, pmid-30729179#q130]}
   actionability: {label: descriptive, cites: [db-opentargets-26.09#q1087, db-opentargets-26.09#q1088, db-gwascatalog-2026.10.29#q521, db-gwascatalog-2026.10.29#q532, db-gwascatalog-2026.10.29#q533]}
-  context: {values: ["sex_specific:m", eur_only_evidence], cites: [pmid-29227965#q84, pmid-29227965#q85, pmid-29227965#q83]}
+  context: {values: ["sex_specific:m", eur_only_evidence], cites: [pmid-29227965#q84, pmid-29227965#q85, pmid-29227965#q83, db-gnomad-4#q68, db-ensembl-116#q1368, db-ensembl-116#q1369, db-ensembl-116#q1370]}
 flags:
   - {token: "causal:C1", cites: [db-opentargets-26.09#q1077, db-opentargets-26.09#q1078, db-opentargets-26.09#q1079]}
   - {token: "effector:E2", cites: [db-opentargets-26.09#q1093, db-opentargets-26.09#q1094, db-opentargets-26.09#q1095]}

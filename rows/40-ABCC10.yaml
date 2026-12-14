@@ -50,6 +50,12 @@ verdict_reason: >-
   sample read here (LifeGen, Deelen, FinnGen, CEU: T 0.29 to 0.32); 1000 Genomes EUR's pooled 0.35 alone would put
   C/T first, by 45 to 43. PROTECT:ABSENCE_OF_RISK: C is the common allele at a heart and kidney disease locus, and T
   the risk version. Age of action is unknown: no cached source gives this locus's own age bands.
+  Reference genotype (issue 10, 2026-12-14; the lead's rule, its reading of §6.2, not the maintainer's words: the
+  commonest observed genotype in the panel that matches the study's population, among comparable panels the one
+  with more people called): gnomAD v4's non-Finnish Europeans, 33,989 people called (genomes): C/C 16,268, C/T
+  14,470, T/T 3,251 (derived from the allele and homozygote counts, db-gnomad-4 q48); 1000 Genomes phase 3
+  Europeans, 503 people: C/C 221, C/T 214, T/T 68 (db-ensembl-116 q1314 to q1316). Both name C/C, the row's
+  reference.
 axes:
   tier: {value: B, cites: [pmid-37550455#q41, pmid-37550455#q42, pmid-37550455#q43, pmid-37550455#q2, pmid-37550455#q3, pmid-37550455#q5, pmid-30642433#q214, pmid-30642433#q215, pmid-30729179#q62, pmid-31413261#q97, pmid-31413261#q98, pmid-31484785#q85, pmid-31484785#q86, pmid-31484785#q83, db-ensembl-116#q262, db-ensembl-116#q263, db-ensembl-116#q264, db-finngen-r11#q11, db-finngen-r11#q12, db-finngen-r11#q4, pmid-30642433#q90, db-gwascatalog-2026.10.29#q273, db-gwascatalog-2026.10.29#q274]}
   mechanism: {value: general_ageing, cites: [db-opentargets-26.09#q553, db-opentargets-26.09#q555, db-opentargets-26.09#q557, db-opentargets-26.09#q558, db-opentargets-26.09#q559, db-opentargets-26.09#q560, db-opentargets-26.09#q561, db-opentargets-26.09#q562, db-opentargets-26.09#q563, db-opentargets-26.09#q564]}
@@ -58,7 +64,7 @@ axes:
   outcome: {healthspan: "+", lifespan: "+", exceptional_survival: "+",
             cites: [pmid-30729179#q62, pmid-37550455#q43, pmid-30642433#q214, pmid-31484785#q85, pmid-31413261#q98]}
   actionability: {label: preventable, what: ["act_test:bp"], who: "act_who:doctor", cites: [db-opentargets-26.09#q558, db-opentargets-26.09#q559, db-gwascatalog-2026.10.29#q278]}
-  context: {values: [eur_only_evidence], cites: [pmid-37550455#q41, pmid-30642433#q214, pmid-31484785#q85]}
+  context: {values: [eur_only_evidence], cites: [pmid-37550455#q41, pmid-30642433#q214, pmid-31484785#q85, db-gnomad-4#q48, db-ensembl-116#q1314, db-ensembl-116#q1315, db-ensembl-116#q1316]}
 flags:
   - {token: "PROTECT:ABSENCE_OF_RISK", cites: [pmid-37550455#q41, pmid-30642433#q214, db-ensembl-116#q267, db-opentargets-26.09#q560]}
   - {token: "causal:C4", cites: [db-opentargets-26.09#q552, db-opentargets-26.09#q413]}

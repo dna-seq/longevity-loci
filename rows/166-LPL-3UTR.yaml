@@ -28,6 +28,12 @@ verdict_reason: >-
   two flags). Effector E2, LPL:
   locus-to-gene 0.98 on that set, the variant in LPL's 3′ UTR; its colocalisations not read. The literature search (the rsID, 2026-11-16) finds Shen 2023 (PMID 37036527), a Chinese case-control study of 888 gastric cancers whose abstract puts the T allele with higher risk (OR 1.48) and higher LPL expression, and a 2026 clinical-obesity preprint (no PMID) whose abstract does not say which allele its carriers carry; both named, abstract only, and a single candidate-gene study in another ancestry sets no `tradeoff` against T. Descriptive. Age of action
   unknown. The evidence is European (UK Biobank, AncestryDNA's European-ancestry group).
+  Reference genotype (issue 10, 2026-12-14; the lead's rule, its reading of §6.2, not the maintainer's words: the
+  commonest observed genotype in the panel that matches the study's population, among comparable panels the one
+  with more people called): gnomAD v4's non-Finnish Europeans, 33,974 people called (genomes and exomes together):
+  C/C 17,030, C/T 14,048, T/T 2,896 (derived from the allele and homozygote counts, db-gnomad-4 q79 and q80); 1000
+  Genomes phase 3 Europeans, 503 people: C/C 238, C/T 211, T/T 54 (db-ensembl-116 q1392 to q1394). Both name C/C,
+  the row's reference.
 axes:
   tier: {value: B, cites: [pmid-31484785#q91, pmid-31484785#q92, pmid-31484785#q93, pmid-29227965#q287, db-opentargets-26.09#q671, db-opentargets-26.09#q672, db-opentargets-26.09#q677, db-opentargets-26.09#q678, db-ensembl-116#q1174, db-ensembl-116#q1193, db-ensembl-116#q1194, pmid-30642433#q426, pmid-31413261#q369, pmid-31413261#q370, db-finngen-r11#q133, pmid-40021682#q224]}
   mechanism: {value: heart_vessels, cites: [db-ensembl-116#q362, db-gwascatalog-2026.10.29#q820, db-gwascatalog-2026.10.29#q821, db-gwascatalog-2026.10.29#q822, db-opentargets-26.09#q677]}
@@ -36,7 +42,7 @@ axes:
   outcome: {healthspan: "+", lifespan: "+", exceptional_survival: "0",
             cites: [pmid-31484785#q93, pmid-29227965#q284, pmid-29227965#q285, pmid-29227965#q286, pmid-29227965#q287, pmid-30642433#q426, pmid-31413261#q369, pmid-31413261#q370, pmid-30729179#q191, db-finngen-r11#q133, pmid-40021682#q224, pmid-40021682#q225, pmid-40021682#q226]}
   actionability: {label: descriptive, cites: [pmid-31484785#q91]}
-  context: {values: [eur_only_evidence], cites: [pmid-31484785#q93, db-ensembl-116#q1192]}
+  context: {values: [eur_only_evidence], cites: [pmid-31484785#q93, db-ensembl-116#q1192, db-gnomad-4#q79, db-gnomad-4#q80, db-ensembl-116#q1392, db-ensembl-116#q1393, db-ensembl-116#q1394]}
 flags:
   - {token: "causal:C3", cites: [db-opentargets-26.09#q675, db-opentargets-26.09#q676, db-opentargets-26.09#q1557, db-opentargets-26.09#q1558, db-opentargets-26.09#q1559, db-opentargets-26.09#q1560, db-opentargets-26.09#q1561, db-opentargets-26.09#q1562, db-opentargets-26.09#q1563]}
   - {token: "effector:E2", cites: [db-opentargets-26.09#q1521, db-opentargets-26.09#q1522, db-opentargets-26.09#q1523, db-opentargets-26.09#q1524, db-ensembl-116#q362]}

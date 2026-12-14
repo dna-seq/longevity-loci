@@ -56,6 +56,16 @@ verdict_reason: >-
   change, glycine to serine at residue 106 of ENST00000296130). Descriptive. Age of action unknown (the paper's reading that it acts only
   past 95 rests on Cohort 2's own people). How the genotypes read to a European, for whom G is the majority allele, is
   put to the lead as D7's question.
+  Reference genotype (issue 10, 2026-12-14; the lead's rule, its reading of §6.2, not the maintainer's words: the
+  commonest observed genotype in the panel that matches the study's population, among comparable panels the one
+  with more people called): gnomAD v4's East Asians, 22,427 people called (genomes and exomes together): A/A
+  15,324, A/G 6,367, G/G 736 (derived from the allele and homozygote counts, db-gnomad-4 q71 and q72); 1000
+  Genomes phase 3 East Asians, 504 people: A/A 372, A/G 122, G/G 10 (db-ensembl-116 q1374 to q1376). Both name
+  A/A, the row's reference, in East Asians, the discovery's ancestry. In Europeans the order is reversed: gnomAD
+  v4's non-Finnish Europeans, 589,990 people called (genomes and exomes together): A/G 285,196, G/G 205,845, A/A
+  98,949 (derived from the allele and homozygote counts, db-gnomad-4 q73 and q74); 1000 Genomes phase 3 Europeans,
+  503 people: A/G 242, G/G 190, A/A 71 (db-ensembl-116 q1377 to q1379); both name A/G. The reference stays the
+  East Asian one, since the evidence is East Asian only.
 axes:
   tier: {value: C, cites: [pmid-27154906#q1, pmid-27154906#q2, pmid-27154906#q3, pmid-27154906#q4, pmid-27154906#q5, pmid-27154906#q6, pmid-27154906#q7, pmid-27154906#q8, pmid-27154906#q10, pmid-27154906#q11, db-ensembl-116#q789, db-ensembl-116#q790, db-ensembl-116#q791, db-ensembl-116#q793, db-ensembl-116#q794, pmid-31413261#q285, pmid-31413261#q286, pmid-30642433#q389, pmid-31413261#q250, pmid-30642433#q90, pmid-30642433#q92, db-finngen-r11#q90, pmid-40021682#q117, pmid-40021682#q32, pmid-29227965#q157, pmid-30729179#q157, pmid-31570938#q1, pmid-31484785#q165, db-gwascatalog-2026.10.29#q573]}
   mechanism: {value: general_ageing, cites: [pmid-27154906#q1, db-ensembl-116#q785]}
@@ -64,7 +74,7 @@ axes:
   outcome: {healthspan: "+", lifespan: "0", exceptional_survival: "+",
             cites: [pmid-27154906#q4, pmid-31413261#q285, pmid-31413261#q286, pmid-30642433#q389, pmid-40021682#q117, pmid-40759756#q104, db-ensembl-116#q792, pmid-30729179#q157]}
   actionability: {label: descriptive, cites: [pmid-27154906#q1]}
-  context: {values: ["ancestry_specific:eas"], cites: [pmid-27154906#q3, pmid-27154906#q4, pmid-30642433#q389, pmid-31413261#q286]}
+  context: {values: ["ancestry_specific:eas"], cites: [pmid-27154906#q3, pmid-27154906#q4, pmid-30642433#q389, pmid-31413261#q286, db-gnomad-4#q71, db-gnomad-4#q72, db-ensembl-116#q1374, db-ensembl-116#q1375, db-ensembl-116#q1376, db-gnomad-4#q73, db-gnomad-4#q74, db-ensembl-116#q1377, db-ensembl-116#q1378, db-ensembl-116#q1379]}
 flags:
   - {token: replication_failed, cites: [pmid-30642433#q389, pmid-31413261#q285, pmid-31413261#q286, pmid-31413261#q250, pmid-30642433#q90, pmid-30642433#q92]}
   - {token: "causal:C4", cites: [db-opentargets-26.09#q1194, db-opentargets-26.09#q1195, db-opentargets-26.09#q1196, db-ensembl-116#q795, db-ensembl-116#q796]}
@@ -84,22 +94,22 @@ variants:
       - genotype: A/A
         state: neutral
         conclusion: >-
-          You carry two copies of the serine version of this DNA position in the CLEC3B gene, as about 74 in 100 people
-          of East Asian ancestry and 14 in 100 of European ancestry do. It is the reference the other combinations are
+          You carry two copies of the serine version of this DNA position in the CLEC3B gene, as about 68 in 100 people
+          of East Asian ancestry and 17 in 100 of European ancestry do. It is the reference the other combinations are
           compared with.
       - genotype: A/G
         state: protective
         conclusion: >-
           You carry one copy of the glycine version of this position in the CLEC3B gene, which changes one building
-          block of the protein tetranectin (about 24 in 100 people of East Asian ancestry and 47 in 100 of European
+          block of the protein tetranectin (about 28 in 100 people of East Asian ancestry and 48 in 100 of European
           ancestry carry one). In Japanese and Chinese studies, people who reached 95 or 100 carried it a little more
           often. Large European studies of lifespan and of the very old found no such link, so this is early evidence that may hold only in East Asian
           ancestry: a slight tendency at most, not destiny.
       - genotype: G/G
         state: protective
         conclusion: >-
-          You carry two copies of the glycine version of this position in the CLEC3B gene (about 2 in 100 people of
-          East Asian ancestry and 38 in 100 of European ancestry do). In Japanese and Chinese studies, people who
+          You carry two copies of the glycine version of this position in the CLEC3B gene (about 3 in 100 people of
+          East Asian ancestry and 35 in 100 of European ancestry do). In Japanese and Chinese studies, people who
           reached 95 or 100 carried this version a little more often. Large European studies found no such link, so
           this is early evidence that may hold only in East Asian ancestry: a slight tendency at most, not destiny.
 studies:

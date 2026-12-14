@@ -30,6 +30,13 @@ verdict_reason: >-
   Causal C4 and effector E4, no gene named: no lifespan-class set holds it; PMF1 is named in prose. Descriptive. Age
   of action unknown. The discovery is trans-ethnic, its European part and every test of it European; no `eur_only_evidence`
   beside a discovery with non-European samples (D31.7).
+  Reference genotype (issue 10, 2026-12-14; the lead's rule, its reading of §6.2, not the maintainer's words: the
+  commonest observed genotype in the panel that matches the study's population, among comparable panels the one
+  with more people called): gnomAD v4's non-Finnish Europeans, 33,967 people called (genomes): C/T 15,632, T/T
+  14,088, C/C 4,247 (derived from the allele and homozygote counts, db-gnomad-4 q33); 1000 Genomes phase 3
+  Europeans, 503 people: T/T 221, C/T 210, C/C 72 (db-ensembl-116 q1275 to q1277). The panels differ: gnomAD names
+  C/T, 1000 Genomes T/T by 11 people. The larger panel decides, so C/T stays the reference. The discovery is
+  trans-ethnic and mostly European, so the European panels are taken as its match (the curator's reading).
 axes:
   tier: {value: C, cites: [pmid-31413261#q259, pmid-31413261#q260, pmid-31413261#q261, pmid-31413261#q262, pmid-30642433#q379, pmid-31413261#q250, pmid-30642433#q90, pmid-30642433#q92, pmid-29227965#q133, pmid-29227965#q134, pmid-29227965#q135, pmid-29227965#q136, db-finngen-r11#q83, pmid-40021682#q110, pmid-31484785#q161, db-ensembl-116#q754, db-opentargets-26.09#q1180]}
   mechanism: {value: general_ageing, cites: [pmid-31413261#q259, db-opentargets-26.09#q1175, db-opentargets-26.09#q1179]}
@@ -38,7 +45,7 @@ axes:
   outcome: {healthspan: "0", lifespan: "0", exceptional_survival: "+",
             cites: [pmid-31413261#q259, pmid-31413261#q260, pmid-30642433#q379, pmid-30729179#q150]}
   actionability: {label: descriptive, cites: [pmid-31413261#q259]}
-  context: {values: [], cites: []}
+  context: {values: [], cites: [db-gnomad-4#q33, db-ensembl-116#q1275, db-ensembl-116#q1276, db-ensembl-116#q1277]}
 flags:
   - {token: "causal:C4", cites: [db-opentargets-26.09#q1180]}
   - {token: "effector:E4", cites: [db-opentargets-26.09#q1180]}
@@ -56,9 +63,12 @@ variants:
       - genotype: C/T
         state: neutral
         conclusion: >-
-          You carry one copy of each version of this DNA position, the most common combination (about 46 in 100
-          people of European ancestry). It is the reference the other combinations are compared with. The position,
-          on chromosome 1, lies near the PMF1 gene. The finding comes mostly from people of European ancestry.
+          You carry one copy of each version of this DNA position. It is the reference the other combinations
+          are compared with, chosen as the most common combination in the larger of two reference panels of
+          people of European ancestry (gnomAD: about 46 in 100, against 41 in 100 with two copies of the more
+          common version). The smaller panel, 1000 Genomes, puts the two the other way round (42 and 44 in
+          100). Being the reference is a choice of comparison, not a finding of no effect. The position, on
+          chromosome 1, lies near the PMF1 gene. The finding comes mostly from people of European ancestry.
       - genotype: C/C
         state: protective
         conclusion: >-

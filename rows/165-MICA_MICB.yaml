@@ -38,6 +38,12 @@ verdict_reason: >-
   2023 (PMID 37440754), whose abstract names rs3131621 among three HLA SNPs with a two- to threefold risk of primary
   sclerosing cholangitis in ulcerative colitis, its allele not given there: named, abstract only, no side read.
   Descriptive. Age of action unknown. The evidence is European.
+  Reference genotype (issue 10, 2026-12-14; the lead's rule, its reading of §6.2, not the maintainer's words: the
+  commonest observed genotype in the panel that matches the study's population, among comparable panels the one
+  with more people called): gnomAD v4's non-Finnish Europeans, 33,995 people called (genomes): A/A 15,460, A/G
+  14,763, G/G 3,772 (derived from the allele and homozygote counts, db-gnomad-4 q78); 1000 Genomes phase 3
+  Europeans, 503 people: A/A 266, A/G 191, G/G 46 (db-ensembl-116 q1389 to q1391). Both name A/A, the row's
+  reference.
 axes:
   tier: {value: B, cites: [pmid-31484785#q181, pmid-30729179#q190, pmid-30729179#q60, pmid-29227965#q278, pmid-29227965#q281, pmid-29227965#q282, db-ensembl-116#q1174, db-ensembl-116#q1189, db-ensembl-116#q1190, db-opentargets-26.09#q1520, pmid-31484785#q178, pmid-31484785#q179, pmid-31484785#q180, pmid-31484785#q181, pmid-30642433#q425, pmid-31413261#q368, db-gwascatalog-2026.10.29#q809, db-gwascatalog-2026.10.29#q810, db-gwascatalog-2026.10.29#q811, db-gwascatalog-2026.10.29#q812, db-gwascatalog-2026.10.29#q813]}
   mechanism: {value: general_ageing, cites: [pmid-29227965#q281, db-gwascatalog-2026.10.29#q234, db-gwascatalog-2026.10.29#q235]}
@@ -46,7 +52,7 @@ axes:
   outcome: {healthspan: "0", lifespan: "+", exceptional_survival: "0",
             cites: [pmid-29227965#q278, pmid-29227965#q279, pmid-29227965#q281, pmid-30642433#q425, pmid-31484785#q179, pmid-31413261#q368, pmid-30729179#q190, pmid-40021682#q221, pmid-40021682#q222, pmid-40021682#q223, db-finngen-r11#q132]}
   actionability: {label: descriptive, cites: [pmid-29227965#q281]}
-  context: {values: [eur_only_evidence], cites: [pmid-29227965#q281, pmid-31484785#q179, db-ensembl-116#q1187, db-ensembl-116#q1210, db-finngen-r11#q132, pmid-40021682#q221]}
+  context: {values: [eur_only_evidence], cites: [pmid-29227965#q281, pmid-31484785#q179, db-ensembl-116#q1187, db-ensembl-116#q1210, db-finngen-r11#q132, pmid-40021682#q221, db-gnomad-4#q78, db-ensembl-116#q1389, db-ensembl-116#q1390, db-ensembl-116#q1391]}
 flags:
   - {token: "causal:C4", cites: [db-opentargets-26.09#q1520]}
   - {token: "effector:E4", cites: [db-opentargets-26.09#q1520, db-ensembl-116#q1188]}

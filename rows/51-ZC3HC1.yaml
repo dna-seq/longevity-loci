@@ -52,6 +52,12 @@ verdict_reason: >-
   is the reference, with no PROTECT token (as at 21, 27 and 29). Age of action is unknown: neither Timmers' age nor
   sex moderator moves (P 0.26, 0.40), and the parental age bands have no shape. The evidence is European; A is as
   common in East Asians (0.43) but the coding T is not (0.05), so the haplotype differs there, untested.
+  Reference genotype (issue 10, 2026-12-14; the lead's rule, its reading of §6.2, not the maintainer's words: the
+  commonest observed genotype in the panel that matches the study's population, among comparable panels the one
+  with more people called): gnomAD v4's non-Finnish Europeans, 33,928 people called (genomes): A/G 16,113, G/G
+  12,830, A/A 4,985 (derived from the allele and homozygote counts, db-gnomad-4 q52); 1000 Genomes phase 3
+  Europeans, 503 people: A/G 248, G/G 185, A/A 70 (db-ensembl-116 q1326 to q1328). Both name A/G, the row's
+  reference.
 axes:
   tier: {value: B, cites: [pmid-40759756#q4, pmid-40759756#q5, pmid-40759756#q6, pmid-30642433#q237, pmid-30642433#q238, pmid-30642433#q239, pmid-30642433#q241, pmid-30642433#q42, pmid-30642433#q49, pmid-31413261#q133, pmid-31413261#q2, pmid-31484785#q90, db-ensembl-116#q349, db-ensembl-116#q350, db-opentargets-26.09#q649, db-opentargets-26.09#q650, db-opentargets-26.09#q654, db-opentargets-26.09#q655, db-opentargets-26.09#q656]}
   mechanism: {value: heart_vessels, cites: [pmid-30642433#q237, db-opentargets-26.09#q661, db-opentargets-26.09#q662, db-opentargets-26.09#q663, db-gwascatalog-2026.10.29#q325, db-gwascatalog-2026.10.29#q327, db-gwascatalog-2026.10.29#q329, db-gwascatalog-2026.10.29#q330, db-ensembl-116#q349]}
@@ -60,7 +66,7 @@ axes:
   outcome: {healthspan: "+", lifespan: "+", exceptional_survival: "+",
             cites: [pmid-40759756#q6, pmid-30729179#q74, pmid-30642433#q239, pmid-31413261#q133]}
   actionability: {label: descriptive, cites: [db-gwascatalog-2026.10.29#q328, db-gwascatalog-2026.10.29#q331, db-gwascatalog-2026.10.29#q325]}
-  context: {values: [eur_only_evidence], cites: [pmid-30642433#q239, pmid-31413261#q133, pmid-30729179#q74, db-ensembl-116#q348, db-ensembl-116#q356]}
+  context: {values: [eur_only_evidence], cites: [pmid-30642433#q239, pmid-31413261#q133, pmid-30729179#q74, db-ensembl-116#q348, db-ensembl-116#q356, db-gnomad-4#q52, db-ensembl-116#q1326, db-ensembl-116#q1327, db-ensembl-116#q1328]}
 flags:
   - {token: "causal:C1", cites: [db-opentargets-26.09#q649, db-opentargets-26.09#q650, db-opentargets-26.09#q651, db-opentargets-26.09#q652, db-opentargets-26.09#q653, db-opentargets-26.09#q664, db-opentargets-26.09#q665, db-opentargets-26.09#q666, db-opentargets-26.09#q667]}
   - {token: "effector:E2", cites: [db-opentargets-26.09#q659, db-opentargets-26.09#q660, db-opentargets-26.09#q658, db-ensembl-116#q354]}

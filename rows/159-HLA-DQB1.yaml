@@ -40,6 +40,15 @@ verdict_reason: >-
   alleles). An allele-level result, not the lead's: whether rs9275160 tags the haplotype is unknown (no Ensembl pair
   record with its tag rs9469112), and the sample is the 100-plus Study, which Deelen 2019 already holds, so it
   replicates nothing. No cell moves.
+  Reference genotype (issue 10, 2026-12-14; the lead's rule, its reading of §6.2, not the maintainer's words: the
+  commonest observed genotype in the panel that matches the study's population, among comparable panels the one
+  with more people called): gnomAD v4's non-Finnish Europeans, 33,933 people called (genomes): A/G 15,518, G/G
+  14,074, A/A 4,341 (derived from the allele and homozygote counts, db-gnomad-4 q75); 1000 Genomes phase 3
+  Europeans, 503 people: G/G 257, A/G 174, A/A 72 (db-ensembl-116 q1380 to q1382). The panels differ: gnomAD names
+  A/G, 1000 Genomes G/G. The larger panel decides, so A/G stays the reference; the conclusion gives both panels'
+  shares and does not call A/G simply the commonest. 1000 Genomes shows 174 heterozygotes where its own allele
+  frequency (A 31.6 %) expects about 217 under random pairing, against 15,518 observed and about 15,571 expected
+  in gnomAD (derived); the cause is not established.
 axes:
   tier: {value: C, cites: [pmid-34431594#q9, pmid-34431594#q1, pmid-34431594#q2, pmid-34431594#q3, pmid-34431594#q5, pmid-30642433#q406, pmid-29227965#q204, pmid-29227965#q205, pmid-29227965#q206, pmid-29227965#q207, pmid-40021682#q151, pmid-40021682#q152, pmid-40021682#q153, db-finngen-r11#q109, pmid-30729179#q169, pmid-30729179#q10, pmid-31413261#q325, db-ensembl-116#q982, db-ensembl-116#q1047, db-ensembl-116#q1048, db-ensembl-116#q1049, pmid-34431594#q10]}
   mechanism: {value: immune_inflammation, cites: [db-ensembl-116#q983, db-gwascatalog-2026.10.29#q610, db-gwascatalog-2026.10.29#q611, db-gwascatalog-2026.10.29#q697]}
@@ -48,7 +57,7 @@ axes:
   outcome: {healthspan: "+", lifespan: "+", exceptional_survival: "0",
             cites: [pmid-34431594#q9, db-finngen-r11#q109, pmid-30642433#q406, pmid-31413261#q325]}
   actionability: {label: descriptive, cites: [pmid-34431594#q9]}
-  context: {values: [eur_only_evidence], cites: [pmid-34431594#q1, db-ensembl-116#q982]}
+  context: {values: [eur_only_evidence], cites: [pmid-34431594#q1, db-ensembl-116#q982, db-gnomad-4#q75, db-ensembl-116#q1380, db-ensembl-116#q1381, db-ensembl-116#q1382]}
 flags:
   - {token: "causal:C4", cites: [db-opentargets-26.09#q1263]}
   - {token: "effector:E4", cites: [db-opentargets-26.09#q1263]}
@@ -75,10 +84,13 @@ variants:
       - genotype: A/G
         state: neutral
         conclusion: >-
-          You carry one copy of each of the two common versions of this DNA position, the most common
-          combination (about 46 in 100 people of European ancestry have it). It is the reference the other
-          combinations are compared with. The position lies in the immune-system gene region on chromosome 6,
-          between HLA-DQB1 and HLA-DQA2.
+          You carry one copy of each of the two common versions of this DNA position. It is the reference the
+          other combinations are compared with, chosen as the most common combination in the larger of two
+          reference panels of people of European ancestry (gnomAD: about 46 in 100, against 41 in 100 with two
+          copies of the G version). The smaller panel, 1000 Genomes, differs: there two copies of G are the
+          most common combination (51 in 100) and this one has 35 in 100. Being the reference is a choice of
+          comparison, not a finding of no effect. The position lies in the immune-system gene region on
+          chromosome 6, between HLA-DQB1 and HLA-DQA2.
       - genotype: G/G
         state: protective
         conclusion: >-

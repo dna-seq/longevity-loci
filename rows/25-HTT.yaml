@@ -63,6 +63,12 @@ verdict_reason: >-
   0.28). Evidence is not European only: the FinnGen and Biobank Japan look-up spans both. The scout's backfill (D41): HTT's intermediate CAG
   alleles more frequent in Italian centenarians than in controls with cognitive decline, P 0.031 (Ingannato 2022;
   pmid-35580427), a repeat length, not the lead. No cell moves.
+  Reference genotype (issue 10, 2026-12-14; the lead's rule, its reading of §6.2, not the maintainer's words: the
+  commonest observed genotype in the panel that matches the study's population, among comparable panels the one
+  with more people called): gnomAD v4's non-Finnish Europeans, 33,978 people called (genomes): C/T 15,983, C/C
+  12,663, T/T 5,332 (derived from the allele and homozygote counts, db-gnomad-4 q42); 1000 Genomes phase 3
+  Europeans, 503 people: C/T 219, C/C 198, T/T 86 (db-ensembl-116 q1296 to q1298). Both name C/T, the row's
+  reference.
 axes:
   tier: {value: A, cites: [pmid-30642433#q66, pmid-30642433#q30, pmid-30642433#q67, pmid-30642433#q50, pmid-37118362#q1, pmid-37118362#q2, pmid-37118362#q3, pmid-37118362#q4, pmid-37118362#q5, pmid-37118362#q6, pmid-37118362#q7, pmid-37118362#q8, db-ensembl-116#q122, db-ensembl-116#q123, db-ensembl-116#q124, db-ensembl-116#q215, db-ensembl-116#q216, db-ensembl-116#q217, db-ensembl-116#q218, pmid-30642433#q69, pmid-31413261#q51, pmid-31413261#q5, pmid-31413261#q1, pmid-31413261#q82, pmid-31413261#q83, pmid-31413261#q84, pmid-30642433#q90, pmid-30642433#q92, pmid-30642433#q13, pmid-40021682#q18, pmid-40021682#q19, db-ensembl-116#q126, db-ensembl-116#q127, db-gwascatalog-2026.10.29#q182, db-gwascatalog-2026.10.29#q183, pmid-37550455#q21, pmid-37550455#q22, db-gwascatalog-2026.10.29#q184, db-gwascatalog-2026.10.29#q185, db-ensembl-116#q118, pmid-30642433#q68, pmid-30642433#q72, pmid-30642433#q49, db-ensembl-116#q128]}
   mechanism: {value: general_ageing, cites: [pmid-30642433#q66, pmid-30642433#q45, db-opentargets-26.09#q400, db-opentargets-26.09#q401, db-opentargets-26.09#q402, db-opentargets-26.09#q403, db-opentargets-26.09#q404, db-opentargets-26.09#q405, db-opentargets-26.09#q406, db-opentargets-26.09#q407, pmid-37118362#q9, pmid-37118362#q10, pmid-37118362#q11, pmid-37118362#q12, pmid-37118362#q13, pmid-37118362#q14]}
@@ -71,7 +77,7 @@ axes:
   outcome: {healthspan: "+", lifespan: "+", exceptional_survival: "+",
             cites: [pmid-30729179#q42, pmid-34431594#q4, pmid-34431594#q1, db-ensembl-116#q119, pmid-30642433#q66, pmid-37118362#q3, pmid-31413261#q51]}
   actionability: {label: descriptive, cites: [pmid-30642433#q45, pmid-37118362#q9, pmid-37118362#q10]}
-  context: {values: [], cites: []}
+  context: {values: [], cites: [db-gnomad-4#q42, db-ensembl-116#q1296, db-ensembl-116#q1297, db-ensembl-116#q1298]}
 flags:
   - {token: "causal:C2", cites: [db-opentargets-26.09#q371, db-opentargets-26.09#q372, db-opentargets-26.09#q373, db-opentargets-26.09#q374, db-opentargets-26.09#q375, db-opentargets-26.09#q376, db-opentargets-26.09#q377, db-opentargets-26.09#q378, db-opentargets-26.09#q408, db-opentargets-26.09#q409, pmid-37118362#q15, pmid-37118362#q16]}
   - {token: "effector:E3", cites: [db-opentargets-26.09#q375, db-opentargets-26.09#q376, db-opentargets-26.09#q378, db-opentargets-26.09#q390, db-opentargets-26.09#q391, db-opentargets-26.09#q392, db-opentargets-26.09#q393, db-opentargets-26.09#q394, db-opentargets-26.09#q395, db-opentargets-26.09#q396, db-opentargets-26.09#q379, db-opentargets-26.09#q380, db-opentargets-26.09#q383, db-opentargets-26.09#q384, db-opentargets-26.09#q385, db-opentargets-26.09#q386, db-opentargets-26.09#q387, db-opentargets-26.09#q388, db-opentargets-26.09#q389, db-opentargets-26.09#q381, db-opentargets-26.09#q382, db-opentargets-26.09#q397, db-opentargets-26.09#q398, db-opentargets-26.09#q399]}

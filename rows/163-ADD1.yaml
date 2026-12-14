@@ -36,6 +36,12 @@ verdict_reason: >-
   holds it, and Rosoff's own fine-mapping of locus 11 sets none of its leads (q87); ADD1 is the host gene, not an effector call.
   The literature search (the rsID, 2026-11-16; Semantic Scholar answered 429, its part unchecked) finds a 2008 thesis on salt-sensitive hypertension in Black sibships, no PMID, and no test of ageing or lifespan; Rosoff names the SNP only in its supplement. Descriptive. Age of action unknown. The evidence is
   European.
+  Reference genotype (issue 10, 2026-12-14; the lead's rule, its reading of §6.2, not the maintainer's words: the
+  commonest observed genotype in the panel that matches the study's population, among comparable panels the one
+  with more people called): gnomAD v4's non-Finnish Europeans, 34,001 people called (genomes): T/T 17,378, C/T
+  13,831, C/C 2,792 (derived from the allele and homozygote counts, db-gnomad-4 q77); 1000 Genomes phase 3
+  Europeans, 503 people: T/T 244, C/T 211, C/C 48 (db-ensembl-116 q1386 to q1388). Both name T/T, the row's
+  reference.
 axes:
   tier: {value: C, cites: [pmid-37550455#q23, pmid-37550455#q87, pmid-37550455#q84, pmid-37550455#q86, db-gwascatalog-2026.10.29#q805, db-gwascatalog-2026.10.29#q806, db-ensembl-116#q1174, db-opentargets-26.09#q1506, pmid-30642433#q423, pmid-29227965#q270, pmid-29227965#q272, pmid-29227965#q273, db-finngen-r11#q130]}
   mechanism: {value: general_ageing, cites: [pmid-37550455#q23, db-gwascatalog-2026.10.29#q805]}
@@ -44,7 +50,7 @@ axes:
   outcome: {healthspan: "+", lifespan: "+", exceptional_survival: "+",
             cites: [pmid-29227965#q302, pmid-40759756#q223, pmid-40759756#q224, pmid-30642433#q423, pmid-29227965#q270, pmid-29227965#q271, pmid-29227965#q272, pmid-29227965#q273, pmid-40021682#q215, pmid-40021682#q216, pmid-40021682#q217, pmid-31413261#q364, pmid-31413261#q365, pmid-30729179#q188, pmid-40759756#q194, pmid-40759756#q195, pmid-40759756#q196, pmid-40759756#q197, pmid-40759756#q198, db-finngen-r11#q130]}
   actionability: {label: descriptive, cites: [pmid-37550455#q23]}
-  context: {values: [eur_only_evidence], cites: [pmid-37550455#q5, pmid-30642433#q423, db-ensembl-116#q1178]}
+  context: {values: [eur_only_evidence], cites: [pmid-37550455#q5, pmid-30642433#q423, db-ensembl-116#q1178, db-gnomad-4#q77, db-ensembl-116#q1386, db-ensembl-116#q1387, db-ensembl-116#q1388]}
 flags:
   - {token: "causal:C4", cites: [db-opentargets-26.09#q1506, pmid-37550455#q87]}
   - {token: "effector:E4", cites: [db-opentargets-26.09#q1506, db-ensembl-116#q1179]}

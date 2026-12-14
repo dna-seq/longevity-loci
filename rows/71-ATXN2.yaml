@@ -35,6 +35,12 @@ verdict_reason: >-
   (second_signal_of 71, C): conditioned on this row's lead it is sub-genome-wide. The reverse leaves this row's lead
   genome-wide: rs7137828 given rs4426183 z 5.33 in Pilling, rs11065979 given it 5.47 in Timmers (derived, row 171's
   phase). In Deelen the two tie (D40.3), so this row keeps Deelen's marginal.
+  Reference genotype (issue 10, 2026-12-14; the lead's rule, its reading of §6.2, not the maintainer's words: the
+  commonest observed genotype in the panel that matches the study's population, among comparable panels the one
+  with more people called): gnomAD v4's non-Finnish Europeans, 33,833 people called (genomes): C/T 16,676, C/C
+  10,424, T/T 6,733 (derived from the allele and homozygote counts, db-gnomad-4 q57); 1000 Genomes phase 3
+  Europeans, 503 people: C/T 250, C/C 157, T/T 96 (db-ensembl-116 q1341 to q1343). Both name C/T, the row's
+  reference.
 axes:
   tier: {value: B, cites: [pmid-30642433#q8, pmid-29227965#q7, pmid-30642433#q14, pmid-31413261#q9, pmid-31484785#q17, pmid-31484785#q18]}
   mechanism: {value: heart_vessels, cites: [pmid-30642433#q8, pmid-29227965#q8]}
@@ -43,7 +49,7 @@ axes:
   outcome: {healthspan: "+", lifespan: "+", exceptional_survival: "+",
             cites: [pmid-30729179#q4, pmid-30642433#q8, pmid-31413261#q9, pmid-40759756#q255, pmid-40759756#q231, pmid-40759756#q253, pmid-40759756#q254, pmid-40759756#q263, pmid-40759756#q264]}
   actionability: {label: descriptive, cites: [pmid-30642433#q7]}
-  context: {values: [eur_only_evidence], cites: [pmid-30642433#q8, pmid-31484785#q10]}
+  context: {values: [eur_only_evidence], cites: [pmid-30642433#q8, pmid-31484785#q10, db-gnomad-4#q57, db-ensembl-116#q1341, db-ensembl-116#q1342, db-ensembl-116#q1343]}
 flags:
   - {token: "PROTECT:ABSENCE_OF_RISK", cites: [pmid-30642433#q8]}
   - {token: ancestry_tag, cites: [db-opentargets-26.09#q19, db-opentargets-26.09#q20]}

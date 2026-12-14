@@ -78,6 +78,12 @@ verdict_reason: >-
   Sardinia's Blue Zone, power not read (Errigo 2024; pmid-39730495). Function only: G with higher telomerase activity
   in Okinawans (Torigoe 2024; pmid-38459055) and rs9400239's isoform and glucose clearance in Danish twins (Santo 2023;
   pmid-36617632). All read at the abstract.
+  Reference genotype (issue 10, 2026-12-14; the lead's rule, its reading of §6.2, not the maintainer's words: the
+  commonest observed genotype in the panel that matches the study's population, among comparable panels the one
+  with more people called): gnomAD v4's non-Finnish Europeans, 33,955 people called (genomes): G/T 15,915, T/T
+  12,829, G/G 5,211 (derived from the allele and homozygote counts, db-gnomad-4 q50); 1000 Genomes phase 3
+  Europeans, 503 people: G/T 236, T/T 167, G/G 100 (db-ensembl-116 q1320 to q1322). Both name G/T, the row's
+  reference.
 axes:
   tier: {value: B, cites: [pmid-41964836#q1, pmid-41964836#q2, db-ensembl-116#q290, pmid-32678081#q20, pmid-32678081#q21, pmid-32678081#q22, pmid-32678081#q9, pmid-32678081#q6, pmid-30642433#q221, pmid-30642433#q222, pmid-31484785#q89, pmid-31484785#q6, db-gwascatalog-2026.10.29#q300, db-ensembl-116#q293, db-opentargets-26.09#q587, pmid-25199915#q1, pmid-25199915#q2, pmid-31413261#q106, pmid-31413261#q107, pmid-31413261#q3, pmid-18765803#q1, pmid-19196970#q1, pmid-19196970#q2, pmid-30642433#q223, pmid-30642433#q76, pmid-30642433#q12, pmid-30642433#q101, db-finngen-r11#q18, db-ensembl-116#q291, db-ensembl-116#q292, db-opentargets-26.09#q583, db-opentargets-26.09#q584]}
   mechanism: {value: general_ageing, cites: [pmid-32678081#q23, pmid-32678081#q27, db-opentargets-26.09#q580, db-opentargets-26.09#q581, db-gwascatalog-2026.10.29#q299, pmid-41837379#q2]}
@@ -86,7 +92,7 @@ axes:
   outcome: {healthspan: "0", lifespan: "+", exceptional_survival: "+",
             cites: [pmid-30729179#q65, pmid-30729179#q66, pmid-32678081#q20, db-opentargets-26.09#q586, pmid-40759756#q2, pmid-30642433#q221, pmid-31484785#q89, pmid-31413261#q106]}
   actionability: {label: descriptive, cites: [pmid-32678081#q24]}
-  context: {values: [eur_only_evidence], cites: [pmid-32678081#q20, pmid-30642433#q221, pmid-31484785#q89, pmid-31413261#q106]}
+  context: {values: [eur_only_evidence], cites: [pmid-32678081#q20, pmid-30642433#q221, pmid-31484785#q89, pmid-31413261#q106, db-gnomad-4#q50, db-ensembl-116#q1320, db-ensembl-116#q1321, db-ensembl-116#q1322]}
 flags:
   - {token: "causal:C4", cites: [db-opentargets-26.09#q580, db-opentargets-26.09#q581, db-opentargets-26.09#q582, db-opentargets-26.09#q583, db-opentargets-26.09#q584]}
   - {token: "effector:E3", cites: [pmid-32678081#q25, pmid-32678081#q26, db-opentargets-26.09#q583, db-opentargets-26.09#q585]}

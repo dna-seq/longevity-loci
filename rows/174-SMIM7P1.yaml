@@ -36,6 +36,14 @@ verdict_reason: >-
   unchecked) finds Joshi 2017 and a review of accelerated ageing and race (Noren Hooten 2021, PMID 34883202), named, not
   read.
   Descriptive. Age of action unknown.
+  Reference genotype (issue 10, 2026-12-14; the lead's rule, its reading of §6.2, not the maintainer's words: the
+  commonest observed genotype in the panel that matches the study's population, among comparable panels the one
+  with more people called): gnomAD v4's African and African American people, 20,708 people called (genomes): G/T
+  9,751, T/T 7,930, G/G 3,027 (derived from the allele and homozygote counts, db-gnomad-4 q82); 1000 Genomes phase
+  3 Africans, 661 people: G/T 309, T/T 245, G/G 107 (db-ensembl-116 q1398 to q1400). Both name G/T, the row's
+  reference. In Europeans: gnomAD v4's non-Finnish Europeans, 33,943 people called (genomes): G/T 16,683, T/T
+  10,728, G/G 6,532 (derived from the allele and homozygote counts, db-gnomad-4 q83); 1000 Genomes phase 3
+  Europeans, 503 people: G/T 245, T/T 157, G/G 101 (db-ensembl-116 q1401 to q1403).
 axes:
   tier: {value: B, cites: [pmid-29030599#q19, pmid-29030599#q20, pmid-30642433#q435, pmid-40021682#q247, pmid-29227965#q328, pmid-29227965#q329, pmid-31413261#q383, db-finngen-r11#q138, db-gwascatalog-2026.10.29#q835, db-gwascatalog-2026.10.29#q836]}
   mechanism: {value: general_ageing, cites: [db-opentargets-26.09#q1587, db-opentargets-26.09#q1588, db-opentargets-26.09#q1589, db-opentargets-26.09#q1590, pmid-40759756#q243]}
@@ -44,7 +52,7 @@ axes:
   outcome: {healthspan: "+", lifespan: "+", exceptional_survival: "+",
             cites: [pmid-30642433#q435, pmid-40021682#q247, pmid-40021682#q248, pmid-40021682#q249, pmid-29227965#q328, pmid-29227965#q329, pmid-29227965#q330, pmid-29227965#q331, pmid-31413261#q382, pmid-31413261#q383, db-finngen-r11#q138, pmid-30729179#q198, pmid-40759756#q239, pmid-40759756#q240, pmid-40759756#q241, pmid-40759756#q242, pmid-40759756#q243, pmid-40759756#q244, pmid-40759756#q245]}
   actionability: {label: descriptive, cites: [pmid-29030599#q19]}
-  context: {values: ["ancestry_specific:afr", "sex_specific:m"], cites: [pmid-29030599#q19, pmid-29030599#q20]}
+  context: {values: ["ancestry_specific:afr", "sex_specific:m"], cites: [pmid-29030599#q19, pmid-29030599#q20, db-gnomad-4#q82, db-ensembl-116#q1398, db-ensembl-116#q1399, db-ensembl-116#q1400, db-gnomad-4#q83, db-ensembl-116#q1401, db-ensembl-116#q1402, db-ensembl-116#q1403]}
 flags:
   - {token: "causal:C4", cites: [db-opentargets-26.09#q1586]}
   - {token: "effector:E4", cites: [db-opentargets-26.09#q1586, db-ensembl-116#q1247]}

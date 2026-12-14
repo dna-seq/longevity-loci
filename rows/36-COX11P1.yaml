@@ -48,6 +48,12 @@ verdict_reason: >-
   paper chose, with no locus-to-gene score; D24's rival check could not run, since Open Targets has no record of
   the lead or its tags, and that is not read as no rival. Actionability is descriptive. The protection is the absence of risk: T, the common allele (0.69), is the
   reference. European only; C is rarer in Finns (0.22) and East Asians (0.14). Age of action is unknown.
+  Reference genotype (issue 10, 2026-12-14; the lead's rule, its reading of §6.2, not the maintainer's words: the
+  commonest observed genotype in the panel that matches the study's population, among comparable panels the one
+  with more people called): gnomAD v4's non-Finnish Europeans, 33,950 people called (genomes): T/T 16,199, C/T
+  14,400, C/C 3,351 (derived from the allele and homozygote counts, db-gnomad-4 q47); 1000 Genomes phase 3
+  Europeans, 503 people: T/T 249, C/T 201, C/C 53 (db-ensembl-116 q1311 to q1313). Both name T/T, the row's
+  reference.
 axes:
   tier: {value: B, cites: [pmid-40021682#q20, pmid-40021682#q11, pmid-40021682#q1, pmid-40021682#q10, pmid-40021682#q21, pmid-40021682#q24, pmid-40021682#q26, pmid-40021682#q12, pmid-31413261#q92, pmid-31413261#q93, pmid-31413261#q2, db-finngen-r11#q2, db-finngen-r11#q4, db-finngen-r11#q5, db-finngen-r11#q6, pmid-40021682#q29, pmid-40021682#q31, pmid-40021682#q32, pmid-40021682#q9, pmid-30642433#q99, pmid-30642433#q92, pmid-31484785#q71, db-ensembl-116#q242, db-ensembl-116#q243, pmid-40021682#q33, pmid-40021682#q34, pmid-40021682#q35, pmid-40021682#q36, pmid-40021682#q37, pmid-40021682#q38]}
   mechanism: {value: general_ageing, cites: [pmid-40021682#q23, pmid-40021682#q22, pmid-40021682#q25]}
@@ -56,7 +62,7 @@ axes:
   outcome: {healthspan: "+", lifespan: "+", exceptional_survival: "+",
             cites: [pmid-30729179#q58, pmid-30729179#q59, pmid-40021682#q20, pmid-30642433#q99, pmid-31413261#q92]}
   actionability: {label: descriptive, cites: [pmid-40021682#q20, pmid-40021682#q23]}
-  context: {values: [eur_only_evidence], cites: [pmid-40021682#q1, pmid-31413261#q92, db-ensembl-116#q237, db-ensembl-116#q238]}
+  context: {values: [eur_only_evidence], cites: [pmid-40021682#q1, pmid-31413261#q92, db-ensembl-116#q237, db-ensembl-116#q238, db-gnomad-4#q47, db-ensembl-116#q1311, db-ensembl-116#q1312, db-ensembl-116#q1313]}
 flags:
   - {token: "PROTECT:ABSENCE_OF_RISK", cites: [pmid-40021682#q20, db-ensembl-116#q236]}
   - {token: replication_failed, cites: [db-finngen-r11#q2, db-finngen-r11#q4, db-finngen-r11#q5, pmid-40021682#q29, pmid-40021682#q31, pmid-40021682#q32]}

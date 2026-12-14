@@ -56,6 +56,12 @@ verdict_reason: >-
   at PIP 0.015 (q1583), no colocalisation read. The literature search (the rsID, 2026-11-18) found nothing in the five
   services that answered; Semantic Scholar answered 429, its part unchecked. Descriptive. Age of action unknown. The
   evidence is European.
+  Reference genotype (issue 10, 2026-12-14; the lead's rule, its reading of §6.2, not the maintainer's words: the
+  commonest observed genotype in the panel that matches the study's population, among comparable panels the one
+  with more people called): gnomAD v4's non-Finnish Europeans, 33,962 people called (genomes): C/T 16,553, C/C
+  10,987, T/T 6,422 (derived from the allele and homozygote counts, db-gnomad-4 q81); 1000 Genomes phase 3
+  Europeans, 503 people: C/T 248, C/C 164, T/T 91 (db-ensembl-116 q1395 to q1397). Both name C/T, the row's
+  reference.
 axes:
   tier: {value: C, cites: [pmid-29227965#q307, pmid-29227965#q308, pmid-29227965#q309, pmid-29227965#q310, pmid-29227965#q314, pmid-29227965#q315, pmid-29227965#q316, pmid-29227965#q317, pmid-30642433#q431, pmid-30642433#q432, pmid-31413261#q9, pmid-31413261#q378, pmid-31413261#q379, db-ensembl-116#q1174, db-ensembl-116#q1224, db-ensembl-116#q1225, db-ensembl-116#q1226, db-opentargets-26.09#q1576, db-gwascatalog-2026.10.29#q825, db-gwascatalog-2026.10.29#q826, pmid-31484785#q17, pmid-31484785#q18, pmid-31484785#q182, pmid-31484785#q183, pmid-31484785#q82, pmid-31484785#q83, pmid-31484785#q84, db-ensembl-116#q1230]}
   mechanism: {value: general_ageing, cites: [db-opentargets-26.09#q1577, db-opentargets-26.09#q1578, db-opentargets-26.09#q1579, db-opentargets-26.09#q1580]}
@@ -64,7 +70,7 @@ axes:
   outcome: {healthspan: "+", lifespan: "+", exceptional_survival: "+",
             cites: [pmid-29227965#q307, pmid-29227965#q308, pmid-29227965#q311, pmid-29227965#q312, pmid-29227965#q313, pmid-30642433#q431, pmid-30642433#q432, pmid-31413261#q9, pmid-31413261#q378, pmid-31413261#q379, db-finngen-r11#q136, pmid-40021682#q238, pmid-40021682#q239, pmid-40021682#q240, pmid-30729179#q196, pmid-40759756#q227, pmid-40759756#q228, pmid-40759756#q229, pmid-40759756#q230, pmid-40759756#q231, pmid-40759756#q255, pmid-31484785#q183, pmid-31484785#q18]}
   actionability: {label: descriptive, cites: [pmid-29227965#q307]}
-  context: {values: [eur_only_evidence], cites: [pmid-29227965#q307, db-ensembl-116#q1221]}
+  context: {values: [eur_only_evidence], cites: [pmid-29227965#q307, db-ensembl-116#q1221, db-gnomad-4#q81, db-ensembl-116#q1395, db-ensembl-116#q1396, db-ensembl-116#q1397]}
 flags:
   - {token: "causal:C4", cites: [db-opentargets-26.09#q1576]}
   - {token: "effector:E4", cites: [db-opentargets-26.09#q1576, db-opentargets-26.09#q1583, db-ensembl-116#q1222, db-ensembl-116#q1223]}

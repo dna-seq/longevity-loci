@@ -46,6 +46,12 @@ verdict_reason: >-
   Supplemental Table 9 line, and Table 9 prints only SNPs whose AncestryDNA-UK Biobank meta P is below 2.5e-3
   (pmid-31484785#q6); its UK Biobank arm alone is P 0.0027, above that cut, so the pass was close to guaranteed by
   the filter: named, not counted. FinnGen and Biobank Japan carry the replication, so nothing moves.
+  Reference genotype (issue 10, 2026-12-14; the lead's rule, its reading of §6.2, not the maintainer's words: the
+  commonest observed genotype in the panel that matches the study's population, among comparable panels the one
+  with more people called): gnomAD v4's non-Finnish Europeans, 33,910 people called (genomes): A/T 15,803, T/T
+  13,346, A/A 4,761 (derived from the allele and homozygote counts, db-gnomad-4 q44); 1000 Genomes phase 3
+  Europeans, 503 people: A/T 252, T/T 193, A/A 58 (db-ensembl-116 q1302 to q1304). Both name A/T, the row's
+  reference.
 axes:
   tier: {value: B, cites: [pmid-31484785#q6, pmid-37550455#q33, pmid-37550455#q34, pmid-37550455#q35, pmid-37550455#q2, pmid-37550455#q3, pmid-37550455#q5, db-gwascatalog-2026.10.29#q200, db-gwascatalog-2026.10.29#q201, pmid-37118362#q17, pmid-37118362#q18, pmid-37118362#q20, pmid-37118362#q21, pmid-37118362#q35, pmid-37118362#q36, pmid-37118362#q1, pmid-37118362#q2, pmid-37118362#q4, pmid-37118362#q5, pmid-37118362#q6, pmid-37118362#q7, pmid-37118362#q19, db-ensembl-116#q169, db-ensembl-116#q170, db-ensembl-116#q171, db-ensembl-116#q172, db-ensembl-116#q173, db-ensembl-116#q174, pmid-30642433#q84, pmid-30642433#q85, pmid-31484785#q66, pmid-31484785#q67, pmid-31484785#q68, pmid-30642433#q86, db-ensembl-116#q175, db-ensembl-116#q176]}
   mechanism: {value: general_ageing, cites: [db-opentargets-26.09#q461, db-opentargets-26.09#q462, db-opentargets-26.09#q463, db-opentargets-26.09#q464, db-opentargets-26.09#q465, db-opentargets-26.09#q466, db-opentargets-26.09#q467, db-opentargets-26.09#q468, db-opentargets-26.09#q469, db-gwascatalog-2026.10.29#q202, db-gwascatalog-2026.10.29#q203, db-gwascatalog-2026.10.29#q204, pmid-37118362#q22, pmid-37118362#q27, pmid-37118362#q28, pmid-37550455#q33]}
@@ -54,7 +60,7 @@ axes:
   outcome: {healthspan: "+", lifespan: "+", exceptional_survival: "+",
             cites: [pmid-30729179#q47, pmid-30642433#q84, pmid-37118362#q19, pmid-31413261#q74, pmid-31413261#q75, pmid-37550455#q35]}
   actionability: {label: descriptive, cites: [pmid-37550455#q33, pmid-37118362#q22, pmid-37118362#q25, pmid-37118362#q27, pmid-37118362#q33]}
-  context: {values: [], cites: []}
+  context: {values: [], cites: [db-gnomad-4#q44, db-ensembl-116#q1302, db-ensembl-116#q1303, db-ensembl-116#q1304]}
 flags:
   - {token: "causal:C4", cites: [db-opentargets-26.09#q444, db-opentargets-26.09#q446, db-opentargets-26.09#q413, pmid-37118362#q34]}
   - {token: "effector:E4", cites: [db-opentargets-26.09#q446, db-opentargets-26.09#q413, db-opentargets-26.09#q449, db-opentargets-26.09#q450, db-opentargets-26.09#q455, db-opentargets-26.09#q456]}

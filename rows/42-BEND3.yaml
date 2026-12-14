@@ -45,6 +45,12 @@ verdict_reason: >-
   frequency (A 0.317: C/C about 47 in 100, A/C 43, A/A 10), so A/C and A/A carry the risk side. No PROTECT token (D26.5), as
   at row 21: no disease is known at the locus whose absence C would mark, and C is no rare protective allele. Age
   of action is unknown.
+  Reference genotype (issue 10, 2026-12-14; the lead's rule, its reading of §6.2, not the maintainer's words: the
+  commonest observed genotype in the panel that matches the study's population, among comparable panels the one
+  with more people called): gnomAD v4's non-Finnish Europeans, 33,973 people called (genomes): C/C 15,849, A/C
+  14,710, A/A 3,414 (derived from the allele and homozygote counts, db-gnomad-4 q49); 1000 Genomes phase 3
+  Europeans, 503 people: C/C 242, A/C 206, A/A 55 (db-ensembl-116 q1317 to q1319). Both name C/C, the row's
+  reference.
 axes:
   tier: {value: B, cites: [pmid-29227965#q16, pmid-29227965#q29, pmid-29227965#q30, pmid-29227965#q17, pmid-29227965#q18, pmid-29227965#q19, pmid-30642433#q28, pmid-30642433#q219, pmid-30642433#q12, pmid-30642433#q101, pmid-31413261#q103, pmid-31413261#q104, pmid-31413261#q105, pmid-30642433#q92, db-finngen-r11#q16, pmid-31484785#q88, pmid-31484785#q83, pmid-30642433#q220, db-ensembl-116#q284, db-gwascatalog-2026.10.29#q293, db-gwascatalog-2026.10.29#q294]}
   mechanism: {value: general_ageing, cites: [db-opentargets-26.09#q411, db-opentargets-26.09#q575, db-gwascatalog-2026.10.29#q295, db-gwascatalog-2026.10.29#q296]}
@@ -53,7 +59,7 @@ axes:
   outcome: {healthspan: "0", lifespan: "+", exceptional_survival: "0",
             cites: [pmid-30729179#q64, pmid-29227965#q18, pmid-29227965#q17, pmid-30642433#q28, pmid-31413261#q103, pmid-31413261#q104, pmid-31413261#q105]}
   actionability: {label: descriptive, cites: [pmid-29227965#q18]}
-  context: {values: [eur_only_evidence], cites: [pmid-29227965#q16, pmid-30642433#q28, pmid-31413261#q103]}
+  context: {values: [eur_only_evidence], cites: [pmid-29227965#q16, pmid-30642433#q28, pmid-31413261#q103, db-gnomad-4#q49, db-ensembl-116#q1317, db-ensembl-116#q1318, db-ensembl-116#q1319]}
 flags:
   - {token: "causal:C4", cites: [db-opentargets-26.09#q411, db-opentargets-26.09#q576, db-opentargets-26.09#q577, db-opentargets-26.09#q578]}
   - {token: "effector:E4", cites: [db-opentargets-26.09#q411, db-opentargets-26.09#q576, db-opentargets-26.09#q577, db-opentargets-26.09#q578]}

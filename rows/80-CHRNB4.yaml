@@ -56,6 +56,12 @@ verdict_reason: >-
   T/T 41, C/C 13), is the reference (§6.2): T/T protective, C/C risk. T/T had been the reference, with C/T risk
   (corrected 2026-12-14, issue 9 point 4: the states now follow §6.2 as rows 24 and 78 apply it; no tier, effect
   or study cell moves).
+  Reference genotype (issue 10, 2026-12-14; the lead's rule, its reading of §6.2, not the maintainer's words: the
+  commonest observed genotype in the panel that matches the study's population, among comparable panels the one
+  with more people called): gnomAD v4's non-Finnish Europeans, 33,950 people called (genomes): C/T 15,636, T/T
+  13,913, C/C 4,401 (derived from the allele and homozygote counts, db-gnomad-4 q61); 1000 Genomes phase 3
+  Europeans, 503 people: C/T 241, T/T 186, C/C 76 (db-ensembl-116 q1350 to q1352). Both name C/T, the row's
+  reference.
 axes:
   tier: {value: B, cites: [pmid-31413261#q155, pmid-30642433#q4, pmid-29030599#q5, pmid-31484785#q7, pmid-31484785#q8, pmid-31413261#q2, pmid-31413261#q141, pmid-31413261#q142, pmid-31413261#q82, pmid-30642433#q90, pmid-30642433#q92, pmid-30642433#q251, pmid-30642433#q169, pmid-30642433#q172]}
   mechanism: {value: smoking_lungs, cites: [pmid-29030599#q8, pmid-30642433#q4]}
@@ -64,7 +70,7 @@ axes:
   outcome: {healthspan: "0", lifespan: "+", exceptional_survival: "0",
             cites: [pmid-30642433#q4, pmid-30729179#q125, pmid-29030599#q5, pmid-31413261#q5, pmid-31413261#q141, pmid-31413261#q142]}
   actionability: {label: modifiable, what: ["act_behaviour:smoking"], who: "act_who:self", cites: [pmid-29030599#q8]}
-  context: {values: [eur_only_evidence, age_dependent], cites: [pmid-30642433#q4, pmid-29030599#q7, pmid-30642433#q166]}
+  context: {values: [eur_only_evidence, age_dependent], cites: [pmid-30642433#q4, pmid-29030599#q7, pmid-30642433#q166, db-gnomad-4#q61, db-ensembl-116#q1350, db-ensembl-116#q1351, db-ensembl-116#q1352]}
 flags:
   - {token: "PROTECT:ABSENCE_OF_RISK", cites: [pmid-30642433#q4]}
   - {token: replication_failed, cites: [pmid-31413261#q141, pmid-31413261#q82, pmid-30642433#q90, pmid-30642433#q92]}

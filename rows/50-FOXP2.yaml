@@ -44,6 +44,12 @@ verdict_reason: >-
   survival 0 (Deelen one-sided 0.050 and 0.16). No context token: the survival look-up spans Biobank Japan, as at rows
   25 and 29, though at G 0.02 Japan adds almost nothing, so in substance the support is European. Age of action is
   unknown.
+  Reference genotype (issue 10, 2026-12-14; the lead's rule, its reading of §6.2, not the maintainer's words: the
+  commonest observed genotype in the panel that matches the study's population, among comparable panels the one
+  with more people called): gnomAD v4's non-Finnish Europeans, 33,972 people called (genomes): A/G 15,204, A/A
+  14,743, G/G 4,025 (derived from the allele and homozygote counts, db-gnomad-4 q51); 1000 Genomes phase 3
+  Europeans, 503 people: A/G 228, A/A 202, G/G 73 (db-ensembl-116 q1323 to q1325). Both name A/G, the row's
+  reference.
 axes:
   tier: {value: B, cites: [pmid-37550455#q44, pmid-37550455#q45, pmid-37550455#q2, pmid-37550455#q5, db-gwascatalog-2026.10.29#q322, pmid-37118362#q57, pmid-37118362#q60, pmid-37118362#q59, pmid-37118362#q17, pmid-30642433#q236, pmid-30729179#q73, pmid-30729179#q59, pmid-31413261#q131, pmid-31413261#q132, db-finngen-r11#q25, db-finngen-r11#q4, pmid-30642433#q90, pmid-30642433#q92, pmid-37118362#q58, pmid-37118362#q2, pmid-37118362#q5, pmid-37118362#q6, pmid-37118362#q7, pmid-37118362#q3, pmid-37118362#q19, db-ensembl-116#q340, pmid-31484785#q6, pmid-34431594#q7, pmid-37118362#q62, db-ensembl-116#q344]}
   mechanism: {value: general_ageing, cites: [db-opentargets-26.09#q634, db-opentargets-26.09#q641, db-opentargets-26.09#q642, db-opentargets-26.09#q644, db-opentargets-26.09#q645, pmid-37118362#q63, pmid-37118362#q64, pmid-37118362#q66, pmid-37118362#q67]}
@@ -52,7 +58,7 @@ axes:
   outcome: {healthspan: "+", lifespan: "+", exceptional_survival: 0,
             cites: [pmid-30729179#q73, pmid-30729179#q59, pmid-30642433#q236, db-finngen-r11#q25, pmid-31413261#q131, pmid-31413261#q132]}
   actionability: {label: descriptive, cites: [db-opentargets-26.09#q641, db-opentargets-26.09#q644, pmid-37118362#q63, pmid-37118362#q67]}
-  context: {values: [], cites: []}
+  context: {values: [], cites: [db-gnomad-4#q51, db-ensembl-116#q1323, db-ensembl-116#q1324, db-ensembl-116#q1325]}
 flags:
   - {token: "causal:C2", cites: [db-opentargets-26.09#q635, db-opentargets-26.09#q636, db-opentargets-26.09#q637, db-opentargets-26.09#q638, pmid-37118362#q61]}
   - {token: "effector:E2", cites: [db-opentargets-26.09#q639, db-opentargets-26.09#q640, db-opentargets-26.09#q647]}

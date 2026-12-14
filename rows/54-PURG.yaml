@@ -40,6 +40,12 @@ verdict_reason: >-
   (about half), is the reference (§6.2): G/G protective, T/T risk. T/T had been the reference, with G/T protective
   (corrected 2026-12-14, issue 9 point 4: the states now follow §6.2 as rows 24 and 78 apply it; no tier, effect
   or study cell moves).
+  Reference genotype (issue 10, 2026-12-14; the lead's rule, its reading of §6.2, not the maintainer's words: the
+  commonest observed genotype in the panel that matches the study's population, among comparable panels the one
+  with more people called): gnomAD v4's non-Finnish Europeans, 33,987 people called (genomes): G/T 16,965, T/T
+  9,156, G/G 7,866 (derived from the allele and homozygote counts, db-gnomad-4 q53); 1000 Genomes phase 3
+  Europeans, 503 people: G/T 261, G/G 132, T/T 110 (db-ensembl-116 q1329 to q1331). Both name G/T, the row's
+  reference.
 axes:
   tier: {value: C, cites: [pmid-31484785#q100, db-gwascatalog-2026.10.29#q353, db-gwascatalog-2026.10.29#q354, pmid-31484785#q31, pmid-31484785#q32, pmid-31484785#q33, pmid-31484785#q101, pmid-31484785#q102, pmid-31484785#q103, pmid-31484785#q104, db-finngen-r11#q30, db-finngen-r11#q6, pmid-30642433#q250, pmid-30729179#q78, pmid-31413261#q139, pmid-31413261#q140]}
   mechanism: {value: general_ageing, cites: [db-opentargets-26.09#q722, db-opentargets-26.09#q723, db-opentargets-26.09#q724, db-opentargets-26.09#q725, db-opentargets-26.09#q726, db-opentargets-26.09#q730]}
@@ -48,7 +54,7 @@ axes:
   outcome: {healthspan: "0", lifespan: "+", exceptional_survival: "0",
             cites: [pmid-30729179#q78, pmid-31484785#q100, db-finngen-r11#q30, pmid-30642433#q250, pmid-31413261#q139, pmid-31413261#q140]}
   actionability: {label: descriptive, cites: [pmid-31484785#q100]}
-  context: {values: [eur_only_evidence], cites: [pmid-31484785#q100, db-finngen-r11#q30, db-ensembl-116#q377]}
+  context: {values: [eur_only_evidence], cites: [pmid-31484785#q100, db-finngen-r11#q30, db-ensembl-116#q377, db-gnomad-4#q53, db-ensembl-116#q1329, db-ensembl-116#q1330, db-ensembl-116#q1331]}
 flags:
   - {token: "PROTECT:PRESENCE", cites: [pmid-31484785#q100, db-ensembl-116#q375, db-ensembl-116#q376]}
   - {token: "causal:C4", cites: [db-opentargets-26.09#q712, db-opentargets-26.09#q713, db-opentargets-26.09#q714, db-opentargets-26.09#q715]}
@@ -67,7 +73,7 @@ variants:
       - genotype: T/T
         state: risk
         conclusion: >-
-          You carry two copies of the T version of this DNA region (about 23 in 100 people of European
+          You carry two copies of the T version of this DNA region (about 27 in 100 people of European
           ancestry do). In one large study of genealogy-site customers, this version was a little less common
           among older people, and in a Finnish study it went with slightly more deaths. This is early
           evidence: a much larger study of parents' lifespans did not clearly confirm it. The effect, if real,
@@ -82,7 +88,7 @@ variants:
       - genotype: G/G
         state: protective
         conclusion: >-
-          You carry two copies of the G version of this DNA region (about 27 in 100 people of European ancestry
+          You carry two copies of the G version of this DNA region (about 23 in 100 people of European ancestry
           do). In one large study of genealogy-site customers, each copy was a little more common among older
           people, and in a Finnish study it went with slightly fewer deaths. This is early evidence: a much larger
           study of parents' lifespans did not clearly confirm it. The effect, if real, is small: a tendency, not

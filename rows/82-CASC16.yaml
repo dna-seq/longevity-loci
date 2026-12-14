@@ -55,6 +55,12 @@ verdict_reason: >-
   introns the lead sits, is named in prose. No sexual dimorphism at the lead (Timmers 2020). A is at 51 % in
   Europeans, so A/C, the commonest genotype, is the reference (§6.2): A/A protective, C/C risk, no PROTECT token, as
   row 24. Age of action unknown. The evidence is European.
+  Reference genotype (issue 10, 2026-12-14; the lead's rule, its reading of §6.2, not the maintainer's words: the
+  commonest observed genotype in the panel that matches the study's population, among comparable panels the one
+  with more people called): gnomAD v4's non-Finnish Europeans, 33,973 people called (genomes): A/C 16,844, A/A
+  9,453, C/C 7,676 (derived from the allele and homozygote counts, db-gnomad-4 q64); 1000 Genomes phase 3
+  Europeans, 503 people: A/C 258, A/A 130, C/C 115 (db-ensembl-116 q1356 to q1358). Both name A/C, the row's
+  reference.
 axes:
   tier: {value: B, cites: [pmid-32678081#q32, pmid-32678081#q1, pmid-30642433#q323, db-finngen-r11#q57, pmid-40021682#q83, pmid-40021682#q84, pmid-40021682#q32, pmid-29227965#q66, pmid-30729179#q113, pmid-30729179#q59, pmid-31413261#q189, pmid-31413261#q191, pmid-30729179#q111, pmid-30729179#q112, pmid-30642433#q324, pmid-31413261#q190, db-finngen-r11#q58, pmid-29227965#q67, db-ensembl-116#q620, db-ensembl-116#q621, db-ensembl-116#q622, db-ensembl-116#q623, db-ensembl-116#q619, db-opentargets-26.09#q918]}
   mechanism: {value: metabolism, cites: [db-opentargets-26.09#q918, db-opentargets-26.09#q919, db-opentargets-26.09#q920, db-opentargets-26.09#q921, db-opentargets-26.09#q922, db-gwascatalog-2026.10.29#q495, db-gwascatalog-2026.10.29#q496, db-opentargets-26.09#q923, db-opentargets-26.09#q924, db-opentargets-26.09#q925, db-opentargets-26.09#q926, db-ensembl-116#q625, db-ensembl-116#q626, db-ensembl-116#q627]}
@@ -63,7 +69,7 @@ axes:
   outcome: {healthspan: "+", lifespan: "+", exceptional_survival: "+",
             cites: [pmid-30729179#q113, pmid-30729179#q114, db-ensembl-116#q622, db-ensembl-116#q1208, db-ensembl-116#q1209, pmid-32678081#q32, pmid-30642433#q323, db-finngen-r11#q57, pmid-40021682#q83, pmid-31413261#q189, pmid-31413261#q191]}
   actionability: {label: modifiable, what: ["act_behaviour:weight"], who: "act_who:self", cites: [db-opentargets-26.09#q918, db-opentargets-26.09#q919, db-opentargets-26.09#q920, db-opentargets-26.09#q921, db-opentargets-26.09#q922, db-gwascatalog-2026.10.29#q495, db-gwascatalog-2026.10.29#q496]}
-  context: {values: [eur_only_evidence], cites: [pmid-32678081#q32, pmid-30642433#q323]}
+  context: {values: [eur_only_evidence], cites: [pmid-32678081#q32, pmid-30642433#q323, db-gnomad-4#q64, db-ensembl-116#q1356, db-ensembl-116#q1357, db-ensembl-116#q1358]}
 flags:
   - {token: "causal:C3", cites: [db-opentargets-26.09#q911, db-opentargets-26.09#q912, db-opentargets-26.09#q913]}
   - {token: "effector:E3", cites: [db-opentargets-26.09#q914, db-opentargets-26.09#q915, db-opentargets-26.09#q916, db-opentargets-26.09#q917, db-ensembl-116#q624]}

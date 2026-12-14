@@ -40,6 +40,12 @@ verdict_reason: >-
   31, T/T 20), is the reference (§6.2): C/C protective, T/T risk. C/C had been the reference, with C/T risk
   (corrected 2026-12-14, issue 9 point 4: the states now follow §6.2 as rows 24 and 78 apply it; no tier, effect
   or study cell moves).
+  Reference genotype (issue 10, 2026-12-14; the lead's rule, its reading of §6.2, not the maintainer's words: the
+  commonest observed genotype in the panel that matches the study's population, among comparable panels the one
+  with more people called): gnomAD v4's non-Finnish Europeans, 33,965 people called (genomes): C/T 16,991, C/C
+  10,355, T/T 6,619 (derived from the allele and homozygote counts, db-gnomad-4 q39); 1000 Genomes phase 3
+  Europeans, 503 people: C/T 257, C/C 147, T/T 99 (db-ensembl-116 q1287 to q1289). Both name C/T, the row's
+  reference.
 axes:
   tier: {value: B, cites: [pmid-32678081#q8, pmid-32678081#q6, pmid-32678081#q9, pmid-32678081#q10, pmid-37550455#q13, pmid-37550455#q2, pmid-37550455#q3, pmid-37550455#q5, pmid-30642433#q58, pmid-30729179#q38, pmid-31413261#q39, pmid-31413261#q40, db-ensembl-116#q92]}
   mechanism: {value: heart_vessels, cites: [pmid-32678081#q12, db-gwascatalog-2026.10.29#q143, db-gwascatalog-2026.10.29#q144, db-gwascatalog-2026.10.29#q145, db-gwascatalog-2026.10.29#q146, db-gwascatalog-2026.10.29#q147, db-gwascatalog-2026.10.29#q148, db-gwascatalog-2026.10.29#q149, db-gwascatalog-2026.10.29#q150, db-opentargets-26.09#q207, db-opentargets-26.09#q217, db-opentargets-26.09#q218, db-opentargets-26.09#q219, pmid-37550455#q13]}
@@ -48,7 +54,7 @@ axes:
   outcome: {healthspan: "+", lifespan: "+", exceptional_survival: "+",
             cites: [pmid-30729179#q38, pmid-30642433#q58, pmid-31413261#q39, pmid-31413261#q40, pmid-32678081#q8]}
   actionability: {label: preventable, what: ["act_test:bp"], who: "act_who:doctor", cites: [db-gwascatalog-2026.10.29#q143, db-gwascatalog-2026.10.29#q144, db-gwascatalog-2026.10.29#q145, db-gwascatalog-2026.10.29#q149, db-gwascatalog-2026.10.29#q150, pmid-32678081#q12]}
-  context: {values: [eur_only_evidence], cites: [pmid-32678081#q8, pmid-37550455#q13, pmid-37550455#q5, pmid-30642433#q58]}
+  context: {values: [eur_only_evidence], cites: [pmid-32678081#q8, pmid-37550455#q13, pmid-37550455#q5, pmid-30642433#q58, db-gnomad-4#q39, db-ensembl-116#q1287, db-ensembl-116#q1288, db-ensembl-116#q1289]}
 flags:
   - {token: "PROTECT:ABSENCE_OF_RISK", cites: [pmid-37550455#q13, pmid-30642433#q58, db-ensembl-116#q92, db-ensembl-116#q93]}
   - {token: "causal:C1", cites: [db-opentargets-26.09#q208, db-opentargets-26.09#q209, db-opentargets-26.09#q210, db-opentargets-26.09#q211, db-opentargets-26.09#q212, db-opentargets-26.09#q220, db-opentargets-26.09#q221, db-opentargets-26.09#q222, db-opentargets-26.09#q223, db-opentargets-26.09#q224]}

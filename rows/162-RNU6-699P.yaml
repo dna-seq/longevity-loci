@@ -36,6 +36,12 @@ verdict_reason: >-
   T/T 26, C/C 24), is the reference (§6.2): T/T protective, C/C risk. T/T had been the reference, with C/T risk
   (corrected 2026-12-14, issue 9 point 4: the states now follow §6.2 as rows 24 and 78 apply it; no tier, effect
   or study cell moves).
+  Reference genotype (issue 10, 2026-12-14; the lead's rule, its reading of §6.2, not the maintainer's words: the
+  commonest observed genotype in the panel that matches the study's population, among comparable panels the one
+  with more people called): gnomAD v4's non-Finnish Europeans, 33,849 people called (genomes): C/T 16,682, T/T
+  8,982, C/C 8,185 (derived from the allele and homozygote counts, db-gnomad-4 q76); 1000 Genomes phase 3
+  Europeans, 503 people: C/T 243, T/T 131, C/C 129 (db-ensembl-116 q1383 to q1385). Both name C/T, the row's
+  reference.
 axes:
   tier: {value: C, cites: [db-ensembl-116#q1174, pmid-37550455#q28, pmid-37550455#q32, pmid-37550455#q84, pmid-37550455#q85, pmid-37550455#q86, db-opentargets-26.09#q439, db-opentargets-26.09#q440, db-opentargets-26.09#q1492, db-ensembl-116#q154, db-ensembl-116#q1173, pmid-30642433#q422, pmid-29227965#q264, pmid-29227965#q266, pmid-29227965#q267, pmid-31484785#q63, pmid-31484785#q64, db-ensembl-116#q161, pmid-29227965#q268, pmid-29227965#q269, db-finngen-r11#q129, pmid-40021682#q212, pmid-40021682#q213, pmid-40021682#q214]}
   mechanism: {value: general_ageing, cites: [pmid-37550455#q28, db-gwascatalog-2026.10.29#q800, db-gwascatalog-2026.10.29#q801]}
@@ -44,7 +50,7 @@ axes:
   outcome: {healthspan: "+", lifespan: "+", exceptional_survival: "+",
             cites: [pmid-29227965#q301, pmid-40759756#q215, pmid-40759756#q217, pmid-30729179#q45, pmid-30729179#q46, pmid-30642433#q422, pmid-29227965#q264, pmid-29227965#q265, pmid-31484785#q63, pmid-31484785#q64, pmid-29227965#q268, db-finngen-r11#q129, pmid-40021682#q212, pmid-31413261#q362, pmid-31413261#q363, pmid-30729179#q187, pmid-40759756#q187, pmid-40759756#q188, pmid-40759756#q189, pmid-40759756#q190, pmid-40759756#q191, pmid-40759756#q192, pmid-40759756#q193]}
   actionability: {label: descriptive, cites: [pmid-37550455#q28]}
-  context: {values: [eur_only_evidence], cites: [pmid-37550455#q5, pmid-30642433#q422, db-ensembl-116#q1170]}
+  context: {values: [eur_only_evidence], cites: [pmid-37550455#q5, pmid-30642433#q422, db-ensembl-116#q1170, db-gnomad-4#q76, db-ensembl-116#q1383, db-ensembl-116#q1384, db-ensembl-116#q1385]}
 flags:
   - {token: "causal:C3", cites: [db-opentargets-26.09#q1491, db-opentargets-26.09#q1492, db-opentargets-26.09#q439, db-opentargets-26.09#q440, pmid-37550455#q85]}
   - {token: "effector:E2", cites: [db-opentargets-26.09#q1493, db-opentargets-26.09#q1494, db-opentargets-26.09#q1495]}

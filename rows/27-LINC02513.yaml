@@ -48,6 +48,12 @@ verdict_reason: >-
   the reference (§6.2), with no PROTECT token, the split too even (as at 21 and 24). Age of action is unknown:
   Timmers 2020's fading with parental age is collective across nine loci and not confirmed for any one. The evidence
   is European; A is common in East Asians too (0.42), untested there.
+  Reference genotype (issue 10, 2026-12-14; the lead's rule, its reading of §6.2, not the maintainer's words: the
+  commonest observed genotype in the panel that matches the study's population, among comparable panels the one
+  with more people called): gnomAD v4's non-Finnish Europeans, 33,974 people called (genomes): A/G 16,745, A/A
+  9,879, G/G 7,350 (derived from the allele and homozygote counts, db-gnomad-4 q43); 1000 Genomes phase 3
+  Europeans, 503 people: A/G 250, A/A 149, G/G 104 (db-ensembl-116 q1299 to q1301). Both name A/G, the row's
+  reference.
 axes:
   tier: {value: B, cites: [pmid-32678081#q16, pmid-32678081#q6, pmid-32678081#q9, pmid-32678081#q10, pmid-37550455#q25, pmid-37550455#q26, pmid-37550455#q14, pmid-37550455#q3, pmid-37550455#q5, pmid-30642433#q79, pmid-31484785#q60, pmid-30642433#q80, db-ensembl-116#q143, db-ensembl-116#q144, db-ensembl-116#q145, db-ensembl-116#q146, db-ensembl-116#q140, db-ensembl-116#q141, db-ensembl-116#q142, db-gwascatalog-2026.10.29#q189, db-gwascatalog-2026.10.29#q190, db-gwascatalog-2026.10.29#q191]}
   mechanism: {value: heart_vessels, cites: [pmid-32678081#q12, db-opentargets-26.09#q415, db-opentargets-26.09#q416, db-opentargets-26.09#q417, db-opentargets-26.09#q418, db-opentargets-26.09#q419, db-opentargets-26.09#q420, db-opentargets-26.09#q421, db-opentargets-26.09#q426, db-opentargets-26.09#q427, db-opentargets-26.09#q429, db-opentargets-26.09#q430, db-ensembl-116#q147, db-ensembl-116#q148, db-ensembl-116#q149, pmid-32678081#q17, pmid-32678081#q18, pmid-32678081#q19]}
@@ -56,7 +62,7 @@ axes:
   outcome: {healthspan: "+", lifespan: "+", exceptional_survival: "+",
             cites: [pmid-30729179#q44, db-opentargets-26.09#q422, db-opentargets-26.09#q423, db-opentargets-26.09#q424, db-opentargets-26.09#q425, pmid-40759756#q1, pmid-40759756#q2, pmid-40759756#q3, pmid-30642433#q79, pmid-31413261#q68, pmid-31413261#q69, pmid-32678081#q16]}
   actionability: {label: preventable, what: ["act_test:bp"], who: "act_who:doctor", cites: [db-opentargets-26.09#q416, db-opentargets-26.09#q417, db-opentargets-26.09#q419, db-opentargets-26.09#q420, pmid-32678081#q12]}
-  context: {values: [eur_only_evidence], cites: [pmid-32678081#q16, pmid-37550455#q5, pmid-30642433#q79, db-ensembl-116#q136]}
+  context: {values: [eur_only_evidence], cites: [pmid-32678081#q16, pmid-37550455#q5, pmid-30642433#q79, db-ensembl-116#q136, db-gnomad-4#q43, db-ensembl-116#q1299, db-ensembl-116#q1300, db-ensembl-116#q1301]}
 flags:
   - {token: "causal:C4", cites: [db-opentargets-26.09#q412, db-opentargets-26.09#q413, db-opentargets-26.09#q414]}
   - {token: "effector:E4", cites: [db-opentargets-26.09#q412, db-opentargets-26.09#q413, db-opentargets-26.09#q414, db-opentargets-26.09#q431, db-opentargets-26.09#q434, db-opentargets-26.09#q435, db-opentargets-26.09#q436, pmid-32678081#q17]}

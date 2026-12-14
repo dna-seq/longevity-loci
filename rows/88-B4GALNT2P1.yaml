@@ -40,6 +40,12 @@ verdict_reason: >-
   0.157 and FINEMAP 0.119 outside both credible sets; locus-to-gene names IGF2BP1 (0.48 to 0.72) in the adiposity and
   cardiometabolic sets, named in prose. T/T, about 46 in 100 Europeans, is the commonest genotype and the reference
   (§6.2); C/T and C/C protective, PROTECT:PRESENCE. Age of action unknown. The evidence is European.
+  Reference genotype (issue 10, 2026-12-14; the lead's rule, its reading of §6.2, not the maintainer's words: the
+  commonest observed genotype in the panel that matches the study's population, among comparable panels the one
+  with more people called): gnomAD v4's non-Finnish Europeans, 33,982 people called (genomes): T/T 15,639, C/T
+  14,772, C/C 3,571 (derived from the allele and homozygote counts, db-gnomad-4 q67); 1000 Genomes phase 3
+  Europeans, 503 people: T/T 254, C/T 210, C/C 39 (db-ensembl-116 q1365 to q1367). Both name T/T, the row's
+  reference.
 axes:
   tier: {value: B, cites: [pmid-37550455#q71, pmid-37550455#q72, pmid-37550455#q74, pmid-37550455#q2, pmid-30642433#q340, pmid-30729179#q124, pmid-29227965#q76, pmid-40021682#q90, pmid-40021682#q32, pmid-31484785#q139, pmid-30642433#q341, db-ensembl-116#q666, pmid-31413261#q205, pmid-31413261#q206, db-finngen-r11#q65, pmid-40759756#q18, pmid-40759756#q19, db-gwascatalog-2026.10.29#q512]}
   mechanism: {value: general_ageing, cites: [db-opentargets-26.09#q1003, db-opentargets-26.09#q1004, db-opentargets-26.09#q1005, db-opentargets-26.09#q1006, db-opentargets-26.09#q1007, pmid-37550455#q74]}
@@ -48,7 +54,7 @@ axes:
   outcome: {healthspan: "+", lifespan: "+", exceptional_survival: "0",
             cites: [pmid-30729179#q124, pmid-30642433#q340, pmid-31413261#q205, pmid-31413261#q206]}
   actionability: {label: descriptive, cites: [db-opentargets-26.09#q1004, db-opentargets-26.09#q1005]}
-  context: {values: [eur_only_evidence], cites: [pmid-30642433#q340, pmid-31484785#q139]}
+  context: {values: [eur_only_evidence], cites: [pmid-30642433#q340, pmid-31484785#q139, db-gnomad-4#q67, db-ensembl-116#q1365, db-ensembl-116#q1366, db-ensembl-116#q1367]}
 flags:
   - {token: "PROTECT:PRESENCE", cites: [pmid-30642433#q340, db-ensembl-116#q663]}
   - {token: "causal:C4", cites: [db-opentargets-26.09#q1003, pmid-37550455#q73]}

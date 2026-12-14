@@ -124,3 +124,158 @@ on 1 of 15,368 genome alleles (q26); C1QTNF5 rs4639950 (v2.1, 11-119216555-T-C) 
 record): G on 0 of 1,104,876 non-Finnish European exome alleles (q29), 1 of 1,450,716 in all (q30). The other three
 (rs2292664, rs5491, rs217237) are multi-allelic and read from 1000 Genomes (db-ensembl-116 q1262 to q1268). Yashin's
 minor allele frequencies, 0.02 to 0.16, are at alleles Europeans do not carry. For the D42.10 no-rows.
+
+## Reading 2026-12-14, record
+
+> [q31] data.variant.genome.populations[27] id nfe ac 26730 an 67876 homozygote_count 5267
+
+> [q32] data.variant.exome.populations[12] id nfe ac 444872 an 1104308 homozygote_count 90359
+
+> [q33] data.variant.genome.populations[27] id nfe ac 24126 an 67934 homozygote_count 4247
+
+> [q34] data.variant.genome.populations[27] id nfe ac 41108 an 67968 homozygote_count 12432
+
+> [q35] data.variant.genome.populations[12] id eas ac 3319 an 5162 homozygote_count 1075
+
+> [q36] data.variant.exome.populations[21] id eas ac 20599 an 33088 homozygote_count 6397
+
+> [q37] data.variant.genome.populations[27] id nfe ac 40614 an 67992 homozygote_count 12117
+
+> [q38] data.variant.exome.populations[12] id nfe ac 386921 an 638566 homozygote_count 118411
+
+> [q39] data.variant.genome.populations[27] id nfe ac 30229 an 67930 homozygote_count 6619
+
+> [q40] data.variant.genome.populations[27] id nfe ac 34773 an 67962 homozygote_count 8923
+
+> [q41] data.variant.genome.populations[27] id nfe ac 37244 an 67908 homozygote_count 10209
+
+> [q42] data.variant.genome.populations[27] id nfe ac 26647 an 67956 homozygote_count 5332
+
+> [q43] data.variant.genome.populations[27] id nfe ac 36503 an 67948 homozygote_count 9879
+
+> [q44] data.variant.genome.populations[27] id nfe ac 25325 an 67820 homozygote_count 4761
+
+> [q45] data.variant.genome.populations[27] id nfe ac 47341 an 67862 homozygote_count 16551
+
+> [q46] data.variant.genome.populations[27] id nfe ac 25161 an 67880 homozygote_count 4653
+
+> [q47] data.variant.genome.populations[27] id nfe ac 21102 an 67900 homozygote_count 3351
+
+> [q48] data.variant.genome.populations[27] id nfe ac 20972 an 67978 homozygote_count 3251
+
+> [q49] data.variant.genome.populations[27] id nfe ac 21538 an 67946 homozygote_count 3414
+
+> [q50] data.variant.genome.populations[27] id nfe ac 41573 an 67910 homozygote_count 12829
+
+> [q51] data.variant.genome.populations[27] id nfe ac 23254 an 67944 homozygote_count 4025
+
+> [q52] data.variant.genome.populations[27] id nfe ac 26083 an 67856 homozygote_count 4985
+
+> [q53] data.variant.genome.populations[27] id nfe ac 32697 an 67974 homozygote_count 7866
+
+> [q54] data.variant.genome.populations[27] id nfe ac 34603 an 67888 homozygote_count 8850
+
+> [q55] data.variant.genome.populations[27] id nfe ac 19924 an 67924 homozygote_count 2974
+
+> [q56] data.variant.genome.populations[27] id nfe ac 31138 an 67966 homozygote_count 7162
+
+> [q57] data.variant.genome.populations[27] id nfe ac 30142 an 67666 homozygote_count 6733
+
+> [q58] data.variant.genome.populations[27] id nfe ac 21036 an 67968 homozygote_count 3263
+
+> [q59] data.variant.exome.populations[12] id nfe ac 81562 an 261660 homozygote_count 12873
+
+> [q60] data.variant.genome.populations[27] id nfe ac 32432 an 67706 homozygote_count 7721
+
+> [q61] data.variant.genome.populations[27] id nfe ac 43462 an 67900 homozygote_count 13913
+
+> [q62] data.variant.genome.populations[27] id nfe ac 31680 an 67946 homozygote_count 7313
+
+> [q63] data.variant.exome.populations[12] id nfe ac 494956 an 1043472 homozygote_count 116890
+
+> [q64] data.variant.genome.populations[27] id nfe ac 32196 an 67946 homozygote_count 7676
+
+> [q65] data.variant.genome.populations[27] id nfe ac 28328 an 67964 homozygote_count 5925
+
+> [q66] data.variant.genome.populations[27] id nfe ac 22019 an 67966 homozygote_count 3615
+
+> [q67] data.variant.genome.populations[27] id nfe ac 21914 an 67964 homozygote_count 3571
+
+> [q68] data.variant.genome.populations[27] id nfe ac 33486 an 67868 homozygote_count 8262
+
+> [q69] data.variant.genome.populations[27] id nfe ac 36181 an 56840 homozygote_count 9813
+
+> [q70] data.variant.exome.populations[12] id nfe ac 198967 an 394998 homozygote_count 59309
+
+> [q71] data.variant.genome.populations[12] id eas ac 4360 an 5156 homozygote_count 1835
+
+> [q72] data.variant.exome.populations[21] id eas ac 32655 an 39698 homozygote_count 13489
+
+> [q73] data.variant.genome.populations[27] id nfe ac 27548 an 68002 homozygote_count 5582
+
+> [q74] data.variant.exome.populations[12] id nfe ac 455546 an 1111978 homozygote_count 93367
+
+> [q75] data.variant.genome.populations[27] id nfe ac 24200 an 67866 homozygote_count 4341
+
+> [q76] data.variant.genome.populations[27] id nfe ac 34646 an 67698 homozygote_count 8982
+
+> [q77] data.variant.genome.populations[27] id nfe ac 19415 an 68002 homozygote_count 2792
+
+> [q78] data.variant.genome.populations[27] id nfe ac 22307 an 67990 homozygote_count 3772
+
+> [q79] data.variant.genome.populations[27] id nfe ac 19840 an 67946 homozygote_count 2896
+
+> [q80] data.variant.exome.populations[12] id nfe ac 0 an 2 homozygote_count 0
+
+> [q81] data.variant.genome.populations[27] id nfe ac 38527 an 67924 homozygote_count 10987
+
+> [q82] data.variant.genome.populations[24] id afr ac 25611 an 41416 homozygote_count 7930
+
+> [q83] data.variant.genome.populations[27] id nfe ac 38139 an 67886 homozygote_count 10728
+
+gnomAD v4 by variant id, per population the alternate allele's count `ac`, the alleles called `an` and the alternate homozygotes `homozygote_count`. Genotype counts are derived: alternate homozygotes as printed, heterozygotes ac − 2 × homozygotes, reference homozygotes an/2 − heterozygotes − alternate homozygotes; where a variant has genome and exome records the two are summed (issue 10, point 1).
+
+rs2228145 (row 8, `genotypes-1-154454494-A-C.json`, alternate allele C), non-Finnish Europeans (q31 and q32): genomes A/C 16,196, A/A 12,475, C/C 5,267; exomes A/C 264,154, A/A 197,641, C/C 90,359; together A/C 280,350, A/A 210,116, C/C 95,626; 586,092 people.
+rs2758603 (row 9, `genotypes-1-156229203-T-C.json`, alternate allele C), non-Finnish Europeans (q33): genomes C/T 15,632, T/T 14,088, C/C 4,247; 33,967 people.
+rs980183 (row 14, `genotypes-2-59084401-G-A.json`, alternate allele A), non-Finnish Europeans (q34): genomes A/G 16,244, A/A 12,432, G/G 5,308; 33,984 people.
+rs1043943 (row 18, `genotypes-3-14141910-T-C.json`, alternate allele C), East Asians (q35 and q36): genomes C/T 1,169, C/C 1,075, T/T 337; exomes C/T 7,805, C/C 6,397, T/T 2,342; together C/T 8,974, C/C 7,472, T/T 2,679; 19,125 people.
+rs1043943 (row 18, `genotypes-3-14141910-T-C.json`, alternate allele C), non-Finnish Europeans (q37 and q38): genomes C/T 16,380, C/C 12,117, T/T 5,499; exomes C/T 150,099, C/C 118,411, T/T 50,773; together C/T 166,479, C/C 130,528, T/T 56,272; 353,279 people.
+rs2643826 (row 20, `genotypes-3-27521497-C-T.json`, alternate allele T), non-Finnish Europeans (q39): genomes C/T 16,991, C/C 10,355, T/T 6,619; 33,965 people.
+rs9872864 (row 21, `genotypes-3-49754590-A-G.json`, alternate allele G), non-Finnish Europeans (q40): genomes A/G 16,927, G/G 8,923, A/A 8,131; 33,981 people.
+rs472103 (row 24, `genotypes-3-173404702-A-C.json`, alternate allele C), non-Finnish Europeans (q41): genomes A/C 16,826, C/C 10,209, A/A 6,919; 33,954 people.
+rs61348208 (row 25, `genotypes-4-3087837-C-T.json`, alternate allele T), non-Finnish Europeans (q42): genomes C/T 15,983, C/C 12,663, T/T 5,332; 33,978 people.
+rs17499404 (row 27, `genotypes-4-38383858-G-A.json`, alternate allele A), non-Finnish Europeans (q43): genomes A/G 16,745, A/A 9,879, G/G 7,350; 33,974 people.
+rs36072649 (row 29, `genotypes-4-140017956-T-A.json`, alternate allele A), non-Finnish Europeans (q44): genomes A/T 15,803, T/T 13,346, A/A 4,761; 33,910 people.
+rs649357 (row 31, `genotypes-5-29426329-A-C.json`, alternate allele C), non-Finnish Europeans (q45): genomes C/C 16,551, A/C 14,239, A/A 3,141; 33,931 people.
+rs2149954 (row 33, `genotypes-5-158393594-C-T.json`, alternate allele T), non-Finnish Europeans (q46): genomes C/T 15,855, C/C 13,432, T/T 4,653; 33,940 people.
+rs6902687 (row 36, `genotypes-6-28445714-T-C.json`, alternate allele C), non-Finnish Europeans (q47): genomes T/T 16,199, C/T 14,400, C/C 3,351; 33,950 people.
+rs7742789 (row 40, `genotypes-6-43378065-C-T.json`, alternate allele T), non-Finnish Europeans (q48): genomes C/C 16,268, C/T 14,470, T/T 3,251; 33,989 people.
+rs1627804 (row 42, `genotypes-6-107079224-C-A.json`, alternate allele A), non-Finnish Europeans (q49): genomes C/C 15,849, A/C 14,710, A/A 3,414; 33,973 people.
+rs2802292 (row 43, `genotypes-6-108587315-G-T.json`, alternate allele T), non-Finnish Europeans (q50): genomes G/T 15,915, T/T 12,829, G/G 5,211; 33,955 people.
+rs12705966 (row 50, `genotypes-7-114608796-A-G.json`, alternate allele G), non-Finnish Europeans (q51): genomes A/G 15,204, A/A 14,743, G/G 4,025; 33,972 people.
+rs56179563 (row 51, `genotypes-7-130045757-G-A.json`, alternate allele A), non-Finnish Europeans (q52): genomes A/G 16,113, G/G 12,830, A/A 4,985; 33,928 people.
+rs11783562 (row 54, `genotypes-8-30981030-T-G.json`, alternate allele G), non-Finnish Europeans (q53): genomes G/T 16,965, T/T 9,156, G/G 7,866; 33,987 people.
+rs1556516 (row 57, `genotypes-9-22100177-G-C.json`, alternate allele C), non-Finnish Europeans (q54): genomes C/G 16,903, C/C 8,850, G/G 8,191; 33,944 people.
+rs35198068 (row 63, `genotypes-10-112995025-T-C.json`, alternate allele C), non-Finnish Europeans (q55): genomes T/T 17,012, C/T 13,976, C/C 2,974; 33,962 people.
+rs4755737 (row 65, `genotypes-11-43770315-G-A.json`, alternate allele A), non-Finnish Europeans (q56): genomes A/G 16,814, G/G 10,007, A/A 7,162; 33,983 people.
+rs11065979 (row 71, `genotypes-12-111621753-C-T.json`, alternate allele T), non-Finnish Europeans (q57): genomes C/T 16,676, C/C 10,424, T/T 6,733; 33,833 people.
+rs61978928 (row 76, `genotypes-14-74855011-T-C.json`, alternate allele C), non-Finnish Europeans (q58 and q59): genomes T/T 16,211, C/T 14,510, C/C 3,263; exomes T/T 62,141, C/T 55,816, C/C 12,873; together T/T 78,352, C/T 70,326, C/C 16,136; 164,814 people.
+rs28455998 (row 78, `genotypes-15-41138771-T-A.json`, alternate allele A), non-Finnish Europeans (q60): genomes A/T 16,990, T/T 9,142, A/A 7,721; 33,853 people.
+rs8042849 (row 80, `genotypes-15-78525587-C-T.json`, alternate allele T), non-Finnish Europeans (q61): genomes C/T 15,636, T/T 13,913, C/C 4,401; 33,950 people.
+rs6224 (row 81, `genotypes-15-90880313-G-T.json`, alternate allele T), non-Finnish Europeans (q62 and q63): genomes G/T 17,054, G/G 9,606, T/T 7,313; exomes G/T 261,176, G/G 143,670, T/T 116,890; together G/T 278,230, G/G 153,276, T/T 124,203; 555,709 people.
+rs4783780 (row 82, `genotypes-16-52537524-A-C.json`, alternate allele C), non-Finnish Europeans (q64): genomes A/C 16,844, A/A 9,453, C/C 7,676; 33,973 people.
+rs1421085 (row 83, `genotypes-16-53767042-T-C.json`, alternate allele C), non-Finnish Europeans (q65): genomes C/T 16,478, T/T 11,579, C/C 5,925; 33,982 people.
+rs3764261 (row 84, `genotypes-16-56959412-C-A.json`, alternate allele A), non-Finnish Europeans (q66): genomes C/C 15,579, A/C 14,789, A/A 3,615; 33,983 people.
+rs940088 (row 88, `genotypes-17-49068486-T-C.json`, alternate allele C), non-Finnish Europeans (q67): genomes T/T 15,639, C/T 14,772, C/C 3,571; 33,982 people.
+rs12461964 (row 95, `genotypes-19-40835324-A-G.json`, alternate allele G), non-Finnish Europeans (q68): genomes A/G 16,962, A/A 8,710, G/G 8,262; 33,934 people.
+rs1049053 (row 103, `genotypes-6-32666628-C-T.json`, alternate allele T), non-Finnish Europeans (q69 and q70): genomes C/T 16,555, T/T 9,813, C/C 2,052; exomes C/T 80,349, T/T 59,309, C/C 57,841; together C/T 96,904, T/T 69,122, C/C 59,893; 225,919 people.
+rs13963 (row 116, `genotypes-3-45035631-G-A.json`, alternate allele A), East Asians (q71 and q72): genomes A/A 1,835, A/G 690, G/G 53; exomes A/A 13,489, A/G 5,677, G/G 683; together A/A 15,324, A/G 6,367, G/G 736; 22,427 people.
+rs13963 (row 116, `genotypes-3-45035631-G-A.json`, alternate allele A), non-Finnish Europeans (q73 and q74): genomes A/G 16,384, G/G 12,035, A/A 5,582; exomes A/G 268,812, G/G 193,810, A/A 93,367; together A/G 285,196, G/G 205,845, A/A 98,949; 589,990 people.
+rs9275160 (row 159, `genotypes-6-32684843-G-A.json`, alternate allele A), non-Finnish Europeans (q75): genomes A/G 15,518, G/G 14,074, A/A 4,341; 33,933 people.
+rs13141210 (row 162, `genotypes-4-67025923-C-T.json`, alternate allele T), non-Finnish Europeans (q76): genomes C/T 16,682, T/T 8,982, C/C 8,185; 33,849 people.
+rs16843603 (row 163, `genotypes-4-2926850-T-C.json`, alternate allele C), non-Finnish Europeans (q77): genomes T/T 17,378, C/T 13,831, C/C 2,792; 34,001 people.
+rs3131621 (row 165, `genotypes-6-31457722-A-G.json`, alternate allele G), non-Finnish Europeans (q78): genomes A/A 15,460, A/G 14,763, G/G 3,772; 33,995 people.
+rs15285 (row 166, `genotypes-8-19967156-C-T.json`, alternate allele T), non-Finnish Europeans (q79 and q80): genomes C/C 17,029, C/T 14,048, T/T 2,896; exomes C/C 1, C/T 0, T/T 0; together C/C 17,030, C/T 14,048, T/T 2,896; 33,974 people.
+rs4426183 (row 171, `genotypes-12-110935600-T-C.json`, alternate allele C), non-Finnish Europeans (q81): genomes C/T 16,553, C/C 10,987, T/T 6,422; 33,962 people.
+rs10198124 (row 174, `genotypes-2-35216373-G-T.json`, alternate allele T), African and African American people (q82): genomes G/T 9,751, T/T 7,930, G/G 3,027; 20,708 people.
+rs10198124 (row 174, `genotypes-2-35216373-G-T.json`, alternate allele T), non-Finnish Europeans (q83): genomes G/T 16,683, T/T 10,728, G/G 6,532; 33,943 people.

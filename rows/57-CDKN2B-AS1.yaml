@@ -26,6 +26,12 @@ verdict_reason: >-
   The seed's other rsIDs: rs1333042, rs7859727, rs6475609 (r² 0.93) and rs1333049 (the CAD tag, r² 0.83) are in the
   lead's set, the same signal; rs1063192 (a German candidate study) was not read. The scout's backfill (D41): CUX1 binds the 9p21 functional SNP rs1537371 and regulates CDKN2A/B and ANRIL in
   endothelial cells (Jiang 2022; pmid-37117763), mechanism at the locus, its LD to the lead not read. No cell moves.
+  Reference genotype (issue 10, 2026-12-14; the lead's rule, its reading of §6.2, not the maintainer's words: the
+  commonest observed genotype in the panel that matches the study's population, among comparable panels the one
+  with more people called): gnomAD v4's non-Finnish Europeans, 33,944 people called (genomes): C/G 16,903, C/C
+  8,850, G/G 8,191 (derived from the allele and homozygote counts, db-gnomad-4 q54); 1000 Genomes phase 3
+  Europeans, 503 people: C/G 244, G/G 131, C/C 128 (db-ensembl-116 q1332 to q1334). Both name C/G, the row's
+  reference.
 axes:
   tier: {value: A, cites: [pmid-30642433#q6, pmid-31484785#q9, pmid-31413261#q3, pmid-32678081#q4]}
   mechanism: {value: heart_vessels, cites: [pmid-29227965#q6, pmid-30642433#q6]}
@@ -34,7 +40,7 @@ axes:
   outcome: {healthspan: "+", lifespan: "+", exceptional_survival: "+",
             cites: [pmid-30729179#q2, pmid-30642433#q6, pmid-31413261#q3, pmid-32678081#q4]}
   actionability: {label: descriptive, cites: [pmid-30642433#q7]}
-  context: {values: [eur_only_evidence, age_dependent], cites: [pmid-30642433#q6, pmid-31484785#q9, pmid-30642433#q157]}
+  context: {values: [eur_only_evidence, age_dependent], cites: [pmid-30642433#q6, pmid-31484785#q9, pmid-30642433#q157, db-gnomad-4#q54, db-ensembl-116#q1332, db-ensembl-116#q1333, db-ensembl-116#q1334]}
 flags:
   - {token: "PROTECT:ABSENCE_OF_RISK", cites: [pmid-29227965#q6, pmid-30642433#q6]}
   - {token: "causal:C3", cites: [db-opentargets-26.09#q16]}

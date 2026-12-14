@@ -58,6 +58,12 @@ verdict_reason: >-
   protection is the absence of the risk allele: C raises diabetes, and T, which most people carry, is the reference.
   Evidence is European; C is 0.30 in Africans and South Asians and 0.02 in East Asians, where the longevity effect is
   untested: eur_only_evidence. Age of action unknown.
+  Reference genotype (issue 10, 2026-12-14; the lead's rule, its reading of §6.2, not the maintainer's words: the
+  commonest observed genotype in the panel that matches the study's population, among comparable panels the one
+  with more people called): gnomAD v4's non-Finnish Europeans, 33,962 people called (genomes): T/T 17,012, C/T
+  13,976, C/C 2,974 (derived from the allele and homozygote counts, db-gnomad-4 q55); 1000 Genomes phase 3
+  Europeans, 503 people: T/T 242, C/T 203, C/C 58 (db-ensembl-116 q1335 to q1337). Both name T/T, the row's
+  reference.
 axes:
   tier: {value: B, cites: [pmid-30729179#q86, pmid-30729179#q87, pmid-30729179#q88, pmid-30729179#q89, pmid-30642433#q276, pmid-30642433#q90, pmid-40021682#q63, pmid-40021682#q32, db-finngen-r11#q39, db-finngen-r11#q4, pmid-31413261#q157, pmid-31413261#q158, pmid-31413261#q82, pmid-30642433#q92, pmid-30729179#q12, pmid-30729179#q13, pmid-30729179#q29, pmid-37550455#q53, pmid-37550455#q54, pmid-37550455#q4, db-ensembl-116#q455, db-ensembl-116#q454, pmid-23804578#q1, pmid-23804578#q2, pmid-23804578#q3, pmid-23804578#q4, db-ensembl-116#q456]}
   mechanism: {value: metabolism, cites: [pmid-30729179#q88, db-gwascatalog-2026.10.29#q396, db-gwascatalog-2026.10.29#q397, db-gwascatalog-2026.10.29#q398, pmid-37550455#q53]}
@@ -66,7 +72,7 @@ axes:
   outcome: {healthspan: "+", lifespan: "+", exceptional_survival: "+",
             cites: [pmid-23804578#q4, pmid-23804578#q3, db-ensembl-116#q456, pmid-30729179#q86, pmid-30729179#q88, db-finngen-r11#q39, pmid-30642433#q276, pmid-40021682#q63, pmid-31413261#q157, pmid-31413261#q158]}
   actionability: {label: descriptive, cites: [db-gwascatalog-2026.10.29#q405, db-gwascatalog-2026.10.29#q406, db-gwascatalog-2026.10.29#q407, db-gwascatalog-2026.10.29#q399, db-gwascatalog-2026.10.29#q401]}
-  context: {values: [eur_only_evidence], cites: [pmid-30729179#q87, db-finngen-r11#q39, db-ensembl-116#q450, db-ensembl-116#q451, db-ensembl-116#q452, db-ensembl-116#q453]}
+  context: {values: [eur_only_evidence], cites: [pmid-30729179#q87, db-finngen-r11#q39, db-ensembl-116#q450, db-ensembl-116#q451, db-ensembl-116#q452, db-ensembl-116#q453, db-gnomad-4#q55, db-ensembl-116#q1335, db-ensembl-116#q1336, db-ensembl-116#q1337]}
 flags:
   - {token: "PROTECT:ABSENCE_OF_RISK", cites: [db-gwascatalog-2026.10.29#q396, db-gwascatalog-2026.10.29#q397, db-gwascatalog-2026.10.29#q398, db-ensembl-116#q450]}
   - {token: "causal:C2", cites: [db-opentargets-26.09#q756, db-opentargets-26.09#q757, db-opentargets-26.09#q758, db-opentargets-26.09#q759, db-opentargets-26.09#q760]}
@@ -89,7 +95,7 @@ variants:
       - genotype: T/T
         state: neutral
         conclusion: >-
-          You carry two copies of the common version of this DNA position, as about 47 in 100 people of European
+          You carry two copies of the common version of this DNA position, as about 50 in 100 people of European
           ancestry do. It is the reference the other combinations are compared with. The position, on chromosome 10,
           lies inside the TCF7L2 gene, one of the best-known genetic links to type 2 diabetes; your version is the
           one that does not raise that risk. It also goes with a slightly higher body weight. The finding comes from
@@ -97,8 +103,7 @@ variants:
       - genotype: C/T
         state: risk
         conclusion: >-
-          You carry one copy of a version of this DNA position that raises the risk of type 2 diabetes (about 43 in
-          100 people of European ancestry do). In a large British study, people with this version tended to reach
+          You carry one copy of a version of this DNA position that raises the risk of type 2 diabetes (about 41 in 100 people of European ancestry do). In a large British study, people with this version tended to reach
           their first major age-related disease somewhat earlier, mostly through diabetes, and studies of lifespan
           lean the same way, more weakly. The same version goes with a slightly lower body weight. It is a likely
           finding, not a settled one. Your blood sugar, which a standard blood test shows, matters more than this

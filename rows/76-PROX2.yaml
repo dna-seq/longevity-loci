@@ -39,6 +39,12 @@ verdict_reason: >-
   74). The genotype shares are 1000 Genomes Europeans' (C 0.30: 49, 42 and 9 in 100). Not sex-specific (fathers and
   mothers both lean C's way at discovery); age of action unknown (Timmers' Figure 5 sheets do not hold the lead). C is
   0.21 in East Asians, untested there.
+  Reference genotype (issue 10, 2026-12-14; the lead's rule, its reading of §6.2, not the maintainer's words: the
+  commonest observed genotype in the panel that matches the study's population, among comparable panels the one
+  with more people called): gnomAD v4's non-Finnish Europeans, 164,814 people called (genomes and exomes
+  together): T/T 78,352, C/T 70,326, C/C 16,136 (derived from the allele and homozygote counts, db-gnomad-4 q58
+  and q59); 1000 Genomes phase 3 Europeans, 503 people: T/T 243, C/T 221, C/C 39 (db-ensembl-116 q1344 to q1346).
+  Both name T/T, the row's reference.
 axes:
   tier: {value: B, cites: [pmid-29227965#q51, pmid-29227965#q52, pmid-29227965#q26, pmid-30642433#q313, pmid-30642433#q101, pmid-30642433#q12, pmid-31484785#q122, pmid-29227965#q53, pmid-29227965#q54, pmid-31484785#q6, pmid-31484785#q83, db-ensembl-116#q586, db-ensembl-116#q587, pmid-31413261#q179, pmid-31413261#q180, pmid-30642433#q91, pmid-30642433#q92, pmid-30642433#q314]}
   mechanism: {value: general_ageing, cites: [pmid-29227965#q51, db-gwascatalog-2026.10.29#q481, db-opentargets-26.09#q891]}
@@ -47,7 +53,7 @@ axes:
   outcome: {healthspan: "0", lifespan: "+", exceptional_survival: "0",
             cites: [pmid-30729179#q108, pmid-29227965#q51, pmid-31484785#q122, pmid-30642433#q313, db-finngen-r11#q53, pmid-40021682#q78, pmid-31413261#q179, pmid-31413261#q180]}
   actionability: {label: descriptive, cites: [pmid-29227965#q51]}
-  context: {values: [eur_only_evidence], cites: [pmid-29227965#q51, db-ensembl-116#q585]}
+  context: {values: [eur_only_evidence], cites: [pmid-29227965#q51, db-ensembl-116#q585, db-gnomad-4#q58, db-gnomad-4#q59, db-ensembl-116#q1344, db-ensembl-116#q1345, db-ensembl-116#q1346]}
 flags:
   - {token: "PROTECT:PRESENCE", cites: [pmid-29227965#q51, pmid-29227965#q26, db-ensembl-116#q584]}
   - {token: replication_failed, cites: [pmid-30642433#q313, pmid-30642433#q101, pmid-31413261#q179, pmid-30642433#q91, pmid-30642433#q92]}

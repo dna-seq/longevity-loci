@@ -32,6 +32,12 @@ verdict_reason: >-
   reference (§6.2): G/G protective, T/T risk, no PROTECT token, the split too even (as at 24, 27 and 82). Age of action is unknown: in Timmers 2019's age bands the effect keeps one sign from 60 to 90, but
   fathers' shrinks (0.027, 0.011, 0.018) while mothers' grows (0.006, 0.018, 0.037), and the age moderator does not
   pass (P 0.087; Figure 5 source data).
+  Reference genotype (issue 10, 2026-12-14; the lead's rule, its reading of §6.2, not the maintainer's words: the
+  commonest observed genotype in the panel that matches the study's population, among comparable panels the one
+  with more people called): gnomAD v4's non-Finnish Europeans, 555,709 people called (genomes and exomes
+  together): G/T 278,230, G/G 153,276, T/T 124,203 (derived from the allele and homozygote counts, db-gnomad-4 q62
+  and q63); 1000 Genomes phase 3 Europeans, 503 people: G/T 234, G/G 149, T/T 120 (db-ensembl-116 q1353 to q1355).
+  Both name G/T, the row's reference.
 axes:
   tier: {value: A, cites: [pmid-29227965#q13, pmid-30642433#q19, pmid-30642433#q12, pmid-30642433#q21, pmid-30642433#q18]}
   mechanism: {value: heart_vessels, cites: [pmid-30642433#q18, pmid-29227965#q14, db-opentargets-26.09#q1021, db-opentargets-26.09#q1022, db-opentargets-26.09#q1023, db-opentargets-26.09#q1024, db-opentargets-26.09#q1025]}
@@ -40,7 +46,7 @@ axes:
   outcome: {healthspan: "0", lifespan: "+", exceptional_survival: "0",
             cites: [pmid-30729179#q8, pmid-30642433#q18, pmid-29227965#q13, pmid-31413261#q16, pmid-30642433#q20]}
   actionability: {label: descriptive, cites: [pmid-30642433#q18, db-opentargets-26.09#q1026, db-opentargets-26.09#q1027, db-opentargets-26.09#q1028, db-opentargets-26.09#q1029, db-opentargets-26.09#q1030]}
-  context: {values: [eur_only_evidence], cites: [pmid-30642433#q18, pmid-29227965#q13]}
+  context: {values: [eur_only_evidence], cites: [pmid-30642433#q18, pmid-29227965#q13, db-gnomad-4#q62, db-gnomad-4#q63, db-ensembl-116#q1353, db-ensembl-116#q1354, db-ensembl-116#q1355]}
 flags:
   - {token: "causal:C2", cites: [db-opentargets-26.09#q33]}
   - {token: "effector:E1", cites: [db-opentargets-26.09#q35, db-opentargets-26.09#q289, db-opentargets-26.09#q290, db-opentargets-26.09#q291, db-opentargets-26.09#q292, db-opentargets-26.09#q293, db-opentargets-26.09#q294, db-opentargets-26.09#q295, db-opentargets-26.09#q296]}

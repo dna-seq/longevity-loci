@@ -64,6 +64,12 @@ verdict_reason: >-
   in 10, T/T about 1 in 8), is the reference (§6.2): T/T protective, C/C risk. C/C had been the reference, with
   C/T protective (corrected 2026-12-14, issue 9 point 4: the states now follow §6.2 as rows 24 and 78 apply it; no
   tier, effect or study cell moves).
+  Reference genotype (issue 10, 2026-12-14; the lead's rule, its reading of §6.2, not the maintainer's words: the
+  commonest observed genotype in the panel that matches the study's population, among comparable panels the one
+  with more people called): gnomAD v4's non-Finnish Europeans, 33,940 people called (genomes): C/T 15,855, C/C
+  13,432, T/T 4,653 (derived from the allele and homozygote counts, db-gnomad-4 q46); 1000 Genomes phase 3
+  Europeans, 503 people: C/T 223, C/C 215, T/T 65 (db-ensembl-116 q1308 to q1310). Both name C/T, the row's
+  reference.
 axes:
   tier: {value: B, cites: [pmid-24688116#q1, pmid-24688116#q2, pmid-24688116#q3, pmid-24688116#q4, pmid-24688116#q5, pmid-24688116#q6, pmid-24688116#q7, pmid-24688116#q8, pmid-30642433#q93, pmid-30642433#q94, pmid-30642433#q95, pmid-30642433#q13, pmid-30642433#q96, pmid-30642433#q97, pmid-30642433#q12, pmid-30642433#q91, pmid-30642433#q92, pmid-31413261#q88, pmid-31413261#q80, pmid-31413261#q89, pmid-33657282#q14, pmid-28100865#q1, pmid-29030599#q16, pmid-29030599#q17, pmid-30729179#q51]}
   mechanism: {value: general_ageing, cites: [pmid-24688116#q11, pmid-24688116#q14]}
@@ -72,7 +78,7 @@ axes:
   outcome: {healthspan: "0", lifespan: "+", exceptional_survival: "+",
             cites: [pmid-30729179#q51, pmid-30729179#q52, db-opentargets-26.09#q492, db-opentargets-26.09#q493, pmid-30642433#q94, pmid-24688116#q10, pmid-24688116#q4]}
   actionability: {label: descriptive, cites: [pmid-24688116#q14]}
-  context: {values: [eur_only_evidence], cites: [pmid-24688116#q6, pmid-30642433#q94, pmid-33657282#q14]}
+  context: {values: [eur_only_evidence], cites: [pmid-24688116#q6, pmid-30642433#q94, pmid-33657282#q14, db-gnomad-4#q46, db-ensembl-116#q1308, db-ensembl-116#q1309, db-ensembl-116#q1310]}
 flags:
   - {token: "PROTECT:PRESENCE", cites: [pmid-24688116#q1, db-ensembl-116#q221]}
   - {token: "causal:C4", cites: [db-opentargets-26.09#q482, db-opentargets-26.09#q483]}

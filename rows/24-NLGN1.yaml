@@ -43,6 +43,12 @@ verdict_reason: >-
   partners. A is the minor allele at 45 % against 55 %, so A/C, the most common genotype, is the reference (§6.2): A/A
   protective, C/C risk; no PROTECT token, the split too even to call A rare or C a risk version others lack. Age of
   action unknown. The evidence is European.
+  Reference genotype (issue 10, 2026-12-14; the lead's rule, its reading of §6.2, not the maintainer's words: the
+  commonest observed genotype in the panel that matches the study's population, among comparable panels the one
+  with more people called): gnomAD v4's non-Finnish Europeans, 33,954 people called (genomes): A/C 16,826, C/C
+  10,209, A/A 6,919 (derived from the allele and homozygote counts, db-gnomad-4 q41); 1000 Genomes phase 3
+  Europeans, 503 people: A/C 230, C/C 154, A/A 119 (db-ensembl-116 q1293 to q1295). Both name A/C, the row's
+  reference.
 axes:
   tier: {value: B, cites: [pmid-37550455#q15, pmid-37550455#q16, pmid-37550455#q17, pmid-37550455#q18, pmid-37550455#q19, pmid-37550455#q2, pmid-37550455#q5, pmid-30642433#q65, pmid-30729179#q41, pmid-31413261#q49, pmid-31413261#q50, pmid-31484785#q59, pmid-31484785#q28, db-gwascatalog-2026.10.29#q176, db-gwascatalog-2026.10.29#q177, db-gwascatalog-2026.10.29#q178, db-gwascatalog-2026.10.29#q179, db-ensembl-116#q112, db-ensembl-116#q113, db-ensembl-116#q117]}
   mechanism: {value: metabolism, cites: [db-opentargets-26.09#q250, db-opentargets-26.09#q268, db-opentargets-26.09#q251, db-opentargets-26.09#q252, db-opentargets-26.09#q253, db-opentargets-26.09#q256, db-opentargets-26.09#q257, db-opentargets-26.09#q258, db-ensembl-116#q114, db-ensembl-116#q115]}
@@ -51,7 +57,7 @@ axes:
   outcome: {healthspan: "+", lifespan: "+", exceptional_survival: "0",
             cites: [pmid-30729179#q41, db-gwascatalog-2026.10.29#q178, db-gwascatalog-2026.10.29#q179, pmid-30642433#q65, pmid-31484785#q59, pmid-31413261#q49, pmid-31413261#q50]}
   actionability: {label: modifiable, what: ["act_behaviour:weight"], who: "act_who:self", cites: [db-opentargets-26.09#q251, db-opentargets-26.09#q252, db-opentargets-26.09#q253, db-opentargets-26.09#q254, db-opentargets-26.09#q255, db-opentargets-26.09#q256, db-opentargets-26.09#q257, db-opentargets-26.09#q258, db-gwascatalog-2026.10.29#q180, db-gwascatalog-2026.10.29#q181, db-ensembl-116#q114, db-ensembl-116#q115]}
-  context: {values: [eur_only_evidence], cites: [pmid-37550455#q16, pmid-30642433#q65, pmid-31484785#q59]}
+  context: {values: [eur_only_evidence], cites: [pmid-37550455#q16, pmid-30642433#q65, pmid-31484785#q59, db-gnomad-4#q41, db-ensembl-116#q1293, db-ensembl-116#q1294, db-ensembl-116#q1295]}
 flags:
   - {token: "causal:C2", cites: [db-opentargets-26.09#q259, db-opentargets-26.09#q260, db-opentargets-26.09#q261, db-opentargets-26.09#q262, pmid-37550455#q20]}
   - {token: "effector:E1", cites: [db-opentargets-26.09#q263, db-opentargets-26.09#q264, db-opentargets-26.09#q265, db-opentargets-26.09#q266, db-opentargets-26.09#q267]}

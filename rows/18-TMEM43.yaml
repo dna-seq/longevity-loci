@@ -51,8 +51,19 @@ verdict_reason: >-
   another variant), so there is no set for fine-mapping, L2G or colocalisation. XPC is the likely effector in
   prose only: the lead tags XPC's missense variant and sits in 321 of XPC's expression and splicing QTL sets,
   leading 43, and in none of TMEM43's. The protection is a presence: the minor T goes with longevity. The genotypes'
-  reference population is East Asian, the discovery's: C/C is the most common genotype there (about 46 in 100), the
-  reference; in Europeans C/T is the most common (48 in 100) and C/C occurs in 36. Age of action is unknown.
+  reference population is East Asian, the discovery's: the reference genotype, its panel and both panels' counts are given at the end of this reason. Age of action is unknown.
+  Reference genotype (issue 10, 2026-12-14; the lead's rule, its reading of §6.2, not the maintainer's words: the
+  commonest observed genotype in the panel that matches the study's population, among comparable panels the one
+  with more people called): gnomAD v4's East Asians, 19,125 people called (genomes and exomes together): C/T
+  8,974, C/C 7,472, T/T 2,679 (derived from the allele and homozygote counts, db-gnomad-4 q35 and q36); 1000
+  Genomes phase 3 East Asians, 504 people: C/C 232, C/T 217, T/T 55 (db-ensembl-116 q1281 to q1283). The panels
+  differ: gnomAD's East Asians name C/T, 1000 Genomes' East Asians C/C by 15 people. The larger panel decides, so
+  the reference moves from C/C to C/T, with C/C risk and T/T protective (2026-12-14; no tier, effect or study cell
+  moves). What is weak in it: the discovery is Chinese, gnomAD's East Asians are not only Chinese, and the two
+  genotypes are close in both panels. In Europeans: gnomAD v4's non-Finnish Europeans, 353,279 people called
+  (genomes and exomes together): C/T 166,479, C/C 130,528, T/T 56,272 (derived from the allele and homozygote
+  counts, db-gnomad-4 q37 and q38); 1000 Genomes phase 3 Europeans, 503 people: C/T 237, C/C 183, T/T 83
+  (db-ensembl-116 q1284 to q1286); both name C/T.
 axes:
   tier: {value: B, cites: [pmid-33657282#q1, pmid-33657282#q2, pmid-33657282#q3, pmid-33657282#q9, pmid-33657282#q12, pmid-33657282#q4, pmid-33657282#q5, pmid-33657282#q6, pmid-33657282#q8, pmid-30642433#q56, pmid-30729179#q36, pmid-31413261#q37, pmid-31413261#q38, pmid-30642433#q63, pmid-30642433#q64, db-ensembl-116#q109, db-ensembl-116#q76, db-ensembl-116#q77, db-ensembl-116#q81, db-ensembl-116#q82]}
   mechanism: {value: general_ageing, cites: [pmid-33657282#q7, pmid-33657282#q11, pmid-33657282#q13]}
@@ -61,7 +72,7 @@ axes:
   outcome: {healthspan: "+", lifespan: "+", exceptional_survival: "+",
             cites: [pmid-30729179#q36, pmid-30642433#q56, pmid-33657282#q2, pmid-33657282#q10, pmid-31413261#q37, pmid-31413261#q38]}
   actionability: {label: descriptive, cites: [pmid-33657282#q7]}
-  context: {values: ["ancestry_specific:eas"], cites: [pmid-33657282#q3, pmid-33657282#q8, pmid-31413261#q37, db-ensembl-116#q76, db-ensembl-116#q77]}
+  context: {values: ["ancestry_specific:eas"], cites: [pmid-33657282#q3, pmid-33657282#q8, pmid-31413261#q37, db-ensembl-116#q76, db-ensembl-116#q77, db-gnomad-4#q35, db-gnomad-4#q36, db-ensembl-116#q1281, db-ensembl-116#q1282, db-ensembl-116#q1283, db-gnomad-4#q37, db-gnomad-4#q38, db-ensembl-116#q1284, db-ensembl-116#q1285, db-ensembl-116#q1286]}
 flags:
   - {token: "PROTECT:PRESENCE", cites: [pmid-33657282#q2, db-ensembl-116#q76, db-ensembl-116#q77]}
   - {token: replication_failed, cites: [pmid-31413261#q37, pmid-31413261#q38, pmid-33657282#q2]}
@@ -79,28 +90,33 @@ variants:
     direction: protective
     genotypes:
       - genotype: C/C
+        state: risk
+        conclusion: >-
+          You carry two copies of the more common version of this DNA region (about 39 in 100 people of East
+          Asian ancestry and 37 in 100 of European ancestry do). In a Chinese study, people who reached 90 or
+          100 carried the other version a little more often than younger people, so two copies of this one sit
+          slightly on the other side. A very large European study of parents' lifespans leaned the same way,
+          weakly, while large European studies of the very old found no difference. The evidence is likely but
+          mixed: a tendency, not a verdict.
+      - genotype: C/T
         state: neutral
         conclusion: >-
-          You carry two copies of the more common version of this DNA region (about 46 in 100 people of East Asian
-          ancestry and 36 in 100 of European ancestry). It is the reference the other combinations are compared
-          with. The region, on chromosome 3, lies at the end of the TMEM43 gene, beside XPC, a DNA-repair gene, and it
-          is not yet settled which gene matters.
-      - genotype: C/T
-        state: protective
-        conclusion: >-
-          You carry one copy of a less common version of this DNA region (about 44 in 100 people of East Asian
-          ancestry and 48 in 100 of European ancestry do). In a Chinese study, people who reached 90 or 100 carried
-          this version a little more often than younger people. A very large European study of parents' lifespans
-          leaned the same way, weakly, while large European studies of the very old found no difference. The
-          evidence is likely but mixed: a tendency, not a verdict.
+          You carry one copy of each version of this DNA region. It is the reference the other combinations
+          are compared with, chosen as the most common combination in the larger of two reference panels of
+          people of East Asian ancestry (gnomAD: about 47 in 100, against 39 in 100 with two copies of the
+          more common version). The smaller panel, 1000 Genomes, puts the two the other way round (43 and 46
+          in 100). In people of European ancestry this combination is the most common in both panels (about 47
+          in 100). Being the reference is a choice of comparison, not a finding of no effect. The region, on
+          chromosome 3, lies at the end of the TMEM43 gene, beside XPC, a DNA-repair gene, and it is not yet
+          settled which gene matters.
       - genotype: T/T
         state: protective
         conclusion: >-
-          You carry two copies of a less common version of this DNA region (about 10 in 100 people of East Asian
-          ancestry and 16 in 100 of European ancestry do). In a Chinese study, people who reached 90 or 100 carried
-          this version a little more often than younger people. A very large European study of parents' lifespans
-          leaned the same way, weakly, while large European studies of the very old found no difference. The
-          evidence is likely but mixed: a tendency, not a verdict.
+          You carry two copies of a less common version of this DNA region (about 14 in 100 people of East
+          Asian ancestry and 16 in 100 of European ancestry do). In a Chinese study, people who reached 90 or
+          100 carried this version a little more often than younger people. A very large European study of
+          parents' lifespans leaned the same way, weakly, while large European studies of the very old found
+          no difference. The evidence is likely but mixed: a tendency, not a verdict.
 studies:
   - rsid: rs1043943
     note: pmid-33657282

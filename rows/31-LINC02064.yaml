@@ -48,6 +48,12 @@ verdict_reason: >-
   and effector E4, no gene named (LINC02064 is a long non-coding RNA, nearest by position only). The protection is a
   presence: the minor A goes with reaching 100. Age of action is unknown; the signal shows at the oldest ages and not
   in parental lifespan, which fits a late effect but does not show one.
+  Reference genotype (issue 10, 2026-12-14; the lead's rule, its reading of §6.2, not the maintainer's words: the
+  commonest observed genotype in the panel that matches the study's population, among comparable panels the one
+  with more people called): gnomAD v4's non-Finnish Europeans, 33,931 people called (genomes): C/C 16,551, A/C
+  14,239, A/A 3,141 (derived from the allele and homozygote counts, db-gnomad-4 q45); 1000 Genomes phase 3
+  Europeans, 503 people: C/C 254, A/C 206, A/A 43 (db-ensembl-116 q1305 to q1307). Both name C/C, the row's
+  reference.
 axes:
   tier: {value: B, cites: [pmid-33948810#q1, db-gwascatalog-2026.10.29#q139, pmid-33948810#q3, pmid-33948810#q5, pmid-33948810#q6, pmid-33948810#q7, pmid-33948810#q8, pmid-31413261#q76, pmid-31413261#q77, pmid-31413261#q78, pmid-31413261#q80, pmid-31413261#q85, pmid-31413261#q86, pmid-31413261#q87, pmid-33948810#q9, pmid-33948810#q10, pmid-33948810#q11, pmid-33948810#q12, pmid-33948810#q13, pmid-33948810#q14, pmid-33948810#q15, pmid-33948810#q16, pmid-33948810#q17, db-ensembl-116#q219, pmid-30642433#q92, pmid-30642433#q87, pmid-30642433#q88, pmid-30642433#q89, pmid-30642433#q90, pmid-30642433#q91, db-ensembl-116#q197, db-ensembl-116#q198, db-ensembl-116#q201, db-ensembl-116#q202, db-ensembl-116#q203, db-ensembl-116#q204]}
   mechanism: {value: general_ageing, cites: [db-gwascatalog-2026.10.29#q207, db-opentargets-26.09#q470]}
@@ -56,7 +62,7 @@ axes:
   outcome: {healthspan: "0", lifespan: "0", exceptional_survival: "+",
             cites: [pmid-30729179#q48, pmid-30729179#q49, pmid-30642433#q87, pmid-30642433#q88, pmid-33948810#q6, pmid-31413261#q76]}
   actionability: {label: descriptive, cites: [pmid-33948810#q6]}
-  context: {values: [eur_only_evidence], cites: [db-gwascatalog-2026.10.29#q139, pmid-31413261#q76, db-ensembl-116#q199]}
+  context: {values: [eur_only_evidence], cites: [db-gwascatalog-2026.10.29#q139, pmid-31413261#q76, db-ensembl-116#q199, db-gnomad-4#q45, db-ensembl-116#q1305, db-ensembl-116#q1306, db-ensembl-116#q1307]}
 flags:
   - {token: "PROTECT:PRESENCE", cites: [pmid-33948810#q6, db-ensembl-116#q197]}
   - {token: replication_failed, cites: [pmid-30642433#q87, pmid-30642433#q88, pmid-30642433#q92]}

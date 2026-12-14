@@ -49,6 +49,12 @@ verdict_reason: >-
   INO80, 22 kb away, is the nearest gene, with a null TWAS in Rosoff (P 0.11), named only. T is at about 50 % in
   Europeans, so A/T, the commonest genotype, is the reference (§6.2): T/T protective, A/A risk, no PROTECT token, as
   row 24. Age of action unknown. The evidence is European.
+  Reference genotype (issue 10, 2026-12-14; the lead's rule, its reading of §6.2, not the maintainer's words: the
+  commonest observed genotype in the panel that matches the study's population, among comparable panels the one
+  with more people called): gnomAD v4's non-Finnish Europeans, 33,853 people called (genomes): A/T 16,990, T/T
+  9,142, A/A 7,721 (derived from the allele and homozygote counts, db-gnomad-4 q60); 1000 Genomes phase 3
+  Europeans, 503 people: A/T 247, T/T 130, A/A 126 (db-ensembl-116 q1347 to q1349). Both name A/T, the row's
+  reference.
 axes:
   tier: {value: B, cites: [pmid-37550455#q64, pmid-37550455#q65, pmid-37550455#q66, pmid-37550455#q2, pmid-37550455#q19, pmid-37550455#q5, pmid-30642433#q316, pmid-34431594#q8, db-ensembl-116#q595, db-ensembl-116#q597, db-ensembl-116#q598, db-ensembl-116#q600, pmid-31413261#q181, pmid-31413261#q182, pmid-31413261#q183, pmid-31413261#q184, pmid-31484785#q6, pmid-31484785#q83, pmid-31484785#q123, pmid-31484785#q124, pmid-31484785#q125, pmid-29227965#q45, pmid-29227965#q55, pmid-29227965#q56, pmid-29227965#q57, db-ensembl-116#q602, db-ensembl-116#q603, db-ensembl-116#q604, db-ensembl-116#q605, db-ensembl-116#q606, db-ensembl-116#q607, db-finngen-r11#q54, pmid-40021682#q80, pmid-40021682#q81, pmid-40021682#q32, pmid-30729179#q109, pmid-30729179#q59]}
   mechanism: {value: general_ageing, cites: [pmid-37550455#q64, db-opentargets-26.09#q899, db-opentargets-26.09#q900, db-opentargets-26.09#q901, db-opentargets-26.09#q902]}
@@ -57,7 +63,7 @@ axes:
   outcome: {healthspan: "+", lifespan: "+", exceptional_survival: "0",
             cites: [pmid-34431594#q8, db-gwascatalog-2026.10.29#q490, db-gwascatalog-2026.10.29#q491, pmid-30729179#q109, pmid-30642433#q316, pmid-31413261#q181, pmid-31413261#q183, pmid-31484785#q123, db-finngen-r11#q54, pmid-40021682#q80]}
   actionability: {label: descriptive, cites: [db-gwascatalog-2026.10.29#q486, db-opentargets-26.09#q902]}
-  context: {values: [eur_only_evidence], cites: [pmid-37550455#q64, pmid-30642433#q316, pmid-31484785#q123]}
+  context: {values: [eur_only_evidence], cites: [pmid-37550455#q64, pmid-30642433#q316, pmid-31484785#q123, db-gnomad-4#q60, db-ensembl-116#q1347, db-ensembl-116#q1348, db-ensembl-116#q1349]}
 flags:
   - {token: "causal:C4", cites: [db-opentargets-26.09#q899, db-opentargets-26.09#q906, pmid-37550455#q66]}
   - {token: "effector:E4", cites: [db-opentargets-26.09#q899, db-opentargets-26.09#q906]}
@@ -75,7 +81,7 @@ variants:
       - genotype: A/A
         state: risk
         conclusion: >-
-          You carry two copies of one of two common versions of this DNA position (about 25 in 100 people of
+          You carry two copies of one of two common versions of this DNA position (about 23 in 100 people of
           European ancestry do). In very large European studies that combined healthspan, frailty, long life and
           biological age into one measure, each copy went with slightly less healthy ageing, and parents of carriers
           lived a little less long. The same stretch of DNA goes with slightly more coronary heart disease and more
@@ -92,7 +98,7 @@ variants:
       - genotype: T/T
         state: protective
         conclusion: >-
-          You carry two copies of one of two common versions of this DNA position (about 25 in 100 people of
+          You carry two copies of one of two common versions of this DNA position (about 27 in 100 people of
           European ancestry do). In very large European studies that combined healthspan, frailty, long life and
           biological age into one measure, each copy went with slightly healthier ageing and less frailty, and
           parents of carriers lived a little longer. The same stretch of DNA goes with slightly less coronary heart

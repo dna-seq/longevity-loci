@@ -43,6 +43,12 @@ verdict_reason: >-
   (Nordestgaard 2022; pmid-34613338), a harm beside the benefit, named, not a `tradeoff` set on the lead alone; and
   I405V (rs5882), the seed's second rsID, is not associated with age in 1,028 eastern European blood donors or 1,517
   older adults (Bustami 2016; pmid-27439317).
+  Reference genotype (issue 10, 2026-12-14; the lead's rule, its reading of §6.2, not the maintainer's words: the
+  commonest observed genotype in the panel that matches the study's population, among comparable panels the one
+  with more people called): gnomAD v4's non-Finnish Europeans, 33,983 people called (genomes): C/C 15,579, A/C
+  14,789, A/A 3,615 (derived from the allele and homozygote counts, db-gnomad-4 q66); 1000 Genomes phase 3
+  Europeans, 503 people: C/C 252, A/C 208, A/A 43 (db-ensembl-116 q1362 to q1364). Both name C/C, the row's
+  reference.
 axes:
   tier: {value: C, cites: [pmid-30642433#q328, pmid-29227965#q71, pmid-29227965#q45, pmid-40021682#q86, pmid-40021682#q32, db-ensembl-116#q636, pmid-31413261#q195, pmid-31413261#q196, db-finngen-r11#q60, pmid-30729179#q116, pmid-14559957#q1, pmid-14559957#q2, pmid-14559957#q3, pmid-30642433#q329, pmid-29227965#q72, pmid-31413261#q197, pmid-31413261#q198, db-finngen-r11#q61, pmid-30729179#q117, db-ensembl-116#q639, db-ensembl-116#q640]}
   mechanism: {value: general_ageing, cites: [db-opentargets-26.09#q942, db-opentargets-26.09#q944, db-opentargets-26.09#q945, db-opentargets-26.09#q946]}
@@ -51,7 +57,7 @@ axes:
   outcome: {healthspan: "0", lifespan: "+", exceptional_survival: "+",
             cites: [pmid-30729179#q116, pmid-30642433#q328, pmid-29227965#q71, pmid-40021682#q86, pmid-31413261#q195, pmid-31413261#q196]}
   actionability: {label: descriptive, cites: [db-opentargets-26.09#q947, db-opentargets-26.09#q948]}
-  context: {values: [eur_only_evidence], cites: [pmid-30642433#q328, pmid-31413261#q195]}
+  context: {values: [eur_only_evidence], cites: [pmid-30642433#q328, pmid-31413261#q195, db-gnomad-4#q66, db-ensembl-116#q1362, db-ensembl-116#q1363, db-ensembl-116#q1364]}
 flags:
   - {token: "PROTECT:PRESENCE", cites: [pmid-30642433#q328, db-ensembl-116#q636]}
   - {token: "causal:C4", cites: [db-opentargets-26.09#q942, db-opentargets-26.09#q943]}
@@ -73,14 +79,14 @@ variants:
       - genotype: C/C
         state: neutral
         conclusion: >-
-          You carry two copies of the common version of this DNA position, as about 50 in 100 people of European
+          You carry two copies of the common version of this DNA position, as about 46 in 100 people of European
           ancestry do. It is the reference the other combinations are compared with. The position, on chromosome
           16, lies just before the CETP gene, which handles cholesterol in the blood. The finding comes from people
           of European ancestry; less is known elsewhere.
       - genotype: A/C
         state: protective
         conclusion: >-
-          You carry one copy of a less common version of this DNA position (about 41 in 100 people of European
+          You carry one copy of a less common version of this DNA position (about 44 in 100 people of European
           ancestry do). It raises "good" HDL cholesterol, and in large studies parents of carriers lived a little
           longer, with a separate study of people who reached old ages leaning the same way. No single study found
           it beyond doubt, so this is a possible finding, not a settled one. The same version goes with a slightly
@@ -88,7 +94,7 @@ variants:
       - genotype: A/A
         state: protective
         conclusion: >-
-          You carry two copies of a less common version of this DNA position (about 9 in 100 people of European
+          You carry two copies of a less common version of this DNA position (about 11 in 100 people of European
           ancestry do). Each copy raises "good" HDL cholesterol, and in large studies parents of carriers lived a
           little longer, with a separate study of people who reached old ages leaning the same way. No single study
           found it beyond doubt, so this is a possible finding, not a settled one. The same version goes with a

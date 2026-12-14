@@ -52,6 +52,12 @@ verdict_reason: >-
   risk, as row 8 states its nominal variant. Age of action unknown. The evidence is European. The scout's backfill (D41): a meta-analysis of
   169,551 Caucasian adults finds FTO's risk allele not associated with all-cause mortality independently of adiposity
   (Zimmermann 2015; pmid-25752329), in line with the row's body-mass route. No cell moves.
+  Reference genotype (issue 10, 2026-12-14; the lead's rule, its reading of §6.2, not the maintainer's words: the
+  commonest observed genotype in the panel that matches the study's population, among comparable panels the one
+  with more people called): gnomAD v4's non-Finnish Europeans, 33,982 people called (genomes): C/T 16,478, T/T
+  11,579, C/C 5,925 (derived from the allele and homozygote counts, db-gnomad-4 q65); 1000 Genomes phase 3
+  Europeans, 503 people: C/T 209, T/T 181, C/C 113 (db-ensembl-116 q1359 to q1361). Both name C/T, the row's
+  reference.
 axes:
   tier: {value: B, cites: [pmid-40759756#q9, pmid-40759756#q10, pmid-40759756#q2, db-ensembl-116#q646, db-opentargets-26.09#q972, db-opentargets-26.09#q973, db-opentargets-26.09#q974, db-opentargets-26.09#q975, db-opentargets-26.09#q976, pmid-29030599#q18, pmid-30642433#q325, pmid-29227965#q68, pmid-29227965#q70, pmid-31484785#q129, pmid-31484785#q130, pmid-31484785#q131, pmid-31484785#q132, pmid-31484785#q6, pmid-29227965#q69, pmid-29227965#q45, db-ensembl-116#q629, db-ensembl-116#q630, db-ensembl-116#q631, db-ensembl-116#q632, pmid-31413261#q193, pmid-31413261#q194, pmid-30729179#q115, pmid-30729179#q59, pmid-40021682#q85, pmid-40021682#q32, db-finngen-r11#q59, pmid-30642433#q327, db-ensembl-116#q635]}
   mechanism: {value: metabolism, cites: [db-opentargets-26.09#q929, db-opentargets-26.09#q930, db-opentargets-26.09#q931, db-opentargets-26.09#q932, db-opentargets-26.09#q933, db-opentargets-26.09#q934, db-opentargets-26.09#q935, pmid-29030599#q18]}
@@ -60,7 +66,7 @@ axes:
   outcome: {healthspan: "+", lifespan: "+", exceptional_survival: "+",
             cites: [pmid-40759756#q9, pmid-40759756#q10, pmid-30729179#q115, pmid-30642433#q325, pmid-31484785#q129, pmid-31484785#q130, pmid-40021682#q85, db-finngen-r11#q59, pmid-31413261#q193, pmid-31413261#q194]}
   actionability: {label: descriptive, cites: [db-opentargets-26.09#q936, db-opentargets-26.09#q937, db-opentargets-26.09#q938, db-opentargets-26.09#q939]}
-  context: {values: [eur_only_evidence], cites: [pmid-30642433#q325, pmid-31484785#q129]}
+  context: {values: [eur_only_evidence], cites: [pmid-30642433#q325, pmid-31484785#q129, db-gnomad-4#q65, db-ensembl-116#q1359, db-ensembl-116#q1360, db-ensembl-116#q1361]}
 flags:
   - {token: "causal:C3", cites: [db-opentargets-26.09#q972, db-opentargets-26.09#q973, db-opentargets-26.09#q974, db-opentargets-26.09#q977]}
   - {token: "effector:E2", cites: [db-opentargets-26.09#q978, db-opentargets-26.09#q979, pmid-26287746#q1, pmid-26287746#q2]}
@@ -79,7 +85,7 @@ variants:
       - genotype: T/T
         state: protective
         conclusion: >-
-          You carry two copies of the version of this DNA position that goes with lower body weight (about 32 in 100
+          You carry two copies of the version of this DNA position that goes with lower body weight (about 34 in 100
           people of European ancestry do). In large studies parents of carriers lived a little longer, and a separate
           American study saw the same in fathers; it also goes with less diabetes and heart disease. No single study
           found it beyond doubt for lifespan, though a large combined analysis of frailty did, so this is a likely finding, not a settled one. The effect is small and it is a
@@ -94,8 +100,7 @@ variants:
       - genotype: C/C
         state: risk
         conclusion: >-
-          You carry two copies of the version of this DNA position that goes with higher body weight (about 19 in
-          100 people of European ancestry do). In large studies parents of carriers lived a little less long, and it
+          You carry two copies of the version of this DNA position that goes with higher body weight (about 17 in 100 people of European ancestry do). In large studies parents of carriers lived a little less long, and it
           also goes with more diabetes, heart disease and frailty. No single study found it beyond doubt for
           lifespan, though a large combined analysis of frailty did, so this is a likely finding, not a settled one. The effect is small
           and it is a tendency, not destiny.
