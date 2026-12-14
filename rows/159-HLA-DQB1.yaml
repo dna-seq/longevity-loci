@@ -25,7 +25,7 @@ verdict_reason: >-
   in a reduced set of cohorts here (effective N 6,328), leans A's way, +0.041 (SE 0.030), P 0.18, flat; its 99th file
   holds no line. Foote 2025's deposits hold no line (untested). The literature search (the rsID, 2026-11-16;
   Semantic Scholar answered 429, its part unchecked) finds Mendelian randomisation papers using Atkins' frailty
-  instruments, none a test of this variant on lifespan. Genotypes: A/A the reference; G carriers protective, as weak early evidence.
+  instruments, none a test of this variant on lifespan. Genotypes: A is at 35.7 % in gnomAD's non-Finnish Europeans, so A/G, the commonest genotype (about 46 in 100; G/G 41, A/A 13), is the reference (§6.2): G/G protective, A/A risk, as weak early evidence. A/A, the rarest, had been the reference, with G carriers protective (corrected 2026-12-14, issue 9 point 4; no tier, effect or study cell moves).
   Exceptional survival 0 (Deelen flat); lifespan + (FinnGen, P 0.033, a release line filling the cell, D35.1; Timmers,
   Pilling and Park on the same side); healthspan + (Atkins, genome-wide). Mechanism immune and inflammation: the HLA
   class II region; A also lowers complement C4 levels (Thareja, P 1e-19; the Catalog's 'decrease'). Pleiotropy `mech:cancer`: A raises prostate
@@ -60,17 +60,19 @@ variants:
       The other version, A, also comes with a slightly higher risk of prostate cancer in large studies.
     genotypes:
       - genotype: A/A
+        state: risk
+        conclusion: >-
+          You carry two copies of the less common version of this DNA position (about 13 in 100 people of
+          European ancestry do). A large UK study linked each copy of this version with slightly more frailty
+          in people in their 60s, and studies of lifespan lean the same way without being clear. This is early
+          evidence: a possible tendency, not destiny.
+      - genotype: A/G
         state: neutral
         conclusion: >-
-          You carry two copies of the less common version of this DNA position (about 13 in 100 people of European
-          ancestry do). It is the reference the other combinations are compared with. The position lies in the
-          immune-system gene region on chromosome 6, between HLA-DQB1 and HLA-DQA2.
-      - genotype: A/G
-        state: protective
-        conclusion: >-
-          You carry one copy of the more common G version of this DNA position (about 46 in 100 people of European
-          ancestry do). A large UK study linked G with less frailty in people in their 60s, and studies of lifespan
-          lean the same way without being clear. This is early evidence: a possible tendency, not destiny.
+          You carry one copy of each of the two common versions of this DNA position, the most common
+          combination (about 46 in 100 people of European ancestry have it). It is the reference the other
+          combinations are compared with. The position lies in the immune-system gene region on chromosome 6,
+          between HLA-DQB1 and HLA-DQA2.
       - genotype: G/G
         state: protective
         conclusion: >-
