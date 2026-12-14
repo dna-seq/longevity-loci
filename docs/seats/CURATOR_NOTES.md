@@ -2,7 +2,7 @@
 
 The curator seat's working state, rewritten to the present before a reset (`docs/seats/CURATOR.md`).
 
-## State (2026-12-14, 05:20Z, before a reset)
+## State (2026-12-14, 05:26Z)
 
 **In hand: issue 9** (https://github.com/dna-seq/longevity-loci/issues/9), the reviewers' ten points on Longevity Map
 2.1.0's text. The next version is 2.2.0 (the lead's call); the module seat builds it from the rows once the lead has
@@ -56,7 +56,19 @@ A helper that rewrites a genotype's state and conclusion and appends to `verdict
 
 **The decisions backfill:** week one landed as D47 to D55 (the lead, 192f05c); the mark is written
 (`~/.local/state/agent-seat-blueprints/longevity-loci/curator/decisions-backfill-mark`, covered to 2026-11-16).
-Week two (2026-11-17 to 2026-11-23) is next, one week a night; the method is in the backfill block below.
+**Week two (2026-11-17 to 2026-11-23) is read; one draft is with the lead (649848190), and the mark moves past
+2026-11-23 once it lands.** Found: no typed prompt of the person's in the curator's session, none of the 243 ledger
+messages from a person, no desk question of mine. One decision unrecorded: the person, 2026-11-19, in the lead's
+session, "turn off the full steam back to pacing. So that the scout throttles. PR is still a pripority" (the lead's
+641723236): the pace back to small-forward. It contradicts D55's "nothing has turned pacing back on", and this
+seat's priming still says "Pacing is off until the person turns it back on": asked of the lead whether the section
+is changed (by `change-priming`, on its word that this is the person's) and whether the 95 % caps return with it.
+Until answered: work on, the kit's hold governs (the base: never park work on a quota figure). Week three
+(2026-11-24 to 2026-11-30) is the next night's; the ledger is `agent-ledger/messages-<day>.jsonl` on the data volume.
+
+**The lead's read of point 4** (649847936): the eight flips accepted, the tokens stay. Its caution: in rows 80 and
+159 the heterozygote leads by 46 to 41 in 100, in Europeans only, so the reference would differ in another ancestry;
+the conclusions name the ancestry. The module seat's 2.2.0 batch closes when points 7 and 10 are reported; 10 is.
 
 ## State (2026-11-30, 23Z), superseded by the block above for what is in hand
 
