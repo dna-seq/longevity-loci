@@ -805,7 +805,8 @@ ledger's 173 symbols, as sent.
 The 240 new PMIDs and 8 preprint or listing records are in `scout/screened.md`. 91 of the 240 are conference
 abstracts of *Alzheimer's & Dementia* under one title ("Abstract Supplement: Basic Science and Pathogenesis."), so a
 title says nothing: each was screened on its abstract by a term pattern, written with the result in
-`scout/screened.md`; 14 were read, 77 hold no longevity term. Of the other 149, 20 were looked up at abstract level (one of them, 43173215, has
+`scout/screened.md`; 14 were read whole, 15 more at the context of a lifespan or mortality term (animals, or a
+phrase), and 62 hold no such term. Of the other 149, 21 were looked up at abstract level (one of them, 43173215, has
 none), the rest read at title level: reviews, animal and mechanistic work, biological-age clocks, somatic clonal haematopoiesis,
 polygenic scores for single diseases, monogenic case reports. **Two queued:** pmid-43119958 (Track E, above; rows
 159 and 38) and pmid-43137207, one of the conference abstracts: the Long Life Family Study's whole genomes, 463 aged
