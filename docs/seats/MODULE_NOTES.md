@@ -69,7 +69,14 @@ docs/seats/MODULE_NOTES.md module/`); the last section keeps only what is still 
   - **trial of 2.2.0 at fb16468** (worktree `.worktrees/trial-220`, never published): the export moves
     `variants.csv` `conclusion` on 64 rows and `studies.csv` `statistical_test` on 1, nothing else; counts as
     before (513, 697, 6, 12); no `logs/trace` written. With the two spec drafts and the version applied,
-    `module_signature` 0f85f60c.
+    `module_signature` 0f85f60c, and the same without them: on 0.11 too the description, the weighting note
+    and the version stay outside the content signature. Enrich (0.11, online): 253 resolved, none unresolved,
+    `ref_checked` 253, no ref or allele mismatch, no VRS minted, every answer from the store (dbSNP 245, seqrepo
+    stored, live 0). `resolution.csv` and `licensing.csv` came back byte for byte: the rewrite the liaison
+    foresaw did not happen with the sidecar left in place (it is merged, never clobbered; only moving it aside
+    asks again). Only `verification.json` moved. Strict compile green: 513, 697, 6, 12, 3 sources;
+    20 `vrs_id_unverifiable`, `module_not_closed`, one recorded finding (dataset_currency); nothing new on 0.11.
+    Worktree and build output removed. Reported to the lead under 649846093.
   - which version the next one is (a text-only pass) is read from the plugin's `module-revise` and said to the
     lead, not assumed.
 
