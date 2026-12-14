@@ -53,9 +53,3 @@ just-dna-lite's report, asked of their leads.
 ## RM4 — a second signal's link shown in the app
 
 **State:** blocked: desk #46. **Owner:** lead. Default: none (0.8 has no column for it).
-
-## RM5 — the trust register, asked again
-
-**State:** blocked: desk #194 (also `#longevity-loci>human decisions`, kept post hd-trust, 2026-12-14). **Owner:** lead.
-Default: no register, not asked again unless the repository starts to hold a credential. The person: "trust register
-reask in a month" (desk #200, old desk).
