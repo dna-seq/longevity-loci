@@ -39,6 +39,14 @@ docs/seats/MODULE_NOTES.md module/`); the last section keeps only what is still 
     in small studies, or a preprint); D, not supported (a candidate finding with no adequate replication, or
     contradicted)." Whether the app shows the description where a reader meets a tier is unchecked: ask
     just-dna-lite's lead through ours before calling point 8 met.
+  - tried on a scratch copy of `module/` at 8a1eba4 (2026-12-14, server v0.48.29): both drafts applied, strict
+    validation green with the same warnings, and `module_signature` still 344eb274. So `module.description`
+    and `weighting.note` do not enter the content signature, as the version field does not: a version that
+    moved only these two would be indistinguishable by signature from the public 2.1.0. Say it to the lead
+    with the build.
+  - reported to the lead (649844751); the next export into `module/` opens the next version and takes its
+    number from the lead first (after the polygon's 2.1.1). Before its enrich or any registry call: a new
+    client process, so the server is the pinned v0.48.33 on 0.11.
   - which version the next one is (a text-only pass) is read from the plugin's `module-revise` and said to the
     lead, not assumed.
 
