@@ -2,17 +2,31 @@
 
 The curator seat's working state, rewritten to the present before a reset (`docs/seats/CURATOR.md`).
 
-## State (2026-12-14, 13:40Z)
+## State (2026-12-14, 16Z)
 
-**13:40Z, IN HAND, URGENT: issue 10 (https://github.com/dna-seq/longevity-loci/issues/10), the independent review of
-Longevity Map 3.0.0, which is on hold for it.** Mine: point 1, every reference genotype called from an allele frequency
-of 30 to 70 % re-derived from observed counts in two panels (the lead's 649936964); point 2, 14 reference conclusions
-that say lifespan is unchanged; point 4, six tier A biomarker loci to say what the grade applies to (649937985). The
-survey of all 111 scored variants is done and kept outside git in `.git/seats/comparator/` (band.txt, survey.json);
-no row is edited yet. Found: seven of the eight flips stand in both panels; row 159 splits (1000 Genomes G/G, gnomAD
-A/G) and goes back to 2.1.0's reference by the lead's rule; rows 9 and 103 split and keep theirs; rows 18 and 116
-differ from both European panels but match the East Asian one their evidence is from. The handoff of 13:40Z has the
-counts and the order of work.
+**Issue 10 (https://github.com/dna-seq/longevity-loci/issues/10), points 1, 2 and 4: done and reported (the reply to
+649944801, 649957900), on main at 3c9f995. Two forks wait on the lead; nothing else is in hand.**
+- The rule changed twice while the work ran; its last form is the issue's third comment: the commonest observed
+  genotype in the panel matching the study's population, the larger of comparable panels. Nothing reverts to 2.1.0.
+- Point 1 (77e3724, 3c9f995): 41 band rows carry both panels' counts in `verdict_reason`'s last paragraph ("Reference
+  genotype (issue 10 ..."), cited from the context axis; quotes db-gnomad-4 q31 to q84, db-ensembl-116 q1272 to q1412.
+  **Row 18 moved** (C/C to C/T by gnomAD's East Asians). **Row 103 did not**: gnomAD's joint record carries
+  `discrepant_frequencies` (q84) and a low call rate, so T/T stays. Rows 159 and 9 keep the heterozygote with both
+  panels' shares in the reference text; 116 keeps A/A. Shares in rows 8, 54, 63, 78, 83, 84, 116 follow gnomAD.
+- **The forks, my default written in the rows:** row 18, (a) C/T as written, the lead's word, or (b) C/C by 1000
+  Genomes' Chinese groups (141 to 124 of 301) and D31.13; I recommended (b). Row 103, (a) T/T as written or (b) C/T
+  by the rule's letter; I recommended (a). On the lead's answer: edit the row's states, conclusions and the last
+  paragraph of its reason, export against HEAD, tell the module seat.
+- Point 2 (f2f060d): 14 rows, the clause replaced by "Being the reference is a choice of comparison, not a finding of
+  no effect." Point 4 (bbbf202): rows 23, 114, 133, 143, 144, 153, a closing sentence on what tier A grades.
+- Owed, prose only, not exported: the eight flipped rows' earlier sentence in `verdict_reason` ("A/G, the commonest
+  genotype (about 46 in 100 ...") still reads as derived from the allele frequency; the new last paragraph supersedes
+  it. Row 64 has no 1000 Genomes record and its East Asian counts are unread.
+- Tools, outside git in `.git/seats/comparator/`: `cache.sh` (both panels' records for "rsid variant-id" lines),
+  `tab2.py` (counts from the cache), `notes.py` (quotes into the two notes, `cites.json`), `rows.py` (the paragraph and
+  cites into rows), `concl.py` with `.git/seats/flip.py` (states and conclusions). gnomAD: query by variant id, with
+  `homozygote_count`; a `quality-<id>.json` query (`joint{filters}`) before trusting a site in HLA. Ensembl answers
+  503 in bursts: retry.
 
 **12Z, the lead's ask 649935413 (three study lines exported with no ancestry code), done.** Row 73's Revelas 2018
 line is read from the authors' accepted manuscript (figshare, cached as a supplement file) and coded EUR on three
