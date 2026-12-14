@@ -41,6 +41,10 @@ verdict_reason: >-
   lipid pleiotropy, and no trade-off is filed. The protection is a presence, the
   derived A. Age of action is unknown. A is 0.68 in East Asians, untested there. Unchecked: a region-wide GWAS
   Catalog scan (its old API retired, v2 timed out), and Park's deposit beyond the two seed rsIDs.
+  Genotypes: A is at 0.46 in non-Finnish Europeans, so A/G, the commonest genotype (about half; G/G 29 in 100, A/A
+  21), is the reference (§6.2): A/A protective, G/G risk. G/G had been the reference, with A/G protective
+  (corrected 2026-12-14, issue 9 point 4: the states now follow §6.2 as rows 24 and 78 apply it; no tier, effect
+  or study cell moves).
 axes:
   tier: {value: C, cites: [pmid-31484785#q107, pmid-31484785#q120, pmid-31484785#q121, pmid-31484785#q31, pmid-31484785#q32, pmid-31484785#q33, pmid-31484785#q6, pmid-31413261#q2, db-gwascatalog-2026.10.29#q426, db-gwascatalog-2026.10.29#q427, db-gwascatalog-2026.10.29#q428, pmid-31484785#q108, pmid-31484785#q109, pmid-31484785#q110, db-ensembl-116#q476, db-finngen-r11#q43, pmid-30642433#q279, pmid-31413261#q163, pmid-31413261#q164, pmid-30729179#q91, pmid-40021682#q66, pmid-40021682#q32]}
   mechanism: {value: general_ageing, cites: [db-opentargets-26.09#q794, db-opentargets-26.09#q795, db-opentargets-26.09#q796]}
@@ -66,19 +70,21 @@ variants:
     direction: protective
     genotypes:
       - genotype: G/G
-        state: neutral
+        state: risk
         conclusion: >-
           You carry two copies of the older, ancestral version of this DNA region (about 29 in 100 people of
-          European ancestry do). It is the reference the other combinations are compared with. The region, on
-          chromosome 11, holds the HSD17B12 gene among others; which gene matters is not known. The finding comes from people of European ancestry; less is known elsewhere.
+          European ancestry do). In one large study of genealogy-site customers, this version was a little
+          less common among older people, and several other studies lean the same way, with slightly more
+          deaths in a Finnish study and slightly shorter-lived parents in a much larger one, but none of them
+          clearly confirms it. This is early evidence. The effect, if real, is small: a tendency, not destiny.
       - genotype: A/G
-        state: protective
+        state: neutral
         conclusion: >-
-          You carry one copy of the A version of this DNA region (about half of people of European ancestry do).
-          In one large study of genealogy-site customers, the A version was a little more common among older
-          people, and several other studies lean the same way, with slightly fewer deaths in a Finnish study and
-          slightly longer-lived parents in a much larger one, but none of them clearly confirms it. This is early
-          evidence. The effect, if real, is small: a tendency, not destiny.
+          You carry one copy of each of the two common versions of this DNA region, the most common
+          combination (about half of people of European ancestry have it). It is the reference the other
+          combinations are compared with. The region, on chromosome 11, holds the HSD17B12 gene among others;
+          which gene matters is not known. The finding comes from people of European ancestry; less is known
+          elsewhere.
       - genotype: A/A
         state: protective
         conclusion: >-
