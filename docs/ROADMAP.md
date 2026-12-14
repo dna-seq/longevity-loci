@@ -42,9 +42,18 @@ predictor on the module's 171 variants (2026-12-14, one transcript per variant):
 a gene 30, intergenic 20, missense 12, stop gained 1, untranslated ends 7, synonymous 3. For the 13 that change a
 protein, the amino-acid change and a damage score are a real statement; for the 158 others the consequence type alone
 misleads, and the line is the gene whose expression the signal moves, the tissue, and the row's effector call (held on
-about 165 rows, withheld at export today). All of it labelled as prediction, apart from the papers. Next: the expression
-effects per variant (the toolchain's enrichment), read on all transcripts; then a field in the format and a line in
-just-dna-lite's report, asked of their leads.
+about 165 rows, withheld at export today). All of it labelled as prediction, apart from the papers.
+
+Split agreed with just-dna-lite's lead (2026-12-14): the variant type, amino acids and Ensembl's predictors are the
+report's, computed at report time for every module (its RM19), the short label visible in the collapsed row as Anton
+asked. The expression effect is the module's. Not by the toolchain's `enrich_expression_effects`: that is AlphaGenome's
+prediction, licensed non-commercial, and binds the whole module; not run without the person's word. GTEx v8 instead
+(measured, open), surveyed 2026-12-14 on the 171 variants: 23 are not in GTEx; of the 148 asked, 95 have at least one
+significant single-tissue association and 53 none; 27 of the 95 name one gene, 68 several (up to 45), 4 lists cut at
+250 lines. Where the row names a gene (38), GTEx's genes include it in 32 and name only another in 6; 57 rows name no
+gene and GTEx gives one or more. Next: a field proposal with just-dna-curation's lead (gene, tissue, direction, source
+per variant, the row's gene first, several genes said as several), then the format request through the liaison; the 6
+disagreements go to the curator as questions on the effector call.
 
 ## RM3 — the field's consensus loci, marked or not
 
