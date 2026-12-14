@@ -13,7 +13,7 @@ Every upstream release up to today is read and, where it moves our use, taken:
   (`.claude/settings.json`), ledger `docs/UPSTREAM_PLUGIN.md`, read mark v0.48.33. It runs just-dna 0.11.0 and the
   registry client 0.38.0.
 - **Compiler trio**: `uv.lock` holds the trio at **0.11.0** since 2026-12-14 (5e2c085; 0.10.0 from 2026-12-07); floors `>=0.11.0`, caps `<0.12`; polars and
-  duckdb capped `<2`. Ledger `docs/UPSTREAM_COMPILER.md`, read mark v0.11.0. At the move: suite 206 passed, `loci export` same bytes; **no enrich on 0.11 ran yet** (the module seat's; its report goes into the 0.11.0 verdict). Earlier: Suite 200 passed, 6 skipped (Europe PMC
+  duckdb capped `<2`. Ledger `docs/UPSTREAM_COMPILER.md`, read mark v0.11.0. At the move: suite 206 passed, `loci export` same bytes; **the first enrich and rehearsal on 0.11 ran 2026-12-14** (the module seat, c26957f: version 3.0.0, signature db39484d, `resolution.csv` unchanged; in the 0.11.0 verdict; whether the `dbsnp_history` lane was provisioned is not reported). Kit v0.1.379 is held for the next daily batch. Earlier: Suite 200 passed, 6 skipped (Europe PMC
   timed out) at the move; `module/` compiles strict to 997b3356 on 0.9.0 and on 0.10.0, same digest and warnings.
   **The first enrich and rehearsal on 0.10 ran 2026-12-07** (the module seat, bbd614c: version 2.1.0, signature f39fa349; in the compiler ledger's 0.10.0 verdict). Before that: The
   module seat's first enrich on 0.9 moved only `verification.json`, and its rehearsal on the polygon gave 997b3356.

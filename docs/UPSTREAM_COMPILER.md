@@ -188,6 +188,13 @@ Kept current: the duty run upstream-read is handed this section, "Caps" and the 
   - *Seen on the polygon:* its 0.38 sweep made `test-longevity-loci/longevitymap@2.1.1` from our 2.1.0 on
     2026-12-13: content signature f39fa349 and the resolution signature unchanged, `artifact.digest` d6d521c5 to
     75dc6aac, as the record declares.
+  - *The first enrich and rehearsal on 0.11* (the module seat, 2026-12-14, its reports 649846763 and 649849552;
+    plugin server v0.48.33): 253 of 253 resolved, 253 references checked with no mismatch (the plugin's
+    `ref_checked`, read for the first time on our module), strict compile green with 2.1.0's warnings (20 indel VRS,
+    not closed, one `dataset_currency`). `resolution.csv` and `licensing.csv` came out byte for byte, so the
+    re-derivation `needs_rederive` declares did not change our rows; only `verification.json` moved. Version 3.0.0
+    (c26957f) rehearsed on the polygon, content signature db39484d locally and there. Not reported: whether the
+    `dbsnp_history` lane was provisioned for that run.
   - *For the module seat:* nothing forces a rebuild. The next enrich and compile run on 0.11 and give another
     digest for the same content; `literature.quotes_checked` counts a fulltext miss only where the article has no
     supplementary files, so that number may fall after a literature pass. An ambiguous rsID is settled by two
