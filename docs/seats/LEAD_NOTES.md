@@ -226,3 +226,12 @@ All four read open and unanswered on 2026-11-30.
   risk or protective in 3.0.0; default on silence is `requires_callable` on those rows, built as 3.0.1 into pull
   request 43 once he is away (the module seat builds, I carry). The curator checks three study lines with no ancestry
   code (649935413).
+
+- 2026-12-14, 3.0.0 ON HOLD: the model-reviewer refuted the neutral genotype at rs9275160 (row 159): our shares were
+  Hardy-Weinberg from an allele frequency, 1000 Genomes EUR observes G/G commonest. All eight flips were derived so;
+  thin margin at rows 159, 33, 80, 14. The curator re-derives from observed counts (649936964), the module seat then
+  builds 3.0.1, I carry it to pull request 43 (hold note there, issuecomment-7697705740). hd-pr43 is ↩️; ask again
+  with 3.0.1. Anton told (649937073). The 3.0.0 reports are in `#longevity-loci > reports` (649936448); the 2.1.0 pair
+  is to come from just-dna-lite's lead. Lesson: I accepted the flips on "the rows' own shares, not re-checked against
+  a source" and carried them to a pull request; a derived share is no observation, and a call that changes an answer
+  is checked at source before it is carried.
