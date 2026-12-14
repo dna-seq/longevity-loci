@@ -235,3 +235,23 @@ All four read open and unanswered on 2026-11-30.
   is to come from just-dna-lite's lead. Lesson: I accepted the flips on "the rows' own shares, not re-checked against
   a source" and carried them to a pull request; a derived share is no observation, and a call that changes an answer
   is checked at source before it is carried.
+
+- 2026-12-14, evening state. **3.0.1 is on pull request 43** (their branch at 4354afa; our eb3573b; signature 23ac8e92;
+  strict validation and report tests green there; the PR's description rewritten for 3.0.1). The reviewer's second
+  reading passes the spec (649963490); its report clearance waits on just-dna-lite's render of 3.0.1 and on the
+  inferred calls. **Ask Anton to merge and publish only after that clearance** (hd-pr43 is ↩️; make it ❓ again then).
+  The curator's a394836 after the build is text in a reason only, export byte-identical.
+- Issue 10 holds the review: point 1 rule (the panel matching the study's population, then more people called; a
+  panel that flags its own record is not comparable), points 2 to 4 done, point 5 = hd-inferred ❓ (default
+  `requires_callable` on those reference-homozygous rows, built once he is away, a next build).
+- Anton's asks of 2026-12-14, all answered in `#longevity-loci > general chat`: reports posted in `#longevity-loci >
+  reports` (3.0.0 pair 649936448, public 2.1.0 pair 649941619; a 3.0.1 pair and a 2.1.0 pair with the new label are to
+  come from just-dna-lite's lead: post them there and link from the state post). The mutation-type label is
+  just-dna-lite's (898577b, its RM19); the expression half is theirs too, from GTEx at report time, waiting on a GTEx
+  cache lane filed upstream (its S199). Our RM11 keeps the survey's counts; nothing to build here unless a paper
+  holds an effect GTEx does not. AlphaGenome's enrichment is non-commercial: never run it without his word.
+- D62: no trust register. RM10 (two checks from just-dna-curation) is unattended, not started. The 6 rows where GTEx
+  names only a gene other than the row's effector are not yet sent to the curator.
+- Habits that cost me today: a commit chained after a slow test run under a 2-minute limit (the message went out with
+  the wrong hash); a claim about 2.1.0 and a total of 108 sent before checking (both corrected); telling Anton
+  "forwarded" before the forward had succeeded. Check, then say.
