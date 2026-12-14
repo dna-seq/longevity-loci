@@ -5,7 +5,30 @@ The module seat's whole working state, rewritten 2026-11-16 for the move to anot
 priming `docs/seats/MODULE.md`, `CLAUDE.md` and the base. The history of every build is in git (`git log --
 docs/seats/MODULE_NOTES.md module/`); the last section keeps only what is still worth reading.
 
-## Now (2026-12-08)
+## Open now (2026-12-14): issue 9, our spec behind the published 2.1.0
+
+- **Longevity Map 2.1.0 is public since 2026-12-13** (HuggingFace, on the person's word to just-dna-lite's lead,
+  their desk #174), with `diplotypes.csv` edited in just-dna-lite's copy (its commit 334ae12, content signature
+  344eb274): no "separate APOE module" in the pair conclusions, the ε1/ε3 phase sentence on ε2/ε4. The lead's
+  order (649842101, https://github.com/dna-seq/longevity-loci/issues/9): the curator edits `rows/96-APOE.yaml`
+  first; this seat then exports, compares `module/diplotypes.csv` with theirs byte for byte, compiles, and tells
+  the lead the commit and the signature. **No rehearsal, no publish, no `published.json` change.**
+- **Checked before the curator's commit (2026-12-14)**: just-dna-lite's `data/modules/longevitymap_v2/` at 334ae12
+  equals `module/` at ddf5e55 in every file but `diplotypes.csv` (they carry no `published.json`). Our `module/`
+  with their file swapped in: `module_signature` and a strict compile (plugin server v0.48.29, just-dna 0.10.0)
+  both read 344eb274; 513 variant rows, 697 studies, 6 haplotypes, 12 diplotypes; warnings as usual plus
+  `verification_stale`, since their `verification.json` is ours, attested over the old bytes. So the published
+  artifact's attestation describes the 2.0-era bytes: say it to the lead, and re-enrich ours to attest after the
+  export (verification.json is outside the signature). The exact text differences went to the curator (649842518).
+- **The tree holds the liaison's uncommitted move to just-dna 0.11** (`pyproject.toml`, `uv.lock`: plugin v0.48.33
+  named). Before the export, read which trio `.venv` holds and whether the plugin's server moved; name both in the
+  report. A signature other than 344eb274 after a byte-equal `diplotypes.csv` is then the toolchain's.
+- **After it, for the next version** (issue 9, points 3 and 8, this seat's): `module_spec.yaml`'s weighting note
+  ("read direction, tier (flags) and the polygenic score": the report has no score), and one sentence where the
+  module describes itself saying what tiers A to D mean. Not drafted in `module/` before the 2.1.0 comparison is
+  committed.
+
+## Before it (2026-12-08)
 
 - **Version 2.1.0 is built on just-dna 0.10.0 and rehearsed.** `test-longevity-loci/longevitymap@2.1.0` is on the
   registry's **test instance only** (the polygon, https://module-polygon.just-dna.life), created
