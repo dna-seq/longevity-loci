@@ -43,12 +43,42 @@ class Kind(StrEnum):
     UNHARMONISED = "unharmonised"  # a variant's effect_allele is not the lifespan-increasing one (§6.2; a warning)
     UNGRAINED = "ungrained"  # a study's quote names neither its variant nor its gene (QUOTING.md rule 2; a warning)
     SHARED_QUOTE = "shared_quote"  # one quote cited for several variants: the plugin's QUOTING.md rule 2
+    P_MISMATCH = "p_mismatch"  # a study's printed p_value and its p_value_num differ by more than the print allows
+    P_UNREAD = "p_unread"  # a study's printed p_value is in a form the check cannot read: unknown, not agreed
     LOCATED = "located"
     NOT_FOUND = "not_found"  # the cached text is there and the quote is not in it
     NO_TEXT = "no_text"  # no cached text for the note: unknown, not checked
 
 
-FAILING = frozenset({Kind.RULE, Kind.MALFORMED, Kind.MISNAMED, Kind.DUPLICATE, Kind.NO_NOTE, Kind.NO_QUOTE, Kind.NOT_FOUND})
+FAILING = frozenset({Kind.RULE, Kind.MALFORMED, Kind.MISNAMED, Kind.DUPLICATE, Kind.NO_NOTE, Kind.NO_QUOTE, Kind.NOT_FOUND, Kind.P_MISMATCH})
+P_TOLERANCE = 0.01  # the strict compile's own allowance between p_value and p_value_num
+_SUPERSCRIPT = str.maketrans("⁰¹²³⁴⁵⁶⁷⁸⁹⁻", "0123456789-")
+_NUMBER = r"\d+(?:\.\d+)?"
+_P_PLAIN = re.compile(rf"^(?P<m>{_NUMBER})(?:e(?P<e>-?\d+))?$")
+_P_TIMES = re.compile(rf"^(?P<m>{_NUMBER})[x×]10\(?(?P<e>-?\d+)\)?$")
+_P_LOG = re.compile(rf"^-log10\(p-value\)=?(?P<x>{_NUMBER})$")
+
+
+def printed_p(text: str) -> tuple[float, float] | None:
+    """A P as an article prints it, read as a number, with the half-step of its last printed digit as a share of
+    it: `7.1E-10`, `2.4 × 10−11`, `5.09 × 10(-8)`, `2.24 × 10⁻⁷`, `-log10(p-value) 8.3`, a bound (`<1.0E-314`,
+    read as its bound), a remark in brackets after it dropped. None for a form it does not know."""
+    s = unicodedata.normalize("NFKC", text.translate(_SUPERSCRIPT)).lower()
+    s = re.sub(r"\s*\([^)\d-][^)]*\)\s*$", "", s)  # "(derived …)"; never an exponent's "(-8)"
+    s = re.sub(r"[‐‑‒–—−]", "-", s)
+    s = re.sub(r"\s+", "", s).removeprefix("p").lstrip("<=")
+    if m := _P_LOG.match(s):
+        x = m["x"]
+        step = 0.5 * 10 ** -len(x.partition(".")[2])
+        return 10 ** -float(x), 10**step - 1
+    m = _P_PLAIN.match(s) or _P_TIMES.match(s)
+    if m is None:
+        return None
+    mantissa = float(m["m"])
+    if mantissa == 0:
+        return None
+    step = 0.5 * 10 ** -len(m["m"].partition(".")[2])
+    return mantissa * 10 ** int(m["e"] or 0), step / mantissa
 UNKNOWN = frozenset({Kind.NO_TEXT})
 
 
@@ -290,6 +320,12 @@ def check_rows(rows: Path, corpus: Path, seed: dict[int, str] | None = None) -> 
                 findings.append(Finding(Kind.UNSUPPORTED, path, f"flag {f.token}"))
         genes = {v.rsid: v.gene for v in row.variants}
         for i, s in enumerate(row.studies):
+            if s.p_value and s.p_value_num is not None:
+                read = printed_p(s.p_value)
+                if read is None:
+                    findings.append(Finding(Kind.P_UNREAD, path, f"studies[{i}] {s.rsid}", f"p_value {s.p_value!r} is in no form the check reads; p_value_num {s.p_value_num:g} is not compared"))
+                elif abs(read[0] - s.p_value_num) > max(P_TOLERANCE, read[1]) * read[0]:
+                    findings.append(Finding(Kind.P_MISMATCH, path, f"studies[{i}] {s.rsid}", f"p_value {s.p_value!r} reads {read[0]:g}; p_value_num is {s.p_value_num:g}"))
             if s.cite is None:
                 continue
             quoted_for.setdefault(s.cite, set()).add(s.rsid)

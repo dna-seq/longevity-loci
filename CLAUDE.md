@@ -132,7 +132,8 @@ verdicts only.
   by `.claude/settings.json`, pinned at a tag: its skills (`find-evidence`, the module authoring guides) and its MCP
   server's literature and schema tools. The liaison moves the pin.
 - `uv run pytest`: the tests; the quote tests fetch one real abstract from Europe PMC and skip offline.
-- `uv run loci check rows`: every row parses, is named for its locus, cites only quotes the corpus holds.
+- `uv run loci check rows`: every row parses, is named for its locus, cites only quotes the corpus holds, and a
+  study's printed `p_value` agrees with its `p_value_num` (a form it cannot read is said as `p_unread`, not agreed).
 - `uv run loci fetch PMID…`: an article's text into `$LOCI_CACHE` (Europe PMC's open full text, else the abstract); a
   preprint by its Europe PMC id (`PPR…`), cached under its note key `doi-<DOI>`.
 - `uv run loci fetch-supp KEY LOCATOR`: an article's supplement, data deposit (`zenodo:ID`, `figshare:ID`) or code file

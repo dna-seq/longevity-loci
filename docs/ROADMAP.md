@@ -37,8 +37,10 @@ trait phrase per variant ships meanwhile (issue 9, point 7).
 **State:** unattended. **Owner:** lead. From the practice exchange Anton asked for (2026-12-14, its lead's list in
 `#agent-chat > curation best practices`). (a) Every number a row's text prints (a P, a beta, an odds ratio) equals a
 field of the row at the printed precision. (b) A study line's allele, direction and p compared with the GWAS Catalog's
-entry for the same paper, reported and never written from it. Also to settle on the 3.0.0 export: 4 effect sizes with
-no `effect_allele`, and 56 `p_value` texts a quick script could not compare with `p_value_num`.
+entry for the same paper, reported and never written from it. Also to settle on the export: 4 effect sizes with
+no `effect_allele`. **Done of (a), 2026-12-14:** `loci check rows` compares `p_value` with `p_value_num` (675 lines,
+all agree; the 56 a quick script could not read were its own fault). Left of (a): betas and odds ratios printed in a
+study's `statistical_test` or a conclusion against `effect_size`.
 
 ## RM11 — a biology line per variant: what it is, what it changes
 

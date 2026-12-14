@@ -11,7 +11,7 @@ from pathlib import Path
 import pytest
 import yaml
 
-from longevity_loci.check import FAILING, Kind, check_quotes, check_rows, load_note, load_seed, normalise, text_forms
+from longevity_loci.check import FAILING, Kind, check_quotes, check_rows, load_note, load_seed, normalise, printed_p, text_forms
 from longevity_loci.fetch import Outcome, Source, fetch
 from longevity_loci.models import Row, check_token, row_file
 
@@ -764,3 +764,38 @@ def test_quotes_limited_to_named_notes(tree: Path) -> None:
     check_quotes(tree / "corpus", tree / "cache", progress=lambda d, n, k: seen.append((d, n, k)))
     assert seen == [(1, 2, seen[0][2]), (2, 2, seen[1][2])]
     assert {k for _, _, k in seen} == {"db-opentargets-26.09", "pmid-31413261"}
+
+
+@pytest.mark.parametrize(("printed", "value"), [
+    ("7.1E-10", 7.1e-10), ("2.4 × 10−11", 2.4e-11), ("6E−04", 6e-4), ("1.71× 10–6", 1.71e-6), ("1.9x10−06", 1.9e-6),
+    ("3.75 E-14", 3.75e-14), ("6.17E‐10", 6.17e-10), ("5.09 × 10(-8)", 5.09e-8), ("2.24 × 10⁻⁷", 2.24e-7),
+    ("1.1e − 07", 1.1e-7), ("0.012 (derived)", 0.012), ("<1.0E-314", 1e-314), ("P < 0.0023", 0.0023),
+    ("-log10(p-value) = 8.3", 10**-8.3), ("-log10(p-value) 2.192", 10**-2.192), ("0.001455", 0.001455),
+])
+def test_a_printed_p_is_read_in_the_forms_the_articles_use(printed: str, value: float) -> None:
+    """Each form is one a row holds today (the study lines' own `p_value` cells, 2026-12-14)."""
+    read = printed_p(printed)
+    assert read is not None and read[0] == pytest.approx(value, rel=1e-9) and 0 < read[1] < 0.2
+
+
+@pytest.mark.parametrize("printed", ["about 0.05", "NS", "0", "", "1.3 × 10−56 and 2e-8"])
+def test_a_p_in_no_known_form_is_not_read(printed: str) -> None:
+    assert printed_p(printed) is None
+
+
+def test_a_studys_printed_p_and_its_number_must_agree(tree: Path) -> None:
+    """The fixture's own cells agree (1.3 × 10−56 and 1.3e-56). A number a digit off fails the rows check; one
+    inside the print's rounding does not; a printed form the check cannot read is said, never counted as agreed."""
+    row = tree / "rows" / "96-APOE.yaml"
+    text = row.read_text()
+    assert "p_value_num: 1.3e-56" in text
+    assert not [f for f in check_rows(tree / "rows", tree / "corpus") if f.kind in (Kind.P_MISMATCH, Kind.P_UNREAD)]
+    row.write_text(text.replace("p_value_num: 1.3e-56", "p_value_num: 1.3e-55"))
+    off = [f for f in check_rows(tree / "rows", tree / "corpus") if f.kind is Kind.P_MISMATCH]
+    assert len(off) == 1 and "rs429358" in off[0].where and Kind.P_MISMATCH in FAILING
+    row.write_text(text.replace("p_value_num: 1.3e-56", "p_value_num: 1.34e-56"))
+    assert not [f for f in check_rows(tree / "rows", tree / "corpus") if f.kind is Kind.P_MISMATCH], "1.34 prints as 1.3"
+    row.write_text(text.replace('p_value: "1.3 × 10−56"', 'p_value: "about 1e-56"'))
+    found = check_rows(tree / "rows", tree / "corpus")
+    assert [f.kind for f in found if f.kind in (Kind.P_MISMATCH, Kind.P_UNREAD)] == [Kind.P_UNREAD]
+
