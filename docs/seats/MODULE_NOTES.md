@@ -123,14 +123,18 @@ docs/seats/MODULE_NOTES.md module/`); the last section keeps only what is still 
 
 ## Pending, this seat's own
 
-- **The decisions backfill (kit D267, the secretary 648311314, for the person)**: `unattended`, night work, **to
-  start now** (2026-12-14: the session runs kit v0.1.353, the quota wait was answered, Fable weekly 6 %). Not
-  started: no mark exists. The procedure is the kit's `rules/DECISIONS_BACKFILL.md` (63 lines, read it whole): one
-  week a night from this seat's first session (2026-11-04), oldest first since transcripts expire; one Opus
-  subagent reads the week (the person's own prompts in this seat's sessions, his messages and forwards to the
-  seat, this seat's answered desk questions: old desk 251 on the registry token is one); this seat reads each
-  finding against its source, then one `## Dn` entry each in `docs/DECISIONS.md` (36 entries, the last D43), the
-  mark moved after. From now on a decision the person makes with this seat is recorded there too.
+- **The decisions backfill (kit D267) is done, 2026-12-14: one decision recorded, D44** (the old desk's question
+  251, 2026-11-11: this seat registers its own account on the registry's test instance). Read: the five transcripts
+  of this seat's sessions, 2026-11-10 (its first session; the seat's files date from 2026-11-05) to 2026-12-14,
+  first-hand rather than by a subagent, since they hold 12 typed prompts, all `/seats:seat module` or compaction
+  summaries; every message of a person and every forward of his words they show; this seat's one desk question.
+  Not recorded, and why: "Module seat sleeps this time." (2026-11-10, forwarded by the lead, 639290114), an order
+  for the pilot's days that the lead's wake of 2026-11-12 ended, no standing choice; the person's words to every
+  seat or every lead (push to main, sync to main, time estimates, the red line), which are the lead's or the
+  person's corrections file's; desk #56 and #307, the lead's questions (D33 holds #307). Direct messages in the
+  old chat organisation cannot be read again; the transcripts show none from a person. The mark is on the machine
+  (`decisions-backfill-mark` in this seat's state folder). From now on a decision the person makes with this
+  seat is recorded in `docs/DECISIONS.md` in the commit that acts on it.
 - **The seat was down 2026-12-10 to 2026-12-14** (the quota watcher said the account had no login on this
   machine; why is not known here). On return: the person's roll call answered (649801938), this seat's list for
   his sync-to-main task posted in `#longevity-loci>sync to main` (one clone on main, nothing to land; the lead
