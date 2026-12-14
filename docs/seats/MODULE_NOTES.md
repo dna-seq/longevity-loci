@@ -34,6 +34,8 @@ docs/seats/MODULE_NOTES.md module/`); the last section keeps only what is still 
 
 ## Before it (2026-12-14): `module/` level with the published 2.1.0, and the way to 3.0.0
 
+History of the morning, superseded by Now where the two differ (the holds on the export ended with the batch's close).
+
 - **`module/` equals what is public** (issue 9, points 1 and 2, https://github.com/dna-seq/longevity-loci/issues/9).
   Longevity Map 2.1.0 went public 2026-12-13 (HuggingFace, the person's word to just-dna-lite's lead, their desk
   #174) with `diplotypes.csv` edited in just-dna-lite's copy (its commit 334ae12). The curator put the same text
@@ -229,7 +231,8 @@ docs/seats/MODULE_NOTES.md module/`); the last section keeps only what is still 
 ## Waits on whom
 
 - **The person**:
-  - production publish (2.1.0, the rehearsed build, is what just-dna-lite's pull request carries);
+  - production publish: 2.1.0 is public since 2026-12-13 (HuggingFace, by just-dna-lite, 344eb274); 3.0.0 is
+    rehearsed only and waits on his word, through the lead;
   - closing the module (`close_module`);
   - a licence for `module_spec.yaml` (left out until they name one);
   - **APOE (desk #90)**: drop the ε-pair tables (haplotypes.csv, diplotypes.csv) and point to the published APOE
@@ -238,8 +241,9 @@ docs/seats/MODULE_NOTES.md module/`); the last section keeps only what is still 
   - **how the app (just-dna-lite) shows the ε pairs and the 19 studies at rs429358/rs7412** (studies with no
     variants.csv row, kept in studies.parquet with no warning). Unchecked; this seat runs the app only on an ask.
     Say so in every rehearsal report.
-- **The lead**: the next batch's close, which triggers the next rebuild. No batch is open now.
-- **The registry**: both instances serve 0.36.0 on format 0.10.0 (2026-12-07). Since v0.32 `curated` counts only a
+- **The lead**: the next batch's close, which triggers the next rebuild. No batch is open now (issue 9's closed
+  into 3.0.0); an answer on whether the polygon keeps 2.1.0 and 2.1.1 (649849552).
+- **The registry**: both instances serve 0.38.3 on format 0.11.0 (2026-12-14; 0.36.0 on 0.10.0 before). Since v0.32 `curated` counts only a
   verified review by someone with no role on the namespace, so we cannot mark our own module curated. The polygon
   runs an automated upgrade that mints a patch version (Now, above).
 
@@ -300,8 +304,9 @@ eleven's was 101's proxy allele).
 
 ## Toolchain and registry
 
-- **Since 2026-12-07: plugin pinned v0.48.28 (this session's server still ran v0.48.27), the trio at 0.10.0, both
-  registries on 0.36.0 and format 0.10.0; kit v0.1.344.** The entries below are history.
+- **Since 2026-12-14: plugin pinned and running v0.48.33, the trio at 0.11, both registries 0.38.3 on format
+  0.11.0; kit v0.1.378; caches hold ensembl, clinvar (2026-11-15) and dbsnp_history (dbsnp_157).** The entries
+  below are history.
 - Plugin `just-module-creator` pinned by the liaison at v0.48.13 (96ad6e1, 2026-11-17; enricher 0.8.7, format and
   compiler 0.8.6). New in it: `registry_publish` refuses a spec whose module_spec.yaml names another name or version
   than the publish (ours: longevitymap 2.0.0, matching); the log check reads every shipped `logs/` file. The
