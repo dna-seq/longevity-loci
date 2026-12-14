@@ -1741,3 +1741,15 @@ repository publishes nothing to production itself; the module, its supplements a
 just-dna-lite as a pull request (its number 37), whose maintainers publish; 1.2.0 is not rebuilt. Rejected: the
 question's two options, a publish from here now or after the sweep. What followed: merged 2026-12-11, published to
 the HuggingFace collection as 2.1.0 on 2026-12-13.
+
+## D57 — pacing back on: the repository's pace returns to small-forward (2026-11-19)
+
+Recorded 2026-12-14 by the lead, from the curator's decisions backfill of 2026-11-17 to 2026-11-23; the words are
+checked in the lead's transcript. The person, in the lead's session: "turn off the full steam back to pacing. So that
+the scout throttles. PR is still a pripority". Decided: the full steam of D55 ends; the repository runs at
+small-forward again (d4060a2), the kit's quota hold from its hold point, and the pull request into just-dna-lite
+keeps its priority. Rejected: full forward kept while the scout sweeps. Amends D55, whose last sentence ("In force
+on 2026-12-14: nothing has turned pacing back on") was written without this and is wrong. *The lead's reading, not
+the person's words:* "back to pacing" puts back the stop rules D55 replaced (95 % of the 5-hour window, 95 % of the
+7-day one, D54), since those were what pacing was before the full steam; the curator's priming, which still said
+pacing was off, follows.
