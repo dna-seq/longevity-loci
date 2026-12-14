@@ -6,6 +6,27 @@ read), and every identifier the paper has. The curator takes it from here; the s
 
 ## Open
 
+The sweep of 2026-11-17 → 2026-12-14 (run 2026-12-14): two entries, each quote the abstract's sentence as PubMed holds it, read 2026-12-14.
+
+### pmid-43119958 — HLA-DQB1 (row 159), HLA-DQA1 (row 38), and the HLA rows 135 and 130: six HLA alleles against becoming a cognitively healthy centenarian, the published version of a watched preprint
+
+- **Paper:** Álvarez Sirvent D, Tesi N, Hulsman M, Salazar AN, … Holstege H. "Carrying specific HLA alleles decreases the chance of reaching healthy old age." *npj Aging*, 2026 Aug 20. PMID 43119958, PMC13824346, doi 10.1038/s41514-026-00445-y. Open access by Europe PMC's flags (`isOpenAccess` Y, `inEPMC` Y); the full text was not requested here, so its reachability is unknown until `loci fetch 43119958` is run.
+- **Alias (one paper):** medRxiv 10.1101/2025.03.30.25324899, "Cognitively healthy centenarians are characterized by lower frequencies of six disease-associated HLA alleles" (Alvarez Sirvent 2025, track E's evidence CSV, row 10; Europe PMC PPR997375). Matched by hand, 2026-12-14: the same first and last author, the same Dutch cohort, the same six alleles and the same odds-ratio range (0.59 to 0.74, FDR < 0.1). The counts differ slightly: 353 centenarians and 3,279 controls in the paper's abstract, 354 and 3,269 in the CSV's line for the preprint. Crossref records no relation between the two DOIs and medRxiv's `published` field says NA, so no source states the link; the title changed at publication.
+- **Why:** no row and no note in `corpus/` cites either version. The six alleles are HLA-DRB1*01:01, HLA-DQA1*01:01 and HLA-DQB1*05:01 (one class II haplotype), HLA-C*03:04 and HLA-B*40:01 (one class I haplotype) and HLA-A*02:01, each less frequent in cognitively healthy centenarians. Rows 159 (HLA-DQB1, rs9275160) and 38 (HLA-DQA1) are the genes named; rows 135 (the HLA-DRB1*15:01 tag) and 130 (the HLA-B*57:01 tag) are other alleles of genes named, so the paper is context for them at most. A candidate-allele study of 59 alleles at FDR < 0.1 in one cohort, the 100-plus Study, which rows already hold through other papers: not a genome-wide result and not a new locus. It is the companion of the fine-mapping preprint closed below (doi 10.64898/2026.08.24.26361177), whose Hap-R is DRB1*01:01.
+- **Found by:** E-core, H-pleiotropy and S-seedgene, the sweep of 2026-12-14 (`uv run loci sweep run 2026-11-17 2026-12-14`); PubMed dates the paper 2026 Aug 20, and it entered the entry-date window only now.
+- **Passage** (abstract, PubMed `efetch`, read 2026-12-14):
+  > Six alleles were associated with reduced likelihood of becoming a CHC (ORs=0.59-0.74, FDR < 0.1), forming three haplotypes: a class II haplotype (HLA-DRB1*01:01, HLA-DQA1*01:01, HLA-DQB1*05:01), a class I haplotype (HLA-C*03:04, HLA-B*40:01), and HLA-A*02:01.
+- **Unknown:** each allele's own odds ratio in the published text (the CSV's are the preprint's); whether any allele is in LD with a row's lead variant (rs9275160, row 38's three); whether the centenarians overlap those of the fine-mapping preprint. The full text settles the first and third, an LD lookup the second.
+
+### pmid-43137207 — APOE (row 96): rs429358 and rs7412 in the Long Life Family Study's whole genomes, a conference abstract
+
+- **Paper:** Lee D, Mair M, Nazem F, Moody M, … Lichtarge O. One abstract of "Abstract Supplement: Basic Science and Pathogenesis.", *Alzheimer's & Dementia*, 2026 Dec. PMID 43137207, PMC13837498, doi 10.1002/alz71965_010478. **A conference abstract**, with no paper behind it found here; never a replication by itself.
+- **Why:** it tests survival to 90 and over (463 against 438 unrelated spouse controls, from 3,459 sequenced members of 514 families) and puts both APOE alleles of row 96 in the direction the row holds, rs429358 at genome-wide significance. Not independent of what the row cites: the Long Life Family Study is in the centenarian mega-analysis row 96 already reads. Its other names (PODXL, ALDH1A2 "suggestive", JAK2 by a rare-variant gene test with no P given) are not genome-wide and are proposed as no locus.
+- **Found by:** E-core, C-rare, D-multimorbidity-2, I-concepts, C-protect-2 and S-seedgene, the sweep of 2026-12-14.
+- **Passage** (abstract, PubMed `efetch`, read 2026-12-14):
+  > The ε4-defining variant rs429358 was markedly depleted among semi-centenarians relative to controls (p = 1.9×10-8, OR = 0.34), while the ε2-associated rs7412 variant was enriched (p = 0.0037, OR = 1.70).
+- **Unknown:** whether a full paper follows (watched by title at the next sweeps); the overlap in people with the Long Life Family Study samples row 96 already cites.
+
 The backfill 2015-01-01 → 2026-10-20 (2026-11-17): two entries for loci outside every seed (the lead's rule a), then one entry per row for papers no row cites (rule b), at abstract depth; each quote is the abstract's sentence as PubMed holds it, read 2026-11-17.
 
 ### GWAS Catalog — genome-wide lines for lifespan, longevity, healthspan or death at no seed or row locus (thirteen lines, eight studies)
