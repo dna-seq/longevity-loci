@@ -1772,5 +1772,24 @@ not read at source. The person, as quoted there: "pause at 95% mark until reset 
 Decided: every seat on the person's machines runs on one account; at 95 % of the binding window the scout finishes
 the search or the locus in hand, commits it and takes no new one until the window has reset, and an unknown reading
 is not under 95 %. Rejected: none known. The curation's own caps were set and moved apart from this (D51 to D55);
-the throttle of 2026-11-19 (D57) put the repository at small-forward, which holds the scout earlier, at the kit's
-hold point.
+*The scout's reading, not the person's words (labelled so by the lead, 2026-12-14):* the throttle of 2026-11-19
+(D57) put the repository at small-forward, which holds the scout earlier, at the kit's hold point.
+
+## D60 — no manuscript-skills run is started without asking the person (2026-11-19)
+
+Recorded 2026-12-14 by the lead's decisions backfill. The person, as the lead's notes have held the words since that
+day, with the lead's own elision: "manuscript skills is super token consuming ... do not initialize run withou asking
+me". The words reached every lead through the desk's secretary; the whole sentence was not read again at source.
+Decided: no seat of this repository starts a run of the manuscript skills (the draft section of the re-curation for
+the paper's reviser included) without the person's word for that run. Why: the cost in tokens. Rejected: none
+stated; before it a seat could start one as part of its work.
+
+## D61 — the lead pushes directly to main, without approvals, unless the branch is an experiment (2026-12-03)
+
+Recorded 2026-12-14 by the lead's decisions backfill. The person, relayed by the desk's secretary to every lead and
+read in the lead's session: "for my repos the lead must push directly to main without approvals unless it is
+experimental branch to compare with alternative implementations". Decided: the lead lands finished work on main
+itself; a branch is kept only for an experiment run against an alternative, and says so. It was already the lead's
+grant here. Rejected: a pull request with an approval for each change. The person's word of 2026-12-11, also to
+every repository, says the same of all seats' work: "Only short experiments must be separate forks or branches,
+things must eventually get reviewed and pushed to main."
