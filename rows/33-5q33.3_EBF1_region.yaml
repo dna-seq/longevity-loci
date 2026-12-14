@@ -80,7 +80,7 @@ flags:
 variants:
   - rsid: rs2149954
     gene: ""
-    phenotype: 5q33.3 region, reaching 90
+    phenotype: Living to 90
     trait_efo_id: OBA_VT0005372
     effect_allele: T
     effect_size: 1.10

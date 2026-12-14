@@ -54,7 +54,7 @@ flags:
 variants:
   - rsid: rs112262188
     gene: ""
-    phenotype: SLC16A6 synonymous, longevity
+    phenotype: Reaching very old age
     trait_efo_id: OBA_VT0005372
     effect_allele: C
     effect_size: 2.36

@@ -51,7 +51,7 @@ variants:
   - rsid: rs11780471
     locus: {chrom: "8", start: 27487202, ref: G, cites: [db-ensembl-116#q1200]}
     gene: ""
-    phenotype: CHRNA2–EPHX2 region, fathers' lifespan
+    phenotype: How long fathers lived
     trait_efo_id: EFO_0007796
     effect_allele: A
     effect_size: -0.0193807

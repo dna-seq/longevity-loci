@@ -65,7 +65,7 @@ flags:
 variants:
   - rsid: rs6902687
     gene: ZSCAN23
-    phenotype: ZSCAN23 upstream region (6p22.1), lifespan
+    phenotype: Length of life
     trait_efo_id: OBA_VT0005372
     effect_allele: T
     effect_size: -0.004

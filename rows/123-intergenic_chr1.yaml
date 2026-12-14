@@ -55,7 +55,7 @@ variants:
   - rsid: rs184517867
     locus: {chrom: "1", start: 188090337, ref: C, cites: [db-ensembl-116#q831]}  # rs184517867 is multi-allelic (C/G/T); the row means C>G
     gene: ""
-    phenotype: 1q31.1 intergenic lncRNA, longevity, Taiwanese
+    phenotype: Reaching very old age (Taiwanese)
     trait_efo_id: OBA_VT0005372
     effect_allele: G
     effect_size: 3.32

@@ -58,7 +58,7 @@ flags:
 variants:
   - rsid: rs472103
     gene: NLGN1
-    phenotype: NLGN1, body weight, healthy ageing
+    phenotype: Body weight and healthy ageing
     trait_efo_id: EFO_0007796
     effect_allele: A
     effect_size: 0.0059

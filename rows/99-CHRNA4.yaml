@@ -54,7 +54,7 @@ flags:
 variants:
   - rsid: rs2273500
     gene: ""
-    phenotype: CHRNA4 region, fathers' lifespan
+    phenotype: How long fathers lived
     trait_efo_id: EFO_0007796
     effect_allele: T
     effect_size: -0.0176

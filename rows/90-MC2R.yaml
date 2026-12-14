@@ -41,7 +41,7 @@ flags:
 variants:
   - rsid: rs28926173
     gene: ""
-    phenotype: MC2R region, parents' longevity
+    phenotype: Parents reaching very old age
     trait_efo_id: EFO_0007796
     effect_allele: A
     effect_size: 0.0264

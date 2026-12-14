@@ -43,7 +43,7 @@ flags:
 variants:
   - rsid: rs117898573
     gene: ""
-    phenotype: LRP1B region, East Asian healthy ageing
+    phenotype: Healthy ageing overall (East Asians)
     trait_efo_id: EFO_0009762
     effect_allele: T
     effect_size: 2.433

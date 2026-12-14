@@ -63,7 +63,7 @@ flags:
 variants:
   - rsid: rs2228145
     gene: IL6R
-    phenotype: IL6R Asp358Ala, interleukin-6 signalling
+    phenotype: Inflammation signalling (interleukin-6)
     trait_efo_id: EFO_0007796
     effect_allele: C
     effect_size: 0.01145

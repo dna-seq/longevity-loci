@@ -53,7 +53,7 @@ variants:
   - rsid: rs12247015
     locus: {chrom: "10", start: 58385319, ref: A, cites: [db-ensembl-116#q1030]}  # rs12247015 is multi-allelic (A/G/T); the row means A and G
     gene: TFAM
-    phenotype: TFAM upstream, mtDNA copy number
+    phenotype: Amount of mitochondrial DNA in blood
     trait_efo_id: EFO_0006312
     effect_allele: A
     effect_size: -0.07441

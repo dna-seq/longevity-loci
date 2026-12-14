@@ -46,7 +46,7 @@ variants:
   - rsid: rs7705526
     locus: {chrom: "5", start: 1285859, ref: C, cites: [db-ensembl-116#q1079]}  # rs7705526 is multi-allelic (C/A/G/T); the row means C and A
     gene: TERT
-    phenotype: TERT intron, leukocyte telomere length
+    phenotype: Telomere length in blood cells
     trait_efo_id: OBA_0003784
     effect_allele: A
     effect_size: 0.082

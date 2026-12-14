@@ -42,7 +42,7 @@ flags:
 variants:
   - rsid: rs116362179
     gene: ""
-    phenotype: 2p16.2 intergenic, longevity
+    phenotype: Reaching very old age
     trait_efo_id: OBA_VT0005372
     effect_allele: T
     effect_size: 1.34

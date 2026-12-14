@@ -38,7 +38,7 @@ flags:
 variants:
   - rsid: rs73538174
     gene: CREB3L3
-    phenotype: CREB3L3 upstream, PhenoAge acceleration
+    phenotype: Biological age from DNA marks
     trait_efo_id: EFO_0022597
     effect_allele: A
     effect_size: -3.2457

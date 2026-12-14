@@ -65,7 +65,7 @@ flags:
 variants:
   - rsid: rs2519093
     gene: ""
-    phenotype: ABO region, blood clots, coronary disease
+    phenotype: Blood clots and heart disease
     trait_efo_id: EFO_0007796
     effect_allele: C
     effect_size: 0.2244

@@ -56,7 +56,7 @@ variants:
   - rsid: rs4327091
     locus: {chrom: "17", start: 45944351, ref: G, cites: [db-ensembl-116#q1116]}  # rs4327091 is multi-allelic (G/A/C); the row means G and A
     gene: MAPT
-    phenotype: MAPT/KANSL1 inversion, brain age gap
+    phenotype: Brain age from a scan
     trait_efo_id: EFO_0010602
     effect_allele: A
     effect_size: 0.44592484

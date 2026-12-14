@@ -71,7 +71,7 @@ flags:
 variants:
   - rsid: rs149554120
     gene: ""
-    phenotype: IHH synonymous, longevity
+    phenotype: Reaching very old age
     trait_efo_id: OBA_VT0005372
     effect_allele: T
     effect_size: 1.12

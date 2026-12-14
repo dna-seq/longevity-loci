@@ -56,7 +56,7 @@ variants:
   - rsid: rs6543176
     locus: {chrom: "2", start: 102665501, ref: A, cites: [db-ensembl-116#q916]}  # A is the reference and the rare, longer-lived allele
     gene: ""
-    phenotype: SLC9A2 intron, longevity
+    phenotype: Reaching very old age
     trait_efo_id: OBA_VT0005372
     effect_allele: A
     effect_size: 1.84

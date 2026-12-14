@@ -55,7 +55,7 @@ variants:
   - rsid: rs4784227
     locus: {chrom: "16", start: 52565276, ref: C, cites: [db-ensembl-116#q1205]}
     gene: CASC16
-    phenotype: CASC16–TOX3 region, healthspan
+    phenotype: Healthy years of life
     trait_efo_id: EFO_0009762
     effect_allele: T
     effect_size: 0.032

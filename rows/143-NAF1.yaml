@@ -46,7 +46,7 @@ flags:
 variants:
   - rsid: rs4691895
     gene: NAF1
-    phenotype: NAF1 downstream, leukocyte telomere length
+    phenotype: Telomere length in blood cells
     trait_efo_id: OBA_0003784
     effect_allele: C
     effect_size: 0.058

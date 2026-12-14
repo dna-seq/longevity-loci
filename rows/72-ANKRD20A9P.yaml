@@ -63,7 +63,7 @@ flags:
 variants:
   - rsid: rs2440012
     gene: ""
-    phenotype: ANKRD20A9P region, reaching 100, Chinese
+    phenotype: Living to 100 (Chinese)
     trait_efo_id: OBA_VT0005372
     effect_allele: C
     stat_significance: significant

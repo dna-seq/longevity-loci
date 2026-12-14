@@ -48,7 +48,7 @@ flags:
 variants:
   - rsid: rs6224
     gene: FES
-    phenotype: FES/FURIN region, cardiometabolic disease
+    phenotype: Heart and metabolic disease
     trait_efo_id: EFO_0007796
     effect_allele: G
     effect_size: 0.2507

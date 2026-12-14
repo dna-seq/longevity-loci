@@ -50,7 +50,7 @@ flags:
 variants:
   - rsid: rs11085147
     gene: LONP1
-    phenotype: LONP1 R241Q, mtDNA copy number
+    phenotype: Amount of mitochondrial DNA in blood
     trait_efo_id: EFO_0006312
     effect_allele: T
     effect_size: 0.137

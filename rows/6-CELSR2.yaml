@@ -60,7 +60,7 @@ flags:
 variants:
   - rsid: rs646776
     gene: ""
-    phenotype: LDL cholesterol and heart disease
+    phenotype: Cholesterol and heart disease
     trait_efo_id: EFO_0007796
     effect_allele: C
     effect_size: 0.2234

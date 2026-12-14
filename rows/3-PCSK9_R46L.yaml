@@ -69,7 +69,7 @@ flags:
 variants:
   - rsid: rs11591147
     gene: PCSK9
-    phenotype: PCSK9 R46L, longevity
+    phenotype: Reaching very old age
     trait_efo_id: EFO_0007796
     effect_allele: T
     effect_size: 0.04771378

@@ -44,7 +44,7 @@ flags:
 variants:
   - rsid: rs4148974
     gene: NDUFV3
-    phenotype: NDUFV3 R200* (stop-gain), mtDNA copy number
+    phenotype: Amount of mitochondrial DNA in blood
     trait_efo_id: EFO_0006312
     effect_allele: T
     effect_size: -0.10863

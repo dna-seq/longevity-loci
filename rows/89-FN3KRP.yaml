@@ -44,7 +44,7 @@ flags:
 variants:
   - rsid: rs1046896
     gene: ""
-    phenotype: FN3KRP region, HbA1c, longevity
+    phenotype: Blood sugar and reaching old age
     trait_efo_id: OBA_VT0005372
     effect_allele: C
     effect_size: 1.28

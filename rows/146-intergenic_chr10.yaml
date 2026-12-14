@@ -71,7 +71,7 @@ variants:
   - rsid: rs61838431
     locus: {chrom: "10", start: 28962234, ref: G, cites: [db-ensembl-116#q962]}  # rs61838431 is multi-allelic (G/A/T); the row means G and A
     gene: ""
-    phenotype: 10p12.1 intergenic, longevity, Taiwanese
+    phenotype: Reaching very old age (Taiwanese)
     trait_efo_id: OBA_VT0005372
     effect_allele: A
     effect_size: 1.54

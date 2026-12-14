@@ -59,7 +59,7 @@ flags:
 variants:
   - rsid: rs11186068
     gene: ""
-    phenotype: LINC00865 intron, longevity in Calabria
+    phenotype: Reaching very old age (southern Italy)
     trait_efo_id: OBA_VT0005372
     effect_allele: G
     effect_size: 1.728

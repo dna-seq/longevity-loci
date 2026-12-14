@@ -57,7 +57,7 @@ flags:
 variants:
   - rsid: rs268
     gene: LPL
-    phenotype: LPL Asn318Ser, triglycerides, coronary disease
+    phenotype: Blood fats and heart disease
     trait_efo_id: EFO_0007796
     effect_allele: A
     effect_size: 0.0244

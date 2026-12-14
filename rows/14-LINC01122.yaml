@@ -55,7 +55,7 @@ flags:
 variants:
   - rsid: rs980183
     gene: ""
-    phenotype: LINC01122 region, blood sugar and weight
+    phenotype: Blood sugar and body weight
     trait_efo_id: EFO_0007796
     effect_allele: A
     effect_size: 0.0063

@@ -54,7 +54,7 @@ flags:
 variants:
   - rsid: rs61978928
     gene: ""
-    phenotype: PROX2 region, parents' lifespan
+    phenotype: How long parents lived
     trait_efo_id: EFO_0007796
     effect_allele: C
     effect_size: -0.0136

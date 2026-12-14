@@ -59,7 +59,7 @@ flags:
 variants:
   - rsid: rs12705966
     gene: FOXP2
-    phenotype: FOXP2 region, ageing and behaviour
+    phenotype: Healthy ageing and behaviour
     trait_efo_id: EFO_0007796
     effect_allele: G
     effect_size: 0.0060

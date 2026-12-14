@@ -44,7 +44,7 @@ flags:
 variants:
   - rsid: rs59633341
     gene: TSC22D2
-    phenotype: TSC22D2 region, mosaic Y loss
+    phenotype: Loss of Y chromosome in blood
     trait_efo_id: EFO_0007783
     effect_allele: A
     effect_size: 1.24

@@ -69,7 +69,7 @@ flags:
 variants:
   - rsid: rs12189947
     gene: ""
-    phenotype: 6p25.1 intergenic lncRNA, longevity, Taiwanese
+    phenotype: Reaching very old age (Taiwanese)
     trait_efo_id: OBA_VT0005372
     effect_allele: G
     stat_significance: suggestive

@@ -52,7 +52,7 @@ variants:
   - rsid: rs10198124
     locus: {chrom: "2", start: 35216373, ref: G, cites: [db-ensembl-116#q1245]}
     gene: ""
-    phenotype: 2p22.3 region, African fathers' lifespan
+    phenotype: How long fathers lived (African ancestry)
     trait_efo_id: EFO_0007796
     effect_allele: T
     effect_size: 0.82

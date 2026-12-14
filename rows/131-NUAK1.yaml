@@ -65,7 +65,7 @@ flags:
 variants:
   - rsid: rs2730486
     gene: ""
-    phenotype: NUAK1 intron, longevity, Taiwanese
+    phenotype: Reaching very old age (Taiwanese)
     trait_efo_id: OBA_VT0005372
     effect_allele: C
     effect_size: 1.20

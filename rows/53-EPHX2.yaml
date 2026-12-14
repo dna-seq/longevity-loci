@@ -67,7 +67,7 @@ flags:
 variants:
   - rsid: rs7844965
     gene: ""
-    phenotype: parental lifespan
+    phenotype: How long parents lived
     trait_efo_id: EFO_0007796
     effect_allele: A
     effect_size: 0.0247

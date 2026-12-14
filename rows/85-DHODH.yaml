@@ -52,7 +52,7 @@ flags:
 variants:
   - rsid: rs12924886
     gene: ""
-    phenotype: HP/HPR region, cholesterol, parents' lifespan
+    phenotype: Cholesterol and parents' lifespan
     trait_efo_id: EFO_0007796
     effect_allele: A
     effect_size: 0.02797694

@@ -60,7 +60,7 @@ flags:
 variants:
   - rsid: rs6744653
     gene: ""
-    phenotype: TMEM18 region, body weight
+    phenotype: Body weight
     trait_efo_id: EFO_0007796
     effect_allele: A
     effect_size: 0.2772

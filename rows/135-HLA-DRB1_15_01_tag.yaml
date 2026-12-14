@@ -60,7 +60,7 @@ flags:
 variants:
   - rsid: rs3135388
     gene: ""
-    phenotype: HLA-DRB1*15:01 tag, longevity
+    phenotype: Reaching very old age
     trait_efo_id: OBA_VT0005372
     effect_allele: G
     effect_size: 1.15

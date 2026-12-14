@@ -41,7 +41,7 @@ flags:
 variants:
   - rsid: rs61905747
     gene: USP28
-    phenotype: ZW10/USP28 region, cancer and ageing
+    phenotype: Cancer and healthy ageing
     trait_efo_id: EFO_0007796
     effect_allele: A
     effect_size: -0.0160

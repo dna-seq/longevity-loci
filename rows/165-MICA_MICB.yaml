@@ -54,7 +54,7 @@ variants:
   - rsid: rs3131621
     locus: {chrom: "6", start: 31457722, ref: A, cites: [db-ensembl-116#q1186]}
     gene: ""
-    phenotype: MICA/MICB region, fathers' lifespan
+    phenotype: How long fathers lived
     trait_efo_id: EFO_0007796
     effect_allele: A
     effect_size: -0.0123669

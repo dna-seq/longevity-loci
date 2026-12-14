@@ -63,7 +63,7 @@ flags:
 variants:
   - rsid: rs3130507
     gene: ""
-    phenotype: MHC class I region, mothers' lifespan
+    phenotype: How long mothers lived
     trait_efo_id: EFO_0007796
     effect_allele: G
     effect_size: -0.0155

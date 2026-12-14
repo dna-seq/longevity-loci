@@ -56,7 +56,7 @@ flags:
 variants:
   - rsid: rs12203592
     gene: IRF4
-    phenotype: IRF4 region, healthspan (mostly skin cancer)
+    phenotype: Healthy years (mostly skin cancer)
     trait_efo_id: EFO_0009762
     effect_allele: C
     effect_size: -0.063

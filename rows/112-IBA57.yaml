@@ -41,7 +41,7 @@ variants:
   - rsid: rs117530284
     locus: {chrom: "1", start: 228176631, ref: G, cites: [db-ensembl-116#q1023]}  # rs117530284 is multi-allelic (G/A/T); the row means G and A
     gene: ""
-    phenotype: IBA57 3′ UTR, GrimAge acceleration
+    phenotype: Biological age from DNA marks
     trait_efo_id: EFO_0000473
     effect_allele: A
     effect_size: 1.5943

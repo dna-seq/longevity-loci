@@ -61,7 +61,7 @@ flags:
 variants:
   - rsid: rs17782313
     gene: MC4R
-    phenotype: MC4R region, body weight, frailty
+    phenotype: Body weight and frailty
     trait_efo_id: EFO_0007796
     effect_allele: T
     stat_significance: significant

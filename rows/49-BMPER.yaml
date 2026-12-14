@@ -63,7 +63,7 @@ flags:
 variants:
   - rsid: rs17169634
     gene: BMPER
-    phenotype: BMPER region, reaching 90, Chinese
+    phenotype: Living to 90 (Chinese)
     trait_efo_id: OBA_VT0005372
     effect_allele: G
     effect_size: 0.308

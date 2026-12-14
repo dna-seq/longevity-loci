@@ -53,7 +53,7 @@ flags:
 variants:
   - rsid: rs62502826
     gene: ""
-    phenotype: KIF13B intron, longevity
+    phenotype: Reaching very old age
     trait_efo_id: OBA_VT0005372
     effect_allele: A
     effect_size: 1.23

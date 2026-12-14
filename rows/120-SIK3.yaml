@@ -67,7 +67,7 @@ flags:
 variants:
   - rsid: rs147730555
     gene: SIK3
-    phenotype: SIK3 M800T, longevity
+    phenotype: Reaching very old age
     trait_efo_id: OBA_VT0005372
     effect_allele: G
     effect_size: 21.00

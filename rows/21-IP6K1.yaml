@@ -70,7 +70,7 @@ flags:
 variants:
   - rsid: rs9872864
     gene: ""
-    phenotype: IP6K1 region (3p21.31), mothers' lifespan
+    phenotype: How long mothers lived
     trait_efo_id: EFO_0007796
     effect_allele: G
     stat_significance: significant

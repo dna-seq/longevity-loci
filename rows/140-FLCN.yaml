@@ -75,7 +75,7 @@ variants:
   - rsid: rs41419545
     locus: {chrom: "17", start: 17215284, ref: C, cites: [db-ensembl-116#q900]}  # rs41419545 is multi-allelic (C/A/G/T); the row means C>T
     gene: FLCN
-    phenotype: FLCN A445T, longevity
+    phenotype: Reaching very old age
     trait_efo_id: OBA_VT0005372
     effect_allele: T
     effect_size: 2.28

@@ -63,7 +63,7 @@ flags:
 variants:
   - rsid: rs17499404
     gene: ""
-    phenotype: LINC02513 region, blood pressure, ageing
+    phenotype: Blood pressure and healthy ageing
     trait_efo_id: EFO_0007796
     effect_allele: A
     effect_size: 0.0056

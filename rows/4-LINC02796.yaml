@@ -55,7 +55,7 @@ flags:
 variants:
   - rsid: rs2613508
     gene: NEGR1
-    phenotype: NEGR1 region, multivariate healthy ageing
+    phenotype: Healthy ageing overall
     trait_efo_id: EFO_0007796
     effect_allele: C
     effect_size: 0.0077

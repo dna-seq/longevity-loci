@@ -62,7 +62,7 @@ flags:
 variants:
   - rsid: rs74011415
     gene: ""
-    phenotype: SEMA6D region, fathers' lifespan
+    phenotype: How long fathers lived
     trait_efo_id: EFO_0007796
     effect_allele: G
     effect_size: -0.0192

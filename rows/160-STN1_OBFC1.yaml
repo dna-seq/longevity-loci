@@ -43,7 +43,7 @@ variants:
   - rsid: rs9419958
     locus: {chrom: "10", start: 103916188, ref: T, cites: [db-ensembl-116#q1084]}  # rs9419958 is multi-allelic (T/A/C/G); the row means T and C
     gene: STN1
-    phenotype: STN1 intron, leukocyte telomere length
+    phenotype: Telomere length in blood cells
     trait_efo_id: OBA_0003784
     effect_allele: T
     effect_size: 0.064

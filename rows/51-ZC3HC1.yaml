@@ -67,7 +67,7 @@ flags:
 variants:
   - rsid: rs56179563
     gene: ZC3HC1
-    phenotype: ZC3HC1 region, coronary disease, blood pressure
+    phenotype: Heart disease and blood pressure
     trait_efo_id: EFO_0007796
     effect_allele: A
     effect_size: 0.2107

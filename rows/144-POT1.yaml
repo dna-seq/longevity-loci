@@ -47,7 +47,7 @@ flags:
 variants:
   - rsid: rs59294613
     gene: POT1
-    phenotype: POT1 intron, leukocyte telomere length
+    phenotype: Telomere length in blood cells
     trait_efo_id: OBA_0003784
     effect_allele: A
     effect_size: -0.041

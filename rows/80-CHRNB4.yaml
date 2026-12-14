@@ -75,7 +75,7 @@ flags:
 variants:
   - rsid: rs8042849
     gene: ""
-    phenotype: Smoking quantity, lung cancer and COPD
+    phenotype: Smoking, lung cancer and lung disease
     trait_efo_id: EFO_0007796
     effect_allele: T
     effect_size: 0.4368

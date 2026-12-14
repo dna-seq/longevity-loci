@@ -55,7 +55,7 @@ flags:
 variants:
   - rsid: rs35262860
     gene: ""
-    phenotype: RP1 region, survival to old age
+    phenotype: Surviving into old age
     trait_efo_id: OBA_VT0005372
     effect_allele: GCT
     effect_size: 1.11

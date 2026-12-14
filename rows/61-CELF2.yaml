@@ -52,7 +52,7 @@ flags:
 variants:
   - rsid: rs547541271
     gene: ""
-    phenotype: CELF2 intron, lifespan in women
+    phenotype: Length of life in women
     trait_efo_id: OBA_VT0005372
     effect_allele: C
     effect_size: -0.0369

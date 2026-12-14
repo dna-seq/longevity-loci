@@ -55,7 +55,7 @@ flags:
 variants:
   - rsid: rs577106756
     gene: ""
-    phenotype: PRKD3 intron, lifespan in men
+    phenotype: Length of life in men
     trait_efo_id: OBA_VT0005372
     effect_allele: G
     effect_size: -0.09

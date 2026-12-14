@@ -67,7 +67,7 @@ variants:
   - rsid: rs4904670
     locus: {chrom: "14", start: 90303866, ref: C, cites: [db-ensembl-116#q1248, db-gnomad-4#q20]}
     gene: ""
-    phenotype: NRDE2 region, lifespan
+    phenotype: Length of life
     trait_efo_id: OBA_VT0005372
     effect_allele: G
     stat_significance: significant

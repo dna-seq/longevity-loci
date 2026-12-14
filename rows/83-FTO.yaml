@@ -67,7 +67,7 @@ flags:
 variants:
   - rsid: rs1421085
     gene: FTO
-    phenotype: FTO, body weight, parents' lifespan
+    phenotype: Body weight and parents' lifespan
     trait_efo_id: EFO_0007796
     effect_allele: T
     stat_significance: significant

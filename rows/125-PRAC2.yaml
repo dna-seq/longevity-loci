@@ -55,7 +55,7 @@ variants:
   - rsid: rs199607933
     locus: {chrom: "17", start: 48724360, ref: T, cites: [pmid-40232348#q33, db-ensembl-116#q860, db-ensembl-116#q868]}  # rs199607933 is multi-allelic (G/GG/GGG in Ensembl, one base on); the row means T>TG, Kolbe's VCF alleles
     gene: ""
-    phenotype: PRAC2 region insertion, longevity
+    phenotype: Reaching very old age
     trait_efo_id: OBA_VT0005372
     effect_allele: TG
     effect_size: 4.19

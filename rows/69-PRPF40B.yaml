@@ -70,7 +70,7 @@ flags:
 variants:
   - rsid: rs55686423
     gene: ""
-    phenotype: PRPF40B region, healthier ageing
+    phenotype: Healthy ageing overall
     trait_efo_id: EFO_0007796
     effect_allele: T
     effect_size: 0.010

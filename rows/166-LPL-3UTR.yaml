@@ -44,7 +44,7 @@ variants:
   - rsid: rs15285
     locus: {chrom: "8", start: 19967156, ref: C, cites: [db-ensembl-116#q1191]}
     gene: LPL
-    phenotype: LPL 3′ UTR, fathers' lifespan
+    phenotype: How long fathers lived
     trait_efo_id: EFO_0007796
     effect_allele: T
     effect_size: -0.0126518

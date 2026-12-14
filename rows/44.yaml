@@ -55,7 +55,7 @@ flags:
 variants:
   - rsid: rs76888380
     gene: ""
-    phenotype: PLN region (6q22.31), own survival
+    phenotype: Length of life
     trait_efo_id: OBA_VT0005372
     effect_allele: C
     effect_size: -0.333

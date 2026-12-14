@@ -72,7 +72,7 @@ variants:
   - rsid: rs4426183
     locus: {chrom: "12", start: 110935600, ref: T, cites: [db-ensembl-116#q1220]}
     gene: ""
-    phenotype: MYL2–VHRT region, parents' lifespan
+    phenotype: How long parents lived
     trait_efo_id: EFO_0007796
     effect_allele: C
     effect_size: -0.0153237

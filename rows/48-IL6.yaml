@@ -61,7 +61,7 @@ flags:
 variants:
   - rsid: rs2069837
     gene: ""
-    phenotype: IL6 region, reaching 100, Chinese
+    phenotype: Living to 100 (Chinese)
     trait_efo_id: OBA_VT0005372
     effect_allele: A
     stat_significance: significant

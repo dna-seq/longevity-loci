@@ -40,7 +40,7 @@ variants:
   - rsid: rs2227341
     locus: {chrom: "19", start: 16888889, ref: G, cites: [db-ensembl-116#q1035]}  # rs2227341 is multi-allelic (G/A/C); the row means G and A
     gene: F2RL3
-    phenotype: F2RL3 upstream, GrimAge acceleration
+    phenotype: Biological age from DNA marks
     trait_efo_id: EFO_0022597
     effect_allele: G
     effect_size: -1.3482

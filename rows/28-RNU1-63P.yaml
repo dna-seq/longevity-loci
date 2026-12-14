@@ -64,7 +64,7 @@ flags:
 variants:
   - rsid: rs28637671
     gene: ""
-    phenotype: RNU1-63P region, ageing
+    phenotype: Healthy ageing overall
     trait_efo_id: EFO_0007796
     effect_allele: T
     effect_size: 0.0063

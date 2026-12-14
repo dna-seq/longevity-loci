@@ -44,7 +44,7 @@ flags:
 variants:
   - rsid: rs10949481
     gene: NHLRC1
-    phenotype: NHLRC1 3′ UTR, epigenetic age acceleration
+    phenotype: Biological age from DNA marks
     trait_efo_id: EFO_0022597
     effect_allele: T
     effect_size: -1.08

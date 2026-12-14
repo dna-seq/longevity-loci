@@ -60,7 +60,7 @@ flags:
 variants:
   - rsid: rs61949650
     gene: ""
-    phenotype: 13q21 gene desert, mothers' lifespan
+    phenotype: How long mothers lived
     trait_efo_id: EFO_0007796
     effect_allele: C
     effect_size: -0.0251

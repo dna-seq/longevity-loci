@@ -50,7 +50,7 @@ flags:
 variants:
   - rsid: rs75737809
     gene: ""
-    phenotype: 17q22 intergenic, longevity, Taiwanese
+    phenotype: Reaching very old age (Taiwanese)
     trait_efo_id: OBA_VT0005372
     effect_allele: T
     effect_size: 3.13

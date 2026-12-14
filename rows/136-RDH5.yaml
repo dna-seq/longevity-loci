@@ -52,7 +52,7 @@ flags:
 variants:
   - rsid: rs3138136
     gene: ""
-    phenotype: RDH5 3′ UTR, longevity
+    phenotype: Reaching very old age
     trait_efo_id: OBA_VT0005372
     effect_allele: C
     effect_size: 1.20

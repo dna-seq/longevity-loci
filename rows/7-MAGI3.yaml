@@ -54,7 +54,7 @@ flags:
 variants:
   - rsid: rs1230666
     gene: ""
-    phenotype: MAGI3/PTPN22 region, autoimmune disease
+    phenotype: Autoimmune disease
     trait_efo_id: EFO_0007796
     effect_allele: G
     effect_size: 0.3224

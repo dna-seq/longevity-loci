@@ -52,7 +52,7 @@ variants:
   - rsid: rs13141210
     locus: {chrom: "4", start: 67025923, ref: C, cites: [db-ensembl-116#q1169]}
     gene: ""
-    phenotype: RNU6-699P region, ageing
+    phenotype: Healthy ageing overall
     trait_efo_id: EFO_0007796
     effect_allele: T
     effect_size: 0.005833901

@@ -54,7 +54,7 @@ flags:
 variants:
   - rsid: rs113160991
     gene: ""
-    phenotype: POM121C region, parental lifespan
+    phenotype: How long parents lived
     trait_efo_id: EFO_0007796
     effect_allele: G
     effect_size: 0.2541

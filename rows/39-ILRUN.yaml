@@ -64,7 +64,7 @@ flags:
 variants:
   - rsid: rs6907508
     gene: ILRUN
-    phenotype: ILRUN region, blood fats and heart
+    phenotype: Blood fats and the heart
     trait_efo_id: EFO_0007796
     effect_allele: A
     effect_size: 0.0102

@@ -62,7 +62,7 @@ flags:
 variants:
   - rsid: rs1275922
     gene: KCNK3
-    phenotype: KCNK3 region, blood pressure and weight
+    phenotype: Blood pressure and body weight
     trait_efo_id: EFO_0007796
     effect_allele: G
     effect_size: 0.2579

@@ -45,7 +45,7 @@ variants:
   - rsid: rs13132853
     locus: {chrom: "4", start: 38678394, ref: A, cites: [db-ensembl-116#q1106]}  # rs13132853 is multi-allelic (A/G/T); the row means A and G
     gene: KLF3
-    phenotype: KLF3 intron, brain age gap
+    phenotype: Brain age from a scan
     trait_efo_id: EFO_0010602
     effect_allele: A
     effect_size: -0.26036678

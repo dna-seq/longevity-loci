@@ -53,7 +53,7 @@ variants:
   - rsid: rs78441534
     locus: {chrom: "18", start: 50083001, ref: C, cites: [db-gnomad-4#q5]}
     gene: ""
-    phenotype: MYO5B region, reaching 100
+    phenotype: Living to 100
     trait_efo_id: OBA_VT0005372
     effect_allele: T
     stat_significance: significant

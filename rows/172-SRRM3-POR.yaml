@@ -53,7 +53,7 @@ variants:
   - rsid: rs28689051
     locus: {chrom: "7", start: 76134306, ref: G, cites: [db-ensembl-116#q1233]}
     gene: ""
-    phenotype: SRRM3–POR region, fathers' lifespan
+    phenotype: How long fathers lived
     trait_efo_id: EFO_0007796
     effect_allele: A
     effect_size: 0.42

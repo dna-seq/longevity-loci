@@ -66,7 +66,7 @@ variants:
   - rsid: rs10936599
     locus: {chrom: "3", start: 169774313, ref: C, cites: [db-ensembl-116#q996]}  # rs10936599 is multi-allelic (C/G/T); the row means C and T
     gene: ""
-    phenotype: TERC region, leukocyte telomere length
+    phenotype: Telomere length in blood cells
     trait_efo_id: OBA_0003784
     effect_allele: T
     effect_size: -0.097

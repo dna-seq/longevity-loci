@@ -48,7 +48,7 @@ flags:
 variants:
   - rsid: rs139137459
     gene: ""
-    phenotype: USP2-AS1 region, parents' exceptional survival
+    phenotype: Parents reaching very old age
     trait_efo_id: EFO_0007796
     effect_allele: A
     effect_size: 0.0906

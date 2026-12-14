@@ -116,7 +116,7 @@ flags:
 variants:
   - rsid: rs429358
     gene: APOE
-    phenotype: APOE ε4-defining, shorter life
+    phenotype: Length of life
     trait_efo_id: OBA_VT0005372
     effect_allele: C
     effect_size: 0.60
@@ -128,7 +128,7 @@ variants:
       life-extending SNP near APOE).
   - rsid: rs7412
     gene: APOE
-    phenotype: APOE ε2-defining, longer life
+    phenotype: Length of life
     trait_efo_id: OBA_VT0005372
     effect_allele: T
     effect_size: 1.28

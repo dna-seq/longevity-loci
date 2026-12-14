@@ -49,7 +49,7 @@ flags:
 variants:
   - rsid: rs9275160
     gene: ""
-    phenotype: HLA-DQB1/HLA-DQA2 intergenic, frailty
+    phenotype: Frailty in later life
     trait_efo_id: EFO_0009762
     effect_allele: G
     effect_size: -0.038

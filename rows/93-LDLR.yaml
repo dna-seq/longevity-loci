@@ -40,7 +40,7 @@ flags:
 variants:
   - rsid: rs142158911
     gene: LDLR
-    phenotype: LDL cholesterol and heart disease
+    phenotype: Cholesterol and heart disease
     trait_efo_id: EFO_0007796
     effect_allele: A
     effect_size: 0.3550

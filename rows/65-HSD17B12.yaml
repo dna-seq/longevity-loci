@@ -61,7 +61,7 @@ flags:
 variants:
   - rsid: rs4755737
     gene: ""
-    phenotype: HSD17B12 region, survival to older age
+    phenotype: Surviving into old age
     trait_efo_id: OBA_VT0005372
     effect_allele: A
     effect_size: 0.01207

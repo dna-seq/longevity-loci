@@ -46,7 +46,7 @@ flags:
 variants:
   - rsid: rs10455872
     gene: LPA
-    phenotype: Lp(a) and heart disease
+    phenotype: Lipoprotein(a) and heart disease
     trait_efo_id: EFO_0007796
     effect_allele: A
     effect_size: 0.7639

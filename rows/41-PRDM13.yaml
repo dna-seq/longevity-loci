@@ -59,7 +59,7 @@ flags:
 variants:
   - rsid: rs114658003
     gene: ""
-    phenotype: PRDM13 region, reaching 100
+    phenotype: Living to 100
     trait_efo_id: OBA_VT0005372
     effect_allele: A
     stat_significance: significant

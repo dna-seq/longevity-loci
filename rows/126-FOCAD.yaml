@@ -53,7 +53,7 @@ variants:
   - rsid: rs199678370
     locus: {chrom: "9", start: 20770090, ref: G, cites: [db-ensembl-116#q870]}  # rs199678370 is multi-allelic (G/A/T); the row means G>A
     gene: FOCAD
-    phenotype: FOCAD S253N, longevity
+    phenotype: Reaching very old age
     trait_efo_id: OBA_VT0005372
     effect_allele: A
     effect_size: 25.6

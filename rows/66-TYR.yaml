@@ -71,7 +71,7 @@ flags:
 variants:
   - rsid: rs1126809
     gene: TYR
-    phenotype: TYR R402Q, healthspan (mostly cancer)
+    phenotype: Healthy years (mostly cancer)
     trait_efo_id: EFO_0009762
     effect_allele: A
     effect_size: 0.0398

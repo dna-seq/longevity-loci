@@ -69,7 +69,7 @@ variants:
   - rsid: rs7894051
     locus: {chrom: "10", start: 133370917, ref: C, cites: [db-gnomad-4#q16]}
     gene: ""
-    phenotype: ECHS1 region, lifespan
+    phenotype: Length of life
     trait_efo_id: OBA_VT0005372
     effect_allele: G
     stat_significance: significant

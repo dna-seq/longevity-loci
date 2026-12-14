@@ -74,7 +74,7 @@ flags:
 variants:
   - rsid: rs76612380
     gene: ""
-    phenotype: BET1L region, survival in Japanese
+    phenotype: Length of life (Japanese)
     trait_efo_id: OBA_VT0005372
     effect_allele: T
     effect_size: 0.92

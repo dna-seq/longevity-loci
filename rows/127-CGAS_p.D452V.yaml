@@ -49,7 +49,7 @@ flags:
 variants:
   - rsid: rs200818241
     gene: CGAS
-    phenotype: CGAS D452V missense, familial longevity
+    phenotype: Reaching very old age
     trait_efo_id: OBA_VT0005372
     effect_allele: A
     direction: protective

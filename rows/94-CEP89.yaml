@@ -53,7 +53,7 @@ flags:
 variants:
   - rsid: rs62127362
     gene: ""
-    phenotype: CEP89 region, longevity
+    phenotype: Reaching very old age
     trait_efo_id: OBA_VT0005372
     effect_allele: G
     effect_size: 1.15

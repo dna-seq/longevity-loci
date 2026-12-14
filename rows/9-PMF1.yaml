@@ -45,7 +45,7 @@ flags:
 variants:
   - rsid: rs2758603
     gene: ""
-    phenotype: PMF1 region, longevity
+    phenotype: Reaching very old age
     trait_efo_id: OBA_VT0005372
     effect_allele: C
     effect_size: 1.12

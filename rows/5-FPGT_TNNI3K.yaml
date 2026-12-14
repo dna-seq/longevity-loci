@@ -38,7 +38,7 @@ flags:
 variants:
   - rsid: rs146254978
     gene: ""
-    phenotype: FPGT/TNNI3K region, parental lifespan
+    phenotype: How long parents lived
     trait_efo_id: EFO_0007796
     effect_allele: C
     effect_size: 0.0692

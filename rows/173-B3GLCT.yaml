@@ -45,7 +45,7 @@ variants:
   - rsid: rs1043332229
     locus: {chrom: "13", start: 31297377, ref: T, cites: [db-ensembl-116#q1241]}
     gene: ""
-    phenotype: B3GLCT region, mothers' lifespan
+    phenotype: How long mothers lived
     trait_efo_id: EFO_0007796
     effect_allele: G
     effect_size: -0.0979

@@ -59,7 +59,7 @@ flags:
 variants:
   - rsid: rs3764261
     gene: ""
-    phenotype: CETP, HDL cholesterol, parents' lifespan
+    phenotype: HDL cholesterol and parents' lifespan
     trait_efo_id: EFO_0007796
     effect_allele: A
     effect_size: 0.01341945

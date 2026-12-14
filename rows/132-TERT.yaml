@@ -47,7 +47,7 @@ flags:
 variants:
   - rsid: rs2736099
     gene: TERT
-    phenotype: TERT intron, intrinsic epigenetic age acceleration
+    phenotype: Biological age from DNA marks
     trait_efo_id: EFO_0022597
     effect_allele: A
     effect_size: 0.64

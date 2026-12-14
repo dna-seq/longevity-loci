@@ -70,7 +70,7 @@ flags:
 variants:
   - rsid: rs4783780
     gene: ""
-    phenotype: TOX3 region, body weight, healthy ageing
+    phenotype: Body weight and healthy ageing
     trait_efo_id: EFO_0007796
     effect_allele: A
     stat_significance: significant
