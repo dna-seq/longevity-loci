@@ -1628,3 +1628,16 @@ standing rules, each a reading of rules already decided.
     no evidence that". 33: Shadyab's "T" and p 0.04 quoted or dropped. 6, 53: the pointers the rewording lost come back.
     96: Régy's comparison group, Tan's endpoint and Kashtanova's reading depth said as the sources say. Live Ensembl
     reads (LD, 1000 Genomes counts) move a cell only once cached and quoted (D39.9).
+
+## D44 — the module seat rehearses under its own account on the registry's test instance (2026-11-11)
+
+Recorded 2026-12-14 by the module seat's decisions backfill (the kit's D267). The person answered the old desk's
+question 251, "How should the module seat get a token for the registry test instance?", with option 2 ("A: 2"): the
+module seat may register a new account on the test instance only, never on the real catalog; it registers once, and
+the token stays in the module-creator plugin's own local settings on this machine, never in a file of this
+repository and never repeated. Why: a rehearsal on the test instance is the last check before the person decides on a
+real publish, the seat's rules forbid it to create a registry account or read a token without the person's word, and
+the test instance is meant for mistakes. The account is `longevity-loci`, with the namespace `test-longevity-loci`
+claimed there. Rejected: option 1 (the person pastes an existing test-instance token to the seat in a direct
+message) and option 3 (no rehearsals; the seat builds and checks locally and the person rehearses before a real
+publish), which was the default on silence. Production stays the person's alone, on their word for a version.
