@@ -163,3 +163,11 @@ Kit copy: `K=~/.claude/plugins/cache/agent-seat-blueprints/seats/<pinned version
 - The priming's grant still names "appending to an upstream's consumer inbox, uncommitted", a route the compiler's
   and registry's triages replaced with `bin/hand.sh` (2026-11-12); the priming's upstream list says the new route
   (62c5ae4). The grant line is the person's text and is left as it is; it permits nothing the route now needs.
+
+- **Possibly owed upstream, nothing to file yet (the lead, 2026-12-14, message 649948463)**: Anton asked for a variant's
+  biology in the report (consequence type, protein or expression effect); roadmap RM11, the lead's, which it looks at
+  again on 2026-12-28. If it ends as a field of just-dna-format, the request to the format is this seat's to file,
+  restated in the format's terms. Until the just-dna-lite and just-dna-curation leads answer the lead, nothing to do.
+- **Kit v0.1.380 and v0.1.381 are held** with v0.1.379 for the next daily Claude batch.
+- **After a bump, set the watcher's mark**: `nightly.py done deps --seat longevity-loci/liaison` (missed on 2026-12-14,
+  so the watcher asked again; set at 10:03Z).
