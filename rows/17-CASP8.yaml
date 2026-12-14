@@ -50,7 +50,7 @@ flags:
 variants:
   - rsid: rs10197246
     gene: ""
-    phenotype: Healthy years (mostly cancer)
+    phenotype: Healthy lifespan (cancer)
     trait_efo_id: EFO_0009762
     effect_allele: C
     effect_size: -0.033

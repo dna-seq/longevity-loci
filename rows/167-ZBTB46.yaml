@@ -47,7 +47,7 @@ variants:
   - rsid: rs6062322
     locus: {chrom: "20", start: 63810246, ref: A, cites: [db-ensembl-116#q1195]}
     gene: ZBTB46
-    phenotype: Healthy ageing overall
+    phenotype: Measure of healthy ageing
     trait_efo_id: EFO_0007796
     effect_allele: T
     effect_size: 0.00708049186358

@@ -60,7 +60,7 @@ flags:
 variants:
   - rsid: rs6744653
     gene: ""
-    phenotype: Body weight
+    phenotype: Body weight and parents' lifespan
     trait_efo_id: EFO_0007796
     effect_allele: A
     effect_size: 0.2772

@@ -58,7 +58,7 @@ flags:
 variants:
   - rsid: rs34891485
     gene: DHX58
-    phenotype: Healthy ageing and parents' lifespan
+    phenotype: Healthy ageing measure, parents' lifespan
     trait_efo_id: EFO_0007796
     effect_allele: T
     effect_size: 0.014460757

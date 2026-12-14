@@ -78,7 +78,7 @@ flags:
 variants:
   - rsid: rs61348208
     gene: ""
-    phenotype: Healthy ageing and frailty
+    phenotype: Healthy ageing measure and frailty
     trait_efo_id: EFO_0007796
     effect_allele: T
     effect_size: 0.2299

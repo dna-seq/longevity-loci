@@ -50,7 +50,7 @@ flags:
 variants:
   - rsid: rs75737809
     gene: ""
-    phenotype: Reaching very old age (Taiwanese)
+    phenotype: Chance of long life (Taiwanese)
     trait_efo_id: OBA_VT0005372
     effect_allele: T
     effect_size: 3.13

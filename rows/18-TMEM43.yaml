@@ -70,7 +70,7 @@ flags:
 variants:
   - rsid: rs1043943
     gene: ""
-    phenotype: Reaching very old age (Chinese)
+    phenotype: Chance of long life (Chinese)
     trait_efo_id: OBA_VT0005372
     effect_allele: T
     effect_size: 0.146

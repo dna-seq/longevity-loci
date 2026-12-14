@@ -43,7 +43,7 @@ flags:
 variants:
   - rsid: rs1556516
     gene: CDKN2B
-    phenotype: Heart disease
+    phenotype: Heart disease and parents' lifespan
     trait_efo_id: EFO_0007796
     effect_allele: G
     effect_size: 0.2510

@@ -42,7 +42,7 @@ flags:
 variants:
   - rsid: rs1049053
     gene: ""
-    phenotype: Healthy years of life
+    phenotype: Healthy lifespan
     trait_efo_id: EFO_0009762
     effect_allele: C
     effect_size: -0.037

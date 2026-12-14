@@ -48,7 +48,7 @@ flags:
 variants:
   - rsid: rs139137459
     gene: ""
-    phenotype: Parents reaching very old age
+    phenotype: Parents' chance of long life
     trait_efo_id: EFO_0007796
     effect_allele: A
     effect_size: 0.0906

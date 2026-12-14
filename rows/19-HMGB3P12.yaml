@@ -52,7 +52,7 @@ flags:
 variants:
   - rsid: rs78043944
     gene: ""
-    phenotype: Living to 100
+    phenotype: Chance of living to 100
     trait_efo_id: OBA_VT0005372
     effect_allele: A
     stat_significance: significant

@@ -93,7 +93,7 @@ flags:
 variants:
   - rsid: rs2802292
     gene: ""
-    phenotype: Healthy ageing overall
+    phenotype: Measure of healthy ageing
     trait_efo_id: EFO_0007796
     effect_allele: G
     effect_size: 0.0148

@@ -59,7 +59,7 @@ flags:
 variants:
   - rsid: rs1262476
     gene: ""
-    phenotype: Surviving into old age
+    phenotype: Chance of surviving to old age
     trait_efo_id: OBA_VT0005372
     effect_allele: A
     effect_size: 1.12

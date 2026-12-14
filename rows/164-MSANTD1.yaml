@@ -48,7 +48,7 @@ variants:
   - rsid: rs114298671
     locus: {chrom: "4", start: 3280142, ref: G, cites: [db-ensembl-116#q1180]}
     gene: ""
-    phenotype: Healthy ageing overall
+    phenotype: Measure of healthy ageing
     trait_efo_id: EFO_0007796
     effect_allele: G
     effect_size: 0.00886760197706

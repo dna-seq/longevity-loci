@@ -65,7 +65,7 @@ flags:
 variants:
   - rsid: rs2730486
     gene: ""
-    phenotype: Reaching very old age (Taiwanese)
+    phenotype: Chance of long life (Taiwanese)
     trait_efo_id: OBA_VT0005372
     effect_allele: C
     effect_size: 1.20

@@ -50,7 +50,7 @@ flags:
 variants:
   - rsid: rs79159347
     gene: ""
-    phenotype: Healthy ageing overall
+    phenotype: Measure of healthy ageing
     trait_efo_id: OBA_VT0005372
     effect_allele: A
     effect_size: 3.61

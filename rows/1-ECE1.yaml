@@ -41,7 +41,7 @@ flags:
 variants:
   - rsid: rs12143832
     gene: ""
-    phenotype: Reaching very old age
+    phenotype: Chance of long life
     trait_efo_id: OBA_VT0005372
     effect_allele: T
     effect_size: 1.11

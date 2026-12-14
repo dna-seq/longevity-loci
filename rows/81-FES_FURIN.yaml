@@ -48,7 +48,7 @@ flags:
 variants:
   - rsid: rs6224
     gene: FES
-    phenotype: Heart and metabolic disease
+    phenotype: Heart and metabolic disease, parents' lifespan
     trait_efo_id: EFO_0007796
     effect_allele: G
     effect_size: 0.2507

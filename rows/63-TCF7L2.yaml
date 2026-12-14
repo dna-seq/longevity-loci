@@ -75,7 +75,7 @@ flags:
 variants:
   - rsid: rs35198068
     gene: TCF7L2
-    phenotype: Healthy years (through diabetes)
+    phenotype: Healthy lifespan (through diabetes)
     trait_efo_id: EFO_0009762
     effect_allele: T
     effect_size: -0.061

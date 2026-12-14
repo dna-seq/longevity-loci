@@ -60,7 +60,7 @@ variants:
   - rsid: rs373800184
     locus: {chrom: "2", start: 132309225, ref: T, cites: [db-ensembl-116#q952]}  # T is the reference and the longer-lived allele
     gene: ""
-    phenotype: Reaching very old age (Taiwanese)
+    phenotype: Chance of long life (Taiwanese)
     trait_efo_id: OBA_VT0005372
     effect_allele: T
     effect_size: 1.82

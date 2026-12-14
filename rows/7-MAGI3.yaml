@@ -54,7 +54,7 @@ flags:
 variants:
   - rsid: rs1230666
     gene: ""
-    phenotype: Autoimmune disease
+    phenotype: Autoimmune disease and parents' lifespan
     trait_efo_id: EFO_0007796
     effect_allele: G
     effect_size: 0.3224

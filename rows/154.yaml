@@ -49,7 +49,7 @@ variants:
   - rsid: rs7754015
     locus: {chrom: "6", start: 126884923, ref: T, cites: [db-ensembl-116#q933]}  # rs7754015 is multi-allelic (T/C/G); the row means T and G
     gene: ""
-    phenotype: Reaching very old age
+    phenotype: Chance of long life
     trait_efo_id: OBA_VT0005372
     effect_allele: T
     effect_size: 1.11

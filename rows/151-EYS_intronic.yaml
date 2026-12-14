@@ -51,7 +51,7 @@ flags:
 variants:
   - rsid: rs75571981
     gene: ""
-    phenotype: Reaching very old age (Japanese)
+    phenotype: Chance of long life (Japanese)
     trait_efo_id: OBA_VT0005372
     effect_allele: C
     stat_significance: significant

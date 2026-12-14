@@ -55,7 +55,7 @@ variants:
   - rsid: rs184517867
     locus: {chrom: "1", start: 188090337, ref: C, cites: [db-ensembl-116#q831]}  # rs184517867 is multi-allelic (C/G/T); the row means C>G
     gene: ""
-    phenotype: Reaching very old age (Taiwanese)
+    phenotype: Chance of long life (Taiwanese)
     trait_efo_id: OBA_VT0005372
     effect_allele: G
     effect_size: 3.32

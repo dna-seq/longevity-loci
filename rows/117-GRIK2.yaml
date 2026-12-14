@@ -52,7 +52,7 @@ variants:
   - rsid: rs1416280
     locus: {chrom: "6", start: 102438768, ref: C, cites: [db-ensembl-116#q971]}  # rs1416280 is multi-allelic (C/G/T); the row means C and G
     gene: ""
-    phenotype: Reaching very old age
+    phenotype: Chance of long life
     trait_efo_id: OBA_VT0005372
     effect_allele: C
     effect_size: 1.24

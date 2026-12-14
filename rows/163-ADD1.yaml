@@ -52,7 +52,7 @@ variants:
   - rsid: rs16843603
     locus: {chrom: "4", start: 2926850, ref: T, cites: [db-ensembl-116#q1177]}
     gene: ADD1
-    phenotype: Healthy ageing overall
+    phenotype: Measure of healthy ageing
     trait_efo_id: EFO_0007796
     effect_allele: C
     effect_size: 0.007050574
