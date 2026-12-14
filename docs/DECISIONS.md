@@ -1753,3 +1753,24 @@ on 2026-12-14: nothing has turned pacing back on") was written without this and 
 the person's words:* "back to pacing" puts back the stop rules D55 replaced (95 % of the 5-hour window, 95 % of the
 7-day one, D54), since those were what pacing was before the full steam; the curator's priming, which still said
 pacing was off, follows.
+
+## D58 — the scout seat exists to keep the module current with the recent literature (2026-11-04)
+
+Recorded 2026-12-14 by the scout's decisions backfill (the kit's D267). **Not read at source:** the words are known
+only as the scout's priming quotes them, from its first commit on (24e6ebe, 2026-11-05, the seat's files as they came
+from the desk). The session they were said in is on no transcript of this machine (the scout's first session is
+2026-11-10, the lead's 2026-11-05), so the wording, the date and what was said around them rest on the priming alone.
+The person, as quoted there: "other works from literature searches on latest years publications". Decided, as the
+priming reads it: a seat of its own, the scout, sweeps the literature published since the module's sources stop
+(2017) and brings what bears on a row, or supports a variant the module lacks, to the curator and the module seat;
+it queues and never tiers. Rejected: none known. How far back the sweeps reach was settled later (D41).
+
+## D59 — the scout stops at 95 % of the binding quota window and waits for its reset (2026-11-04)
+
+Recorded 2026-12-14, as D58, and with the same limit: the words are known only from the scout's priming (24e6ebe),
+not read at source. The person, as quoted there: "pause at 95% mark until reset to leave room for operations".
+Decided: every seat on the person's machines runs on one account; at 95 % of the binding window the scout finishes
+the search or the locus in hand, commits it and takes no new one until the window has reset, and an unknown reading
+is not under 95 %. Rejected: none known. The curation's own caps were set and moved apart from this (D51 to D55);
+the throttle of 2026-11-19 (D57) put the repository at small-forward, which holds the scout earlier, at the kit's
+hold point.
