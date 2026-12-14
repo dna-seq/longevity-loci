@@ -44,7 +44,7 @@ study's `statistical_test` or a conclusion against `effect_size`.
 
 ## RM11 — a biology line per variant: what it is, what it changes
 
-**State:** waits until just-dna-lite builds the expression half (its RM19, on the GTEx lane it filed upstream as S199); nothing to build here. **Owner:** lead.
+**State:** waits until 2026-12-28, when I look whether just-dna-lite has built the expression half (its RM19, on the GTEx lane it filed upstream as S199); nothing to build here. **Owner:** lead.
 Anton, 2026-12-14, on the rendered report: "it actually gives zero information what type of the mutation it is, is it
 missense, is it coding, do we have any prediction or estimatioion if it effects expresion or protein". Ensembl's
 predictor on the module's 171 variants (2026-12-14, one transcript per variant): intron 98, upstream or downstream of
