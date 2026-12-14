@@ -2,73 +2,52 @@
 
 The curator seat's working state, rewritten to the present before a reset (`docs/seats/CURATOR.md`).
 
-## State (2026-12-14, 05:26Z)
+## State (2026-12-14, 06:00Z, before a reset)
 
-**In hand: issue 9** (https://github.com/dna-seq/longevity-loci/issues/9), the reviewers' ten points on Longevity Map
-2.1.0's text. The next version is 2.2.0 (the lead's call); the module seat builds it from the rows once the lead has
-read point 4's flips adversarially. Done and pushed, each reported to the lead:
-- 1 and 2 (row 96, 332aee5), 9 (row 49, 8a84291), 5's conclusion (row 71, c0584b8).
-- **3**, a78c64d: all 57 marker endings (19 rows) now "so it is not read here as good or bad", D38.7's "says it is not
-  scored" in reader terms, the calendar-age reason kept.
-- **4**, sentence only, fb16468: rows 30, 55, 117, 154 (every genotype neutral) carry the reference sentence on the
-  commonest genotype.
-- **4**, the state, eaee666 to f73aac4, one commit per row: 159, 14, 20, 33, 54, 65, 80, 162 have the heterozygote, the
-  commonest genotype, as the reference (§6.2, D40.1), the longer-life homozygote protective, the other risk. Before
-  and after list sent (649846854). **Awaited: the lead's adversarial read of these eight**; a correction from it comes
-  first.
-- **The PROTECT token on a heterozygote-reference row: two practices, and neither is a rule** (the lead, 649846470,
-  option 1). Rows 21, 24, 29, 50, 78, 82 say "no PROTECT token, the split too even"; rows 14, 20, 80
-  (`ABSENCE_OF_RISK`) and 33, 54, 65 (`PRESENCE`) keep theirs after the flip, because the token is the allele's
-  property (§4.2) and the flip changes which genotype is the reference, not what the allele does. Do not take row 24's
-  "no token" for a rule.
-- The survey's method, for a re-run: export to a scratch folder, take each conclusion's first "N in M" as the
-  genotype's frequency, and flag a scored variant whose neutral genotype is not the largest, or an all-neutral one
-  whose reference sentence is off the largest. 151 of 171 were in order before the edits; rows 77 and 92 (rare
-  alleles, no figure) and the neutral genotypes with no reference sentence (3, 8, 51, 52, 59, 87) are in order.
-
-Left:
-- **7 waits on the lead** (asked 2026-12-14, 649847844, in #longevity-loci > curation; no `phenotype:` cell edited).
-  It is a format question first. just-dna-lite's report (longevity_report.html.j2 at ca44850, 2026-12-14) now shows
-  a Phenotype column from `category`, else the module's name, and a Finding column from `variants.phenotype`, read
-  per genotype row. Our row holds one `phenotype` per variant, exported onto all its genotype rows (168 texts, 513
-  rows; 111 of 171 variants have genotypes of differing state), so one label cannot be result-first. And two guides
-  disagree on the headline: just-dna-lite's docs/REPORT_VOICE.md (a fragment a person would say, about six words, no
-  statistic) against just-dna-curation's docs/FORMATS.md, "The report every module shares" (Anton, 2026-12-14:
-  copies of the effect allele and the study's value, "Higher odds: 1 T (OR 1.08/copy)", never "slightly"). Options
-  put: A one plain trait phrase per variant (no code, not a result); B a `phenotype` per genotype in the row format
-  (the lead's model, export and FORMATS.md; I write 513 labels), in REPORT_VOICE's voice (B1, my default) or the
-  shared standard's (B2); C the export derives the headline (18 variants have no effect measure; the 19 marker rows
-  are unscored). Which guide wins is a conflict of two live rules (CLAUDE.md §1): the person's if the lead does not
-  hold it. Beside it: the 6 lifespan APOE pairs export an empty `phenotype`, so their card is headed by the pair
-  code; just-dna-lite's `called_conclusions` sorts on that emptiness, so a label there is agreed with its lead first.
-  Meanwhile: a scratch draft of the plain trait phrases (about 40), which A and B both need.
-- **10 is settled with no edit**: "about 7 months" stays. The row's derivation gives ε2/ε4 −0.56 years against
-  ε3/ε3 (verdict_reason: +0.46 years a copy for ε2, −1.01 for ε4, solved jointly), which is 6.7 months; "7 to 8"
-  would say more than it holds. Told to the lead.
+**In hand: nothing.** Issue 9 (https://github.com/dna-seq/longevity-loci/issues/9), the reviewers' ten points on
+Longevity Map 2.1.0's text: every point that was the curator's is on main and reported to the lead. The next version
+is **3.0.0** (the lead, 649848091: point 4 moved `state` on 16 genotype rows, which the registry's convention calls
+major); the module seat builds it from the rows.
+- 1 and 2 (row 96, 332aee5), 9 (row 49, 8a84291), 5's conclusion (row 71, c0584b8), 3 (a78c64d), 4's sentence
+  (fb16468) and 4's states (eaee666 to f73aac4: rows 159, 14, 20, 33, 54, 65, 80, 162; the heterozygote, the commonest
+  genotype, is the reference, §6.2). The lead read the eight and accepted them (649847936); the PROTECT tokens stay.
+  Its caution: in rows 80 and 159 the heterozygote leads by 46 to 41 in 100, in Europeans only, so the reference
+  would differ in another ancestry; the conclusions name the ancestry.
+- **7, option A, 6132c85 and 2548efa**: every variant's `phenotype` is a plain trait phrase, at most six words, 60
+  distinct in `variants.csv` (was 168). Rules they follow, for any new row: no locus, gene or variant words; the trait
+  the row's anchor is of; heard only as a trait where the report shows it (under "Finding", once per genotype row,
+  after "If assumed:"), so an outcome is "Chance of living to 100", never "Living to 100", and a bare condition is
+  paired with the row's outcome ("Heart disease and parents' lifespan"); a population in brackets where the evidence
+  is one ancestry's. The vocabulary is the rows' own: `grep -rh 'phenotype:' rows | sort | uniq -c`. The helper that
+  did it is outside git, `.git/seats/relabel.py` in this clone.
+- **7, option B, waits on the person** (the lead's ask 649848084, in #longevity-loci > human decisions): a result per
+  genotype needs a `phenotype` on the genotype in the row format (the lead's: model, export, docs/FORMATS.md), and
+  the voice is a conflict of two guides: just-dna-lite's docs/REPORT_VOICE.md (a fragment a person would say, no
+  statistic: "Two A: healthier ageing") against just-dna-curation's docs/FORMATS.md, "The report every module
+  shares" (Anton, 2026-12-14: "Higher odds: 1 T (OR 1.08/copy)", never "slightly"). When he picks and the lead has
+  built the field, the curator writes 513 labels; the 19 marker rows are unscored and must not read as a direction.
+  The 6 lifespan APOE pairs export an empty `phenotype` (their card is headed by the pair code); the lead raises it
+  with just-dna-lite's lead, not touched here.
+- **10, no edit**: "about 7 months" stays; the row's derivation gives ε2/ε4 −0.56 years, 6.7 months (accepted).
 - Seen on the way, not asked: 46 rows carry `replication_failed`; whether each reference genotype's conclusion says
-  so, as 71's now does, is unchecked. `studies.csv` notes say "scoring beside" and "an unscored look-up" (professional
-  layer; told to the lead with point 3, no answer asked).
-Each step: edit, `uv run loci check rows`, export HEAD's rows (`git archive HEAD rows corpus | tar -x` into a scratch
-folder, `uv run --project <repo> loci export OUT` from there) and the edited tree, compare the two (not against
-`module/`, which lags the rows), commit ending `Seat: longevity-loci/curator`, push, `done: <commit>` to the lead.
-A helper that rewrites a genotype's state and conclusion and appends to `verdict_reason` lived in the scratchpad
-(`tools/flip.py`: split the row at `genotypes:` and `studies:`, replace per genotype, wrap at 110).
+  so, as 71's now does, is unchecked. `studies.csv` notes say "scoring beside" and "an unscored look-up"
+  (professional layer; told to the lead with point 3).
+The method for any such batch: edit, `uv run loci check rows`, export before and after into scratch folders
+(`uv run loci export OUT`) and compare the two (never against `module/`, which lags the rows), commit ending
+`Seat: longevity-loci/curator`, push, `done: <commit>` to the lead. Read a label or a conclusion where the report
+shows it before pushing: the first pass of point 7 passed every check and still read as a prediction.
 
-**The decisions backfill:** week one landed as D47 to D55 (the lead, 192f05c); the mark is written
-(`~/.local/state/agent-seat-blueprints/longevity-loci/curator/decisions-backfill-mark`, covered to 2026-11-16).
-**Week two (2026-11-17 to 2026-11-23) is read; one draft is with the lead (649848190), and the mark moves past
-2026-11-23 once it lands.** Found: no typed prompt of the person's in the curator's session, none of the 243 ledger
-messages from a person, no desk question of mine. One decision unrecorded: the person, 2026-11-19, in the lead's
-session, "turn off the full steam back to pacing. So that the scout throttles. PR is still a pripority" (the lead's
-641723236): the pace back to small-forward. It contradicts D55's "nothing has turned pacing back on", and this
-seat's priming still says "Pacing is off until the person turns it back on": asked of the lead whether the section
-is changed (by `change-priming`, on its word that this is the person's) and whether the 95 % caps return with it.
-Until answered: work on, the kit's hold governs (the base: never park work on a quota figure). Week three
-(2026-11-24 to 2026-11-30) is the next night's; the ledger is `agent-ledger/messages-<day>.jsonl` on the data volume.
+**Pacing is back on** (D57, 41e01ec; the priming changed in 39e6738): the repository's pace governs, and the 95 %
+stop rules are back as the lead's reading of the person's sentence of 2026-11-19.
 
-**The lead's read of point 4** (649847936): the eight flips accepted, the tokens stay. Its caution: in rows 80 and
-159 the heterozygote leads by 46 to 41 in 100, in Europeans only, so the reference would differ in another ancestry;
-the conclusions name the ancestry. The module seat's 2.2.0 batch closes when points 7 and 10 are reported; 10 is.
+**Next work:** the scout's queue (the scout had uncommitted edits to `scout/queue.md` at 06:00Z; its watcher wakes
+this seat when entries land), a correction from the lead, or B above.
+
+**The decisions backfill:** weeks one and two are recorded (D47 to D55, 192f05c; D57, 41e01ec) and the mark stands
+past 2026-11-23 (`~/.local/state/agent-seat-blueprints/longevity-loci/curator/decisions-backfill-mark`). Week three
+(2026-11-24 to 2026-11-30) is the next night's: sessions 44d9cb42, 95c8f04c and c4a1b143; the ledger is
+`agent-ledger/messages-<day>.jsonl` on the data volume; drafts go to the lead with a reply-by. Week two held no
+typed prompt of the person's and no message from a person: every decision reached this seat through the lead.
 
 ## State (2026-11-30, 23Z), superseded by the block above for what is in hand
 
