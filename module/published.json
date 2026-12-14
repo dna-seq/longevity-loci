@@ -192,5 +192,17 @@
     "content_signature": "sha256:f39fa349b193a3c9ce5292ae7d14835508392ae8c2c5319df6dcafb6d3b21770",
     "registry_url": "https://module-polygon.just-dna.life",
     "published_at": "2026-12-07T14:10:29Z"
+  },
+  {
+    "target": "test",
+    "canonical_id": "test-longevity-loci/longevitymap@3.0.0",
+    "namespace": "test-longevity-loci",
+    "name": "longevitymap",
+    "version": "3.0.0",
+    "owner": "longevity-loci",
+    "artifact_digest": "sha256:19093c5fd628581d014263e07027dade1fb634fbaf52fc49bde9afae408746ea",
+    "content_signature": "sha256:db39484d65639fc1cc6361ed2e91eab5542dff6b38507c2c70f3c5dcafce28d5",
+    "registry_url": "https://module-polygon.just-dna.life",
+    "published_at": "2026-12-14T05:36:42Z"
   }
 ]

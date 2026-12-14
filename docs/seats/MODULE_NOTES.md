@@ -5,7 +5,34 @@ The module seat's whole working state, rewritten 2026-11-16 for the move to anot
 priming `docs/seats/MODULE.md`, `CLAUDE.md` and the base. The history of every build is in git (`git log --
 docs/seats/MODULE_NOTES.md module/`); the last section keeps only what is still worth reading.
 
-## Now (2026-12-14): `module/` is the published 2.1.0; the next version is open
+## Now (2026-12-14, later): 3.0.0 is built and rehearsed; it waits on the person for production
+
+- **`test-longevity-loci/longevitymap@3.0.0` is on the test instance only** (the polygon), published
+  2026-12-14T05:36:42Z, content_signature db39484d equal locally and there (read back by GET). `module/` holds
+  it, from rows at 19fb691, exported in a worktree (`.worktrees/build-300`, removed), plugin server v0.48.33,
+  just-dna 0.11, registry 0.38.3.
+- **The number is the lead's**: 2.2.0 first (649846093), then 3.0.0 (649848091) once point 4 moved `state` on
+  16 genotype rows at eight loci; the batch closed with the curator's points 7 and 10 (649849028).
+- **What moved against the public 2.1.0 (344eb274)**, column by column: `variants.csv` `state` and `direction`
+  on 16 rows (rs980183, rs2643826, rs2149954, rs11783562, rs4755737, rs8042849, rs9275160, rs13141210),
+  `conclusion` on 80, `phenotype` on 510; `studies.csv` `statistical_test` on 1; the spec's version, header
+  comment, `module.description` (the four tiers) and `weighting.note` (no score). Shapes and counts unchanged:
+  513, 697, 6, 12. The export's summary is line for line that of 2.1.0.
+- **Enrich on 0.11**: 253 resolved, none unresolved, `ref_checked` 253, no ref or allele mismatch, no VRS
+  minted, every answer stored (live 0). `resolution.csv` and `licensing.csv` byte for byte; only
+  `verification.json` moved. Strict compile: 20 `vrs_id_unverifiable`, `module_not_closed`, one recorded finding
+  (dataset_currency); nothing new.
+- **`record_override`** replaced the records of fields `module` and `weighting` in `provenance.json` (one per
+  field): each new reason restates the D3 and D1 defaults beside what is new. `logs/authoring.log` keeps every line.
+- **The polygon still lists 2.1.0 and the registry's own 2.1.1** (both f39fa349): left in place this time, not
+  deleted as the routine's step 6 says, since nothing needs the names freed; delete them if the lead wants one
+  version there.
+- **Open**: point 8 is not met until just-dna-lite's lead says where the app shows the description (asked by
+  our lead, 649846789); point 6 theirs too; point 7's B (a result per genotype) waits on the person's pick of
+  the voice (`human decisions`, 649848084) and would be a next version. Unchecked as always: how the app shows
+  the ε pairs and the 19 studies at rs429358/rs7412.
+
+## Before it (2026-12-14): `module/` level with the published 2.1.0, and the way to 3.0.0
 
 - **`module/` equals what is public** (issue 9, points 1 and 2, https://github.com/dna-seq/longevity-loci/issues/9).
   Longevity Map 2.1.0 went public 2026-12-13 (HuggingFace, the person's word to just-dna-lite's lead, their desk
@@ -322,6 +349,7 @@ eleven's was 101's proxy allele).
 | 18 (the sweep's rows, D43; by the lead) | 95db966 | 513 | 697 | 997b3356 |
 | 18 again, on just-dna 0.9.0 | d913fd1 | 513 | 697 | 997b3356 |
 | 2.1.0, on just-dna 0.10.0 (effect_direction, unknown) | aca8de6 | 513 | 697 | f39fa349 |
+| 3.0.0, on just-dna 0.11 (issue 9: eight references moved, reader texts) | 19fb691 | 513 | 697 | db39484d |
 
 The APOE probe `test_apoe_probe@0.0.1` was published and deleted (desk #307 settled). The legacy v1.2.0 on
 production (528 rsIDs, 671 studies, compiled on 0.7.0) is R-LEGACY-1's research-view layer, not built into 2.0.0.
