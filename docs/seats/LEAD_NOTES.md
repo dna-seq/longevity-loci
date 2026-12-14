@@ -255,3 +255,7 @@ All four read open and unanswered on 2026-11-30.
 - Habits that cost me today: a commit chained after a slow test run under a 2-minute limit (the message went out with
   the wrong hash); a claim about 2.1.0 and a total of 108 sent before checking (both corrected); telling Anton
   "forwarded" before the forward had succeeded. Check, then say.
+- 2026-12-14, hd-inferred corrected: counted, a reference homozygote is signed at 41 variants of 3.0.1 and 37 of the
+  public 2.1.0, not "four loci, new in 3". The chat default (`requires_callable`) is withdrawn and NOT built; the
+  question is desk 204 (three options, recommendation: the report shows inferred rows unsigned; on silence nothing
+  changes). 3.0.1's publish is not held by it. Count the scope before naming a default.
