@@ -8,8 +8,21 @@ person: "Make sure they commit all to notes, transcripts are not moving"). A fre
 ## In hand
 
 Nothing is half run. The sweep of 2026-11-17 → 2026-12-14 is complete and in the ledger (2026-12-14, "Fourth pass").
-The decisions backfill (the kit's `rules/DECISIONS_BACKFILL.md`, one week a night from the seat's first session,
-2026-11-04) is owed and not started; the other seats' lines are in `#longevity-loci>decisions`.
+**The decisions backfill** (the kit's `rules/DECISIONS_BACKFILL.md`) is half run, 2026-12-14, every week in one run
+as the runner did (the source is nearly empty). The seat's first session is 2026-11-10 (transcript bbce9c98), not
+2026-11-04, the date of the person's words in the priming. Found so far, by my own read of the four transcripts that
+held the seat (bbce9c98, a94fdd56, 9dd98f98, b6595f53): the person typed nothing here but the seat command; the seat
+filed no desk question; the two decisions relayed to it are recorded (the backfill's range, D41; the throttle of
+2026-11-19, D57). The priming's two quotes of 2026-11-04 (the sweep's purpose, the 95 % pause) are in no ledger entry
+and in no transcript on this machine (the lead's starts 2026-11-05): the priming's first commit, 24e6ebe, is their
+only witness, and an entry must say so. Organisation-wide forwards (manuscript-skills 2026-11-19, 641950130; push to
+main 2026-12-03, 645935672) are the lead's: one `info:` line to it in `#longevity-loci>decisions`. Unknown: the old
+organisation's messenger (before 2026-11-17), and the messenger beyond what the transcripts show. **Left to do:** an
+Opus reader was started on a fuller extract and writes `bf/findings.md` in that session's scratchpad (lost with it:
+rerun if absent); check its findings against the sources, fetch and re-read the ledger's tail, claim numbers with
+the kit's `bin/claim.sh D`, write the entries, the mark (`decisions-backfill-mark` in this seat's state folder, which
+does not exist yet), these notes, and one `done:` line in `#longevity-loci>decisions` with the count, the dates and
+the unknowns.
 
 ## State of the work
 
