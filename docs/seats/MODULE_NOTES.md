@@ -24,9 +24,11 @@ docs/seats/MODULE_NOTES.md module/`); the last section keeps only what is still 
   (dataset_currency); nothing new.
 - **`record_override`** replaced the records of fields `module` and `weighting` in `provenance.json` (one per
   field): each new reason restates the D3 and D1 defaults beside what is new. `logs/authoring.log` keeps every line.
-- **The polygon still lists 2.1.0 and the registry's own 2.1.1** (both f39fa349): left in place this time, not
-  deleted as the routine's step 6 says, since nothing needs the names freed; delete them if the lead wants one
-  version there.
+- **The polygon keeps 2.1.0 and the registry's own 2.1.1** (both f39fa349) beside 3.0.0: the lead, 649852406,
+  "Leave the polygon as it is: 2.1.0 there is what the public one was rehearsed as."
+- **3.0.0 is carried by just-dna-lite pull request 43** (the lead, 649852406: `module/` at c26957f, strict
+  validation there db39484d); its merge and publish are asked of the person in `human decisions` (649852399).
+  8d6f40e after it moved two corpus notes only, no row: no build owed.
 - **Trial at c8cbfbb (2026-12-14)**: the curator's sweep notes on rows 38, 96, 130, 135, 159 (two new corpus
   notes, "no cell moves") leave the export byte for byte equal to `module/`, summary included. No build owed;
   3.0.0 still says what the rows say. Worktree removed.
@@ -245,7 +247,7 @@ History of the morning, superseded by Now where the two differ (the holds on the
     variants.csv row, kept in studies.parquet with no warning). Unchecked; this seat runs the app only on an ask.
     Say so in every rehearsal report.
 - **The lead**: the next batch's close, which triggers the next rebuild. No batch is open now (issue 9's closed
-  into 3.0.0); an answer on whether the polygon keeps 2.1.0 and 2.1.1 (649849552).
+  into 3.0.0); whether the registry changelog names the eight loci by name (649849552, unanswered; an amend, no version).
 - **The registry**: both instances serve 0.38.3 on format 0.11.0 (2026-12-14; 0.36.0 on 0.10.0 before). Since v0.32 `curated` counts only a
   verified review by someone with no role on the namespace, so we cannot mark our own module curated. The polygon
   runs an automated upgrade that mints a patch version (Now, above).
