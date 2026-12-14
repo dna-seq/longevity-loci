@@ -2,7 +2,16 @@
 
 The curator seat's working state, rewritten to the present before a reset (`docs/seats/CURATOR.md`).
 
-## State (2026-12-14, 06:00Z, before a reset)
+## State (2026-12-14, 07:30Z)
+
+**Since the reset (07:30Z): the scout's sweep of 2026-12-14 is read**, both queue entries, c8cbfbb and the commit after
+it: Álvarez Sirvent 2026's published HLA allele paper (corpus/pmid-43119958.md, full text and workbook; rows 159, 38,
+135, 130 name it) and Lee 2026's APOE conference abstract (corpus/pmid-43137207.md; row 96 names it). No cell moved and
+the export is byte-identical. The queue's Closed lines are the scout's to write; it was told, with two stale "still
+open" lines (the Yashin rows are 176 and 177; row 96 cites both APOE preprints). Nothing else is in hand; the block
+below stands for the rest.
+
+The block as written at 06:00Z, before the reset:
 
 **In hand: nothing.** Issue 9 (https://github.com/dna-seq/longevity-loci/issues/9), the reviewers' ten points on
 Longevity Map 2.1.0's text: every point that was the curator's is on main and reported to the lead. The next version
@@ -138,6 +147,7 @@ record, never left empty; multi-line text edits want whitespace-tolerant matches
 70 min and belongs to the runner; this repo has no tooling seat, so tooling wishes go to the lead.
 
 ## Log (from 2026-11-10)
+- 2026-12-14, the sweep's two queue entries (rows 159, 38, 135, 130 and 96, prose only): a paper's table can misprint a P its own FDR column contradicts (Table 1's 0.001 beside FDR 0.097; the workbook's 0.0098 fits), so read the workbook's line. Europe PMC's flattened text carries thin spaces around "=" and a non-ASCII hyphen in "whole‐genome": pull a quote with a pattern loose at those places, never by typing it; a quote from the title block of a conference abstract was not located by the check though the words are in the cache (cause not looked into; a body sentence was quoted instead). Springer's supplements answer at static-content.springer.com/esm/art%3A<doi, / as %2F>/MediaObjects/<file name> when `list_supplementary` gives names with no URL. Verify a note key before citing it from memory of a row's prose: Bae 2022 is pmid-36613555, and 33948810 is Gurinovich 2021 (the advisor caught it after the push; fixed in the next commit). A claim repeated in a row needs its own quote, not the neighbouring one (coeliac disease, q22 added). The scout's files were uncommitted when the work began and committed by the time of the pull: check `git status` again before the commit.
 - 2026-12-14, issue 9 points 3 and 4: a count taken with `grep -c` is a count of lines, and two of 57 endings folded across a line; count matches of a whitespace-tolerant pattern. A reviewer's wording complaint can be a state error underneath: "two copies of the less common version ... It is the reference" was §6.2 broken in eight scored rows, found only by listing every variant's neutral genotype against its own frequencies. `module/` lags the rows, so an export is compared with an export of HEAD, never with `module/`. A live gnomAD read (the plugin's `lookup_variant`, `frequencies=true`) may confirm a row's own figures but moves nothing uncached (D39.9).
 - 2026-12-14, row 96's text brought level with the published Longevity Map 2.1.0 (issue 9, points 1 and 2): a target given as a file is met by exporting to a scratch folder and `cmp`, before the commit, and the other exported tables are compared with `module/` to show nothing else moved. A phrase that straddles a folded line wants a whitespace-tolerant pattern with its count asserted (5, 6, 1 here). Read the registry before repeating an issue's premise: the issue says no APOE module is published for a reader to open, and the prod catalog holds antonkulaga/apoe_epsilon 1.1.3; the edit stands either way (it is what users have), and the difference went to the lead. Commits end `Seat: longevity-loci/curator` since kit v0.1.378. Points 3, 4, 5, 7, 9 and 10 of the issue are mine for the next version.
 - 2026-12-01, Alvarez Sirvent 2026 re-read at full text and supplement (rows 135 and 38, prose only, no cell moves): medRxiv answers 403 to urllib's default client name and 200 to a named one (the lead's c8f40ad; retry the hosts that refused before, Research Square at row 151, when they matter). A journal page fuses reference numbers onto rsIDs and words (rs927515214 is rs9275152 and reference 14): take identifiers and numbers from the workbook. Read the paper's sentence on which group an odds ratio is for before turning it, and write the turned one as derived. A lead SNP's line can disagree with its own frequencies (Hap-Y's rs4335021): compare on the imputed allele's line. Before calling a cohort a sample outside a meta-analysis, read that meta-analysis's cohort list (the 100-plus Study is in Deelen 2019, q377). The scout's queue line is the scout's to close.
