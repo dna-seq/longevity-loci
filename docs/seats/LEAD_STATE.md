@@ -2,7 +2,7 @@
 
 **2. Where it stands** (2026-12-14)
 - 📄 **How the reports look:** Longevity Map 3.0.0 on Anton's and Livia's demo genomes, the two HTML files to download: [the reports post](https://longevity-genie.zulipchat.com/#narrow/channel/655732/topic/reports/near/649936448) (rendered by just-dna-lite's lead, report code 97344a7, 2026-12-14). The public 2.1.0 pair follows there for comparison.
-- 🟡 An independent review of 3.0.0 by just-dna-curation's model-reviewer is running since 2026-12-14 (Anton's ask); findings come as issues on this repository.
+- 🟡 An independent review of 3.0.0 by just-dna-curation's model-reviewer is running since 2026-12-14 (Anton's ask). Its first finding put 3.0.0 on hold (below); the reports above show 3.0.0 with that fault in it.
 - 🔴 Open with Anton: in 3.0.0 a variant-only file shows risk or protective on a genotype it never listed, at up to four loci per genome. Default on silence: those rows need a real call, built as 3.0.1.
 - 🟢 Curation done: all 161 seed loci, the scout's second signals and the literature sweep's new loci, in 172 rows, each claim citing a quote checked verbatim against its article.
 - 🟢 Eighteen batches read adversarially (D1 to D43), every correction applied; no tier of the earlier 164 rows moved in the last read.
@@ -21,7 +21,7 @@
 - ❓ A flag in the app for a second signal near an existing locus (the person, desk [#46](https://github.com/longevity-genie/desk/issues/46); default: none).
 - ❓ Marking the field's consensus top loci: a flag, a tier, or nothing (the person, desk [#47](https://github.com/longevity-genie/desk/issues/47); default: nothing built).
 - 🟢 Our module spec is level with the published 2.1.0 again (2026-12-14, same content signature 344eb274).
-- 🔴 Version 3.0.0 is built, rehearsed on the test registry and waits in just-dna-lite's [pull request #43](https://github.com/dna-seq/just-dna-lite/pull/43) for the person's merge and publish. It answers the reviewers' points ([issue 9](https://github.com/dna-seq/longevity-loci/issues/9)); eight loci change their answer, the commonest genotype becoming the reference. The rendered report was not looked at again on this build.
+- 🔴 **On hold since 2026-12-14:** the independent review refuted the neutral genotype at rs9275160 (derived from an allele frequency, not observed), and all eight changed loci were derived the same way; the curator re-derives them from observed counts, then 3.0.1. Before that: version 3.0.0 was built, rehearsed on the test registry and put in just-dna-lite's [pull request #43](https://github.com/dna-seq/just-dna-lite/pull/43) for the person's merge and publish. It answers the reviewers' points ([issue 9](https://github.com/dna-seq/longevity-loci/issues/9)); eight loci change their answer, the commonest genotype becoming the reference. The rendered report was not looked at again on this build.
 - ❓ The voice of a variant's one-line result, where two guides disagree (the person, desk [#195](https://github.com/longevity-genie/desk/issues/195); meanwhile a plain trait phrase).
 - ❓ A trust register for this repository, yes or no (the person, desk [#194](https://github.com/longevity-genie/desk/issues/194); default: none).
 - 🟢 This repository is on just-dna 0.11.0 with plugin v0.48.33 (2026-12-14); both registry instances serve format 0.11.0 since 2026-12-13 (the liaison, 7860fe6).
