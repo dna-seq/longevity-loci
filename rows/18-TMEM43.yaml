@@ -56,13 +56,13 @@ verdict_reason: >-
   commonest observed genotype in the panel that matches the study's population, among comparable panels the one
   with more people called): gnomAD v4's East Asians, 19,125 people called (genomes and exomes together): C/T
   8,974, C/C 7,472, T/T 2,679 (derived from the allele and homozygote counts, db-gnomad-4 q35 and q36); 1000
-  Genomes phase 3 East Asians, 504 people: C/C 232, C/T 217, T/T 55 (db-ensembl-116 q1281 to q1283). The panels
-  differ: gnomAD's East Asians name C/T, 1000 Genomes' East Asians C/C by 15 people. The larger panel decides, so
-  the reference moves from C/C to C/T, with C/C risk and T/T protective (2026-12-14; no tier, effect or study cell
-  moves). What is weak in it: the discovery is Chinese, gnomAD's East Asians are not only Chinese, and the two genotypes are close in both panels. 1000 Genomes' three Chinese groups
-  together give C/C 141, C/T 124, T/T 36 of 301 people (derived, db-ensembl-116 q1404 to q1412), C/C first, and D31.13 took a
-  Chinese panel for a Chinese sample because gnomAD has no Chinese group: by that reading the reference would stay
-  C/C. The lead's word of 2026-12-14 names gnomAD's East Asians, so C/T is written; the conflict is put to the lead. In Europeans: gnomAD v4's non-Finnish Europeans, 353,279 people called
+  Genomes phase 3 East Asians, 504 people: C/C 232, C/T 217, T/T 55 (db-ensembl-116 q1281 to q1283). The panels differ: gnomAD's East Asians name C/T, 1000 Genomes' East Asians C/C by 15 people; the two genotypes
+  are close in both. The discovery is Chinese, and gnomAD's East Asians are not only Chinese, so the matching
+  panel is 1000 Genomes' three Chinese groups, as D31.13 took for a Chinese sample: together C/C 141, C/T 124, T/T
+  36 of 301 people (derived, db-ensembl-116 q1404 to q1412). C/C stays the reference, as in 3.0.0. The row read
+  C/T for a few hours on 2026-12-14 (77e3724), on the lead's word naming gnomAD's East Asians; the lead corrected
+  its own word the same day (649957836) as against both its rule and D31.13. No state, tier, effect or study cell
+  moves. In Europeans: gnomAD v4's non-Finnish Europeans, 353,279 people called
   (genomes and exomes together): C/T 166,479, C/C 130,528, T/T 56,272 (derived from the allele and homozygote
   counts, db-gnomad-4 q37 and q38); 1000 Genomes phase 3 Europeans, 503 people: C/T 237, C/C 183, T/T 83
   (db-ensembl-116 q1284 to q1286); both name C/T.
@@ -92,33 +92,32 @@ variants:
     direction: protective
     genotypes:
       - genotype: C/C
-        state: risk
-        conclusion: >-
-          You carry two copies of the more common version of this DNA region (about 39 in 100 people of East
-          Asian ancestry and 37 in 100 of European ancestry do). In a Chinese study, people who reached 90 or
-          100 carried the other version a little more often than younger people, so two copies of this one sit
-          slightly on the other side. A very large European study of parents' lifespans leaned the same way,
-          weakly, while large European studies of the very old found no difference. The evidence is likely but
-          mixed: a tendency, not a verdict.
-      - genotype: C/T
         state: neutral
         conclusion: >-
-          You carry one copy of each version of this DNA region. It is the reference the other combinations
-          are compared with, chosen as the most common combination in the larger of two reference panels of
-          people of East Asian ancestry (gnomAD: about 47 in 100, against 39 in 100 with two copies of the
-          more common version). The smaller panel, 1000 Genomes, puts the two the other way round (43 and 46
-          in 100). In people of European ancestry this combination is the most common in both panels (about 47
-          in 100). Being the reference is a choice of comparison, not a finding of no effect. The region, on
+          You carry two copies of the more common version of this DNA region. It is the reference the other
+          combinations are compared with, chosen as the most common combination among Chinese people in the
+          1000 Genomes panel (about 47 in 100, against 41 in 100 with one copy of each version); the finding
+          comes from a Chinese study. The two are close: a larger and broader East Asian panel, gnomAD, puts
+          them the other way round (39 and 47 in 100), as do panels of European ancestry (about 37 and 47 in
+          100). Being the reference is a choice of comparison, not a finding of no effect. The region, on
           chromosome 3, lies at the end of the TMEM43 gene, beside XPC, a DNA-repair gene, and it is not yet
           settled which gene matters.
+      - genotype: C/T
+        state: protective
+        conclusion: >-
+          You carry one copy of a less common version of this DNA region (about 41 in 100 Chinese people in
+          the 1000 Genomes panel and 47 in 100 people of European ancestry do). In a Chinese study, people who
+          reached 90 or 100 carried this version a little more often than younger people. A very large
+          European study of parents' lifespans leaned the same way, weakly, while large European studies of
+          the very old found no difference. The evidence is likely but mixed: a tendency, not a verdict.
       - genotype: T/T
         state: protective
         conclusion: >-
-          You carry two copies of a less common version of this DNA region (about 14 in 100 people of East
-          Asian ancestry and 16 in 100 of European ancestry do). In a Chinese study, people who reached 90 or
-          100 carried this version a little more often than younger people. A very large European study of
-          parents' lifespans leaned the same way, weakly, while large European studies of the very old found
-          no difference. The evidence is likely but mixed: a tendency, not a verdict.
+          You carry two copies of a less common version of this DNA region (about 12 in 100 Chinese people in
+          the 1000 Genomes panel and 16 in 100 people of European ancestry do). In a Chinese study, people who
+          reached 90 or 100 carried this version a little more often than younger people. A very large
+          European study of parents' lifespans leaned the same way, weakly, while large European studies of
+          the very old found no difference. The evidence is likely but mixed: a tendency, not a verdict.
 studies:
   - rsid: rs1043943
     note: pmid-33657282

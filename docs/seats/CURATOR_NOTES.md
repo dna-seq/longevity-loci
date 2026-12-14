@@ -4,8 +4,12 @@ The curator seat's working state, rewritten to the present before a reset (`docs
 
 ## State (2026-12-14, 13Z; the times in the blocks below were written from a clock an hour or more ahead)
 
-**Issue 10 (https://github.com/dna-seq/longevity-loci/issues/10), points 1, 2 and 4: done and reported (the reply to
-649944801, 649957900), on main at 3c9f995. Two forks wait on the lead; nothing else is in hand.**
+**Issue 10 (https://github.com/dna-seq/longevity-loci/issues/10), points 1, 2 and 4: done, and closed by the lead
+(649957836). No state moves against 3.0.0; the export differs from 3.0.0's rows in 57 conclusions only. The module
+seat builds 3.0.1 on the row 18 commit. Nothing is in hand.** The lead's calls on the two forks: row 103 keeps T/T
+(gnomAD is not comparable at a site it flags itself); row 18 is back to C/C (the matching panel is 1000 Genomes'
+three Chinese groups, D31.13; the lead corrected its own word naming gnomAD's East Asians). The bullets below were
+written before those calls: where they say row 18 moved or a fork waits, this paragraph supersedes them.
 - The rule changed twice while the work ran; its last form is the issue's third comment: the commonest observed
   genotype in the panel matching the study's population, the larger of comparable panels. Nothing reverts to 2.1.0.
 - Point 1 (77e3724, 3c9f995): 41 band rows carry both panels' counts in `verdict_reason`'s last paragraph ("Reference
