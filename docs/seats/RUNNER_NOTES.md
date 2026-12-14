@@ -58,10 +58,13 @@ session can carry on from these notes, `docs/seats/RUNNER.md` (the priming), `ru
 
 ## Pending
 
-- **Decisions backfill** (the kit's D267, the secretary's post 648311314, 2026-12-08): `waits until` this session
-  runs kit v0.1.351 or later and the quota window is under 80 %. Then run `rules/DECISIONS_BACKFILL.md` over the
-  runner's own past sessions from the first (2026-11-10), one week a night, oldest first, each of the person's
-  decisions as an entry in `docs/DECISIONS.md`. From then on every decision the person makes to this seat goes there.
+- Nothing. **Decisions backfill: done 2026-12-14, 0 decisions recorded** (the kit's D267). Read: the two transcripts
+  of sessions that held this seat (2026-11-10 to 2026-11-30, and 2026-11-30 on), the person's own prompts and every
+  message from a person those sessions were shown; the desk holds no question of this seat's. The person's one prompt
+  (2026-11-10, "Retry or pm Lead on failure") was a request; every post of theirs shown here went to all seats or to
+  the lead, none to the runner. Not read: the messenger itself, only what the transcripts show of it. The mark is on
+  the machine (`decisions-backfill-mark` in this seat's state folder). From now on every decision the person makes
+  to this seat goes into `docs/DECISIONS.md`, in the commit that acts on it.
 
 ## To file
 
