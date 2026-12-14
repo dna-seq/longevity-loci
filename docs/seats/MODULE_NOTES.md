@@ -77,6 +77,11 @@ docs/seats/MODULE_NOTES.md module/`); the last section keeps only what is still 
     asks again). Only `verification.json` moved. Strict compile green: 513, 697, 6, 12, 3 sources;
     20 `vrs_id_unverifiable`, `module_not_closed`, one recorded finding (dataset_currency); nothing new on 0.11.
     Worktree and build output removed. Reported to the lead under 649846093.
+  - since the trial: point 4's eight scored rows (14, 20, 33, 54, 65, 80, 159, 162; eaee666 to f73aac4) move
+    `state` and `direction` on 16 genotype rows, the heterozygote now the reference (the curator, 649846854).
+    These change existing answers, which the registry's unenforced convention calls a major version; said to
+    the lead (the number is theirs, 2.2.0 standing unless they say otherwise). Points 7 and 10 still with the
+    curator. The next trial or the real export re-reads all of it.
   - which version the next one is (a text-only pass) is read from the plugin's `module-revise` and said to the
     lead, not assumed.
 

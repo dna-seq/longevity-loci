@@ -2,7 +2,7 @@
 
 The curator seat's working state, rewritten to the present before a reset (`docs/seats/CURATOR.md`).
 
-## State (2026-12-14, 05:40Z, before a reset)
+## State (2026-12-14, 05:20Z, before a reset)
 
 **In hand: issue 9** (https://github.com/dna-seq/longevity-loci/issues/9), the reviewers' ten points on Longevity Map
 2.1.0's text. The next version is 2.2.0 (the lead's call); the module seat builds it from the rows once the lead has
