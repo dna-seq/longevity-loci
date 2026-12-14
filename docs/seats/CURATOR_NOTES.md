@@ -26,15 +26,25 @@ read point 4's flips adversarially. Done and pushed, each reported to the lead:
   whose reference sentence is off the largest. 151 of 171 were in order before the edits; rows 77 and 92 (rare
   alleles, no figure) and the neutral genotypes with no reference sentence (3, 8, 51, 52, 59, 87) are in order.
 
-Left, each a batch with the advisor asked before the first edit:
-- **7**: the per-genotype `phenotype` is lab language: 168 distinct texts over 513 genotype rows, to be reworded
-  result first, in reader words. just-dna-lite's docs/REPORT_VOICE.md was read first-hand on 2026-12-14 (fetch it
-  again with `gh api -H 'Accept: application/vnd.github.raw' repos/dna-seq/just-dna-lite/contents/docs/REPORT_VOICE.md`):
-  a label is "a sentence fragment a person would say", up to about six words, no codes, rsIDs or gene jargon, a
-  plain anchor before any notation. In a row the cell is the variant's `phenotype:` (one per variant, exported onto
-  each genotype row). Decide with the advisor whether one label per variant can be result-first when the three
-  genotypes differ, or whether the format needs it per genotype (then it is the lead's, an export change).
-- **10**: ε2/ε4 "about 7 months" or "7 to 8": from row 96's derivation.
+Left:
+- **7 waits on the lead** (asked 2026-12-14, 649847844, in #longevity-loci > curation; no `phenotype:` cell edited).
+  It is a format question first. just-dna-lite's report (longevity_report.html.j2 at ca44850, 2026-12-14) now shows
+  a Phenotype column from `category`, else the module's name, and a Finding column from `variants.phenotype`, read
+  per genotype row. Our row holds one `phenotype` per variant, exported onto all its genotype rows (168 texts, 513
+  rows; 111 of 171 variants have genotypes of differing state), so one label cannot be result-first. And two guides
+  disagree on the headline: just-dna-lite's docs/REPORT_VOICE.md (a fragment a person would say, about six words, no
+  statistic) against just-dna-curation's docs/FORMATS.md, "The report every module shares" (Anton, 2026-12-14:
+  copies of the effect allele and the study's value, "Higher odds: 1 T (OR 1.08/copy)", never "slightly"). Options
+  put: A one plain trait phrase per variant (no code, not a result); B a `phenotype` per genotype in the row format
+  (the lead's model, export and FORMATS.md; I write 513 labels), in REPORT_VOICE's voice (B1, my default) or the
+  shared standard's (B2); C the export derives the headline (18 variants have no effect measure; the 19 marker rows
+  are unscored). Which guide wins is a conflict of two live rules (CLAUDE.md §1): the person's if the lead does not
+  hold it. Beside it: the 6 lifespan APOE pairs export an empty `phenotype`, so their card is headed by the pair
+  code; just-dna-lite's `called_conclusions` sorts on that emptiness, so a label there is agreed with its lead first.
+  Meanwhile: a scratch draft of the plain trait phrases (about 40), which A and B both need.
+- **10 is settled with no edit**: "about 7 months" stays. The row's derivation gives ε2/ε4 −0.56 years against
+  ε3/ε3 (verdict_reason: +0.46 years a copy for ε2, −1.01 for ε4, solved jointly), which is 6.7 months; "7 to 8"
+  would say more than it holds. Told to the lead.
 - Seen on the way, not asked: 46 rows carry `replication_failed`; whether each reference genotype's conclusion says
   so, as 71's now does, is unchecked. `studies.csv` notes say "scoring beside" and "an unscored look-up" (professional
   layer; told to the lead with point 3, no answer asked).
