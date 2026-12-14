@@ -5,7 +5,30 @@ The module seat's whole working state, rewritten 2026-11-16 for the move to anot
 priming `docs/seats/MODULE.md`, `CLAUDE.md` and the base. The history of every build is in git (`git log --
 docs/seats/MODULE_NOTES.md module/`); the last section keeps only what is still worth reading.
 
-## Now (2026-12-14, later): 3.0.0 is built and rehearsed; it waits on the person for production
+## Now (2026-12-14, afternoon): 3.0.1 is built and rehearsed; 3.0.0 is superseded
+
+- **`test-longevity-loci/longevitymap@3.0.1` is on the test instance only**, published 2026-12-14T13:10:59Z,
+  content_signature 23ac8e92 equal locally and there (read back by GET). `module/` holds it, from rows at
+  27694da, exported in a worktree (`.worktrees/build-301`), plugin server v0.48.33, just-dna 0.11, registry
+  0.38.3. The polygon keeps 2.1.0, 2.1.1 and 3.0.0 beside it (the lead, 649852406).
+- **Why**: the independent review of 3.0.0 (just-dna-curation/model-reviewer, on the person's ask; issue 10,
+  https://github.com/dna-seq/longevity-loci/issues/10). The lead's calls (649957836): rows 103 and 18 keep their
+  3.0.0 reference, so no state moves and the number is 3.0.1.
+- **Against 3.0.0 (db39484d)**, column by column: `variants.csv` `conclusion` on 57 rows at 31 variants;
+  `effect_size` and `effect_measure` emptied on 93 rows at 31 tier D variants (all 114 tier D rows at 38
+  variants now carry none; the export's new summary line counts 31); no `state` or `direction`. `studies.csv`
+  one line refilled (rs9536314, PMID 29890178: eight cells filled, three reworded) and its `quote_sources.csv`
+  line. Haplotypes and diplotypes equal. The spec: version and header comment only.
+- **Enrich**: 253 resolved, none unresolved, `ref_checked` 253, no mismatch, no VRS minted, live 0;
+  `resolution.csv` and `licensing.csv` byte for byte, only `verification.json` moved. Strict compile: 20
+  `vrs_id_unverifiable`, `module_not_closed`, one recorded finding (dataset_currency); nothing new. Build
+  output on the data volume, `ll-builds/longevitymap-3.0.1` (3.0.0's beside it).
+- **`record_override`** replaced the `module` record in `provenance.json` (version 3.0.1 and why).
+- **Next**: the lead carries it to just-dna-lite's pull request 43; merge and publish are the person's. The
+  inferred-genotype question (`human decisions`, 649935353) and point 7's B would each be a later version.
+  Unchecked as always: how the app shows the ε pairs and the 19 studies at rs429358/rs7412.
+
+## Before it (2026-12-14, later): 3.0.0 built and rehearsed
 
 - **3.0.0 is on hold; 3.0.1 is owed (the lead, 649936964, taken 649937148)**: the independent reviewer
   (just-dna-curation/model-reviewer, on the person's ask 649934832) refuted one of the eight moved references:
@@ -386,6 +409,7 @@ eleven's was 101's proxy allele).
 | 18 again, on just-dna 0.9.0 | d913fd1 | 513 | 697 | 997b3356 |
 | 2.1.0, on just-dna 0.10.0 (effect_direction, unknown) | aca8de6 | 513 | 697 | f39fa349 |
 | 3.0.0, on just-dna 0.11 (issue 9: eight references moved, reader texts) | 19fb691 | 513 | 697 | db39484d |
+| 3.0.1 (issue 10: texts, tier D rows without an effect number, one study line) | 27694da | 513 | 697 | 23ac8e92 |
 
 The APOE probe `test_apoe_probe@0.0.1` was published and deleted (desk #307 settled). The legacy v1.2.0 on
 production (528 rsIDs, 671 studies, compiled on 0.7.0) is R-LEGACY-1's research-view layer, not built into 2.0.0.
