@@ -5,24 +5,27 @@ The module seat's whole working state, rewritten 2026-11-16 for the move to anot
 priming `docs/seats/MODULE.md`, `CLAUDE.md` and the base. The history of every build is in git (`git log --
 docs/seats/MODULE_NOTES.md module/`); the last section keeps only what is still worth reading.
 
-## Open now (2026-12-14): issue 9, our spec behind the published 2.1.0
+## Now (2026-12-14): `module/` is the published 2.1.0; the next version is open
 
-- **Longevity Map 2.1.0 is public since 2026-12-13** (HuggingFace, on the person's word to just-dna-lite's lead,
-  their desk #174), with `diplotypes.csv` edited in just-dna-lite's copy (its commit 334ae12, content signature
-  344eb274): no "separate APOE module" in the pair conclusions, the ε1/ε3 phase sentence on ε2/ε4. The lead's
-  order (649842101, https://github.com/dna-seq/longevity-loci/issues/9): the curator edits `rows/96-APOE.yaml`
-  first; this seat then exports, compares `module/diplotypes.csv` with theirs byte for byte, compiles, and tells
-  the lead the commit and the signature. **No rehearsal, no publish, no `published.json` change.**
-- **Checked before the curator's commit (2026-12-14)**: just-dna-lite's `data/modules/longevitymap_v2/` at 334ae12
-  equals `module/` at ddf5e55 in every file but `diplotypes.csv` (they carry no `published.json`). Our `module/`
-  with their file swapped in: `module_signature` and a strict compile (plugin server v0.48.29, just-dna 0.10.0)
-  both read 344eb274; 513 variant rows, 697 studies, 6 haplotypes, 12 diplotypes; warnings as usual plus
-  `verification_stale`, since their `verification.json` is ours, attested over the old bytes. So the published
-  artifact's attestation describes the 2.0-era bytes: say it to the lead, and re-enrich ours to attest after the
-  export (verification.json is outside the signature). The exact text differences went to the curator (649842518).
-- **The tree holds the liaison's uncommitted move to just-dna 0.11** (`pyproject.toml`, `uv.lock`: plugin v0.48.33
-  named). Before the export, read which trio `.venv` holds and whether the plugin's server moved; name both in the
-  report. A signature other than 344eb274 after a byte-equal `diplotypes.csv` is then the toolchain's.
+- **`module/` equals what is public** (issue 9, points 1 and 2, https://github.com/dna-seq/longevity-loci/issues/9).
+  Longevity Map 2.1.0 went public 2026-12-13 (HuggingFace, the person's word to just-dna-lite's lead, their desk
+  #174) with `diplotypes.csv` edited in just-dna-lite's copy (its commit 334ae12). The curator put the same text
+  into row 96 (332aee5); the export's `diplotypes.csv` is byte-equal to theirs, every other file of their module
+  directory equals ours (they carry no `published.json`), `module_signature` and a strict compile read 344eb274.
+  513 variant rows, 697 studies, 6 haplotypes, 12 diplotypes; warnings: 20 `vrs_id_unverifiable`,
+  `module_not_closed`, `verification_stale`. **Not re-enriched on purpose**: `verification.json` is as published
+  (attested over the pre-edit bytes), and an enrich on 0.11 rewrites `resolution.csv` and `licensing.csv`, which
+  would leave what is public. No rehearsal, no publish, `published.json` untouched.
+- **The export ran from a clean worktree** (`.worktrees/issue9-export`, removed): the first export in the shared
+  tree picked up the curator's uncommitted edit of row 49 (point 9), made between this seat's `git status` and
+  the export, and moved `studies.csv`. Restored, then exported at 332aee5. For every real export from now on:
+  a worktree at the trunk head, not the shared tree.
+- **Toolchain as of today**: the clone is on just-dna 0.11 (5e2c085, plugin pin v0.48.33); `loci export` ran on
+  0.11. This session's plugin server is still v0.48.29 on 0.10.0 (compile and signature above ran there, offline);
+  registry tools answer 409 from it, since both instances serve format 0.11. Only a new client process starts
+  the pinned server. The polygon minted `longevitymap@2.1.1` from our 2.1.0 by its own sweep (signature
+  f39fa349): our next version there is numbered after it. The next enrich is the first on 0.11 and rewrites
+  `resolution.csv` and `licensing.csv` (the liaison, 649843694): name that in its report, not as a row change.
 - **After it, for the next version** (issue 9, points 3 and 8, this seat's). Drafts, not in `module/` until the
   2.1.0 comparison is committed; each a hand edit of `module_spec.yaml`, so logged with `record_override`, and
   checked with `describe_spec_file` and a strict validation when applied:
