@@ -134,7 +134,7 @@ queue stay by hand. The steps below are what the commands do, kept for reading t
   ✅ fixed, ↩️ withdrawn) with a link, and closed there with its outcome. None of the scout's is open.
 - A time estimate is the agent's own, never a human developer's (the person, 2026-12-05).
 - Daily line in `#longevity-loci>daily` at the first turn of a new day when scout work landed since the last one
-  (last posted 2026-12-14).
+  (last posted 2026-12-15).
 
 ## Throttle (2026-11-19)
 
