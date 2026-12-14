@@ -5,7 +5,10 @@
 # once for lifespan and once for Alzheimer's disease. ε1 (C at rs429358 with T at rs7412), very rare, is not defined.
 # The seed's proxies rs2075650, rs4420638 and rs769449 tag ε4 in part (CEU r² 0.55, 0.72, 0.80; rs2075650 0.81 in
 # CHB, 0.83 in CHS, 0.68 in the pooled East Asian panel); rs405509 and rs449647 tag neither SNP (r² 0.05 to 0.12) and are Rosoff 2023's further mvAge leads in the
-# locus. None is scored. The separate APOE module is `apoe_epsilon` (the registry's prod catalog, 2026-11-15).
+# locus. None is scored. The separate APOE module is `antonkulaga/apoe_epsilon` (the registry's prod catalog: 1.1.1 on
+# 2026-11-16, 1.1.3 on 2026-12-14). Since the published 2.1.0 the pair conclusions no longer send the reader to it,
+# and ε2/ε4 says that unphased letters also fit ε1/ε3 (just-dna-lite 334ae12, its reviewers' points 1 and 2; this
+# repository's issue 9). The `also_in:apoe_epsilon` flag stays (D33).
 locus_id: 96
 locus_name: APOE
 verdict: kept
@@ -152,7 +155,7 @@ diplotypes:
       odds and about 11 months, figures built from single copies, not measured in people with this pair, whose direct
       data are thin and uncertain. A study of long-lived people found higher odds of extreme old age for people with
       ε2/ε2 or ε2/ε3, counted together, than with ε3/ε3. ε2/ε2 also has downsides, below. For Alzheimer's disease, see the second result
-      for this pair and the separate APOE module. A tendency, not destiny.
+      for this pair. A tendency, not destiny.
     negatives: >-
       Two ε2 copies raise blood triglycerides (about 0.4 standard deviations in UK Biobank), and ε2 has been linked to
       a rare blood-fat disorder (type III hyperlipidaemia), age-related macular degeneration and bleeding strokes; in
@@ -165,8 +168,7 @@ diplotypes:
     conclusion: >-
       Alzheimer's disease: in studies of people of European ancestry, two ε2 copies came with about 0.4 times the
       odds of Alzheimer's disease of the common ε3/ε3. These are odds compared between patient and control groups,
-      not a lifetime risk. The protection was weaker in Black and Hispanic samples and absent in East Asian ones. The
-      separate APOE module covers this in more detail.
+      not a lifetime risk. The protection was weaker in Black and Hispanic samples and absent in East Asian ones.
   - gene: APOE
     pair: [ε2, ε3]
     state: protective
@@ -177,7 +179,7 @@ diplotypes:
       months more lifespan in UK and European family data. A study of long-lived people found higher odds of extreme
       old age for ε2/ε3 and ε2/ε2, counted together, than for ε3/ε3. In UK Biobank it also came
       with lower LDL cholesterol and slightly less heart disease. For Alzheimer's disease, see the second result for
-      this pair and the separate APOE module. A tendency, not destiny.
+      this pair. A tendency, not destiny.
     negatives: >-
       ε2 has been linked to age-related macular degeneration, kidney disease and bleeding strokes from amyloid in
       brain vessels.
@@ -189,8 +191,7 @@ diplotypes:
     conclusion: >-
       Alzheimer's disease: in studies of people of European ancestry, ε2/ε3 came with about half the odds of
       Alzheimer's disease of ε3/ε3 (0.53). These are odds compared between patient and control groups, not a lifetime
-      risk. The protection was weaker in Black and Hispanic samples and absent in East Asian ones. The separate APOE
-      module covers this in more detail.
+      risk. The protection was weaker in Black and Hispanic samples and absent in East Asian ones.
   - gene: APOE
     pair: [ε2, ε4]
     state: risk
@@ -199,7 +200,9 @@ diplotypes:
       opposite directions: ε4 is linked to a shorter life and ε2 to a longer one. Added together from single-copy
       effects (an estimate; no study read here printed this pair), ε4's larger effect wins: about 7 months shorter on
       average than ε3/ε3, and about 28 % lower odds of reaching the top 10 % of ages. ε4's effect grows with age. For
-      Alzheimer's disease, see the second result for this pair and the separate APOE module. A tendency, not destiny.
+      Alzheimer's disease, see the second result for this pair. A tendency, not destiny. Most genome files do not
+      say which copy each letter sits on, and read that way the same letters also fit ε1/ε3, a very rare pair this
+      module does not cover; a test that reads both positions on one copy tells them apart.
   - gene: APOE
     pair: [ε2, ε4]
     state: risk
@@ -208,14 +211,14 @@ diplotypes:
     conclusion: >-
       Alzheimer's disease: in studies of people of European ancestry, ε2/ε4 came with about twice the odds of
       Alzheimer's disease of ε3/ε3 (2.2), less than ε3/ε4; lower in Black samples (1.6), and not clearly raised in
-      Hispanic ones. These are odds compared between patient and control groups, not a lifetime risk. The separate APOE module covers this in more detail.
+      Hispanic ones. These are odds compared between patient and control groups, not a lifetime risk.
   - gene: APOE
     pair: [ε3, ε3]
     state: neutral
     conclusion: >-
       You carry two copies of APOE ε3, the most common version (about 6 in 10 people of European ancestry). It is the
       reference the other pairs are compared with, for lifespan as for the rest. For Alzheimer's
-      disease, see the second result for this pair and the separate APOE module.
+      disease, see the second result for this pair.
   - gene: APOE
     pair: [ε3, ε3]
     state: neutral
@@ -223,8 +226,7 @@ diplotypes:
     phenotype: Alzheimer's disease
     conclusion: >-
       Alzheimer's disease: ε3/ε3 is the reference pair the others are compared with. Being the reference for
-      APOE does not mean free of Alzheimer's disease: many other genes and factors play a part. The separate APOE
-      module covers this in more detail.
+      APOE does not mean free of Alzheimer's disease: many other genes and factors play a part.
   - gene: APOE
     pair: [ε3, ε4]
     state: risk
@@ -234,7 +236,7 @@ diplotypes:
       estimates worked out from a large European study, about 39 % lower odds of reaching the top 10 % of ages and 47 %
       lower of the top 1 %, and about one year less lifespan per copy in UK and European family data. Its effect is small in midlife and grows after 70.
       ε4 is also linked to Alzheimer's disease and to heart and blood-vessel disease. For Alzheimer's disease, see the
-      second result for this pair and the separate APOE module. A tendency, not destiny.
+      second result for this pair. A tendency, not destiny.
   - gene: APOE
     pair: [ε3, ε4]
     state: risk
@@ -243,8 +245,7 @@ diplotypes:
     conclusion: >-
       Alzheimer's disease: in studies of people of European ancestry, ε3/ε4 came with about 3.5 times the odds of
       Alzheimer's disease of ε3/ε3; higher in East Asian samples (4.5), lower in Black and Hispanic ones. These are
-      odds compared between patient and control groups, not a lifetime risk. The separate APOE module covers this in
-      more detail.
+      odds compared between patient and control groups, not a lifetime risk.
   - gene: APOE
     pair: [ε4, ε4]
     state: risk
@@ -253,7 +254,7 @@ diplotypes:
       shorter life, about one year per copy in UK and European family data, so roughly two years for this pair on
       average (an estimate added from single copies), with much lower odds of reaching very old age. The effect is
       small in midlife and grows after 70. ε4 is also linked to Alzheimer's disease and to heart and blood-vessel
-      disease. For Alzheimer's disease, see the second result for this pair and the separate APOE module. A tendency,
+      disease. For Alzheimer's disease, see the second result for this pair. A tendency,
       not destiny.
   - gene: APOE
     pair: [ε4, ε4]
@@ -263,8 +264,7 @@ diplotypes:
     conclusion: >-
       Alzheimer's disease: in studies of people of European ancestry, ε4/ε4 came with about 13 times the odds of
       Alzheimer's disease of ε3/ε3; lower in Black and Hispanic samples. This is the largest odds of any common pair.
-      These are odds compared between patient and control groups, not a lifetime risk. The separate APOE module
-      covers this in more detail, and a genetic counsellor or doctor can help with what it means for you.
+      These are odds compared between patient and control groups, not a lifetime risk. A genetic counsellor or doctor can help with what it means for you.
 studies:
   - rsid: rs429358
     note: pmid-31413261
