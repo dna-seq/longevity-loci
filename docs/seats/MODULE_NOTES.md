@@ -47,6 +47,12 @@ docs/seats/MODULE_NOTES.md module/`); the last section keeps only what is still 
   - reported to the lead (649844751); the next export into `module/` opens the next version and takes its
     number from the lead first (after the polygon's 2.1.1). Before its enrich or any registry call: a new
     client process, so the server is the pinned v0.48.33 on 0.11.
+  - **before the first enrich on 0.11** (the liaison, 649845239): run `provision_caches` for the new
+    `dbsnp_history` lane; whether this machine's cache holds it is unknown, and the enricher only logs its
+    absence. The registry tools answer again once the session's server is v0.48.33 (registry 0.38.3, format
+    0.11.0 on both instances).
+  - rows for the next version landing since 8a1eba4: 49 (point 9, 8a84291), 71 (point 5, c0584b8); `module/`
+    stays at rows 332aee5 until the lead names the number and closes the batch.
   - which version the next one is (a text-only pass) is read from the plugin's `module-revise` and said to the
     lead, not assumed.
 
