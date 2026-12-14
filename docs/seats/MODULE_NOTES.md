@@ -32,7 +32,12 @@ docs/seats/MODULE_NOTES.md module/`); the last section keeps only what is still 
 - **Trial at c8cbfbb (2026-12-14)**: the curator's sweep notes on rows 38, 96, 130, 135, 159 (two new corpus
   notes, "no cell moves") leave the export byte for byte equal to `module/`, summary included. No build owed;
   3.0.0 still says what the rows say. Worktree removed.
-- **Open**: point 8 is not met until just-dna-lite's lead says where the app shows the description (asked by
+- **Points 6 and 8, just-dna-lite's lead (649872929 to 649877812)**: 6 is closed by their 97344a7 (the report
+  words a slug). 8: the report shows their `modules.yaml` description under the title, never
+  `module_spec.yaml`'s; our lead sent the four-tier legend word for word from 3.0.0's spec (649874788), and it
+  goes into their `modules.yaml` with the merge of pull request 43, the person's call. So the spec's description
+  is not what a reader sees: a later edit of it must be sent to them too, or the two drift.
+- **Open (older, superseded above where they differ)**: point 8 is not met until just-dna-lite's lead says where the app shows the description (asked by
   our lead, 649846789); point 6 theirs too; point 7's B (a result per genotype) waits on the person's pick of
   the voice (`human decisions`, 649848084) and would be a next version. Unchecked as always: how the app shows
   the ε pairs and the 19 studies at rs429358/rs7412.
