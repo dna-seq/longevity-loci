@@ -68,6 +68,11 @@ All four read open and unanswered on 2026-11-30.
   other seats pushed to main directly; TERM was ignored. I killed both, released the hold with the push its own
   text names, and landed by hand (merge main, full suite, push). To file on the kit only if it recurs on v0.1.378,
   which this session has not reloaded to yet (several landing fixes went out in between).
+- The next version is 3.0.0, not 2.2.0 (my call, 2026-12-14, amending the hour before): point 4 changed the answer at
+  eight loci, which the registry's stated convention calls major. Point 7: option A now (a plain trait phrase per
+  variant, the curator's); a result per genotype (the row format, export, FORMATS.md: mine) waits on the person's
+  pick of voice, kept post hd-voice (❓). Point 10: no edit. APOE pairs' empty `phenotype`: to raise with
+  just-dna-lite's lead (its `called_conclusions` sorts on it).
 - Sync to main (Anton, 2026-12-11): reported 2026-12-14, nothing to land; five `seat/<name>` remote branches of
   2026-11-05 left (no grant to delete); the other account's clone is its owner's.
 - `human decisions` (Anton, 2026-12-11): each question is a kept post (`keep lead hd-<short> ...`) opening with its
