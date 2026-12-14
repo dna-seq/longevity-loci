@@ -65,21 +65,21 @@ variants:
           do). It is the reference the other combinations are compared with. The position changes one building block
           of LONP1, a protease that keeps the cell's power stations, the mitochondria, in order. The number of
           mitochondrial DNA copies in blood is a marker whose reading only means something against your calendar age,
-          which this report does not have, so this result carries no score.
+          which this report does not have, so this result is not read here as good or bad.
       - genotype: C/T
         state: neutral
         conclusion: >-
           You carry one copy of the T version of this DNA position (about 17 in 100 people of European ancestry do).
           Large studies link it with slightly more copies of mitochondrial DNA in blood cells, a little over a tenth of
           the usual spread between people. That is a tendency in a marker whose reading only means something against
-          your calendar age, which this report does not have, so it carries no score.
+          your calendar age, which this report does not have, so it is not read here as good or bad.
       - genotype: T/T
         state: neutral
         conclusion: >-
           You carry two copies of the T version of this DNA position (about 1 in 100 people of European ancestry do).
           Each copy is linked in large studies with slightly more copies of mitochondrial DNA in blood cells. That is a
           tendency in a marker whose reading only means something against your calendar age, which this report does
-          not have, so it carries no score.
+          not have, so it is not read here as good or bad.
 studies:
   - rsid: rs11085147
     note: pmid-37587338

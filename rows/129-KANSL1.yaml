@@ -71,7 +71,7 @@ variants:
           It marks a long stretch of chromosome 17 that sits in the reverse orientation. Large studies link each copy
           of A with a brain that looks about half a year older on MRI scans than expected for its age. That is a
           tendency in a marker whose reading only means something against your calendar age, which this report does
-          not have, so it carries no score.
+          not have, so it is not read here as good or bad.
       - genotype: A/G
         state: neutral
         conclusion: >-
@@ -79,7 +79,7 @@ variants:
           It marks a long stretch of chromosome 17, around the MAPT gene, that sits in the reverse orientation. Large
           studies link it with a brain that looks about half a year older on MRI scans than expected for its age. That
           is a tendency in a marker whose reading only means something against your calendar age, which this report
-          does not have, so it carries no score.
+          does not have, so it is not read here as good or bad.
       - genotype: G/G
         state: neutral
         conclusion: >-
@@ -87,7 +87,7 @@ variants:
           do). It is the reference the other combinations are compared with. The position lies inside MAPT, the gene
           for the tau protein, in a region of chromosome 17 that comes in two orientations. Brain age, estimated from
           MRI scans, is a marker whose reading only means something against your calendar age, which this report does
-          not have, so this result carries no score.
+          not have, so this result is not read here as good or bad.
 studies:
   - rsid: rs4327091
     note: pmid-41044200
