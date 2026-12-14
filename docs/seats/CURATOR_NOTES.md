@@ -2,7 +2,7 @@
 
 The curator seat's working state, rewritten to the present before a reset (`docs/seats/CURATOR.md`).
 
-## State (2026-12-14, 16Z)
+## State (2026-12-14, 13Z; the times in the blocks below were written from a clock an hour or more ahead)
 
 **Issue 10 (https://github.com/dna-seq/longevity-loci/issues/10), points 1, 2 and 4: done and reported (the reply to
 649944801, 649957900), on main at 3c9f995. Two forks wait on the lead; nothing else is in hand.**
