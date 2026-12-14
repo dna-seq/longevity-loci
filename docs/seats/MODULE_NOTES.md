@@ -100,11 +100,20 @@ docs/seats/MODULE_NOTES.md module/`); the last section keeps only what is still 
 
 ## Pending, this seat's own
 
-- **The decisions backfill (kit D267, the secretary 648311314, for the person)**: `unattended`, night work, after
-  this session runs kit v0.1.351 or later (it runs v0.1.353 since 2026-12-09) and while the quota has room (the
-  weekly window was at 95 % then; `wait-quota module --window 7d` is pulled and wakes this seat with the note). Run the kit's `rules/DECISIONS_BACKFILL.md` over this seat's own past sessions
-  from the first, one week a night, oldest first; each decision of the person's goes into `docs/DECISIONS.md`, one
-  entry each, their words quoted. From now on a decision the person makes with this seat is recorded there too.
+- **The decisions backfill (kit D267, the secretary 648311314, for the person)**: `unattended`, night work, **to
+  start now** (2026-12-14: the session runs kit v0.1.353, the quota wait was answered, Fable weekly 6 %). Not
+  started: no mark exists. The procedure is the kit's `rules/DECISIONS_BACKFILL.md` (63 lines, read it whole): one
+  week a night from this seat's first session (2026-11-04), oldest first since transcripts expire; one Opus
+  subagent reads the week (the person's own prompts in this seat's sessions, his messages and forwards to the
+  seat, this seat's answered desk questions: old desk 251 on the registry token is one); this seat reads each
+  finding against its source, then one `## Dn` entry each in `docs/DECISIONS.md` (36 entries, the last D43), the
+  mark moved after. From now on a decision the person makes with this seat is recorded there too.
+- **The seat was down 2026-12-10 to 2026-12-14** (the quota watcher said the account had no login on this
+  machine; why is not known here). On return: the person's roll call answered (649801938), this seat's list for
+  his sync-to-main task posted in `#longevity-loci>sync to main` (one clone on main, nothing to land; the lead
+  posts the repository's `done:`), the daily line posted. Unread in bulk: about 330 inbox lines of other
+  repositories. just-dna 0.11.0 is on PyPI since 2026-12-10 (relayed to the liaison, 649015261): the liaison
+  moves the trio; a move changes the next build's toolchain, not a build owed now.
 
 ## Waits on whom
 
