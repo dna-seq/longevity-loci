@@ -10,6 +10,10 @@ seat builds 3.0.1 on the row 18 commit. Nothing is in hand.** The lead's calls o
 (gnomAD is not comparable at a site it flags itself); row 18 is back to C/C (the matching panel is 1000 Genomes'
 three Chinese groups, D31.13; the lead corrected its own word naming gnomAD's East Asians). The bullets below were
 written before those calls: where they say row 18 moved or a fork waits, this paragraph supersedes them.
+- After 3.0.1's second review (the lead's 649963624, not urgent, for the next build): row 103's reason records 1000
+  Genomes' own heterozygote deficit (108 against about 187 expected; a394836, export unchanged). The reviewer's two
+  "slightly longer" conclusions are row 103's C/T and C/C; both name the measured endpoint, no edit. Reported
+  (649964205).
 - The rule changed twice while the work ran; its last form is the issue's third comment: the commonest observed
   genotype in the panel matching the study's population, the larger of comparable panels. Nothing reverts to 2.1.0.
 - Point 1 (77e3724, 3c9f995): 41 band rows carry both panels' counts in `verdict_reason`'s last paragraph ("Reference
