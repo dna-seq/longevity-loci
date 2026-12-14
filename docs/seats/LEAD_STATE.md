@@ -21,7 +21,7 @@
 - 🔴 Version 3.0.0 is built, rehearsed on the test registry and waits in just-dna-lite's [pull request #43](https://github.com/dna-seq/just-dna-lite/pull/43) for the person's merge and publish. It answers the reviewers' points ([issue 9](https://github.com/dna-seq/longevity-loci/issues/9)); eight loci change their answer, the commonest genotype becoming the reference. The rendered report was not looked at again on this build.
 - ❓ The voice of a variant's one-line result, where two guides disagree (the person, desk [#195](https://github.com/longevity-genie/desk/issues/195); meanwhile a plain trait phrase).
 - ❓ A trust register for this repository, yes or no (the person, desk [#194](https://github.com/longevity-genie/desk/issues/194); default: none).
-- 🟢 The registries and this repository are on format 0.10.0 (the liaison, 2026-12-07).
+- 🟢 This repository is on just-dna 0.11.0 with plugin v0.48.33 (2026-12-14); both registry instances serve format 0.11.0 since 2026-12-13 (the liaison, 7860fe6).
 - 🟢 The scout's literature sweep is a kept command (`loci sweep`, 2026-12-01) in place of scripts rewritten at every run; it repeats the 2026-11-30 sweep's record exactly. The next sweep, about 2026-12-14, is the scout's.
 - 🟢 The export states `unknown` where it left a variant's `stat_significance` empty, so the registry's upgrade job has nothing to fill and a patch it mints keeps our signature ([0c43dfe](https://github.com/dna-seq/longevity-loci/commit/0c43dfe)).
 - ⏳ Row 46 (LPA, A): a paywalled paper may carry a failed replication; needs a person to fetch it (default: unknown, A held).
