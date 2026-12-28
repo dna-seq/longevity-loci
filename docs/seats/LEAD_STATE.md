@@ -23,4 +23,4 @@
 **5. What is next**
 - Reading again whether each locus in tiers A and B was confirmed by an independent study.
 - Two new checks: that the numbers in a text match the fields of its row, and that our values match the GWAS Catalog.
-- The literature sweep that was due around 28 December. The scout, module and runner seats are stopped at a usage limit, so it has not started.
+- The literature sweep that is due around now. All seats were stopped at a usage limit for up to two weeks, and they are running again since tonight.
