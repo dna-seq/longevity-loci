@@ -2,14 +2,32 @@
 
 The curator seat's working state, rewritten to the present before a reset (`docs/seats/CURATOR.md`).
 
-## State (2026-12-28, 00:40Z): RM12 in hand, stopped at the usage limit
+## State (2026-12-28, 05Z): RM12 done and reported; two items in hand
 
-The lead's ask 655614163 (RM12, not urgent). **Point 1, tier A: a first reading is reported** (my reply under
-655614163): all 15 tier A rows name a confirming study in `verdict_reason`; none edited. Thinnest: row 12 (one Deelen
-2019 look-up, P 0.013), then 81, 21, 25, 46 (nominal look-ups). Owed: re-read each confirming quote against the
-cache; rows 57, 79, 81, 96 were read from summary lines only; then tier B's 75 rows the same way. **Point 2, not
-started:** five effector genes GTEx v8 does not support (rs11591147 PCSK9, rs13132853 KLF3, rs142158911 LDLR,
-rs2736099 TERT, rs7705526 TERT): a question, no verdict; read each row's effector flag and its cites first.
+**RM12 (issue 10) is done** and reported to the lead and the module seat (my reply 655651580 under 655649736). No tier
+moved. Tier A: rows 46, 57, 81, 93 brought level with their quotes (0bbabb5). Tier B: three Zenin P cells to the
+printed value, rows 37, 65, 74 (b3dfa93). The five effector genes: GTEx v8's records quoted in `corpus/db-gtex-v8.md`,
+a sentence and cites in rows 3, 93, 115, 132, 153 (3aea4af). Not done, and said: whether each quoted sentence supports
+the row's wording; the full quote check (the runner's, on request).
+
+**In hand, in this order:**
+1. The lead's ask 655649736, word back promised by about 07Z: twelve study lines whose strong P differs from the GWAS
+   Catalog's for the same paper (`uv run loci check catalog` lists them). For each, confirm that our P is the one the
+   paper prints for the analysis the line describes. Never copy a value from the Catalog. Not started.
+2. The scout's queue entry pmid-43186078 (Li 2026, Aging Cell, a multivariate GWAS sharing four of five inputs with
+   Rosoff's mvAge; commit 5588943, message 655650539): read into the corpus; rows 4, 20, 27, 167 and 99 hold four of its
+   fifteen Table 1 leads. Not a replication. Not started.
+
+**Carried from this session:**
+- Scratch helpers are gone with the session; the patterns: a study line beside its quote (row's `note`#`quote` looked up
+  in `corpus/<note>.md`, `> [qN] text`), and a number-in-quote comparison that also accepts `× 10−N`, ln, exp, ×2, ×10.
+- A sheet that prints a one-sided P keeps it in `p_value` (D26.13); a derived one-sided P goes in `p_one_sided`.
+- GTEx's API: `gtexportal.org/api/v2/dataset/variant?snpId=RS&datasetId=gtex_v8` gives the variant id, then
+  `association/singleTissueEqtl?variantId=ID&datasetId=gtex_v8` through `loci fetch-supp db-gtex-v8 URL --name
+  eqtl-RS.json`. It returns significant pairs only: an absent gene is an absence of a signal, not a test.
+- Seven rows name a host gene in `gene` at E3 or E4 (105, 115, 129, 145, 163, 167, 169), by D39.13's precedent at 129;
+  not a defect, told to the lead at 115 only.
+- The kit pin moved to v0.8.25 (the liaison, 2026-12-28); this session still ran v0.1.378.
 Standing rules since 2026-12-21: posts readable on a phone; a source with no licence stated is used as open source.
 
 ## State (2026-12-14, 13Z; the times in the blocks below were written from a clock an hour or more ahead)
