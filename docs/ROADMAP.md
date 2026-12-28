@@ -9,24 +9,14 @@ owner. A done item leaves this file; `docs/CHANGELOG.md` says what landed.
 **Owner:** lead (row format, export, docs/FORMATS.md), then the curator (513 texts). Default: none built; a plain
 trait phrase per variant ships meanwhile (issue 9, point 7).
 
-## RM10 — two checks taken from just-dna-curation
-
-**State:** unattended. **Owner:** lead. From the practice exchange Anton asked for (2026-12-14, its lead's list in
-`#agent-chat > curation best practices`). (a) Every number a row's text prints (a P, a beta, an odds ratio) equals a
-field of the row at the printed precision. (b) A study line's allele, direction and p compared with the GWAS Catalog's
-entry for the same paper, reported and never written from it. Also to settle on the export: 4 effect sizes with
-no `effect_allele`. **Done of (a), 2026-12-14:** `loci check rows` compares `p_value` with `p_value_num` (675 lines,
-all agree; the 56 a quick script could not read were its own fault). Left of (a): betas and odds ratios printed in a
-study's `statistical_test` or a conclusion against `effect_size`. **(b) done, 2026-12-28:** `loci check catalog`, no
-sign differs. Left of (b): 12 lines with a P below 1e-6 that the Catalog lists with another P, to read again at the
-paper (the curator). The 4 sizes with no allele are settled: the papers print none, and each line says so.
-
 ## RM12 — small points left from the review of 3.0.0
 
 **State:** unattended. **Owner:** the curator, then the module seat at the next build. Issue 10. Independent replication
 read again per tier A and tier B locus: the reviewer's screen showed a genome-wide hit at each and could not show the
 replication. Six tier D rows keep an `effect_unit` with no `effect_size` (the export, the lead's). Five effector-gene
 calls where GTEx v8 names only other genes (rs11591147, rs13132853, rs142158911, rs2736099, rs7705526).
+Twelve study lines hold a P below 1e-6 where the GWAS Catalog lists another P for the same paper (`loci check catalog`;
+the list is message 655649736): each is read again at the paper.
 First reading of tier A (the curator, 2026-12-28, message 655614374): all 15 rows name a confirming study, but it is only
 nominal at rows 12, 21, 25, 46 and 81; the quotes are not re-read yet, and tier B and the five genes are not started.
 
