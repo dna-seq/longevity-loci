@@ -24,6 +24,11 @@ verdict_reason: >-
   (pmid-31484785#q6); its UK Biobank arm alone is P 0.0032, above that cut, so the pass was close to guaranteed by
   the filter: named, not counted. the fathers' line (UK Biobank arm 1.7e-7, AncestryDNA 6.8e-5) still counts, so
   nothing moves.
+  Expression (RM12, 2026-12-28): the effector is LDLR at E2, on locus-to-gene alone (0.96 on each of the four
+  lifespan-class sets, no cis colocalisation at H4 0.8 or more; db-opentargets-26.09 q9, q363, q364). GTEx v8 holds no
+  significant eQTL of LDLR at the lead; its two records are SLC44A2's (skeletal muscle) and SMARCA4's (oesophagus
+  mucosa) (db-gtex-v8 q8 to q9). The call never rested on expression, so this is no contradiction of it, and no
+  support either: E1 would need a colocalised LDLR QTL, which neither source shows.
 axes:
   tier: {value: A, cites: [pmid-31484785#q6, pmid-30642433#q3, pmid-31413261#q387, pmid-30642433#q13, pmid-31484785#q1, pmid-31484785#q5, pmid-31484785#q79, pmid-31484785#q80, pmid-31484785#q81, pmid-32678081#q3]}
   mechanism: {value: heart_vessels, cites: [pmid-29227965#q3, pmid-31484785#q4]}
@@ -36,7 +41,7 @@ axes:
 flags:
   - {token: "PROTECT:PRESENCE", cites: [pmid-30642433#q3, pmid-29227965#q3]}
   - {token: "causal:C3", cites: [db-opentargets-26.09#q7]}
-  - {token: "effector:E2", cites: [db-opentargets-26.09#q9, db-opentargets-26.09#q359, db-opentargets-26.09#q363, db-opentargets-26.09#q364]}
+  - {token: "effector:E2", cites: [db-opentargets-26.09#q9, db-opentargets-26.09#q359, db-opentargets-26.09#q363, db-opentargets-26.09#q364, db-gtex-v8#q8, db-gtex-v8#q9]}
   - {token: "ld_proxy_of:rs142158911", cites: [db-opentargets-26.09#q8]}  # rs6511720, r² 0.96
   - {token: "mediator:EFO_0004611", cites: [pmid-29227965#q3]}          # low density lipoprotein cholesterol measurement
 variants:

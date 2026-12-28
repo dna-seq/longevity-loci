@@ -51,6 +51,9 @@ verdict_reason: >-
   rows 8, 57 and 71; no LDL-test sentence on a descriptive row (D31.9). Age of action unknown:
   Timmers' age bands do not include the variant, and the requirements' MIDLIFE was inferred from coronary risk. The
   evidence is European.
+  Expression (RM12, 2026-12-28): GTEx v8 holds no significant eQTL of PCSK9 at the variant; its two records are
+  TMEM59's, in aorta and testis (db-gtex-v8 q1 to q2). The call does not rest on expression: E1 is §4.2's coding
+  clause, the amino-acid change in PCSK9 itself, so GTEx naming another gene does not bear on it.
 axes:
   tier: {value: C, cites: [pmid-30642433#q362, pmid-29227965#q108, pmid-29227965#q110, pmid-29227965#q111, pmid-30729179#q141, pmid-31413261#q244, pmid-31413261#q245, db-finngen-r11#q77, pmid-40021682#q104, pmid-40021682#q32, db-ensembl-116#q730, db-ensembl-116#q755, db-opentargets-26.09#q1129, pmid-37550455#q79, pmid-37550455#q80, pmid-31221259#q1, pmid-31221259#q2, pmid-31221259#q3, pmid-27908689#q2, pmid-30642433#q363, pmid-29227965#q112, pmid-31484785#q152, pmid-30642433#q364, pmid-40335923#q2, pmid-30473376#q1, pmid-34341098#q1, pmid-34341098#q2, pmid-34341098#q3, db-gwascatalog-2026.10.29#q535]}
   mechanism: {value: heart_vessels, cites: [pmid-40335923#q1, db-gwascatalog-2026.10.29#q536, db-gwascatalog-2026.10.29#q537, db-gwascatalog-2026.10.29#q538, pmid-34341098#q1]}
@@ -64,7 +67,7 @@ axes:
 flags:
   - {token: "PROTECT:PRESENCE", cites: [pmid-30642433#q362, db-ensembl-116#q728]}
   - {token: "causal:C4", cites: [db-opentargets-26.09#q1129]}
-  - {token: "effector:E1", cites: [db-ensembl-116#q729, pmid-40335923#q1, db-opentargets-26.09#q1127, db-opentargets-26.09#q1128]}
+  - {token: "effector:E1", cites: [db-ensembl-116#q729, pmid-40335923#q1, db-opentargets-26.09#q1127, db-opentargets-26.09#q1128, db-gtex-v8#q1, db-gtex-v8#q2]}
   - {token: "mediator:EFO_0004611", cites: [db-gwascatalog-2026.10.29#q538, pmid-34341098#q1]}  # low density lipoprotein cholesterol measurement
 variants:
   - rsid: rs11591147

@@ -32,6 +32,9 @@ verdict_reason: >-
   3e-13), and uterine leiomyomata (Open Targets PIP 1.00), named; no `tradeoff`, the row naming no longevity-favoured
   allele. Causal C1 (PIP 0.999 in Lu's IEAA set). Effector E2, TERT: locus-to-gene 0.73 on McCartney's IEAA set, the
   variant intronic in TERT. Descriptive. Age of action unknown. The evidence is European.
+  Expression (RM12, 2026-12-28): GTEx v8 holds no significant eQTL of TERT at the variant; its one record is TPPP's,
+  in tibial artery (db-gtex-v8 q10). The call is E2 on locus-to-gene alone and never rested on expression; an eQTL of
+  TERT absent from GTEx's adult tissues is an absence of a signal, not a test of the call.
 axes:
   tier: {value: B, cites: [pmid-29374233#q12, pmid-29374233#q1, pmid-29374233#q2, pmid-29374233#q3, pmid-29374233#q9, pmid-29374233#q10, pmid-29374233#q11, db-gwascatalog-2026.10.29#q698, db-gwascatalog-2026.10.29#q700, db-gwascatalog-2026.10.29#q701, db-gwascatalog-2026.10.29#q702, db-gwascatalog-2026.10.29#q660, db-gwascatalog-2026.10.29#q662, db-opentargets-26.09#q1330, db-opentargets-26.09#q1331, db-opentargets-26.09#q1332, db-opentargets-26.09#q1333, db-opentargets-26.09#q1334, db-opentargets-26.09#q1335, db-ensembl-116#q1043]}
   mechanism: {value: ageing_markers, cites: [pmid-29374233#q1, pmid-29374233#q2, db-gwascatalog-2026.10.29#q699]}
@@ -43,7 +46,7 @@ axes:
   context: {values: [], cites: []}
 flags:
   - {token: "causal:C1", cites: [db-opentargets-26.09#q1344, db-opentargets-26.09#q1345, db-opentargets-26.09#q1329, db-opentargets-26.09#q1330, db-opentargets-26.09#q1331]}
-  - {token: "effector:E2", cites: [db-opentargets-26.09#q1338, db-opentargets-26.09#q1339, db-opentargets-26.09#q1340, db-ensembl-116#q1053, db-ensembl-116#q1054]}
+  - {token: "effector:E2", cites: [db-opentargets-26.09#q1338, db-opentargets-26.09#q1339, db-opentargets-26.09#q1340, db-ensembl-116#q1053, db-ensembl-116#q1054, db-gtex-v8#q10]}
 variants:
   - rsid: rs2736099
     gene: TERT

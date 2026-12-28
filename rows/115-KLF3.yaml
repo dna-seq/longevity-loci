@@ -29,6 +29,11 @@ verdict_reason: >-
   body mass index (P 4e-13) and body fat percentage (P 1e-8), and it lowers grip strength (P 9e-9), named; no
   `tradeoff`, the row naming no longevity-favoured allele. Causal C2 (D39.12: Open Targets' white-matter set, PIP 0.36; Jawinski's SBayesRC set holds it alone at PIP 1.00, one fine-mapping method of three, named). Effector E3, KLF3: locus-to-gene 0.47, the only gene, the variant
   intronic in KLF3; Jawinski prioritises KLF3-AS1. Colocalisations were not read. Descriptive. Age of action unknown. The evidence is European.
+  Expression (RM12, 2026-12-28): GTEx v8 holds no significant eQTL of KLF3 at the variant; four of its five records
+  are KLF3-AS1's (whole blood, skeletal muscle, tibial artery, cerebellum; the alternative allele G with less of it)
+  and one TLR1's (db-gtex-v8 q3 to q7). That agrees with Jawinski's KLF3-AS1 and with E3: the row's `gene: KLF3` names
+  the host gene, not an effector call (as row 129's, D39.13), and no colocalisation was read, so KLF3-AS1 is a
+  candidate, not a call.
 axes:
   tier: {value: B, cites: [pmid-41044200#q1, pmid-41044200#q2, pmid-41044200#q3, pmid-41044200#q4, pmid-41044200#q5, pmid-41044200#q6, pmid-41044200#q9, pmid-41044200#q10, pmid-41044200#q11, pmid-41044200#q14, pmid-41044200#q15, pmid-41044200#q16, db-gwascatalog-2026.10.29#q775, db-gwascatalog-2026.10.29#q777, db-gwascatalog-2026.10.29#q778, db-gwascatalog-2026.10.29#q779, db-gwascatalog-2026.10.29#q780, db-gwascatalog-2026.10.29#q781, db-ensembl-116#q1107, db-ensembl-116#q1108]}
   mechanism: {value: ageing_markers, cites: [pmid-41044200#q1, pmid-41044200#q3, db-gwascatalog-2026.10.29#q776]}
@@ -40,7 +45,7 @@ axes:
   context: {values: [], cites: []}
 flags:
   - {token: "causal:C2", cites: [db-opentargets-26.09#q1454, db-opentargets-26.09#q1455, db-opentargets-26.09#q1456, pmid-41044200#q19, pmid-41044200#q20, pmid-41044200#q21]}
-  - {token: "effector:E3", cites: [db-opentargets-26.09#q1461, db-opentargets-26.09#q1462, db-opentargets-26.09#q1463, db-ensembl-116#q1109, db-ensembl-116#q1110, pmid-41044200#q6]}
+  - {token: "effector:E3", cites: [db-opentargets-26.09#q1461, db-opentargets-26.09#q1462, db-opentargets-26.09#q1463, db-ensembl-116#q1109, db-ensembl-116#q1110, pmid-41044200#q6, db-gtex-v8#q3, db-gtex-v8#q4, db-gtex-v8#q5, db-gtex-v8#q6, db-gtex-v8#q7]}
 variants:
   - rsid: rs13132853
     locus: {chrom: "4", start: 38678394, ref: A, cites: [db-ensembl-116#q1106]}  # rs13132853 is multi-allelic (A/G/T); the row means A and G
