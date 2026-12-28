@@ -50,6 +50,20 @@ trunk has not moved since 2738b88, 2026-12-15).
   from 3.0.1. The lead expects no change in any reading, conclusion or tier. The lead carries it to
   just-dna-lite; production is the person's. The 6 tier D `effect_unit` cells come from the compiler, not the
   export (the lead): nothing to fix.
+- **3.1.0 under way (2026-12-28, the curator's go 655652371), in the worktree `.worktrees/build-310` (branch
+  `build-310`, cut at 447eef6); nothing is in the shared `module/` yet.** Done there: the 0.15 baseline of the
+  untouched `module/` (signature 8ebf55f2, strict validation green; new warnings only the three the liaison
+  named); the export (513, 703, 6, 12: `variants.csv`, haplotypes and diplotypes byte-equal; `studies.csv` six
+  new lines, all Deelen 2019 PMID 31413261 at rs1556516, rs10455872, rs142158911 (p90 and p99 each), four P
+  cells (rs6224 PMID 30642433; rs3130507, rs4755737, rs61949650 PMID 30729179), three design words
+  `parental_lifespan_cox` to `parental_lifespan_linear` (PMID 31484785: rs1556516, rs142158911 twice), and
+  `statistical_test` reworded on 12 lines); `module_spec.yaml` version 3.1.0, header comment and `species: 9606`
+  (top level, after `genome_build`); `module/README.md` written (its tier key read back with just-dna-lite's
+  own pattern from its 047665b0, same words as `module.description`); three `record_override` calls (module,
+  species, README.md). `refresh_sidecar(resolution.csv)` was started. Left: diff `resolution.csv` against
+  3.0.1's for the lead, enrich, strict compile into `ll-builds/longevitymap-3.1.0`, `registry_publish` on test
+  (the polygon holds 2.1.0 to 3.0.5, readme empty), read back, `published.json`, copy the worktree's `module/`
+  into the shared tree, commit by path with the changelog, push, report to the lead, remove the worktree.
 - **Why the registry's signatures changed** (the lead, 655647939): the registry's changelog for 3.0.3 names a
   corrected way of computing the content signature (its RM545); the lead compared the published files, no
   value changed.
