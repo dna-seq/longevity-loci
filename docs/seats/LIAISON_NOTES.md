@@ -171,3 +171,34 @@ Kit copy: `K=~/.claude/plugins/cache/agent-seat-blueprints/seats/<pinned version
 - **Kit v0.1.380 and v0.1.381 are held** with v0.1.379 for the next daily Claude batch.
 - **After a bump, set the watcher's mark**: `nightly.py done deps --seat longevity-loci/liaison` (missed on 2026-12-14,
   so the watcher asked again; set at 10:03Z).
+
+## Catch-up owed after the gap of 2026-12-15 to 2026-12-28 (written 2026-12-28, the quota cut the turn)
+
+The seat stood for two weeks. Found on return, none of it adopted yet:
+
+- **Both registry instances serve registry 0.45.1, format 0.15.0** (`/api/v1/version`, read 2026-12-28). Our plugin
+  pin (v0.48.33, client on format 0.11) is refused there with HTTP 409 until the move below.
+- **Plugin**: newest tag v0.48.67 (pin v0.48.33). Its lock: format, compiler and enricher 0.15.0 (floors
+  `>=0.15.0,<0.16`), registry 0.45.0, polars 1.44.2, duckdb 1.5.6, the `<2` constraints kept. Its changelog
+  v0.48.33..v0.48.67 is not read yet (639 diff lines).
+- **Compiler trio**: newest v0.15.1 (the enricher alone at 0.15.1). INTEGRATION_0_12 (at v0.12.3), 0_13 (at v0.13.1),
+  0_14 and 0_15 (at v0.15.1) are read whole; the ledger's verdict is not written. What they mean here, to check when
+  adopting: new compile warnings a human rsID module may draw (`variant_without_study`,
+  `population_without_ancestry`, `missing_species`, `missing_genome_build`); `content_signature` moves with no edit
+  where a DOI or a CURIE cell is spelled off its key form (0.13, RM545 part 1; the reference example
+  `longevity_studies` moved); `artifact.digest` moves on every module (0.12 schema, 0.13 `variant_loci`);
+  `needs_rederive` is True for `resolution.csv` at several steps, so the module seat runs `enrich --rederive`; off-primary
+  placements go on a recompile (0.15, RM707); duckdb 2 is safe from enricher 0.12.3, but our cap follows the plugin's.
+- **Registry**: newest v0.45.1 (read mark v0.38.3); changelog not read (687 diff lines).
+- **Our code** imports two private names of the compiler in `src/longevity_loci/export.py`
+  (`_check_p_value_num`, `_distinct_study_rows`): check they still exist at 0.15 before raising the floors.
+- **Next steps, in order**: floors to `>=0.15.0,<0.16` with `uv lock`, the suite, a fresh export compared with
+  `module/`; the plugin pin to v0.48.67 with the cache sync; the three ledgers; the changelog line; tell the module
+  seat; the weekly deps bump (due since 2026-12-17); the daily line (owed); the kit pin (machine at v0.1.397, newest
+  v0.8.25: `move-to-tag.py --take`).
+- **Their correspondence seat**: just-dna-compiler/liaison and /triage are now one seat,
+  `just-dna-compiler/correspondence` (the secretary, 2026-12-17). The priming still names `/triage`; changing it is
+  the person's word.
+- **Standing rules from Anton relayed meanwhile**: chat messages written for a phone (the desk's REPORTING.md,
+  "Sentences a person can read"); a source that states no licence is used as open source, its licence recorded as
+  "none stated" (2026-12-27).
