@@ -2,7 +2,7 @@
 
 The curator seat's working state, rewritten to the present before a reset (`docs/seats/CURATOR.md`).
 
-## State (2026-12-28, 06Z): RM12 and the Catalog's twelve P values done; Li 2026 is next
+## State (2026-12-28, 03:40Z): RM12 and the Catalog's twelve P values done; Li 2026 is next
 
 **RM12 (issue 10) is done** and accepted by the lead (655651949), no tier moved. Tier A: rows 46, 57, 81, 93 brought
 level with their quotes (0bbabb5). Tier B: three Zenin P cells to the printed value, rows 37, 65, 74 (b3dfa93). The five
