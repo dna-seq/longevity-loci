@@ -20,7 +20,9 @@
 - ❓ How should the one-line result of a variant be worded? Two guides disagree ([the question](https://github.com/longevity-genie/desk/issues/195)). Until he answers, the report shows a plain trait name.
 - ⏳ One paywalled paper on the LPA locus may report a failed confirmation. A person would have to fetch it. Until then LPA keeps tier A.
 
+- ❓ Should version 3.1.0 go to production? It is ready, and [the pull request](https://github.com/dna-seq/just-dna-lite/pull/69) is open. Until he says yes, users keep 3.0.1.
+
 **5. What is next**
-- Reading again whether each locus in tiers A and B was confirmed by an independent study.
-- Two new checks: that the numbers in a text match the fields of its row, and that our values match the GWAS Catalog.
-- The literature sweep that is due around now. All seats were stopped at a usage limit for up to two weeks, and they are running again since tonight.
+- ⏸️ **All work is paused until Friday evening, 1 January**, as Anton asked, to save quota. No new papers are read.
+- Version 3.1.0 lets the report explain the tiers A to D. It changes no result.
+- After the pause we prepare how common each disease is, the odds ratios of its variants, and the ages at which the risk falls. Anton asked for this before any new locus.

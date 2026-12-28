@@ -291,3 +291,11 @@ All four read open and unanswered on 2026-11-30.
 - 2026-12-28: just-dna 0.15's warning that studies state different effect units at 153 sites is accepted: a unit here
   is a sentence per study by design (docs/FORMATS.md), so an empty `effect_unit` in the compiled weights is right, and
   spelling the units alike would hide that the studies measure different things.
+
+## Paused until Friday 2027-01-01, evening (D65, D66)
+
+Written 2026-12-28. Until then: answer a person's message, nothing else. In flight: https://github.com/dna-seq/just-dna-lite/pull/69 (3.1.0), for just-dna-lite's
+lead to read; Anton was asked by the module seat (655694500) whether "release whatever you have" means production, so
+it is not asked again. His yes for 3.1.0 is what publishes it. After the pause: split RM14 between the curator and the
+scout, one module at a time. When running just-dna-lite's report tests, name the file: `--collect-only` gave an empty
+list here and pytest then ran the whole suite in four copies (two and a half hours).

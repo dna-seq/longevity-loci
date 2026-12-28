@@ -1833,3 +1833,12 @@ first build after the pause. *The module seat's reading: "release whatever you h
 publish 3.1.0 on the production registry, which is permanent and which he gives for a named version; 3.1.0 goes the
 usual way, the lead's pull request into just-dna-lite, and he was asked which he meant (message 655708488 is the
 ask). The curator and the lead record their own part of the pause.*
+
+## D66 — after the pause: prevalence, odds ratios and the risk timeline before any new locus (2026-12-28)
+
+Anton, in a direct message (655667588, quoted in `rows/PROGRESS.md`): "I think we spend too much traffic on extending
+already existing modules, can we, incl you, scout and curator, focus on preparing the info for disease prevalence,
+odds risks of variants and risk timeline"; then the cats and dogs reports. Decided: no row is added and no new paper is
+read until he says so; the four candidate rows from Li 2026 stay parked. His later messages (D65) put a pause first, so
+the lead splits the new work once it ends, on the evening of Friday 2027-01-01, one module at a time for the quota.
+The lead keeps the same pause and answers only a person's message until then. Rejected: starting the new work now.
