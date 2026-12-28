@@ -25,6 +25,17 @@ trunk has not moved since 2738b88, 2026-12-15).
   not match (server 0.15.0, client 0.11.0), so publish, validate, check and download answer 409 until the liaison
   moves the pin and the trio. The next build is the first on 0.15: baseline the untouched `module/` first
   (signature, strict validation), as on 0.10 and 0.11, and name what the toolchain moves by itself.
+- **Owed, after the liaison's move (the lead, 655647939, taken; RM13)**: a README in `module/` with a line
+  "- **Tiers.** A: ..." under the heading "How the rows were chosen", the wording taken from the spec's
+  `module.description` so the two cannot drift; the report explains tiers by quoting a module's README and ours
+  has none. Order: the liaison moves the trio and the plugin to the registries' format (0.15) and says whether
+  the export changes; then baseline the untouched `module/` on the new toolchain; ask the plugin for the
+  README's form (`describe_spec_file`, the templates), never from memory; add it, log it with
+  `record_override`; rehearse on the test registry only; report the signature. The version number is the
+  lead's: ask with the baseline. Production stays the person's.
+- **Why the registry's signatures changed** (the lead, 655647939): the registry's changelog for 3.0.3 names a
+  corrected way of computing the content signature (its RM545); the lead compared the published files, no
+  value changed.
 - **Open for a later version, none started**: the inferred-genotype question (`human decisions`, 649935353),
   point 7's B (a result per genotype), the 6 tier D rows with an `effect_unit` and no size (the lead's roadmap),
   a biology line per variant (RM11, the lead's). Closing the module and a licence stay the person's.
