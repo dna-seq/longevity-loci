@@ -32,6 +32,15 @@ four study lines, told to the module seat (3.1.0's base predates them). The scou
    minutes; PMC's /bin/ link serves an HTML page and Wiley's answers 403. Retry; when it lands, add a
    `## Reading <day>, supplement` below the note's reading and move its `depth`.
 
+**04:35Z, held on quota** (the weekly window at 96 %, over the priming's 95 % stop; `watchdog.sh wait-quota` pulled).
+What is cached for rows 178 to 181 and unread: Ensembl `var-`, `popgeno-` and `vep-mane-<rsid>.json`; gnomAD
+`genotypes-<chr-pos-ref-alt>.json`; Open Targets `variant-<chr_pos_ref_alt>.json` (43, 226, 48 and 98 credible sets);
+the GWAS Catalog's `assoc-<rsid>.json`; and one filtered stream per deposit holding all four leads (Timmers
+`rows-5c3f45ed`, Deelen's two `rows-79840401`, Zenin `rows-142abe19`; Park's three, Pilling's four and FinnGen were
+still streaming, see the newest `rows-*` sidecars). Not yet fetched: each lead's 1 Mb window in Timmers (D30.18),
+Foote's deposits. The supplement's "refused: suffix-less file" is cured by `--name supplementaryFiles.zip`; a retry
+was queued behind the deposits. Two fetches at once through the proxy made both crawl: run them one at a time.
+
 **Carried from this session:**
 - Scratch helpers are gone with the session; the patterns: a study line beside its quote (row's `note`#`quote` looked up
   in `corpus/<note>.md`, `> [qN] text`), and a number-in-quote comparison that also accepts `× 10−N`, ln, exp, ×2, ×10.
