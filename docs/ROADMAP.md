@@ -17,7 +17,9 @@ field of the row at the printed precision. (b) A study line's allele, direction 
 entry for the same paper, reported and never written from it. Also to settle on the export: 4 effect sizes with
 no `effect_allele`. **Done of (a), 2026-12-14:** `loci check rows` compares `p_value` with `p_value_num` (675 lines,
 all agree; the 56 a quick script could not read were its own fault). Left of (a): betas and odds ratios printed in a
-study's `statistical_test` or a conclusion against `effect_size`.
+study's `statistical_test` or a conclusion against `effect_size`. **(b) done, 2026-12-28:** `loci check catalog`, no
+sign differs. Left of (b): 12 lines with a P below 1e-6 that the Catalog lists with another P, to read again at the
+paper (the curator). The 4 sizes with no allele are settled: the papers print none, and each line says so.
 
 ## RM12 — small points left from the review of 3.0.0
 

@@ -20,6 +20,7 @@ from longevity_loci.export import ExportError, export, write
 from longevity_loci.sweep import LedgerError, Queries, read_ledger
 from longevity_loci.sweep_run import as_json, run as run_sweep
 from longevity_loci.sweep_sources import SERVERS, catalog, listing, track_preprints, watch_one
+from longevity_loci.catalog_check import Seen, compare_module
 from longevity_loci.check import FAILING, UNKNOWN, Finding, Kind, check_quotes, check_rows, load_seed, summary
 
 app = typer.Typer(no_args_is_help=True, help="Checks over the curated rows, the corpus and the article cache.")
@@ -124,6 +125,27 @@ def _cache() -> Path:
         typer.echo(f"LOCI_CACHE names no directory: {cache!r}", err=True)
         raise typer.Exit(2)
     return Path(cache)
+
+
+@check_app.command("catalog")
+def check_catalog(
+    module: Path = typer.Argument(ROOT / "module", help="the module directory whose studies.csv is compared"),
+) -> None:
+    """Each study line beside the GWAS Catalog's entry for the same paper and variant: the P, the allele and the
+    sign of the effect. It names what a person should read and changes nothing. Exit 0 compared, 2 an input missing,
+    4 a paper went unanswered (unknown). A sign that differs is a question, so it is printed and does not fail."""
+    try:
+        found = compare_module(module)
+    except FileNotFoundError as e:
+        typer.echo(str(e), err=True)
+        raise typer.Exit(2) from e
+    for c in found:
+        if c.seen in (Seen.SIGN, Seen.UNKNOWN):
+            typer.echo(f"{c.seen.value:12} {c.rsid}  PMID {c.pmid}  {c.detail}")
+    counts = Counter(c.seen for c in found)
+    typer.echo("  ".join(f"{s.value}: {counts[s]}" for s in Seen if counts[s]))
+    if counts[Seen.UNKNOWN]:
+        raise typer.Exit(4)
 
 
 @app.command("fetch")

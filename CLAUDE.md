@@ -108,7 +108,7 @@ module/      the module's spec directory (module_spec.yaml and its tables), the 
 runs/        the runner seat's LOG.md (one entry per batch job) and STATUS.md (what runs now, what is queued)
 src/longevity_loci/   the formats' models and the checks (`loci`)
 tests/       pytest, on the fixtures in assets/
-assets/      fixtures that travel: one example row and one note; sweep/SEARCHES.md, the scout's ledger as it stood
+assets/      fixtures that travel: one example row and one note; catalog/ GWAS Catalog entries of 2026-12-28; sweep/SEARCHES.md, the scout's ledger as it stood
              on 2026-12-01, which the sweep's tests read
 docs/        all markdown except this file and README.md; docs/FORMATS.md the row and note formats;
              docs/longevitymap_v2/ the research design, moved in from just-dna-lite unchanged
@@ -164,6 +164,10 @@ verdicts only.
   named, each asked four ways for a published or newer version, and a fifth for candidates only: later papers by its
   last author sharing a term of its title, for a person to match (never a version found). All three write or print
   JSON outside the tree and exit as `sweep run` does (3 a part unknown, 4 a count not fetched whole).
+- `uv run loci check catalog`: each study line of `module/studies.csv` beside the GWAS Catalog's entry for the same
+  paper and variant (P, allele, sign of the effect). It reports for a person to read, writes nothing and never fails
+  on a difference: the Catalog often records another analysis. Exit 0 compared, 2 an input missing, 4 a paper
+  unanswered (unknown).
 - `uv run loci check quotes`: every note's quote is found verbatim in `$LOCI_CACHE`. Exit 0 passed, 1 a failure,
   2 no cache set, 4 some quotes could not be checked (unknown, not passed). `--since REV` or `--key KEY` checks only
   those notes (what a seat runs after a row); a progress line per note goes to stderr (`-q` silences it).
