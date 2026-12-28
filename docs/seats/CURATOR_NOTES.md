@@ -2,7 +2,7 @@
 
 The curator seat's working state, rewritten to the present before a reset (`docs/seats/CURATOR.md`).
 
-## State (2026-12-28, 04:10Z): Li 2026 read and pushed; its four far leads are the next rows
+## State (2026-12-28, 05:20Z): Li 2026 read and pushed; new rows parked on the maintainer's word; waiting for the lead's split
 
 **RM12 (issue 10) is done** and accepted by the lead (655651949), no tier moved. Tier A: rows 46, 57, 81, 93 brought
 level with their quotes (0bbabb5). Tier B: three Zenin P cells to the printed value, rows 37, 65, 74 (b3dfa93). The five
@@ -31,6 +31,14 @@ four study lines, told to the module seat (3.1.0's base predates them). The scou
    answered 500, then IncompleteRead (a traceback, not an exit 3: a tool fault to tell the lead), then ran for
    minutes; PMC's /bin/ link serves an HTML page and Wiley's answers 403. Retry; when it lands, add a
    `## Reading <day>, supplement` below the note's reading and move its `depth`.
+
+**05:20Z, the maintainer redirected the work** (Anton, DM 655667588, answered there): stop extending existing
+modules; the lead, the scout and the curator prepare disease prevalence, the variants' odds ratios and the risk
+timeline (for the chart in the cohort report and the paper), then the cats and dogs reports; not all modules in
+parallel, for the quota. Rows 178 to 181 and items 2 and 3 above are parked, none started; their look-ups stay cached
+(Park's three deposits and the supplement were being retried in the background). My part comes from the lead's split;
+my stated default: for the disease-linked variants the rows hold, prevalence, odds ratio and ages of risk, each with
+its source. The decision's ledger entry is the lead's (the message was addressed to it).
 
 **04:35Z, held on quota** (the weekly window at 96 %, over the priming's 95 % stop; `watchdog.sh wait-quota` pulled).
 What is cached for rows 178 to 181 and unread: Ensembl `var-`, `popgeno-` and `vep-mane-<rsid>.json`; gnomAD
