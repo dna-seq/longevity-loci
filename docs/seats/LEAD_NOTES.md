@@ -285,3 +285,6 @@ All four read open and unanswered on 2026-11-30.
 - The kit's move past v0.1.397 is the machine's tooling seat's, on desk 198.
 - Of the six GTEx disagreements noted on 2026-12-14 five are real; ILRUN (rs6907508) is listed there under its old
   name C6orf106.
+- 2026-12-28: `loci check catalog` landed (33ce516): 105 lines agree with the GWAS Catalog, none has the opposite sign;
+  12 strong P values that differ are with the curator. Left of RM10: effect sizes printed in texts against
+  `effect_size`. RM13 (the module's README, after the liaison's move to just-dna 0.15) is handed over (655647939).
