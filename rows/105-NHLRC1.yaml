@@ -111,5 +111,5 @@ studies:
     effect_unit: years of intrinsic epigenetic age acceleration per T allele of rs143093668
     effect_allele: T
     direction: unknown
-    statistical_test: "Lu 2018's IEAA GWAS (q1, q2), Table 1 (columns q3): the 6p22.3 lead rs143093668 near KIF13A-NHLRC1 (q4), T at 0.05, Europeans β −1.78 (SE 0.10), P 1.9e-21 (q5; the SE does not reproduce the P, which implies about 0.19, the printed P read, D22.3); non-Europeans −1.37, P 2.4e-5 (q7); r² 1.00 with rs10949481 in CEU (db-ensembl-116#q1017); five of its eight cohorts (q8) are McCartney's (db-gwascatalog-2026.10.29#q691 to q696), so not independent of it (D19.1)"
+    statistical_test: "Lu 2018's IEAA GWAS (q1, q2), Table 1 (columns q3): the 6p22.3 lead rs143093668 near KIF13A-NHLRC1 (q4), T at 0.05, Europeans β −1.78 (SE 0.10), P 1.9e-21 (q5; the SE does not reproduce the P, which implies about 0.19, the printed P read, D22.3); non-Europeans −1.37, P 2.4e-5 (q7); combined −1.68, P 4.2e-25, I² 58 % (q13), the line the GWAS Catalog lists; r² 1.00 with rs10949481 in CEU (db-ensembl-116#q1017); five of its eight cohorts (q8) are McCartney's (db-gwascatalog-2026.10.29#q691 to q696), so not independent of it (D19.1)"
     curator: claude-opus-5-5
