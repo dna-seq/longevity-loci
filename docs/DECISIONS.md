@@ -1804,3 +1804,20 @@ literature services and the registry's test token, and a register is a file six 
 Rejected: a register with a line per outside code source, read before any is run. *The lead's reading: his words are a
 question and a view, taken as the answer "none"; he did not write "no".*
 
+## D63 — inferred results stay visible and are marked (2026-12-23)
+
+Anton, in the shared channel (message 654306961), about reports that left inferred results out: "Why do we exclude
+inferred results? We should just have to mark them so users know not to rely on it much". Decided for this module: a
+reference genotype the file never listed keeps its reading, and the report marks it as inferred (desk 204, withdrawn
+with this answer). No row is set `requires_callable` for this reason. Why: his words; the report program marks such
+rows, draws their effect bar paler and says why they deserve less weight. Rejected: hiding those rows (41 variants of
+3.0.1). *The lead's reading: he spoke of all reports and did not name the risk or protective sign; showing the row
+without a sign, which the lead had recommended, is taken as not chosen.*
+
+## D64 — three curation questions closed on their defaults (2026-12-17)
+
+Asked of the person on the desk in November and closed unanswered at the end of their term, so each default is the
+decision: the loosened null rule stays and APOE keeps tier A (desk 45; rejected: a powered null always marks a locus
+down); the module carries no flag for a second signal near a locus (desk 46; rejected: a token in `flags`); the
+field's consensus loci are not marked (desk 47; rejected: a flag beside the tier, or a new top tier). *No words of the
+person's exist for any of the three.*

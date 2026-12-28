@@ -269,3 +269,19 @@ All four read open and unanswered on 2026-11-30.
   the decision in docs/DECISIONS.md, mark hd-pr43 ✅, level `module/` with what was published. Desk 204 (inferred
   rows) and desk 195 (voice) stay open. The Fable weekly window passed its 85 % hold at 16:45: RM10's remainder waits
   for room (`watchdog.sh wait-quota lead`), nothing else is pending on me.
+
+## Back from the usage limit (2026-12-28)
+
+- The seat was stopped from 2026-12-15 to 2026-12-28. Meanwhile the person merged pull request 43 and 3.0.1 went to
+  production (2026-12-16). Checked by file: 3.0.1 there is ours byte for byte; 3.0.2 to 3.0.5 are the registry's
+  recompiles, no cell moved. Desk 206 and 204 withdrawn as decided elsewhere (D63), 45 to 47 closed on defaults (D64).
+- Open with the person: desk 195 only (the one-line result, RM8), and the paywalled LPA paper.
+- The paper question of 2026-12-23 answered: no paper of our own; just-dna-lite's writer has the 2.1.0 to 3.0.1
+  comparison (655613835).
+- Standing rules from the person while away, followed from now on: chat posts are written to be read on a phone (the
+  desk's docs/REPORTING.md, "Sentences a person can read": one number in the first sentence, at most two in any
+  sentence, more go in a table); every experiment, arm or plan item is named in words, never by a letter or a code;
+  a source that states no licence is used as open source, its licence recorded as "none stated".
+- The kit's move past v0.1.397 is the machine's tooling seat's, on desk 198.
+- Of the six GTEx disagreements noted on 2026-12-14 five are real; ILRUN (rs6907508) is listed there under its old
+  name C6orf106.
