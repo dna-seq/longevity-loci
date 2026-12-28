@@ -17,7 +17,7 @@ compiler's `0.8` branch); reuse it at the cut, and tell that liaison where our u
 
 ## Read mark
 
-**`v0.11.0`** (`16c0734f`; the trio 0.11.0 on PyPI 2026-12-10 14:49 UTC, read 2026-12-14 from `docs/INTEGRATION_0_11.md` at the tag, whole; the seat stood from 2026-12-09 to 2026-12-14, the machine without a login and then on the quota hold). **In use: `0.11.0`**, the trio, since 2026-12-14, adopted with the plugin's `v0.48.33`. Before it **`v0.10.0`** (`7221b38f`, cut again 2026-12-04; the trio 0.10.0 on PyPI 2026-12-06, read 2026-12-07 from its changelog, `git diff v0.9.0..v0.10.0`, and `docs/INTEGRATION_0_10.md` at the tag, whole). **In use: `0.10.0`**, the trio, since 2026-12-07, adopted with the plugin's `v0.48.27`. Before it **`v0.9.0`** (`93160691`, cut 2026-11-26; the trio 0.9.0 on PyPI, read 2026-11-30 from its changelog and `docs/INTEGRATION_0_9.md` at the tag, with `v0.8.10` (2026-11-19) on the way). **In use: `0.9.0`**, the trio, since 2026-11-30, adopted with the plugin's `v0.48.25`. Before it **`v0.8.9`** (tagged 2026-11-18, `13b3be36`; the trio, on PyPI the same day; read from their `main` changelog before the tag). Before it **`v0.8.8`** (tagged 2026-11-16, `655f1ebc`; the enricher alone, on PyPI 2026-11-17), patches on 0.8.0 read by their changelog headings and "After
+**`v0.15.1`** (`38568134`; the trio 0.15.0 on PyPI 2026-12-27, the enricher alone 0.15.1 that evening), read 2026-12-28 whole and first-hand: INTEGRATION_0_12 at `v0.12.3`, INTEGRATION_0_13 at `v0.13.1`, INTEGRATION_0_14 and INTEGRATION_0_15 at `v0.15.1`. The seat stood from 2026-12-15 to 2026-12-28 (the account's quota), so fourteen tags (`v0.12.0` to `v0.15.1`) were read in one sitting. In use here since 2026-12-28: format and compiler 0.15.0, enricher 0.15.1. Before it **`v0.11.0`** (`16c0734f`; the trio 0.11.0 on PyPI 2026-12-10 14:49 UTC, read 2026-12-14 from `docs/INTEGRATION_0_11.md` at the tag, whole; the seat stood from 2026-12-09 to 2026-12-14, the machine without a login and then on the quota hold). **In use: `0.11.0`**, the trio, since 2026-12-14, adopted with the plugin's `v0.48.33`. Before it **`v0.10.0`** (`7221b38f`, cut again 2026-12-04; the trio 0.10.0 on PyPI 2026-12-06, read 2026-12-07 from its changelog, `git diff v0.9.0..v0.10.0`, and `docs/INTEGRATION_0_10.md` at the tag, whole). **In use: `0.10.0`**, the trio, since 2026-12-07, adopted with the plugin's `v0.48.27`. Before it **`v0.9.0`** (`93160691`, cut 2026-11-26; the trio 0.9.0 on PyPI, read 2026-11-30 from its changelog and `docs/INTEGRATION_0_9.md` at the tag, with `v0.8.10` (2026-11-19) on the way). **In use: `0.9.0`**, the trio, since 2026-11-30, adopted with the plugin's `v0.48.25`. Before it **`v0.8.9`** (tagged 2026-11-18, `13b3be36`; the trio, on PyPI the same day; read from their `main` changelog before the tag). Before it **`v0.8.8`** (tagged 2026-11-16, `655f1ebc`; the enricher alone, on PyPI 2026-11-17), patches on 0.8.0 read by their changelog headings and "After
 upgrading" lines; read whole at our adoption. **In use: `v0.8.8`** (the enricher; format and compiler 0.8.6) since 2026-11-18, `v0.8.7` since 2026-11-16, `v0.8.6` since 2026-11-14 (0.8.5 from 2026-11-13, 0.8.4 from 2026-11-12), the trio in `uv.lock`,
 adopted with the plugin's `v0.48.7`; 0.7.3 (enricher), 0.7.2 and 0.7.1 before it. The first mark, `v0.7.3` (3dd8c2a),
 was fast-forwarded: no release before it was read.
@@ -99,6 +99,8 @@ read mark stays at `v0.7.3` until the cut; the cut is read again in full.
 
 ## Caps
 
+- **`just-dna-enricher`, `just-dna-compiler`, `just-dna-format` `>=0.15.0,<0.16`** (2026-12-28): the plugin's range from its `v0.48.67`. Lifted that day: `<0.12`, which cost every guarded registry call an HTTP 409 once the instances left format 0.11 (they serve 0.15.0, read 2026-12-28). `duckdb<2` and `polars<2` stay: the enricher supports duckdb 2 from 0.12.3 (its RM629), but the plugin still constrains both below 2 for the shared cache's 1.x readers, and our lock follows the plugin's (1.5.6 and 1.44.2 in both). Our lock holds the enricher at 0.15.1 where the plugin's holds 0.15.0: the patch changes CPIC drafting only, which this repository does not use.
+- *Lifted 2026-12-28:* the `>=0.11.0,<0.12` entry below.
 - **`just-dna-enricher`, `just-dna-compiler`, `just-dna-format` `>=0.11.0,<0.12`** (2026-12-14): the plugin's range
   from its `v0.48.33`. Lifted that day: `<0.11`, which from 2026-12-13 (both instances on format 0.11.0) until this
   move cost every guarded registry call an HTTP 409. The registry's 0.38.0 says format 0.12 was previewed and will
@@ -160,6 +162,41 @@ Kept current: the duty run upstream-read is handed this section, "Caps" and the 
   cache on this machine, to a warning or error code of the compile, or to the bytes of the artifact touches it.
 
 ## Inbound verdicts
+
+- **0.12.0 to 0.15.1, the trio (tags `v0.12.0` to `v0.15.1`, 2026-12-20 to 2026-12-27).** Read first-hand on
+  2026-12-28, the four integration notes whole (read mark above). Adopted that day with the plugin's `v0.48.67`:
+  floors `>=0.15.0,<0.16`; the suite 225 passed, 6 skipped; `loci check rows` ok; a fresh `loci export` gives
+  `variants.csv`, `studies.csv` and `quote_sources.csv` byte for byte as `module/` holds them. Our two private
+  imports (`_check_p_value_num`, `_distinct_study_rows`) still exist at 0.15.0.
+  - *Does the export have to change? No, to validate:* `just-dna-compiler validate module` on 0.15.0 answers valid.
+    It prints three warnings 0.11 did not, each somebody's to weigh, none a refusal:
+    `missing_species` (0.14, RM652: `module_spec.yaml` states no `species`; a module published before 0.14 reads as
+    human, a new compile warns until the spec says `species: 9606`; the module seat's file);
+    `population_without_ancestry` (0.12, RM557: 2 of 697 `studies.csv` rows state a population and no ancestry code,
+    rs2228145 with PMID 40674461 and rs9536314 with PMID 30633899; the rows' or the export's);
+    `study_effect_units_disagree` (0.13, RM605: 153 sites whose studies state different `effect_unit` texts, so
+    `weights.parquet` leaves the unit null there; our units are sentences per study by design, the lead's to weigh).
+    `variant_without_study` (0.12) did not fire.
+  - *Old-reader breaks:* every minor adds closed members (warning codes at each step; `VerificationRecord.drafted_copies`
+    at 0.13 and `missing_ref_count` at 0.14, which an older format refuses on every record). Nothing here reads a
+    manifest with an old format: the three packages move together.
+  - *The content signature moved with no edit of ours, as the module seat saw (3.0.1 reads 8ebf55f2 where it was
+    published as 23ac8e92):* 0.13's RM545 part 1 hashes a DOI and every CURIE cell in its key form. The reference
+    example `longevity_studies` is among the seven that moved. The authored cells are untouched.
+  - *The two release questions, asked of the installed packages:* `needs_recompile("0.11.0", "0.15.0")` declares
+    every axis moved (manifest fields, `content_signature`, parquet schema and bytes, warnings), complete over the
+    span. `needs_rederive("0.11.0", "0.15.1", table)` answers True for `resolution.csv`, `sources.csv` and
+    `licensing.csv`, False for `literature.csv`. So the module seat's next build re-derives `resolution.csv`
+    (the plugin's `refresh_sidecar(sidecar="resolution.csv")`) before a strict compile. What a re-derive may move
+    for a human rsID module: a dbSNP withdrawal recorded beside a kept Ensembl placement (0.12, RM546: a warning
+    `rsid_retracted_but_placed` where 0.11 refused); the placement check's keys (0.14.2, RM643); off-primary
+    contigs dropped at compile (0.15, RM707, `resolution_off_primary`). Not checked here: whether our 253 rows
+    carry any of these; the module seat's run says.
+  - *Not ours:* prediction models, CPIC and PGx tables, species other than human, structural-variant extents,
+    the GWAS summary-statistics pass. *A lever, the lead's RM11:* the `gtex_eqtl` lane and `lookup_eqtl` (0.14,
+    RM555), which just-dna-lite already used for the biology line.
+  - *0.15 behaviour to know:* a cache resolver no longer exports the nearest `.env` into the process (RM710);
+    `content_signature` raises on a spec that does not load instead of hashing it (RM693).
 
 - **0.11.0, the trio (an odd minor: fixes and decided work; tag `v0.11.0`, PyPI 2026-12-10; both registry instances
   on it since 2026-12-13).** Read first-hand on 2026-12-14: INTEGRATION_0_11 whole, at the tag. Adopted that day

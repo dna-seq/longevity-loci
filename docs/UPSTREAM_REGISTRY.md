@@ -12,7 +12,7 @@ file): `[seat.liaison.watch.registry]` says each new tag.
 
 ## Read mark
 
-**`v0.38.3`** (`a336c86`, 2026-12-14), read that day from its changelog with `v0.37.0`, `v0.38.0`, `v0.38.1` and `v0.38.2`; both instances serve registry 0.38.3, format 0.11.0, compiler 0.11.0 (`/api/v1/version`, read 2026-12-14 06:10 CET). Before it **`v0.36.2`** (`256dcfa`, 2026-12-07), read whole from its changelog that day with `v0.36.1` (`140968f`); which version the instances serve was not read again. Before it **`v0.36.0`** (`38f92f5`, 2026-12-06), read whole from its changelog on 2026-12-07; both instances serve it (registry 0.36.0, format and compiler 0.10.0, read from `/api/v1/version` and `registry_health` on 2026-12-07 at 09:05 UTC). Before it **`v0.35.0`** (`f8c6013`, 2026-11-27), read whole from its changelog on 2026-11-30 with `v0.34.1` to `v0.34.4` (below); both instances serve it (registry 0.35.0, format and compiler 0.9.0, read from `/api/v1/version` on 2026-11-30). Before it **`v0.34.0`** (tagged 2026-11-18, `8c53d21`), read whole (below); `v0.33.1` (2026-11-18, `c965700`), `v0.33.0` (2026-11-18, `da53225`), `v0.32.1` (2026-11-17), `v0.32.0` (2026-11-15), `v0.31.1` (2026-11-13), `v0.31.0` and `v0.30.1` before it. Before it, **`v0.30.0`** (2026-11-12): the release the module seat first ran against, its first rehearsal on the polygon
+**`v0.45.1`** (`edd4469`, 2026-12-27), read 2026-12-28 **in part**: the release headings of `v0.38.4` to `v0.45.1` and every changelog line on sweeps, signatures, the format contract and a module's README (26 releases in two weeks, the seat stood from 2026-12-15 to 2026-12-28; the rest is unread, and the plugin's own registry ledgers carry the client surface). Both instances serve registry 0.45.1, format 0.15.0, compiler 0.15.0 (`/api/v1/version`, read 2026-12-28). Before it **`v0.38.3`** (`a336c86`, 2026-12-14), read that day from its changelog with `v0.37.0`, `v0.38.0`, `v0.38.1` and `v0.38.2`; both instances serve registry 0.38.3, format 0.11.0, compiler 0.11.0 (`/api/v1/version`, read 2026-12-14 06:10 CET). Before it **`v0.36.2`** (`256dcfa`, 2026-12-07), read whole from its changelog that day with `v0.36.1` (`140968f`); which version the instances serve was not read again. Before it **`v0.36.0`** (`38f92f5`, 2026-12-06), read whole from its changelog on 2026-12-07; both instances serve it (registry 0.36.0, format and compiler 0.10.0, read from `/api/v1/version` and `registry_health` on 2026-12-07 at 09:05 UTC). Before it **`v0.35.0`** (`f8c6013`, 2026-11-27), read whole from its changelog on 2026-11-30 with `v0.34.1` to `v0.34.4` (below); both instances serve it (registry 0.35.0, format and compiler 0.9.0, read from `/api/v1/version` on 2026-11-30). Before it **`v0.34.0`** (tagged 2026-11-18, `8c53d21`), read whole (below); `v0.33.1` (2026-11-18, `c965700`), `v0.33.0` (2026-11-18, `da53225`), `v0.32.1` (2026-11-17), `v0.32.0` (2026-11-15), `v0.31.1` (2026-11-13), `v0.31.0` and `v0.30.1` before it. Before it, **`v0.30.0`** (2026-11-12): the release the module seat first ran against, its first rehearsal on the polygon
 (`test-longevity-loci/longevitymap@2.0.0`, our 0fa5e77; strict validate and compile green). Tags before it are
 fast-forwarded past, read only by their changelog headings as listed below; nothing here used them.
 
@@ -47,6 +47,19 @@ the local build's; what an instance's own upgrade job does to a module already p
 from our 2.0.0); the namespace and claim rules; the rules of a `curated` status; yank, delete and immutability.
 
 ## Inbound verdicts
+
+- **`v0.38.4` to `v0.45.1`** (2026-12-15 to 2026-12-27; read 2026-12-28 in part, see the read mark).
+  - *Touches us, and answered by our move:* the instances went through format 0.12 (0.39.0), 0.13 (0.42.0), 0.14
+    (0.44.0) and 0.15 (0.45.0), each refusing a client on another minor. From 0.44.0 the refusal is
+    `409 client_format_too_old` and a request that names no format (a browser, `curl`) is served.
+  - *What its sweeps did to our published module:* the lead's changelog entry of 2026-12-28 has it (3.0.1's
+    `variants.csv` byte for byte ours; automatic recompiles 3.0.2 to 3.0.5). The signature that reads differently
+    is the compiler's RM545 (its ledger). 0.44.0 says `missing_species` on a swept module is no reason to
+    re-publish, and that `content_signature` does not move for it.
+  - *To know before the next rehearsal:* a busy instance answers `503 spec_memory_busy` with `Retry-After` and
+    spends no token (0.38.5); the polygon refuses `409 duplicate_content` over the publishing account's own
+    versions only (0.38.4); changing a readme or a logo rewrites that alone in the manifest (0.43.7).
+  - *Not read:* everything else in those 26 releases.
 
 - **`v0.37.0`, `v0.38.0` to `v0.38.3`** (2026-12-10 to 2026-12-14; client surface unchanged in all, 0.37.0 adds the
   client's three `seqrepo_*` methods; read 2026-12-14, the duty run could not run, no Codex CLI here).

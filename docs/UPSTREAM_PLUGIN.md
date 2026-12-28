@@ -12,7 +12,7 @@ file): `[seat.liaison.watch.plugin]` says each new tag.
 
 ## Read mark
 
-**`v0.48.33`**, the tag `.claude/settings.json` pins (2026-12-14); `v0.48.30` to `v0.48.33` read in one sitting, the seat having stood from 2026-12-09 to 2026-12-14. Before it `v0.48.29` (2026-12-08). Before it `v0.48.28` (2026-12-07). Before it `v0.48.27` (2026-12-07). Before it `v0.48.26` (2026-12-01). Before it `v0.48.25` (2026-11-30); `v0.48.16` to `v0.48.25` read in one sitting, the seat having stood from 2026-11-20 to 2026-11-30 on the quota hold. Before it `v0.48.15` (2026-11-19). The first mark, `v0.48.0` (3dd8c2a), was
+**`v0.48.67`** (`02beefa`, 2026-12-27), the tag `.claude/settings.json` pins since 2026-12-28; `v0.48.34` to `v0.48.67` read that day in one sitting from its changelog (`git diff v0.48.33..v0.48.67 -- docs/CHANGELOG.md`, whole), the seat having stood from 2026-12-15 to 2026-12-28. Before it **`v0.48.33`**, the tag `.claude/settings.json` pins (2026-12-14); `v0.48.30` to `v0.48.33` read in one sitting, the seat having stood from 2026-12-09 to 2026-12-14. Before it `v0.48.29` (2026-12-08). Before it `v0.48.28` (2026-12-07). Before it `v0.48.27` (2026-12-07). Before it `v0.48.26` (2026-12-01). Before it `v0.48.25` (2026-11-30); `v0.48.16` to `v0.48.25` read in one sitting, the seat having stood from 2026-11-20 to 2026-11-30 on the quota hold. Before it `v0.48.15` (2026-11-19). The first mark, `v0.48.0` (3dd8c2a), was
 fast-forwarded: no release before it was read.
 
 **The pin does not bind on this machine.** The person's user settings declare the marketplace `just-dna` with no
@@ -75,6 +75,35 @@ switch with it (2026-11-05, their 6c5e4ad). State that day: 0.8.0 on PyPI; both 
 registry 0.27.0, format 0.7.1, compiler 0.7.2. Our caps (`docs/UPSTREAM_COMPILER.md`, "Caps") lift with it.
 
 ## Inbound verdicts
+
+- **`v0.48.34` to `v0.48.67`** (2026-12-15 to 2026-12-27, read 2026-12-28 from its changelog, whole; the duty run
+  could not run, no Codex CLI here). Pinned and installed at 0.48.67: the server imports and runs format, compiler
+  and enricher 0.15.0, registry client 0.45.0, polars 1.44.2, duckdb 1.5.6. Its start command is now
+  `launch.py` (0.48.41, F265), and `launch.py prepare` is the warm-up, which replaces the `uv sync --reinstall` this
+  seat ran by hand: run here, it answered "the environment is complete".
+  - *Answered by the move:* both registries serve format 0.15.0, so the 0.11 plugin's check, validate, publish and
+    download were refused (HTTP 409). 0.48.55 makes that refusal say which side is behind.
+  - *Levers for the module seat:* `registry_check` reports every pass asked for and why a position did not resolve
+    (0.48.41, 0.48.43); `compare_to_published` reads fact signatures from a compile and no longer calls an author's
+    correction a source's change (0.48.35, 0.48.41); `verify_artifact` re-hashes everything the manifest records
+    (0.48.37); `compile_module` names the releases it compiled with (`built_with`, and `compilation.compiled_by`);
+    `registry_publish` returns the receipt of what it just published and, from registry 0.45, `publish_notes`;
+    a review pass may publish as the next version under the same name (0.48.39, F257); `module-logo` and
+    `place_logo` (0.48.47); `refresh_sidecar(sidecar="resolution.csv")` is the re-derive 0.15 asks for, and takes
+    named `subjects` (0.48.47); `enrich_module` names the `resolution.csv` rows a run dropped and refuses a
+    `<<REPLACE>>` in any authored table; SYMPTOMS covers every warning code 0.12 to 0.15 added.
+  - *Levers for the curator and the scout (find-evidence):* `list_supplementary` finds Elsevier's files, Springer's
+    under journal numbers with a leading zero, a publisher's own files behind an author manuscript, files numbered
+    from above one, and no longer reads a Europe PMC rate limit as "no supplement" (0.48.40 to 0.48.61);
+    `describe_supplementary` finds a workbook's own titles; `read_supplementary` keeps a superscript apart and
+    saves a sheet range as CSV; `write_provenance_quote` writes a located passage only when it is verbatim in the
+    paper (0.48.42); `paper_citations` gives the whole count; `enrich_literature_pass` searches open articles'
+    supplementary files and reports `quotes_checked` (0.48.38, 0.48.64).
+  - *A lever for the lead's RM11:* `lookup_eqtl` (0.48.64), GTEx v8 for one allele, also through the registry
+    (0.48.67); `audit_module` names an indel spelled right of its leftmost position (0.48.62).
+  - *Not ours:* the CPIC, PGx and prediction-model drafters, the animal-species paths, the AlphaGenome checks.
+  - *The installed copy* was taken by `claude plugin update` at the tag; main is eleven commits past it, notes and
+    one fix of a taught repair (F335, phenytoin), none we use.
 
 - **`v0.48.30` to `v0.48.33`** (2026-12-10 to 2026-12-13, read 2026-12-14 from its changelog, `git diff
   v0.48.29..v0.48.33`; the duty run could not run, no Codex CLI here). Pinned and installed at 0.48.33 (the server
