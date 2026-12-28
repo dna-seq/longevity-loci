@@ -4758,3 +4758,57 @@ rs10198124 (row 174, `popgeno-rs10198124.json`), Europeans, 503 people: G/T 245 
 > [q1412] population_genotypes[20] population 1000GENOMES:phase_3:CDX frequency 0.505376344086022 count 47 genotype C|C
 
 rs1043943 (row 18), 1000 Genomes' three Chinese groups from the same record (q1404 to q1412): CHB C/T 46, C/C 42, T/T 15; CHS C/C 52, C/T 40, T/T 13; CDX C/C 47, C/T 38, T/T 8; together C/C 141, C/T 124, T/T 36 of 301 people (derived). For the question whether a Chinese discovery takes a Chinese panel (D31.13) or gnomAD's East Asians.
+
+## Reading 2026-12-28, record
+
+> [q1413] mappings[0] start 107020621 end 107020621 location 1:107020621-107020621 allele_string G/A/C/T coord_system chromosome strand 1 ancestral_allele G seq_region_name 1 assembly_name GRCh38
+
+> [q1414] mappings[0] location 2:59071163-59071163 end 59071163 ancestral_allele A seq_region_name 2 start 59071163 strand 1 allele_string A/C/T coord_system chromosome assembly_name GRCh38
+
+> [q1415] mappings[0] assembly_name GRCh38 coord_system chromosome allele_string C/A/T strand 1 start 99896691 seq_region_name 2 ancestral_allele C location 2:99896691-99896691 end 99896691
+
+> [q1416] mappings[0] seq_region_name 4 location 4:66957684-66957684 end 66957684 coord_system chromosome start 66957684 assembly_name GRCh38 ancestral_allele G allele_string G/A/T strand 1
+
+> [q1417] mappings[0] strand 1 location 4:139953606-139953606 assembly_name GRCh38 ancestral_allele G coord_system chromosome start 139953606 end 139953606 allele_string G/A seq_region_name 4
+
+> [q1418] mappings[0] start 34635914 coord_system chromosome end 34635914 location 6:34635914-34635914 seq_region_name 6 strand 1 ancestral_allele G allele_string G/A/T assembly_name GRCh38
+
+> [q1419] mappings[0] assembly_name GRCh38 ancestral_allele G allele_string G/A strand 1 seq_region_name 7 location 7:19009765-19009765 coord_system chromosome end 19009765 start 19009765
+
+> [q1420] mappings[0] allele_string A/G/T coord_system chromosome seq_region_name 9 start 133274414 strand 1 end 133274414 location 9:133274414-133274414 ancestral_allele G assembly_name GRCh38
+
+> [q1421] mappings[0] location 12:89360949-89360949 seq_region_name 12 start 89360949 end 89360949 coord_system chromosome assembly_name GRCh38 strand 1 allele_string A/G ancestral_allele G
+
+> [q1422] mappings[0] assembly_name GRCh38 ancestral_allele A allele_string A/T strand 1 seq_region_name 17 location 17:48961940-48961940 coord_system chromosome end 48961940 start 48961940
+
+> [q1423] mappings[0] start 18698105 end 18698105 allele_string T/A/G location 19:18698105-18698105 coord_system chromosome strand 1 ancestral_allele A seq_region_name 19 assembly_name GRCh38
+
+> [q1424] mappings[0] location 4:99318162-99318162 strand 1 coord_system chromosome ancestral_allele C assembly_name GRCh38 start 99318162 end 99318162 seq_region_name 4 allele_string T/A/C/G
+
+> [q1425] [0] variation1 rs13416992 r2 0.954130 variation2 rs980183 population_name 1000GENOMES:phase_3:EUR d_prime 0.987130
+
+> [q1426] [0] d_prime 0.408392 r2 0.133787 variation2 rs78438918 variation1 rs75203411 population_name 1000GENOMES:phase_3:EUR
+
+> [q1427] [0] d_prime 0.508415 population_name 1000GENOMES:phase_3:EUR variation2 rs28637671 r2 0.124267 variation1 rs12508529
+
+> [q1428] [0] variation1 rs12508529 r2 0.833941 variation2 rs13141210 d_prime 0.990965 population_name 1000GENOMES:phase_3:EUR
+
+> [q1429] [0] population_name 1000GENOMES:phase_3:EUR d_prime 0.902276 variation2 rs36072649 r2 0.723744 variation1 rs809955
+
+> [q1430] [0] variation1 rs76967117 r2 0.978228 variation2 rs6907508 d_prime 1.000000 population_name 1000GENOMES:phase_3:EUR
+
+> [q1431] [0] variation1 rs532436 r2 0.993439 variation2 rs2519093 population_name 1000GENOMES:phase_3:EUR d_prime 1.000000
+
+> [q1432] [0] d_prime 0.626280 population_name 1000GENOMES:phase_3:EUR variation2 rs940088 r2 0.335521 variation1 rs8081301
+
+Li 2026's leads (pmid-43186078), placed for the position check of its fifteen "novel" loci against the rows. The
+twelve `var-<rsid>.json` records give GRCh38: rs12406721 1:107,020,621 (q1413), rs13416992 2:59,071,163 (q1414),
+rs75203411 2:99,896,691 (q1415), rs12508529 4:66,957,684 (q1416), rs809955 4:139,953,606 (q1417), rs76967117
+6:34,635,914 (q1418), rs2107595 7:19,009,765 (q1419), rs532436 9:133,274,414 (q1420), rs1689406 12:89,360,949 (q1421),
+rs8081301 17:48,961,940 (q1422), rs7258722 19:18,698,105 (q1423), and ADH1B's rs1229984 4:99,318,162 (q1424). The
+pairwise records (`ld-<a>-<b>.json`, 1000 Genomes' Europeans) give r² with the lead of the row beside each:
+rs13416992 with row 14's rs980183 0.95 (q1425); rs75203411 with row 15's rs78438918 0.13 (q1426); rs12508529 with
+row 28's rs28637671 0.12 (q1427) and with row 162's rs13141210 0.83 (q1428); rs809955 with row 29's rs36072649 0.72
+(q1429); rs76967117 with row 39's rs6907508 0.98 (q1430); rs532436 with row 59's rs2519093 0.99 (q1431); rs8081301
+with row 88's rs940088 0.34 (q1432). The pair rs8081301 and row 125's rs199607933 came back empty three times (an
+indel the panel's LD service does not carry, or a fault): unknown, not zero.

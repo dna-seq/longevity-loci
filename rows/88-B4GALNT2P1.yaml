@@ -46,6 +46,12 @@ verdict_reason: >-
   14,772, C/C 3,571 (derived from the allele and homozygote counts, db-gnomad-4 q67); 1000 Genomes phase 3
   Europeans, 503 people: T/T 254, C/T 210, C/C 39 (db-ensembl-116 q1365 to q1367). Both name T/T, the row's
   reference.
+
+  Li 2026's gResilience (pmid-43186078), a common-factor scan over four of mvAge's five inputs and Park 2025's UK
+  Biobank lifespan, leads at rs8081301, 107 kb from this row's lead and r² 0.34 with it in 1000 Genomes' Europeans (A
+  −0.0058, P 1.6e-8; q24, db-ensembl-116 q1432), and calls the locus novel against its own inputs only. No conditional
+  analysis is printed, so whether it is this row's signal or a second one is not shown; mostly the same people either
+  way: named, not scored, no cell moves.
 axes:
   tier: {value: B, cites: [pmid-37550455#q71, pmid-37550455#q72, pmid-37550455#q74, pmid-37550455#q2, pmid-30642433#q340, pmid-30729179#q124, pmid-29227965#q76, pmid-40021682#q90, pmid-40021682#q32, pmid-31484785#q139, pmid-30642433#q341, db-ensembl-116#q666, pmid-31413261#q205, pmid-31413261#q206, db-finngen-r11#q65, pmid-40759756#q18, pmid-40759756#q19, db-gwascatalog-2026.10.29#q512]}
   mechanism: {value: general_ageing, cites: [db-opentargets-26.09#q1003, db-opentargets-26.09#q1004, db-opentargets-26.09#q1005, db-opentargets-26.09#q1006, db-opentargets-26.09#q1007, pmid-37550455#q74]}

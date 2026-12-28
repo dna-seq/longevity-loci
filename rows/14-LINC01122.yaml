@@ -46,6 +46,11 @@ verdict_reason: >-
   12,432, G/G 5,308 (derived from the allele and homozygote counts, db-gnomad-4 q34); 1000 Genomes phase 3
   Europeans, 503 people: A/G 243, A/A 188, G/G 72 (db-ensembl-116 q1278 to q1280). Both name A/G, the row's
   reference.
+
+  Li 2026's gResilience (pmid-43186078), a common-factor scan over four of mvAge's five inputs and Park 2025's UK
+  Biobank lifespan, leads at rs13416992, 13 kb from this row's lead and r² 0.95 with it in 1000 Genomes' Europeans (A
+  −0.0051, P 3.0e-8; q14, db-ensembl-116 q1425), and calls the locus novel against its own inputs only. The same
+  signal in mostly the same people: named, not scored, no cell moves.
 axes:
   tier: {value: B, cites: [pmid-37550455#q10, pmid-37550455#q2, pmid-37550455#q3, pmid-37550455#q5, pmid-30642433#q51, pmid-30729179#q26, pmid-31413261#q29, pmid-31413261#q30, db-gwascatalog-2026.10.29#q107, db-gwascatalog-2026.10.29#q108, db-ensembl-116#q52]}
   mechanism: {value: metabolism, cites: [pmid-37550455#q10, db-opentargets-26.09#q116, db-opentargets-26.09#q122, db-opentargets-26.09#q123, db-opentargets-26.09#q124, db-gwascatalog-2026.10.29#q109, db-gwascatalog-2026.10.29#q111, db-gwascatalog-2026.10.29#q112, db-gwascatalog-2026.10.29#q114, db-gwascatalog-2026.10.29#q115, db-gwascatalog-2026.10.29#q117, db-opentargets-26.09#q125, db-opentargets-26.09#q127, db-opentargets-26.09#q129, db-ensembl-116#q54, db-ensembl-116#q55]}

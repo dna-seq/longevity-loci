@@ -10,7 +10,7 @@ verdict_reason: >-
   Tier B (D16, D18.3): genome-wide in Rosoff 2023's mvAge, A −0.0071 (SE 0.0013), P 3.3e-8, a novel lead (positive is
   healthier, frailty reverse coded), with Timmers 2019's parental lifespan co-occurring at nominal (T beta1 +0.0130, P
   0.010); no independent replication, since mvAge pools UK Biobank and LifeGen and every lifespan look-up but FinnGen sits
-  inside it. Independence (D39.14, D39.15): no article prints a conditional and no set in Open Targets holds both; from
+  inside it. Li 2026's gResilience (four of mvAge's five inputs, with Park 2025's UK Biobank lifespan in place of epigenetic age) is genome-wide at the same SNP, A −0.0064 (SE 0.0012), P 4.9e-8, called novel against its own inputs only: a second reading of the same people, not a replication. Independence (D39.14, D39.15): no article prints a conditional and no set in Open Targets holds both; from
   1000 Genomes' phased EUR haplotypes T and row 99's longer-life T have r −0.018 (r² 0.000), so conditioning on 99's
   lead leaves mvAge's z of 5.52 where it is, and lifts it for any lead z on the same side; Rosoff's tables print no line
   at rs2273500, and only a lead z below −4 against its lifespan side would pull it under 5e-8 (derived). Look-ups read
@@ -96,6 +96,23 @@ studies:
     direction: risk
     statistical_test: "Genomic SEM common-factor GWAS of healthspan, frailty, exceptional longevity, parental lifespan and PhenoAge acceleration, SE 0.0013, Z −5.52 (q78; novel lead, q77; frailty and PhenoAge reverse coded, q2); pools the samples of the component studies, not a replication; conditioned on row 99's lead in the phased coupling (r −0.018, db-ensembl-116#q1198, q1199) unchanged (derived, D39.15)"
     curator: claude-opus-5-5
+  - rsid: rs6062322
+    note: pmid-43186078
+    quote: q26
+    phenotype_class: MULTIVARIATE_AGEING
+    study_design: multivariate_healthspan_lifespan
+    population: "European (five input GWAS: frailty, healthspan, parental lifespan, 90th-percentile longevity and UK Biobank's own lifespan; UK Biobank in four of them; effective n 2,611,916)"
+    ancestry: [EUR]
+    stat_significance: significant
+    p_value: "4.86E-08"
+    p_value_num: 4.86e-08
+    effect_size: -0.0064
+    effect_measure: beta
+    effect_unit: gResilience factor per A allele (no conventional unit; positive = healthier ageing)
+    effect_allele: A
+    direction: risk
+    statistical_test: "Genomic SEM common-factor GWAS (gResilience) of frailty, healthspan, parental lifespan, exceptional longevity and UK Biobank lifespan (Table 1, a lead the paper calls novel against its five inputs; SE 0.0012; Q-SNP P 0.28); four of the five inputs are mvAge's, so it pools mostly the same samples as Rosoff 2023 and its inputs: a second reading, not a replication (q1, q7)"
+    curator: claude-fable-5-2
   - rsid: rs6062322
     note: pmid-30642433
     quote: q356

@@ -20,7 +20,7 @@ verdict_reason: >-
   study: C lengthens life at P 2.2e-5, nominal, UK Biobank and LifeGen on the same side. Healthspan agrees
   nominally: C delays the end of healthspan in Zenin 2019's UK Biobank (P 1.7e-5). Exceptional survival is +,
   nominally: Deelen 2019's summary statistics favour C at the 90th (P 0.027) and the 99th percentile (P 0.0023, a
-  subset of the 90th's cases). All three are inputs to both multivariate analyses (Deelen by its 90th percentile), so none replicates them.
+  subset of the 90th's cases). All three are inputs to both multivariate analyses (Deelen by its 90th percentile), so none replicates them. Li 2026's gResilience, a third common-factor scan (four of mvAge's five inputs, with Park 2025's UK Biobank lifespan in place of epigenetic age), is genome-wide at the lead as well (C +0.0052, P 1.5e-8); it calls the locus novel against its own inputs only, and it is the same people read again, not a replication.
   Mechanism: heart and vessels, through blood pressure. At the lead itself C lowers systolic pressure (P 1e-32;
   T raises it 0.42 mmHg, P 6e-64), hypertension and atrial fibrillation, consistently across the catalog's 63
   records (one, Giri 2019, runs against the rest, its allele or its sign wrong, and is not read); the mvAge credible set
@@ -117,6 +117,23 @@ studies:
     direction: protective
     statistical_test: "Genomic SEM common-factor GWAS of healthspan, frailty, exceptional longevity, parental lifespan and PhenoAge acceleration (Table 1, novel lead; the 0.45 frequency column is T's); Q P 0.42; pools the samples of the component studies, not a replication (q5)"
     curator: claude-opus-5-5
+  - rsid: rs2643826
+    note: pmid-43186078
+    quote: q16
+    phenotype_class: MULTIVARIATE_AGEING
+    study_design: multivariate_healthspan_lifespan
+    population: "European (five input GWAS: frailty, healthspan, parental lifespan, 90th-percentile longevity and UK Biobank's own lifespan; UK Biobank in four of them; effective n 2,611,916)"
+    ancestry: [EUR]
+    stat_significance: significant
+    p_value: "1.48E-08"
+    p_value_num: 1.48e-08
+    effect_size: 0.0052
+    effect_measure: beta
+    effect_unit: gResilience factor per C allele (no conventional unit; positive = healthier ageing)
+    effect_allele: C
+    direction: protective
+    statistical_test: "Genomic SEM common-factor GWAS (gResilience) of frailty, healthspan, parental lifespan, exceptional longevity and UK Biobank lifespan (Table 1, a lead the paper calls novel against its five inputs; SE 0.0009; Q-SNP P 0.38); four of the five inputs are mvAge's, so it pools mostly the same samples as Rosoff 2023 and its inputs: a second reading, not a replication (q1, q7)"
+    curator: claude-fable-5-2
   - rsid: rs2643826
     note: pmid-32678081
     quote: q8
