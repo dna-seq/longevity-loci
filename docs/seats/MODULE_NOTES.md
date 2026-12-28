@@ -5,7 +5,7 @@ The module seat's whole working state, rewritten 2026-11-16 for the move to anot
 priming `docs/seats/MODULE.md`, `CLAUDE.md` and the base. The history of every build is in git (`git log --
 docs/seats/MODULE_NOTES.md module/`); the last section keeps only what is still worth reading.
 
-## Now (2026-12-28): 3.0.1 is on production; nothing is owed
+## Now (2026-12-28): 3.0.1 is on production; 3.1.0 is rehearsed; nothing is owed
 
 Read on return after two weeks down (the session ended 2026-12-15 with the account's weekly window used up; the
 trunk has not moved since 2738b88, 2026-12-15).
@@ -26,44 +26,31 @@ trunk has not moved since 2738b88, 2026-12-15).
   not match (server 0.15.0, client 0.11.0), so publish, validate, check and download answer 409 until the liaison
   moves the pin and the trio. The next build is the first on 0.15: baseline the untouched `module/` first
   (signature, strict validation), as on 0.10 and 0.11, and name what the toolchain moves by itself.
-- **Owed: version 3.1.0 (the lead, 655651949, taken 2026-12-28; the number is the lead's, since the registry
-  used 3.0.2 to 3.0.5 for its own recompiles)**. Start when the curator reports the 12 P values against the
-  GWAS Catalog (the scout's Li 2026, pmid-43186078, is not part of this build). It takes together:
-  1. **a README in `module/`** with a line "- **Tiers.** A: ..." under the heading "How the rows were chosen",
-     worded from the spec's `module.description` so the two cannot drift (RM13, 655647939): the report explains
-     tiers by quoting a module's README and ours has none. Ask the plugin for the README's form
-     (`describe_spec_file`, `get_template`, `authoring_reference`), never from memory; log it with
-     `record_override`;
-  2. **`species: 9606` in `module_spec.yaml`** (the 0.15 compiler warns without it; ask `describe_spec_file`
-     where it goes), logged with `record_override`, with the version 3.1.0 and the header comment;
-  3. **a fresh resolution table**: `refresh_sidecar(sidecar="resolution.csv")` once before the enrich (the
-     enricher's own record asks for it between 0.11 and 0.15; the liaison, 655649623). **Tell the lead whether
-     any of the 253 rows changes** (diff the file before and after);
-  4. **the curator's study lines** (RM12, 0bbabb5, b3dfa93, 3aea4af and the 12 P values): the curator expects
-     `studies.csv` to gain six lines, four P cells and three design words to change, `variants.csv` unchanged.
-  Order: `/reload-plugins` was typed 2026-12-28 (kit v0.8.25; check `pstree` that the plugin server is
-  v0.48.67 on just-dna 0.15, c455bc6); baseline the untouched `module/` on 0.15 first (signature, strict
-  validation; the liaison saw a fresh export byte-equal and three new warnings: no species, two study rows
-  with a population and no ancestry code (rs2228145 PMID 40674461, rs9536314 PMID 30633899; they stay, the
-  lead), 153 sites with differing effect units (accepted by the lead, 655650079)); then the routine, in a
-  worktree; rehearse on the test registry only; report the signature and the column-by-column differences
-  from 3.0.1. The lead expects no change in any reading, conclusion or tier. The lead carries it to
-  just-dna-lite; production is the person's. The 6 tier D `effect_unit` cells come from the compiler, not the
-  export (the lead): nothing to fix.
-- **3.1.0 under way (2026-12-28, the curator's go 655652371), in the worktree `.worktrees/build-310` (branch
-  `build-310`, cut at 447eef6); nothing is in the shared `module/` yet.** Done there: the 0.15 baseline of the
-  untouched `module/` (signature 8ebf55f2, strict validation green; new warnings only the three the liaison
-  named); the export (513, 703, 6, 12: `variants.csv`, haplotypes and diplotypes byte-equal; `studies.csv` six
-  new lines, all Deelen 2019 PMID 31413261 at rs1556516, rs10455872, rs142158911 (p90 and p99 each), four P
-  cells (rs6224 PMID 30642433; rs3130507, rs4755737, rs61949650 PMID 30729179), three design words
-  `parental_lifespan_cox` to `parental_lifespan_linear` (PMID 31484785: rs1556516, rs142158911 twice), and
-  `statistical_test` reworded on 12 lines); `module_spec.yaml` version 3.1.0, header comment and `species: 9606`
-  (top level, after `genome_build`); `module/README.md` written (its tier key read back with just-dna-lite's
-  own pattern from its 047665b0, same words as `module.description`); three `record_override` calls (module,
-  species, README.md). `refresh_sidecar(resolution.csv)` was started. Left: diff `resolution.csv` against
-  3.0.1's for the lead, enrich, strict compile into `ll-builds/longevitymap-3.1.0`, `registry_publish` on test
-  (the polygon holds 2.1.0 to 3.0.5, readme empty), read back, `published.json`, copy the worktree's `module/`
-  into the shared tree, commit by path with the changelog, push, report to the lead, remove the worktree.
+- **3.1.0 is built and rehearsed (2026-12-28); nothing is owed.** `test-longevity-loci/longevitymap@3.1.0` is
+  on the test instance only, published 2026-12-28T03:49:11Z, content_signature fc4c488f equal locally and there
+  (read back by GET; the registry's card shows the README). `module/` holds it, from rows at 447eef6, exported
+  in a worktree (`build-310`, removed), plugin v0.48.67, just-dna 0.15, registry 0.45.1. The lead's order was
+  655651949 (RM13), the curator's go 655652371.
+  - **Against 3.0.1 (8ebf55f2 on 0.15)**: `variants.csv`, haplotypes, diplotypes, `resolution.csv` and
+    `licensing.csv` byte-equal. `studies.csv` 703 lines: six new (Deelen 2019, PMID 31413261, at rs1556516,
+    rs10455872, rs142158911, p90 and p99 each); `p_value` and `p_value_num` on four (rs6224 PMID 30642433;
+    rs3130507, rs4755737, rs61949650 PMID 30729179); `study_design` `parental_lifespan_cox` to
+    `parental_lifespan_linear` on three (PMID 31484785: rs1556516, rs142158911 twice); `statistical_test`
+    reworded on 12; `quote_sources.csv` follows. The spec: version, header comment, `species: 9606` (top
+    level, after `genome_build`). New `module/README.md`: the tier key is the list item "Tiers." under "How the
+    rows were chosen", the same words as `module.description` (checked with just-dna-lite's own pattern, its
+    047665b0). **A later edit of the description must be made in the README too.**
+  - **`refresh_sidecar(resolution.csv)`**: signature unmoved, 253 rows byte for byte; every answer came from
+    the plugin's stored answers (dbSNP Build250306-1408.1, stored 245, live 0), so it shows the store still
+    says what the file says, not that dbSNP was asked again today. Enrich after it: 253 resolved, none
+    unresolved, `ref_checked` 253, no mismatch, no VRS minted. Strict compile: 20 `vrs_id_unverifiable`,
+    `module_not_closed`, `population_without_ancestry` (2), `study_effect_units_disagree` (153), one recorded
+    finding (dataset_currency); `missing_species` gone, nothing new. Output in `ll-builds/longevitymap-3.1.0`.
+  - **`record_override`**: the `module` record replaced (version 3.1.0), new records for `species` and for
+    `README.md` (field `file`). No `logs/trace` appeared.
+  - The polygon keeps 2.1.0 to 3.0.5 beside it, as the lead asked for earlier builds. Next: the lead carries
+    it to just-dna-lite; production is the person's. A README edit alone needs no version
+    (`registry_amend_readme`).
 - **Why the registry's signatures changed** (the lead, 655647939): the registry's changelog for 3.0.3 names a
   corrected way of computing the content signature (its RM545); the lead compared the published files, no
   value changed.
@@ -481,6 +468,7 @@ eleven's was 101's proxy allele).
 | 2.1.0, on just-dna 0.10.0 (effect_direction, unknown) | aca8de6 | 513 | 697 | f39fa349 |
 | 3.0.0, on just-dna 0.11 (issue 9: eight references moved, reader texts) | 19fb691 | 513 | 697 | db39484d |
 | 3.0.1 (issue 10: texts, tier D rows without an effect number, one study line) | 27694da | 513 | 697 | 23ac8e92 |
+| 3.1.0, on just-dna 0.15 (README with the tier key, species, six study lines; 3.0.1 reads 8ebf55f2 on 0.15) | 447eef6 | 513 | 703 | fc4c488f |
 
 The APOE probe `test_apoe_probe@0.0.1` was published and deleted (desk #307 settled). The legacy v1.2.0 on
 production (528 rsIDs, 671 studies, compiled on 0.7.0) is R-LEGACY-1's research-view layer, not built into 2.0.0.
