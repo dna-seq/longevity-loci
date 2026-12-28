@@ -2,21 +2,26 @@
 
 The curator seat's working state, rewritten to the present before a reset (`docs/seats/CURATOR.md`).
 
-## State (2026-12-28, 05Z): RM12 done and reported; two items in hand
+## State (2026-12-28, 06Z): RM12 and the Catalog's twelve P values done; Li 2026 is next
 
-**RM12 (issue 10) is done** and reported to the lead and the module seat (my reply 655651580 under 655649736). No tier
-moved. Tier A: rows 46, 57, 81, 93 brought level with their quotes (0bbabb5). Tier B: three Zenin P cells to the
-printed value, rows 37, 65, 74 (b3dfa93). The five effector genes: GTEx v8's records quoted in `corpus/db-gtex-v8.md`,
-a sentence and cites in rows 3, 93, 115, 132, 153 (3aea4af). Not done, and said: whether each quoted sentence supports
-the row's wording; the full quote check (the runner's, on request).
+**RM12 (issue 10) is done** and accepted by the lead (655651949), no tier moved. Tier A: rows 46, 57, 81, 93 brought
+level with their quotes (0bbabb5). Tier B: three Zenin P cells to the printed value, rows 37, 65, 74 (b3dfa93). The five
+effector genes: GTEx v8's records quoted in `corpus/db-gtex-v8.md`, a sentence and cites in rows 3, 93, 115, 132, 153
+(3aea4af). Not done, and said: whether each quoted sentence supports the row's wording; the full quote check (the
+runner's, on request).
 
-**In hand, in this order:**
-1. The lead's ask 655649736, word back promised by about 07Z: twelve study lines whose strong P differs from the GWAS
-   Catalog's for the same paper (`uv run loci check catalog` lists them). For each, confirm that our P is the one the
-   paper prints for the analysis the line describes. Never copy a value from the Catalog. Not started.
-2. The scout's queue entry pmid-43186078 (Li 2026, Aging Cell, a multivariate GWAS sharing four of five inputs with
-   Rosoff's mvAge; commit 5588943, message 655650539): read into the corpus; rows 4, 20, 27, 167 and 99 hold four of its
-   fifteen Table 1 leads. Not a replication. Not started.
+**The lead's twelve P values against the GWAS Catalog (655649736) are done** (my reply 655652371): all twelve are
+printed for the analysis the line describes; row 105 gained Lu 2018's combined line as a quote (de6dc07). The module
+seat builds **3.1.0** from the rows as they stand (the lead, 655651949); the scout's paper is not part of that build.
+
+**In hand, one item:** the scout's queue entry pmid-43186078 (Li 2026, Aging Cell, open access; commit 5588943, message
+655650539). A multivariate GWAS whose common factor shares four of five inputs with Rosoff's mvAge: a second reading of
+mostly the same people, not a replication. Its Table 1 prints fifteen leads it calls novel: four are variants of rows
+4, 20, 27, and 167 with 99; four more are named in notes but lead no row; seven are in no file. The scout proposes no
+new locus and did not read Supplementary Table 6 (27 more leads). To do: `uv run loci fetch` the article, a note
+`corpus/pmid-43186078.md` (title-checked through literature_search), the four rows' prose and, where it prints per-SNP
+figures, a study line of the multivariate class; read Supplementary Table 6 against the rows' leads by position, not
+only by rsID. The queue's Closed line is the scout's: tell it the commit. Not started.
 
 **Carried from this session:**
 - Scratch helpers are gone with the session; the patterns: a study line beside its quote (row's `note`#`quote` looked up
