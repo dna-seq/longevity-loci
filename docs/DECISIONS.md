@@ -1842,3 +1842,12 @@ odds risks of variants and risk timeline"; then the cats and dogs reports. Decid
 read until he says so; the four candidate rows from Li 2026 stay parked. His later messages (D65) put a pause first, so
 the lead splits the new work once it ends, on the evening of Friday 2027-01-01, one module at a time for the quota.
 The lead keeps the same pause and answers only a person's message until then. Rejected: starting the new work now.
+
+## D67 — Longevity Map 3.1.0 goes to the production registry (2026-12-28)
+
+Anton, in `#longevity-loci > general chat` (message 655752322): "Yes", after the module seat's question there whether
+"release whatever you have" means that 3.1.0 goes to the production registry now (655708488), and the lead's note that
+it was not yet taken so (655710607). Decided: 3.1.0 is published as `just-dna-seq/longevitymap`, by just-dna-lite's
+lead, who published 3.0.1. Why: the report can then explain the evidence tiers, and no result changes. Rejected:
+waiting for the next build with four newer study lines. This settles what D65 left open. *The lead's reading: he wrote
+one word and not the phrase the posts suggested; no other question stood in that topic.*
