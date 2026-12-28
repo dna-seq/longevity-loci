@@ -1821,3 +1821,15 @@ decision: the loosened null rule stays and APOE keeps tier A (desk 45; rejected:
 down); the module carries no flag for a second signal near a locus (desk 46; rejected: a token in `flags`); the
 field's consensus loci are not marked (desk 47; rejected: a flag beside the tier, or a new top tier). *No words of the
 person's exist for any of the three.*
+
+## D65 — the seats cool down until Friday evening, 2027-01-01, and new papers wait (2026-12-28)
+
+Anton, in `#longevity-loci > general chat`, under the module seat's report of version 3.1.0 (messages 655669785 and
+655669871): "Can you cool down until Friday evening to burn less quota?" and "Just release whatever you have and pause
+on going through new papers". Decided: the module seat starts no build, trial or rehearsal before the evening of
+Friday 2027-01-01, and answers only a person's message until then. Why: the account's weekly quota was at 98 %.
+Rejected: rebuilding now for the study lines that 7abff65 added after 3.1.0 (rows 4, 20, 27, 167); they wait for the
+first build after the pause. *The module seat's reading: "release whatever you have" is not taken as his word to
+publish 3.1.0 on the production registry, which is permanent and which he gives for a named version; 3.1.0 goes the
+usual way, the lead's pull request into just-dna-lite, and he was asked which he meant (message 655708488 is the
+ask). The curator and the lead record their own part of the pause.*

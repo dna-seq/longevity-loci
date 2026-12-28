@@ -26,6 +26,13 @@ trunk has not moved since 2738b88, 2026-12-15).
   not match (server 0.15.0, client 0.11.0), so publish, validate, check and download answer 409 until the liaison
   moves the pin and the trio. The next build is the first on 0.15: baseline the untouched `module/` first
   (signature, strict validation), as on 0.10 and 0.11, and name what the toolchain moves by itself.
+- **Paused until the evening of Friday 2027-01-01 (the person, 655669785, D65): no build, trial or rehearsal;
+  answer only a person's message.** He also wrote "Just release whatever you have" (655669871). This seat did not
+  publish to production on it: asked in the same thread whether he means production for 3.1.0, default the usual
+  route (the lead's pull request into just-dna-lite). No desk item was filed, to spend no quota. **If he answers
+  "publish 3.1.0 to production"**: namespace `just-dna-seq` on prod is not this seat's account's, so check
+  `registry_accounts` first and say what is missing. After the pause: 7abff65 added study lines at rows 4, 20, 27
+  and 167 (Li 2026), which `module/` lacks; rebuild on the lead's close, the number the lead's.
 - **3.1.0 is built and rehearsed (2026-12-28); nothing is owed.** `test-longevity-loci/longevitymap@3.1.0` is
   on the test instance only, published 2026-12-28T03:49:11Z, content_signature fc4c488f equal locally and there
   (read back by GET; the registry's card shows the README). `module/` holds it, from rows at 447eef6, exported
