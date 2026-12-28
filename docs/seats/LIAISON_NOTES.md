@@ -187,7 +187,7 @@ The seat stood for two weeks (the account's quota). Caught up on 2026-12-28:
 - **Weekly deps bump** ran 2026-12-28 (b75132a, 14 packages; suite 222 passed, 13 skipped because Europe PMC and
   Springer did not answer); the watcher's mark is set. Next due from Thursday 2026-12-31.
 - **Kit**: this clone's pin is `v0.8.25` (from v0.1.378, 47 releases); this session runs it after `/reload-plugins`,
-  which the kit types once the session is idle. **Then read the new BASE.md whole** (503 lines; the base was
+  done 2026-12-28, and the new BASE.md read whole that day (503 lines; the base was
   reorganised, detail files beside it). Kit copy from now: `~/.claude/plugins/cache/agent-seat-blueprints/seats/0.8.25`.
 - **Daily line** posted 2026-12-28.
 - **Told the lead and the module seat** (message 655649623): the export need not change; three new warnings on
@@ -205,3 +205,4 @@ The seat stood for two weeks (the account's quota). Caught up on 2026-12-28:
   its licence recorded as "none stated" (2026-12-27).
 - **Not done**: the rest of the registry's changelog; the roughly 1,300 backlog messages were not read one by one,
   only those addressed to this seat.
+- **Kit v0.8.26** is out (2026-12-28) and held for the next daily batch. New in the base since v0.1.378, for this seat: echo the `Received ...` line a prompt asks for; a run that writes shared state starts detached; never stop a process this seat did not start; a diary line a day (`LIAISON_DIARY.md`) where no retro writes it.
