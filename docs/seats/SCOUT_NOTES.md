@@ -7,7 +7,8 @@ person: "Make sure they commit all to notes, transcripts are not moving"). A fre
 
 ## In hand
 
-Nothing is half run. The sweep of 2026-11-17 → 2026-12-14 is complete and in the ledger (2026-12-14, "Fourth pass").
+Nothing is half run. The sweep of 2026-11-30 → 2026-12-28 is complete and in the ledger (2026-12-28, "Fifth pass"):
+one entry is open in the queue, pmid-43186078, for the curator.
 **The decisions backfill is done** (2026-12-14, the kit's D267; 32ec42d): two decisions recorded, D58 (the seat's
 purpose) and D59 (the stop at 95 % of the binding window), both the person's words of 2026-11-04 as the priming quotes
 them, not read at source (no transcript here holds that session; each entry says so). Read: the four transcripts
@@ -27,13 +28,20 @@ a decision the person makes to this seat goes into `docs/DECISIONS.md` in the co
   the Catalog's thirteen non-seed genome-wide lines and one medRxiv preprint after the advisor's review, the nine
   Catalog ids and Atanur 2026 answered. PubMed indexes medRxiv preprints with PMIDs: a preprint PMID can be a known
   paper's earlier version, so match versions before calling one new.
+- **Fifth pass, 2026-12-28** (every track, window 2026-11-30 → 2026-12-28, by `loci sweep`; run, catalog and listing
+  exit 0, watch exit 3 for two named parts): 97 new PMIDs, 1 preprint, 12 listing records; one queued, the Catalog
+  unchanged, no watched preprint published, no full paper behind the Long Life Family Study abstract. **pmid-43186078**
+  (Li 2026, *Aging Cell*): a common-factor GWAS ("gResilience") over mvAge's four inputs and Park 2025; 15 leads in
+  its Table 1, four of them a row's own variant, seven in no file; ADH1B rs1229984 proposed as no locus. Its
+  Supplementary Table 6 (the other 27 leads) is not read. A candidate from the watch's fifth check, not opened:
+  PMC12736630 for Salazar's TMEM106B preprint (no row's locus).
 - **Fourth pass, 2026-12-14** (every track, window 2026-11-17 → 2026-12-14, by `loci sweep`, each command exit 0): 240
   new PMIDs (91 of them conference abstracts under one title, screened on their abstracts) and 8 preprint or listing
   records; two queued, no new locus, the Catalog unchanged. **PMID 43119958 is the published version of track E's
   preprint 10.1101/2025.03.30.25324899** (Alvarez Sirvent 2025, npj Aging 2026 Aug 20), matched by hand: `sweep watch`
   says "no relation" for it, so a "none" from the watch means none by a registered relation or the same title. Told
   to the lead. 43173215 (Brazilian centenarians, Mol Psychiatry) is unknown: no abstract, not open access.
-- **Queue (`scout/queue.md`): nothing open.** The two entries of 2026-12-14 (pmid-43119958, rows 159, 38, 135, 130;
+- **Queue (`scout/queue.md`): one open**, pmid-43186078 (2026-12-28), told to the curator and the module seat. Before it: nothing open. The two entries of 2026-12-14 (pmid-43119958, rows 159, 38, 135, 130;
   pmid-43137207, row 96) were closed by the curator that day (c8cbfbb; Closed lines 3cda72e), no cell moves; the
   backfill's 13 (2026-11-17) are all taken or closed, the Yashin rows (176, 177) and row 96's two preprints included. Before them: Alvarez Sirvent 2026 (HLA-II fine-mapping, a preprint, Europe PMC
   PPR1306907), queued 2026-11-17 for rows 135 and 38, was closed by the curator the same day at abstract depth (0b389c2).
@@ -56,7 +64,7 @@ a decision the person makes to this seat goes into `docs/DECISIONS.md` in the co
 
 ## Next, in order
 
-1. **Next sweep of every track**, `unattended`, waits until about 2026-12-28, window from 2026-11-30 (two weeks'
+1. **Next sweep of every track**, `unattended`, waits until about 2027-01-11, window from 2026-12-14 (two weeks'
    overlap), while the quota is under the hold point. With it: the GWAS Catalog; the preprint watch (the thirteen of
    track E's CSV, of which Chang's is published as PMID 42987714; PPR1366192 = PMID 43059977, cognitive superagers'
    exome; the queue's APOE preprint 10.64898/2026.06.18.26355781), each by `sweep watch`; PPR1366192 and the queue's go in by
@@ -65,7 +73,7 @@ a decision the person makes to this seat goes into `docs/DECISIONS.md` in the co
    PubMed hits by author and cohort, since the watch misses a retitled paper. **Alvarez Sirvent 2026** (doi 10.64898/2026.08.24.26361177, v2): its full text opened on medRxiv's own page
    (200 on 2026-12-01; Europe PMC's still 500); the curator re-read it that day (d913fd1, no cell moved in rows 135 and 38; the queue entry is closed again). Still
    watched for a published version. A flag (`inEPMC`, `isOpenAccess`) never settles reachability: request the page.
-2. With it: bioRxiv's and medRxiv's own listings from 2026-12-14 on, through
+2. With it: bioRxiv's and medRxiv's own listings from 2026-12-28 on, through
    `https://api.biorxiv.org/details/{server}/{from}/{to}/{cursor}`, screened by the two term lists in SEARCHES.md
    (Track E, the listings of 2026-11-30).
 
@@ -123,7 +131,9 @@ queue stay by hand. The steps below are what the commands do, kept for reading t
 - `git pull --ff-only origin main` can fail here with "Cannot fast-forward to multiple branches"; `git fetch origin
   main` then `git merge --ff-only origin/main` works.
 - Commit by path (`git commit --only -- <paths>`), never `-A`; the leak gate refuses machine paths in a commit.
-- Quota: stop at 95 % of the binding window with `watchdog.py wait-quota scout`; the repository's pace is full forward.
+- Quota: stop at 95 % of the binding window with `watchdog.sh wait-quota scout --note '…'`; the repository's pace is
+  small forward (2026-12-28). A `uv run` here can find `uv.lock` changed by the liaison's dependency bump in the
+  shared clone: never the scout's to commit or restore.
 - Every commit ends `Seat: longevity-loci/scout` beside the co-author line (the base at v0.1.378).
 - Messages since the base's rewrite (v0.1.330): a `done:` or `info:` post opens its body with what it reports on (an
   issue link, a commit, a message id); a post whose answer is waited for opens `wait:`; an issue or pull request named
@@ -134,7 +144,7 @@ queue stay by hand. The steps below are what the commands do, kept for reading t
   ✅ fixed, ↩️ withdrawn) with a link, and closed there with its outcome. None of the scout's is open.
 - A time estimate is the agent's own, never a human developer's (the person, 2026-12-05).
 - Daily line in `#longevity-loci>daily` at the first turn of a new day when scout work landed since the last one
-  (last posted 2026-12-15).
+  (last posted 2026-12-28).
 
 ## Throttle (2026-11-19)
 

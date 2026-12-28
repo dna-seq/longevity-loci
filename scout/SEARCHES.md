@@ -365,6 +365,12 @@ of a three-week window); the screen removes non-human work by title and abstract
 | 2026-12-14 | 2026-11-17 → 2026-12-14 | E-somatic-2 | 16 | 6 | 0 |
 | 2026-12-14 | 2026-11-17 → 2026-12-14 | E-heritability | 42 | 23 | 0 |
 | 2026-12-14 | 2026-11-17 → 2026-12-14 | E-preprint | 9 | 5 | 0 |
+| 2026-12-28 | 2026-11-30 → 2026-12-28 | E-core | 37 | 14 | 1 (pmid-43186078) |
+| 2026-12-28 | 2026-11-30 → 2026-12-28 | E-survival | 0 | 0 | 0 |
+| 2026-12-28 | 2026-11-30 → 2026-12-28 | E-clock | 7 | 3 | 0 |
+| 2026-12-28 | 2026-11-30 → 2026-12-28 | E-somatic-2 | 10 | 2 | 0 |
+| 2026-12-28 | 2026-11-30 → 2026-12-28 | E-heritability | 37 | 15 | 1 (pmid-43186078) |
+| 2026-12-28 | 2026-11-30 → 2026-12-28 | E-preprint | 6 | 1 | 0 |
 
 66 unique records, listed with their verdicts in `scout/screened.md`; none was already in a track. **Not queried this
 run:** the GWAS Catalog, and bioRxiv's and medRxiv's own listings (Europe PMC's preprint index stood in for both
@@ -439,6 +445,10 @@ replication (recipient variants, not longevity), dogs, marmosets, mice, C. elega
 phylogenetic method, an imaging method, somatic mutation in neurons, APOE in microglia, and a cross-species
 comparison of selection for longevity. None in scope; all are in `scout/screened.md`.
 
+**Track E rerun, 2026-12-28** (window 2026-11-30 → 2026-12-28, run with every other track; the whole sweep, the
+listings of 2026-12-14 → 2026-12-28 and the preprint watch are reported under Tracks F–K, Runs, "Fifth pass"). One
+queued, pmid-43186078.
+
 **Track E rerun, 2026-12-14** (window 2026-11-17 → 2026-12-14, run with every other track by `uv run loci sweep run
 2026-11-17 2026-12-14`, exit 0; the whole sweep is reported under Tracks F–K, Runs, "Fourth pass"). Recall on track
 E's 37 PMIDs as on 2026-11-30: E-core 28, E-survival 4, E-clock 2, E-somatic-2 5, E-heritability 11. **One watched
@@ -503,6 +513,9 @@ papers were.
 | 2026-12-14 | 2026-11-17 → 2026-12-14 | A-resource | 0 | 0 | 0 |
 | 2026-12-14 | 2026-11-17 → 2026-12-14 | A-db | 7 | 6 | 0 |
 | 2026-12-14 | 2026-11-17 → 2026-12-14 | A-pgs | 14 | 11 | 0 |
+| 2026-12-28 | 2026-11-30 → 2026-12-28 | A-resource | 0 | 0 | 0 |
+| 2026-12-28 | 2026-11-30 → 2026-12-28 | A-db | 9 | 3 | 0 |
+| 2026-12-28 | 2026-11-30 → 2026-12-28 | A-pgs | 11 | 1 | 0 |
 
 The 2026-11-17 rows are the second pass and the 2026-11-30 rows the third, each reported once under Tracks F–K, Runs.
 
@@ -542,6 +555,8 @@ the healthy-ageing GWAS (35927272) and most of the polygenic-score papers.
 | 2026-11-30 | the whole Catalog list | B-catalog | 77 studies, 37 PubMed ids | 0 | 0 |
 | 2026-12-14 | 2026-11-17 → 2026-12-14 | B-gwas | 4 | 4 | 0 |
 | 2026-12-14 | the whole Catalog list | B-catalog | 77 studies, 37 PubMed ids | 0 | 0 |
+| 2026-12-28 | 2026-11-30 → 2026-12-28 | B-gwas | 5 | 3 | 1 (pmid-43186078) |
+| 2026-12-28 | the whole Catalog list | B-catalog | 77 studies, 37 PubMed ids | 0 | 0 |
 
 The 2026-11-17 rows are the second pass and the 2026-11-30 rows the third, each reported once under Tracks F–K, Runs.
 
@@ -600,6 +615,11 @@ haematopoiesis and mtDNA, which name no longevity term. Left out: a single super
 | 2026-12-14 | 2026-11-17 → 2026-12-14 | C-mito | 12 | 7 | 0 |
 | 2026-12-14 | 2026-11-17 → 2026-12-14 | C-monogenic | 9 | 5 | 0 |
 | 2026-12-14 | 2026-11-17 → 2026-12-14 | C-somatic-germline | 18 | 11 | 0 |
+| 2026-12-28 | 2026-11-30 → 2026-12-28 | C-rare | 9 | 4 | 0 |
+| 2026-12-28 | 2026-11-30 → 2026-12-28 | C-protect-2 | 18 | 6 | 0 |
+| 2026-12-28 | 2026-11-30 → 2026-12-28 | C-mito | 11 | 4 | 0 |
+| 2026-12-28 | 2026-11-30 → 2026-12-28 | C-monogenic | 5 | 0 | 0 |
+| 2026-12-28 | 2026-11-30 → 2026-12-28 | C-somatic-germline | 15 | 6 | 0 |
 
 The 2026-11-17 rows are the second pass and the 2026-11-30 rows the third, each reported once under Tracks F–K, Runs.
 
@@ -646,6 +666,9 @@ germline clause does not name.
 | 2026-12-14 | 2026-11-17 → 2026-12-14 | D-healthspan | 19 | 12 | 0 |
 | 2026-12-14 | 2026-11-17 → 2026-12-14 | D-clocks | 50 | 24 | 0 |
 | 2026-12-14 | 2026-11-17 → 2026-12-14 | D-multimorbidity-2 | 15 | 13 | 0 |
+| 2026-12-28 | 2026-11-30 → 2026-12-28 | D-healthspan | 19 | 8 | 1 (pmid-43186078) |
+| 2026-12-28 | 2026-11-30 → 2026-12-28 | D-clocks | 33 | 11 | 0 |
+| 2026-12-28 | 2026-11-30 → 2026-12-28 | D-multimorbidity-2 | 9 | 1 | 0 |
 
 The 2026-11-17 rows are the second pass and the 2026-11-30 rows the third, each reported once under Tracks F–K, Runs.
 
@@ -725,6 +748,14 @@ gene with no lifespan word.
 | 2026-12-14 | 2026-11-17 → 2026-12-14 | J-models | 45 | 29 | 0 |
 | 2026-12-14 | 2026-11-17 → 2026-12-14 | J-seedgene | 52 | 31 | 0 |
 | 2026-12-14 | 2026-11-17 → 2026-12-14 | K-age | 8 | 3 | 0 |
+| 2026-12-28 | 2026-11-30 → 2026-12-28 | S-seedgene | 11 | 4 | 0 |
+| 2026-12-28 | 2026-11-30 → 2026-12-28 | F-reporting | 5 | 2 | 0 |
+| 2026-12-28 | 2026-11-30 → 2026-12-28 | G-finemap | 10 | 6 | 1 (pmid-43186078) |
+| 2026-12-28 | 2026-11-30 → 2026-12-28 | H-pleiotropy | 7 | 1 | 0 |
+| 2026-12-28 | 2026-11-30 → 2026-12-28 | I-concepts | 21 | 8 | 1 (pmid-43186078) |
+| 2026-12-28 | 2026-11-30 → 2026-12-28 | J-models | 30 | 11 | 0 |
+| 2026-12-28 | 2026-11-30 → 2026-12-28 | J-seedgene | 32 | 16 | 0 |
+| 2026-12-28 | 2026-11-30 → 2026-12-28 | K-age | 5 | 2 | 0 |
 
 81 new records, in `scout/screened.md`, at title level: reviews, mechanistic and animal ageing work, and trait genetics
 (Mendelian randomization and genomic SEM of vascular, adipose and bone ageing) with no longevity locus. One is noted
@@ -826,6 +857,48 @@ row). **The GWAS Catalog v2** (`uv run loci sweep catalog`, 2026-12-14): 35, 37,
 77 distinct under 37 PubMed ids, none unknown, and the same set of accessions as the file of 2026-12-01 (compared).
 No new locus in the sources queried: PubMed, Europe PMC's preprint index, the GWAS Catalog, bioRxiv's and medRxiv's
 listings. **Not queried this run:** the HAGR, Open Genes and HALL sites, the PGS Catalog, Open Targets.
+
+**Fifth pass, 2026-12-28** (every track, window 2026-11-30 → 2026-12-28, by the four kept commands; `sweep run`,
+`sweep catalog` and `sweep listing` exit 0, nothing unanswered and no count short; `sweep watch` exit 3, below; the
+JSON is under `$LOCI_CACHE/sweeps/`). The rows of 2026-12-28 in each track's table are this pass. PubMed: 356 hits
+over the 25 queries, 253 distinct, 156 known, **97 new**; Europe PMC's preprint query 6 hits, 1 new (a plant). Recall,
+as the command printed it, is the fourth pass's on every query: A-resource 5/53, A-db 3/53, A-pgs 12/53, B-gwas 32/55,
+C-rare 26/94, C-mito 9/94, C-monogenic 4/94, C-somatic-germline 11/94, C-protect-2 20/94, D-healthspan 17/60,
+D-clocks 16/60, D-multimorbidity-2 6/60, E-core 28/37, E-survival 4/37, E-clock 2/37, E-somatic-2 5/37,
+E-heritability 11/37, F-reporting 1/68, G-finemap 0/87, H-pleiotropy 7/79, I-concepts 39/139, J-models 14/94,
+J-seedgene 12/94, K-age 9/70; S-seedgene 17/37 on E, 22/79 on H, 29/70 on K. The gene list is the ledger's 173
+symbols, as sent.
+
+The 97 new PMIDs, the one preprint and 12 listing records are in `scout/screened.md`. Seven were read at abstract
+level and one of them at full text; the rest at title level: reviews, animal and mechanistic work, biological-age
+clocks, somatic clonal haematopoiesis, the genetics of single diseases. **One queued:** pmid-43186078 (Li … Xu,
+*Aging Cell*, 2026 Dec), a Genomic SEM common factor ("gResilience") over five published GWASs, four of them
+mvAge's inputs: 42 lead SNPs at 33 loci, 15 called novel and printed in its Table 1. Four of the fifteen are a
+row's own variant (rows 4, 20, 27, 167 and 99), four are named in a note and seven are in no file of the tree; the
+paper's headline, ADH1B rs1229984, is not among Table 1's leads and is proposed as no locus (`scout/queue.md`). Read
+and not queued: 43206332 (polygenic scores for circulating Klotho and FGF23 against cognition and grip strength; a
+score, no survival phenotype), 43215046 (cytokine polymorphisms against pituitary cell morphology in 20 cadavers;
+no longevity test), 43194078 (self-perceived facial ageing), 43229309 (organ-specific age gaps), 43217955 (a review
+of protective APOE variants), 43198424 (post-traumatic stress disorder and Alzheimer's disease). **The GWAS Catalog
+v2** (`uv run loci sweep catalog`, 2026-12-28): 35, 37, 4 and 3 studies under the four ids, 77 distinct under 37
+PubMed ids, none unknown. **bioRxiv's and medRxiv's own listings, 2026-12-14 → 2026-12-28** (`uv run loci sweep
+listing 2026-12-14 2026-12-28`): medRxiv 896 records, 863 DOIs, 3 matching the ledger's two patterns; bioRxiv 3,025
+records, 2,903 DOIs, 11 matching; two of the fourteen screened before, the twelve others out of scope (worms, yeast,
+mice, cattle, a catfish, a fossil; age at menopause against clocks; self-rated health). **The preprint watch**
+(`uv run loci sweep watch` with `--doi` 10.64898/2026.11.10.26365445, 10.64898/2026.06.18.26355781 and
+10.64898/2026.08.24.26361177; exit 3): no published version and no new version by the four ways, but Chang's (PMID
+42987714, known). Two parts are named by the command: `epmc_authors` is unknown for 10.64898/2026.11.10.26365445
+(Europe PMC holds no author record for PPR1366192; the paper is already matched to PMID 43059977), and Sasaki's
+candidate list is 25 of 97 (a title with no gene name). The fifth check's candidates, matched by hand: 43119958 for
+the HLA preprint (known since 2026-12-14); for Salazar's TMEM106B preprint, PMC12736630 (Holstege, Salazar, …, 2025
+Dec 1, "Fine‐mapping of the TMEM106B locus reveals four haplotypes that are differential…", Europe PMC source PMC,
+no PMID given), the same subject and two shared authors, whether a paper or a conference abstract unknown (not
+opened; TMEM106B is at no row); no other candidate shares a first author's surname with its preprint but Chang's
+own. **By title, a full paper behind the Long Life Family Study abstract (43137207):** PubMed, `"Long Life Family
+Study" AND 2026/09/01:2026/12/28[edat]`, 3 hits (43147480 cognition, 43028043 HbA1c epistasis, 42813272 recall
+linguistics), none of them it; none found as of 2026-12-28. No new locus is proposed in the sources queried: PubMed,
+Europe PMC's preprint index, the GWAS Catalog, bioRxiv's and medRxiv's listings. **Not queried this run:** the HAGR,
+Open Genes and HALL sites, the PGS Catalog, Open Targets.
 
 ### The queries as written 2026-11-10
 
