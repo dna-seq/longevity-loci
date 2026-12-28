@@ -216,12 +216,12 @@ studies:
     sample_size: 300447
     sample_unit: individuals
     stat_significance: not_significant
-    p_value: "0.191"
-    p_value_num: 0.191
+    p_value: "0.180"
+    p_value_num: 0.18
     effect_size: 0.0135
     effect_measure: beta
     effect_unit: log hazard of the end of healthspan per C allele (positive = earlier)
     effect_allele: C
     direction: risk
-    statistical_test: "Zenin 2019's healthspan summary statistics (Zenodo deposit), Z 1.341, raw -log10 P 0.745 (P 0.18), 0.191 after the paper's genomic control of 1.053 (q59, D26.1; derived); against the lifespan discovery's side, not significant; the same UK Biobank sample as the discovery"
+    statistical_test: "Zenin 2019's healthspan summary statistics (Zenodo deposit), Z 1.341, -log10 P 0.745, the P cell as printed (0.180, D26.13); read as 0.191 after the paper's genomic control of 1.053 (q59, D26.1; derived); against the lifespan discovery's side, not significant; the same UK Biobank sample as the discovery"
     curator: claude-opus-5-5

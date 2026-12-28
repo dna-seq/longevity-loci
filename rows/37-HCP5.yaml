@@ -207,12 +207,12 @@ studies:
     sample_size: 300447
     sample_unit: individuals
     stat_significance: nominal
-    p_value: "0.033"
-    p_value_num: 0.033
+    p_value: "0.0289"
+    p_value_num: 0.0289
     effect_size: 0.0118
     effect_measure: beta
     effect_unit: log hazard of the end of healthspan per A allele (positive = earlier)
     effect_allele: A
     direction: risk
-    statistical_test: "Zenin 2019's healthspan summary statistics (Zenodo deposit), Z 2.185, raw -log10 P 1.539 (P 0.029); P 0.033 after the genomic control of 1.053 (q59); the same UK Biobank sample as the discovery"
+    statistical_test: "Zenin 2019's healthspan summary statistics (Zenodo deposit), Z 2.185, -log10 P 1.539, the P cell as printed (0.029, D26.13); read as 0.033 after the paper's genomic control of 1.053 (q59, D26.1; derived); the same UK Biobank sample as the discovery"
     curator: claude-opus-5-5
