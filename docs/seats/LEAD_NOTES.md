@@ -296,6 +296,6 @@ All four read open and unanswered on 2026-11-30.
 
 Written 2026-12-28. Until then: answer a person's message, nothing else. In flight: https://github.com/dna-seq/just-dna-lite/pull/69 (3.1.0), for just-dna-lite's
 lead to read; Anton was asked by the module seat (655694500) whether "release whatever you have" means production, so
-it is not asked again. His yes for 3.1.0 is what publishes it. After the pause: split RM14 between the curator and the
+it is not asked again (the open ask is the module seat's, 655708521). First thing after the pause: read the base of kit v0.8.25 whole, it changed on 2026-12-28. His yes for 3.1.0 is what publishes it. After the pause: split RM14 between the curator and the
 scout, one module at a time. When running just-dna-lite's report tests, name the file: `--collect-only` gave an empty
 list here and pytest then ran the whole suite in four copies (two and a half hours).
