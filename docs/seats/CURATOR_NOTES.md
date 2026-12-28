@@ -2,7 +2,7 @@
 
 The curator seat's working state, rewritten to the present before a reset (`docs/seats/CURATOR.md`).
 
-## State (2026-12-28, 03:40Z): RM12 and the Catalog's twelve P values done; Li 2026 is next
+## State (2026-12-28, 04:10Z): Li 2026 read and pushed; its four far leads are the next rows
 
 **RM12 (issue 10) is done** and accepted by the lead (655651949), no tier moved. Tier A: rows 46, 57, 81, 93 brought
 level with their quotes (0bbabb5). Tier B: three Zenin P cells to the printed value, rows 37, 65, 74 (b3dfa93). The five
@@ -14,14 +14,23 @@ runner's, on request).
 printed for the analysis the line describes; row 105 gained Lu 2018's combined line as a quote (de6dc07). The module
 seat builds **3.1.0** from the rows as they stand (the lead, 655651949); the scout's paper is not part of that build.
 
-**In hand, one item:** the scout's queue entry pmid-43186078 (Li 2026, Aging Cell, open access; commit 5588943, message
-655650539). A multivariate GWAS whose common factor shares four of five inputs with Rosoff's mvAge: a second reading of
-mostly the same people, not a replication. Its Table 1 prints fifteen leads it calls novel: four are variants of rows
-4, 20, 27, and 167 with 99; four more are named in notes but lead no row; seven are in no file. The scout proposes no
-new locus and did not read Supplementary Table 6 (27 more leads). To do: `uv run loci fetch` the article, a note
-`corpus/pmid-43186078.md` (title-checked through literature_search), the four rows' prose and, where it prints per-SNP
-figures, a study line of the multivariate class; read Supplementary Table 6 against the rows' leads by position, not
-only by rsID. The queue's Closed line is the scout's: tell it the commit. Not started.
+**Li 2026 (pmid-43186078) is read, 7abff65** (2026-12-28, 04:10Z; reported 655658377): the note, a multivariate
+study line at rows 4 (by its proxy), 20, 27 and 167, a closing paragraph at rows 14, 39, 59, 162, 29, 88 and 15, and
+the leads' positions and r² in `corpus/db-ensembl-116.md` (q1413 to q1432). No tier or cell moved; the export gains
+four study lines, told to the module seat (3.1.0's base predates them). The scout closes its own queue line.
+
+**In hand, in this order** (rows/PROGRESS.md, "In hand"):
+1. Four candidate rows from 178 on, Li's leads over 1 Mb from every row: rs12406721 (1p13.3, GRCh38 1:107,020,621),
+   rs2107595 (7p21.1, 7:19,009,765), rs1689406 (12q21.33, 12:89,360,949), rs7258722 (19p13.11, 19:18,698,105). Each is
+   read first in the inputs' own deposits (Timmers, Deelen, Zenin, Park, then Pilling, FinnGen, Foote, Open Targets),
+   tier by D16 as row 2 was; told to the lead as the plan, not asked. None started.
+2. The three leads in weak LD with a row's lead (29 at r² 0.72, 88 at 0.34, 15 at 0.13): a second-signal question
+   each (D39.14), conditioned as rows 162 to 169 were.
+3. Li's supplementary workbook (Data S2, Supplementary Table 6: the other 27 leads, the per-input figures of each
+   lead): `uv run loci fetch-supp pmid-43186078 'https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13869239/supplementaryFiles'`
+   answered 500, then IncompleteRead (a traceback, not an exit 3: a tool fault to tell the lead), then ran for
+   minutes; PMC's /bin/ link serves an HTML page and Wiley's answers 403. Retry; when it lands, add a
+   `## Reading <day>, supplement` below the note's reading and move its `depth`.
 
 **Carried from this session:**
 - Scratch helpers are gone with the session; the patterns: a study line beside its quote (row's `note`#`quote` looked up
@@ -32,7 +41,9 @@ only by rsID. The queue's Closed line is the scout's: tell it the commit. Not st
   eqtl-RS.json`. It returns significant pairs only: an absent gene is an absence of a signal, not a test.
 - Seven rows name a host gene in `gene` at E3 or E4 (105, 115, 129, 145, 163, 167, 169), by D39.13's precedent at 129;
   not a defect, told to the lead at 115 only.
-- The kit pin moved to v0.8.25 (the liaison, 2026-12-28); this session still ran v0.1.378.
+- The kit pin moved to v0.8.25 (the liaison, 2026-12-28); the session runs it since the /clear of 03:37Z.
+- Li's quotes were pulled by a scratch script: a regex per quote with every space read as any Unicode space, each
+  asserted to match once (Europe PMC's text carries thin spaces and U+2010 hyphens); a table row is quoted with its tabs.
 Standing rules since 2026-12-21: posts readable on a phone; a source with no licence stated is used as open source.
 
 ## State (2026-12-14, 13Z; the times in the blocks below were written from a clock an hour or more ahead)
