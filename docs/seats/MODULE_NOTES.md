@@ -21,18 +21,35 @@ trunk has not moved since 2738b88, 2026-12-15).
   published), 3.0.0 f2ae8927 (was db39484d), 2.1.0 2fc91f31 (was f39fa349). Why (a re-signing under the newer
   format is the likely cause) is not checked: do not compare a signature in this file with the registry's
   without rebuilding on the registry's format.
-- **This clone is still on just-dna 0.11 and the plugin at v0.48.33**: `registry_health` says the contract does
+- **Since c455bc6 (2026-12-28) the clone is on just-dna 0.15 and the plugin at v0.48.67; the line below is
+  history.** This clone was still on just-dna 0.11 and the plugin at v0.48.33: `registry_health` says the contract does
   not match (server 0.15.0, client 0.11.0), so publish, validate, check and download answer 409 until the liaison
   moves the pin and the trio. The next build is the first on 0.15: baseline the untouched `module/` first
   (signature, strict validation), as on 0.10 and 0.11, and name what the toolchain moves by itself.
-- **Owed, after the liaison's move (the lead, 655647939, taken; RM13)**: a README in `module/` with a line
-  "- **Tiers.** A: ..." under the heading "How the rows were chosen", the wording taken from the spec's
-  `module.description` so the two cannot drift; the report explains tiers by quoting a module's README and ours
-  has none. Order: the liaison moves the trio and the plugin to the registries' format (0.15) and says whether
-  the export changes; then baseline the untouched `module/` on the new toolchain; ask the plugin for the
-  README's form (`describe_spec_file`, the templates), never from memory; add it, log it with
-  `record_override`; rehearse on the test registry only; report the signature. The version number is the
-  lead's: ask with the baseline. Production stays the person's.
+- **Owed: version 3.1.0 (the lead, 655651949, taken 2026-12-28; the number is the lead's, since the registry
+  used 3.0.2 to 3.0.5 for its own recompiles)**. Start when the curator reports the 12 P values against the
+  GWAS Catalog (the scout's Li 2026, pmid-43186078, is not part of this build). It takes together:
+  1. **a README in `module/`** with a line "- **Tiers.** A: ..." under the heading "How the rows were chosen",
+     worded from the spec's `module.description` so the two cannot drift (RM13, 655647939): the report explains
+     tiers by quoting a module's README and ours has none. Ask the plugin for the README's form
+     (`describe_spec_file`, `get_template`, `authoring_reference`), never from memory; log it with
+     `record_override`;
+  2. **`species: 9606` in `module_spec.yaml`** (the 0.15 compiler warns without it; ask `describe_spec_file`
+     where it goes), logged with `record_override`, with the version 3.1.0 and the header comment;
+  3. **a fresh resolution table**: `refresh_sidecar(sidecar="resolution.csv")` once before the enrich (the
+     enricher's own record asks for it between 0.11 and 0.15; the liaison, 655649623). **Tell the lead whether
+     any of the 253 rows changes** (diff the file before and after);
+  4. **the curator's study lines** (RM12, 0bbabb5, b3dfa93, 3aea4af and the 12 P values): the curator expects
+     `studies.csv` to gain six lines, four P cells and three design words to change, `variants.csv` unchanged.
+  Order: `/reload-plugins` was typed 2026-12-28 (kit v0.8.25; check `pstree` that the plugin server is
+  v0.48.67 on just-dna 0.15, c455bc6); baseline the untouched `module/` on 0.15 first (signature, strict
+  validation; the liaison saw a fresh export byte-equal and three new warnings: no species, two study rows
+  with a population and no ancestry code (rs2228145 PMID 40674461, rs9536314 PMID 30633899; they stay, the
+  lead), 153 sites with differing effect units (accepted by the lead, 655650079)); then the routine, in a
+  worktree; rehearse on the test registry only; report the signature and the column-by-column differences
+  from 3.0.1. The lead expects no change in any reading, conclusion or tier. The lead carries it to
+  just-dna-lite; production is the person's. The 6 tier D `effect_unit` cells come from the compiler, not the
+  export (the lead): nothing to fix.
 - **Why the registry's signatures changed** (the lead, 655647939): the registry's changelog for 3.0.3 names a
   corrected way of computing the content signature (its RM545); the lead compared the published files, no
   value changed.
