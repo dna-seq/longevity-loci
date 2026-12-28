@@ -9,7 +9,8 @@ verdict_reason: >-
   and for healthspan (Zenin 2019, P 7.4e-10, replicated in 96,313 other UK Biobank participants at P 1.5e-6);
   replicated outside UK Biobank and LifeGen in AncestryDNA's fathers at genome-wide significance (Wright 2019, P
   7.0e-15) and in Deelen 2019's survival to the 90th and 99th percentile, the only published lifespan locus besides
-  FOXO3 to pass its Bonferroni threshold (P 6e-4 at the 90th in Timmers 2020's tabulation). A trade-off: the
+  FOXO3 to pass its Bonferroni threshold (at the lead, Supplementary Data 1: OR 1.07, P 4.0e-4, at the 90th and
+  1.13, P 7.1e-5, at the 99th; Timmers 2020 tabulates the 90th at a proxy, P 6e-4, the same data). A trade-off: the
   lifespan-raising allele protects against heart disease and goes with less protection against non-lung cancers
   (Timmers 2019); on lifespan the heart side wins, so the net direction is resolved and the states are not neutral.
   Age of action is mid-life, by significant age moderation (DIRECT): in Timmers 2019's Figure 5 source data age
@@ -33,12 +34,12 @@ verdict_reason: >-
   Europeans, 503 people: C/G 244, G/G 131, C/C 128 (db-ensembl-116 q1332 to q1334). Both name C/G, the row's
   reference.
 axes:
-  tier: {value: A, cites: [pmid-30642433#q6, pmid-31484785#q9, pmid-31413261#q3, pmid-32678081#q4]}
+  tier: {value: A, cites: [pmid-30642433#q6, pmid-31484785#q9, pmid-31484785#q189, pmid-31413261#q3, pmid-31413261#q386, pmid-32678081#q4]}
   mechanism: {value: heart_vessels, cites: [pmid-29227965#q6, pmid-30642433#q6]}
   pleiotropy: {values: ["mech:cvd", "tradeoff"], cites: [pmid-30642433#q7, pmid-29227965#q6]}
   age_of_action: {value: MIDLIFE, confidence: DIRECT, cites: [pmid-30642433#q157, pmid-30642433#q158, pmid-30642433#q159, pmid-30642433#q160, pmid-30642433#q161, pmid-30642433#q162, pmid-30642433#q163, pmid-30642433#q164, pmid-30642433#q165, pmid-30642433#q166, pmid-30642433#q212]}
   outcome: {healthspan: "+", lifespan: "+", exceptional_survival: "+",
-            cites: [pmid-30729179#q2, pmid-30642433#q6, pmid-31413261#q3, pmid-32678081#q4]}
+            cites: [pmid-30729179#q2, pmid-30642433#q6, pmid-31413261#q3, pmid-31413261#q386, pmid-32678081#q4]}
   actionability: {label: descriptive, cites: [pmid-30642433#q7]}
   context: {values: [eur_only_evidence, age_dependent], cites: [pmid-30642433#q6, pmid-31484785#q9, pmid-30642433#q157, db-gnomad-4#q54, db-ensembl-116#q1332, db-ensembl-116#q1333, db-ensembl-116#q1334]}
 flags:
@@ -130,7 +131,7 @@ studies:
     note: pmid-31484785
     quote: q9
     phenotype_class: PARENTAL_LIFESPAN
-    study_design: parental_lifespan_cox
+    study_design: parental_lifespan_linear
     population: AncestryDNA customers of the European population group, fathers born 1886-1940
     ancestry: [EUR]
     sample_size: 309000
@@ -145,7 +146,7 @@ studies:
     effect_unit: years of father's lifespan per A allele at the proxy (doubled to parental dosage)
     effect_allele: A
     proxy_rsid: rs1333042
-    statistical_test: "Linear regression of fathers' lifespan in years on offspring dosage, not a Cox model (the vocabulary has no other parental design); P uncorrected (Table 1; 8.13e-13 after genomic control); N from Supplemental Table 8, not in the cache"
+    statistical_test: "Linear regression of fathers' lifespan in years on offspring dosage, not a Cox model; P uncorrected (Table 1; 8.13e-13 after genomic control); N from Supplemental Table 8's line for the same fathers (q189: A, n 309,000, β +0.01979 on the z-score scale, the same two P values)"
     curator: claude-opus-5-5
   - rsid: rs1556516
     note: pmid-30729179
@@ -203,5 +204,45 @@ studies:
     effect_unit: log odds of reaching the 90th percentile, per C allele at the proxy
     effect_allele: C
     proxy_rsid: rs7859727
-    statistical_test: "Longevity column of Timmers 2020 Table 1 (90th percentile vs controls); Deelen 2019's own look-up of rs1556516 passes its Bonferroni threshold at both percentiles (Supplementary Data 1, not in the cache)"
+    statistical_test: "Longevity column of Timmers 2020 Table 1 (90th percentile vs controls); the same Deelen 2019 data as the two look-ups at the lead (pmid-31413261#q386), tabulated at a proxy: not a second test"
     curator: claude-opus-5-5
+  - rsid: rs1556516
+    note: pmid-31413261
+    quote: q386
+    phenotype_class: EXTREME_SURVIVAL_CC
+    study_design: percentile_case_control_p90
+    population: European (Deelen 2019's 18 discovery cohorts)
+    ancestry: [EUR]
+    n_cases: 11262
+    sample_size: 36745
+    sample_unit: individuals
+    stat_significance: nominal
+    p_value: "0.0003994"
+    p_value_num: 0.0003994
+    effect_size: 1.070
+    effect_measure: OR
+    effect_unit: odds ratio of reaching the 90th percentile, per G allele
+    effect_allele: G
+    direction: protective
+    statistical_test: "Look-up of the lead in Supplementary Data 1 (q386); logistic regression, fixed-effect meta-analysis; I² 0, heterogeneity P 0.57; under the paper's Bonferroni line for its look-ups, 7.8e-4, which only this locus and FOXO3 pass; the cohorts hold no UK Biobank data"
+    curator: claude-fable-5-2
+  - rsid: rs1556516
+    note: pmid-31413261
+    quote: q386
+    phenotype_class: EXTREME_SURVIVAL_CC
+    study_design: percentile_case_control_p99
+    population: European (Deelen 2019's 18 discovery cohorts)
+    ancestry: [EUR]
+    n_cases: 3484
+    sample_size: 28967
+    sample_unit: individuals
+    stat_significance: nominal
+    p_value: "7.082e-05"
+    p_value_num: 7.082e-05
+    effect_size: 1.126
+    effect_measure: OR
+    effect_unit: odds ratio of reaching the 99th percentile, per G allele
+    effect_allele: G
+    direction: protective
+    statistical_test: "Look-up of the lead in Supplementary Data 1 (q386); logistic regression, fixed-effect meta-analysis; I² 0, heterogeneity P 0.92; under the paper's Bonferroni line for its look-ups, 7.8e-4, which only this locus and FOXO3 pass; the cohorts hold no UK Biobank data"
+    curator: claude-fable-5-2

@@ -139,16 +139,15 @@ studies:
     population: European (LifeGen cohorts, UK Biobank's lives removed)
     ancestry: [EUR]
     stat_significance: nominal
-    p_value: "0.0265335340534298"
-    p_value_num: 0.02653
-    p_one_sided: 0.013265
+    p_value: "0.0132667670267149"
+    p_value_num: 0.0132667670267149
     effect_size: 0.17904
     effect_measure: beta
     effect_unit: years of life per copy in self (parental estimate doubled), per C allele at the proxy
     effect_allele: C
     direction: protective
     proxy_rsid: rs17514846
-    statistical_test: "Replication of Pilling 2017's rs17514846 in LifeGen excluding UK Biobank (Figure 2 source data 1, sample b, pmid-30642433#q12), whose P 0.0133 is one-sided (the two-sided P here derived as twice it); discovery 0.27 years, P 7.1E-10; N not given per SNP"
+    statistical_test: "Replication of Pilling 2017's rs17514846 in LifeGen excluding UK Biobank (Figure 2 source data 1, sample b, pmid-30642433#q12), whose P 0.0133 is one-sided and kept as printed (D26.13); discovery 0.27 years, P 7.1E-10; N not given per SNP"
     curator: claude-opus-5-5
   - rsid: rs6224
     note: pmid-31413261

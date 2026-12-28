@@ -9,7 +9,8 @@ verdict_reason: >-
   Tier A confirmed. Genome-wide significant for parental lifespan in about one million lives (Timmers 2019, P 8.5e-25)
   and for healthspan (Zenin 2019); replicated in subjects' own survival past 90 in CHARGE-EU 90+ at the lead itself,
   same allele and direction (Joshi 2017, P 0.002, nominal, no effect size given), and nominal at the 90th percentile
-  in Deelen 2019's data (via Timmers 2020, P 0.007). The caveat on independence: the parental-lifespan GWAS (Joshi,
+  in Deelen 2019's data (its own look-up at the lead, Supplementary Data 1: OR 1.13, P 0.0065, and 1.19, P 0.022, at the 99th; Timmers
+  2020 tabulates the same 90th-percentile figure). The caveat on independence: the parental-lifespan GWAS (Joshi,
   Pilling, Timmers 2019) share UK Biobank and the LifeGen cohorts, and the text does not say whether CHARGE-EU 90+'s
   cohorts overlap the 26 discovery cohorts; the phenotype differs (own survival past 90 against parents' survival).
   Secondary LPA-region signals (rs186696265, rs111333005, ...) need a conditional analysis to be rows of their own and
@@ -28,12 +29,12 @@ verdict_reason: >-
   2026-11-20; no supplement route for the publisher), so the step is unread and the row stays A with no token (D28.1); a
   flag would cap it at B, with CHARGE keeping it off D (D25.1).
 axes:
-  tier: {value: A, cites: [pmid-30642433#q1, pmid-29030599#q2, pmid-30729179#q1, pmid-32678081#q1]}
+  tier: {value: A, cites: [pmid-30642433#q1, pmid-29030599#q2, pmid-29030599#q1, pmid-30729179#q1, pmid-32678081#q1, pmid-31413261#q388]}
   mechanism: {value: heart_vessels, cites: [pmid-29030599#q3, pmid-29227965#q2]}
   pleiotropy: {values: ["mech:cvd"], cites: [pmid-29030599#q4, pmid-30642433#q1]}
   age_of_action: {value: MIDLIFE, confidence: DIRECT_WEAK, cites: [pmid-32678081#q2, pmid-30642433#q182, pmid-30642433#q183, pmid-30642433#q184, pmid-30642433#q185, pmid-30642433#q186, pmid-30642433#q187, pmid-30642433#q188, pmid-30642433#q189, pmid-30642433#q190]}
   outcome: {healthspan: "+", lifespan: "+", exceptional_survival: "+",
-            cites: [pmid-30729179#q1, pmid-30642433#q1, pmid-29030599#q2, pmid-32678081#q1]}
+            cites: [pmid-30729179#q1, pmid-30642433#q1, pmid-29030599#q2, pmid-32678081#q1, pmid-31413261#q388]}
   actionability: {label: preventable, what: ["act_test:lpa"], who: "act_who:doctor", cites: [pmid-29030599#q3]}
   context: {values: [eur_only_evidence], cites: [pmid-32678081#q1, pmid-29030599#q1]}
 flags:
@@ -139,7 +140,7 @@ studies:
     effect_allele: T
     direction: risk
     proxy_rsid: rs55730499
-    statistical_test: "Look-up of the lead in CHARGE-EU 90+ (cases aged 90 or over), direction consistent (Table 2): the paper states the direction for a1 = T of rs55730499, which tags the lead's G; no effect size given (D13)"
+    statistical_test: "Look-up of the lead in CHARGE-EU 90+ (cases aged 90 or over), direction consistent (Table 2): the paper states the direction for a1 = T of rs55730499, which tags the lead's G; no effect size given (D13); the P 0.002 is Table 2's CHARGE column in the SNP's own line (q1), the sentence quoted here giving only p < 0.0035"
     curator: claude-opus-5-5
   - rsid: rs10455872
     note: pmid-32678081
@@ -158,7 +159,7 @@ studies:
     effect_measure: beta
     effect_unit: log odds of reaching the 90th percentile, per A allele
     effect_allele: A
-    statistical_test: "Longevity column of Timmers 2020 Table 1 (90th percentile vs controls); nominal only"
+    statistical_test: "Longevity column of Timmers 2020 Table 1 (90th percentile vs controls); nominal only; the same Deelen 2019 data as the look-ups at the lead (pmid-31413261#q388, ln 1.132 = 0.124): not a second test"
     curator: claude-opus-5-5
   - rsid: rs10455872
     note: pmid-30729179
@@ -215,3 +216,43 @@ studies:
     proxy_rsid: rs55730499
     statistical_test: "BOLT-LMM on Martingale residuals of both parents' attained age (Table 2)"
     curator: claude-opus-5-5
+  - rsid: rs10455872
+    note: pmid-31413261
+    quote: q388
+    phenotype_class: EXTREME_SURVIVAL_CC
+    study_design: percentile_case_control_p90
+    population: European (Deelen 2019's 18 discovery cohorts)
+    ancestry: [EUR]
+    n_cases: 11262
+    sample_size: 36745
+    sample_unit: individuals
+    stat_significance: nominal
+    p_value: "0.006513"
+    p_value_num: 0.006513
+    effect_size: 1.132
+    effect_measure: OR
+    effect_unit: odds ratio of reaching the 90th percentile, per A allele
+    effect_allele: A
+    direction: protective
+    statistical_test: "Look-up of the lead in Supplementary Data 1 (q388); logistic regression, fixed-effect meta-analysis; I² 0, heterogeneity P 0.69; nominal, the allele that lengthens parents' lives on the side of reaching the percentile; the cohorts hold no UK Biobank data"
+    curator: claude-fable-5-2
+  - rsid: rs10455872
+    note: pmid-31413261
+    quote: q388
+    phenotype_class: EXTREME_SURVIVAL_CC
+    study_design: percentile_case_control_p99
+    population: European (Deelen 2019's 18 discovery cohorts)
+    ancestry: [EUR]
+    n_cases: 3484
+    sample_size: 28967
+    sample_unit: individuals
+    stat_significance: nominal
+    p_value: "0.02161"
+    p_value_num: 0.02161
+    effect_size: 1.190
+    effect_measure: OR
+    effect_unit: odds ratio of reaching the 99th percentile, per A allele
+    effect_allele: A
+    direction: protective
+    statistical_test: "Look-up of the lead in Supplementary Data 1 (q388); logistic regression, fixed-effect meta-analysis; I² 24, heterogeneity P 0.23; nominal, the allele that lengthens parents' lives on the side of reaching the percentile; the cohorts hold no UK Biobank data"
+    curator: claude-fable-5-2
