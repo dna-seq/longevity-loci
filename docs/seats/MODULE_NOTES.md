@@ -5,7 +5,31 @@ The module seat's whole working state, rewritten 2026-11-16 for the move to anot
 priming `docs/seats/MODULE.md`, `CLAUDE.md` and the base. The history of every build is in git (`git log --
 docs/seats/MODULE_NOTES.md module/`); the last section keeps only what is still worth reading.
 
-## Now (2026-12-14, afternoon): 3.0.1 is built and rehearsed; 3.0.0 is superseded
+## Now (2026-12-28): 3.0.1 is on production; nothing is owed
+
+Read on return after two weeks down (the session ended 2026-12-15 with the account's weekly window used up; the
+trunk has not moved since 2738b88, 2026-12-15).
+
+- **Production holds `just-dna-seq/longevitymap@3.0.1`**, published 2026-12-16T09:29:58Z, three minutes after
+  just-dna-lite's pull request 43 was merged (2026-12-16T09:27:06Z). Not by this seat; whose word and whose
+  hand is not recorded in this repository, so it is unknown here (the lead's ask was desk 206). Read by GET of
+  `https://module-registry.just-dna.life/api/v1/modules/just-dna-seq/longevitymap`. It is not in
+  `module/published.json`, which stays the record of this seat's own publishes.
+- **The registries moved to 0.45.1 on format 0.15.0** (both sweeps minted 3.0.2 to 3.0.5 from 3.0.1, on
+  production and on the polygon). The lead compared 3.0.1 with 3.0.5 (655613835): three empty columns added, no
+  cell differs. **Content signatures read differently now**: 3.0.1 is 8ebf55f2 on both instances (23ac8e92 when
+  published), 3.0.0 f2ae8927 (was db39484d), 2.1.0 2fc91f31 (was f39fa349). Why (a re-signing under the newer
+  format is the likely cause) is not checked: do not compare a signature in this file with the registry's
+  without rebuilding on the registry's format.
+- **This clone is still on just-dna 0.11 and the plugin at v0.48.33**: `registry_health` says the contract does
+  not match (server 0.15.0, client 0.11.0), so publish, validate, check and download answer 409 until the liaison
+  moves the pin and the trio. The next build is the first on 0.15: baseline the untouched `module/` first
+  (signature, strict validation), as on 0.10 and 0.11, and name what the toolchain moves by itself.
+- **Open for a later version, none started**: the inferred-genotype question (`human decisions`, 649935353),
+  point 7's B (a result per genotype), the 6 tier D rows with an `effect_unit` and no size (the lead's roadmap),
+  a biology line per variant (RM11, the lead's). Closing the module and a licence stay the person's.
+
+## Before it (2026-12-14, afternoon): 3.0.1 built and rehearsed; 3.0.0 superseded
 
 - **`test-longevity-loci/longevitymap@3.0.1` is on the test instance only**, published 2026-12-14T13:10:59Z,
   content_signature 23ac8e92 equal locally and there (read back by GET). `module/` holds it, from rows at
@@ -285,8 +309,7 @@ History of the morning, superseded by Now where the two differ (the holds on the
 ## Waits on whom
 
 - **The person**:
-  - production publish: 2.1.0 is public since 2026-12-13 (HuggingFace, by just-dna-lite, 344eb274); 3.0.1 is
-    rehearsed only (3.0.0 superseded) and waits on his word, through the lead and pull request 43;
+  - nothing for a publish: 3.0.1 is on production since 2026-12-16 (Now, above);
   - whether an inferred reference-homozygous genotype gets a signed reading (`human decisions`, 649935353; the
     lead's default is a later build);
   - closing the module (`close_module`);
