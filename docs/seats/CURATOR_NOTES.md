@@ -2,7 +2,7 @@
 
 The curator seat's working state, rewritten to the present before a reset (`docs/seats/CURATOR.md`).
 
-## State (2026-12-28, 05:20Z): Li 2026 read and pushed; new rows parked on the maintainer's word; waiting for the lead's split
+## State (2026-12-28, 08:10Z): paused until Friday evening 2027-01-01 on the maintainer's word; then the lead's split of the new focus
 
 **RM12 (issue 10) is done** and accepted by the lead (655651949), no tier moved. Tier A: rows 46, 57, 81, 93 brought
 level with their quotes (0bbabb5). Tier B: three Zenin P cells to the printed value, rows 37, 65, 74 (b3dfa93). The five
@@ -31,6 +31,14 @@ four study lines, told to the module seat (3.1.0's base predates them). The scou
    answered 500, then IncompleteRead (a traceback, not an exit 3: a tool fault to tell the lead), then ran for
    minutes; PMC's /bin/ link serves an HTML page and Wiley's answers 403. Retry; when it lands, add a
    `## Reading <day>, supplement` below the note's reading and move its `depth`.
+
+**Paused until Friday evening, 2027-01-01** (two posts in #longevity-loci > general chat, 655669785 and 655669871,
+read 2026-12-28 about 08:10Z; `read` shows no sender, taken as the maintainer's by their wording and place): "Can you
+cool down until Friday evening to burn less quota?" and "Just release whatever you have and pause on going through new
+papers". So this seat does nothing until then but answer what is asked of it: no new paper, no row, and the default
+below (prevalence, odds, risk ages) does not start either. Everything of mine is pushed; releasing is the module
+seat's and the lead's. Cached since and unread: Li's supplementary workbook (`supp-supplementaryFiles.zip`), Park's
+GCST90551884 and GCST90551885 for the four leads (`rows-00065b73`); GCST90551886 failed four times (IncompleteRead).
 
 **05:20Z, the maintainer redirected the work** (Anton, DM 655667588, answered there): stop extending existing
 modules; the lead, the scout and the curator prepare disease prevalence, the variants' odds ratios and the risk
