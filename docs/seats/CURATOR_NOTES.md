@@ -2,6 +2,16 @@
 
 The curator seat's working state, rewritten to the present before a reset (`docs/seats/CURATOR.md`).
 
+## State (2026-12-28, 00:40Z): RM12 in hand, stopped at the usage limit
+
+The lead's ask 655614163 (RM12, not urgent). **Point 1, tier A: a first reading is reported** (my reply under
+655614163): all 15 tier A rows name a confirming study in `verdict_reason`; none edited. Thinnest: row 12 (one Deelen
+2019 look-up, P 0.013), then 81, 21, 25, 46 (nominal look-ups). Owed: re-read each confirming quote against the
+cache; rows 57, 79, 81, 96 were read from summary lines only; then tier B's 75 rows the same way. **Point 2, not
+started:** five effector genes GTEx v8 does not support (rs11591147 PCSK9, rs13132853 KLF3, rs142158911 LDLR,
+rs2736099 TERT, rs7705526 TERT): a question, no verdict; read each row's effector flag and its cites first.
+Standing rules since 2026-12-21: posts readable on a phone; a source with no licence stated is used as open source.
+
 ## State (2026-12-14, 13Z; the times in the blocks below were written from a clock an hour or more ahead)
 
 **Issue 10 (https://github.com/dna-seq/longevity-loci/issues/10), points 1, 2 and 4: done, and closed by the lead
